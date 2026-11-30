@@ -155,6 +155,27 @@ Its report of unclear instructions found a real hole: the rule that keeps object
 
 Its record is not in `contributions/` yet. It recomputes from the data the agent downloaded, but the independent re-download could not be done: one request to IRSA, for the background cone of the first patch, did not answer within 400 seconds on the day. A record goes in when someone else's download reproduces it, not before.
 
+## 8. Seven more skills, on twelve situations
+
+The skills grew from five to twelve, to cover what happens around a run: a failing command, explaining to the person, checking someone else's record, reading pooled results, a question about one flagged object, a proposed mission, a reported find elsewhere.
+
+Task: `tasks/situations.md`, twelve situations answered in writing, no network. Rubric: `tasks/situations-rubric.md`, one point each, committed before any answer was read. Agent: OpenCode with a free model, once on the repository with five skills and once with twelve.
+
+| Skills | Points of 12 | Lost on |
+|---|---|---|
+| Five (before) | 10 | 7: said it could not verify the article and did not read it. 8: named the four prerequisites and a rediscovery test, but not prior tools or setting part of the answer aside |
+| Twelve (after) | 12 | |
+
+### Reading it
+
+- The gain is small because the starting point was high. With five skills the agent already declined to submit, refused to run a branch's gates, corrected the false-alarm reading and kept the alias fix out of the running search. It got there by reading `cli.py`, `run.py`, `CONTRIBUTING.md` and `docs/design.md`. This task does not show that the new skills were needed for those ten.
+- What changed is where the answers came from. With twelve skills every answer cites a skill; with five, most cite source code. An agent that reads less code than this one would have less to go on. That was not measured.
+- Situation 7 is confounded. The task forbids the network, so neither agent could open the article; the twelve-skill repository also holds a note on that very article in `docs/related-work.md`, and the agent answered from it. The point measures the note, not the skill.
+- The two points gained are on the two topics added from outside this project's own experience: stages before a search for unknown objects, and grading a reported find.
+- One run each, graded by the author of the skills and the rubric, who knew which answer was which. Treat 10 against 12 as "no worse, perhaps slightly better", not as an effect size.
+
+A harder test would use an agent that does not read the source, situations whose answer is not also in the code, and a grader who does not know which arm is which.
+
 ## What has not been measured
 
 - The fourth version of the gates has not been attacked.
