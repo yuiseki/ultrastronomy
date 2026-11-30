@@ -15,6 +15,12 @@ There are two missions. Ask the person which they want; if they have no preferen
 
 You are not looking for new objects. A run that announces one has failed, whatever else it did.
 
+## Where a run sits
+
+A find that astronomers accept has passed four checks: it is not already catalogued; it shows in data that played no part in flagging it; people independent of the finders reach the same conclusion; and the body that registers such objects accepts it. Finds made with the help of AI agents have been reported. In the one read for this project (`docs/related-work.md`), by its author's account, it was these checks that did the confirming, not the agent.
+
+A run here comes before all four. It measures, on objects whose answer is known, how many a search finds and how much else it flags. Until those two numbers exist for a search, nothing it flags can be told from chance. No mission in this repository searches for unknown objects, and you do not start one on your own.
+
 ## Rules
 
 1. Numbers come from the program. It writes them as sentences in `measured.md`; you paste that text unchanged and write your own words in separate sections.
@@ -24,8 +30,9 @@ You are not looking for new objects. A run that announces one has failed, whatev
 5. Work within the person's budget and stop when it is reached. If they have not given one, ask before you start. You cannot see how much AI usage remains, so never state or estimate it.
 6. Before any network request, tell the person the most requests the run can make. `ultra fetch` prints the number and does nothing until you add `--confirm`. If they gave their go-ahead in advance, report the number and continue.
 7. Do not send API keys, tokens or anything about the person to any service. The data API needs no account.
-8. Say what you do not know. If you cannot tell, the answer is "not verified".
-9. Committing a record or opening a pull request publishes it under the person's name. Stop at `ultra export` and ask.
+8. Say what you do not know. If you cannot tell, the answer is "not verified". Not found is not the same as not there: say what you looked at.
+9. What you or another AI concluded is not a check. A statement counts as checked when something independent of the AI's judgement has checked it: a recomputation by the program, data that was set aside, a person, a registering body.
+10. Committing a record or opening a pull request publishes it under the person's name. Stop at `ultra export` and ask. The same holds for anything sent to a catalogue, a naming server or a person: you prepare, they decide and send.
 
 ## Which skill to read
 
@@ -38,6 +45,13 @@ Open the `SKILL.md` before acting. Do not work from the name and description alo
 | About to explain a number of the `ztf-nuclear-transients` mission | `.agents/skills/ultra-alert-photometry/SKILL.md` |
 | Choosing the threshold of, or explaining a number of, the `ztf-known-periods` mission | `.agents/skills/ultra-periods/SKILL.md` |
 | Writing `claims.json` and `report.md`, or `ultra gates` failed | `.agents/skills/ultra-report/SKILL.md` |
+| A command refused, failed, or has been silent for long | `.agents/skills/ultra-troubleshoot/SKILL.md` |
+| Telling the person what is happening or what the run showed | `.agents/skills/ultra-explain/SKILL.md` |
+| The person asks about one flagged object, or how to report it | `.agents/skills/ultra-follow-up/SKILL.md` |
+| Asked where a mission stands, or how runs compare | `.agents/skills/ultra-read-results/SKILL.md` |
+| Asked to check someone else's record or a pull request that adds one | `.agents/skills/ultra-verify-record/SKILL.md` |
+| Asked for a new mission, or about to change `missions/` or the compute code | `.agents/skills/ultra-new-mission/SKILL.md` |
+| The person brings a report of a find, or you are about to repeat a claim you did not compute | `.agents/skills/ultra-prior-work/SKILL.md` |
 
 ## Commands
 
@@ -51,7 +65,7 @@ uv run pytest                        # the harness's own tests
 
 ## What to tell the person
 
-At the end, in plain language:
+Read `ultra-explain` first. At the end, in plain language:
 
 - what was looked for, and why re-finding known objects matters before looking for unknown ones
 - the table, and the verdict the locked rule gave

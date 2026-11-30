@@ -12,6 +12,24 @@ Read this before you choose the threshold of a `ztf-known-periods` run, and befo
 
 A run of the mission `ztf-known-periods`: when writing the plan, and when writing your two sections of the report.
 
+## Inputs
+
+- `missions/ztf-known-periods/README.md`: the definitions.
+- Before the lock: nothing else. After `ultra evaluate`: `runs/<name>/measured.md` and `results.json`.
+
+## Tools and data
+
+| In `results.json` | Meaning |
+|---|---|
+| `objects[].period` | The best period the search gave, in days |
+| `objects[].cat_period` | The catalogued period, for catalogued stars |
+| `objects[].log10_fap` | The false-alarm probability as a power of ten: -7 means 10^-7 |
+| `objects[].match` | `exact`, `half`, `double` or `none`, against the catalogued period |
+| `objects[].n_points` | The number of measurements searched |
+| `table` | The counts at 10^-3, 10^-5, 10^-10 and 10^-20 |
+
+`src/ultrastronomy/periods.py` is the search. Do not query IRSA or VSX yourself and do not open `.cache/`.
+
 ## What the search does
 
 A light curve is a list of times and brightnesses. The search tries tens of thousands of periods and asks, for each, how well a wave of that period fits. The best one is reported with a false-alarm probability: how likely pure noise would give a fit that good.
@@ -54,6 +72,10 @@ There is no correct value. Small e (3) finds more catalogued periods and flags m
 It is not a new variable star, a candidate, or a find. It is an entry in a list of stars someone could look at. The steps from there to a catalogue entry are a person's: inspect the folded light curve, check other surveys and catalogues, rule out a neighbouring star and an instrumental period, and follow the submission guidelines of VSX, where moderators decide. A run does none of this and submits nothing.
 
 List such stars under "Not verified" by identifier. Say nothing about what they might be.
+
+## Success
+
+The threshold was chosen and justified without looking at a light curve, and every sentence you write about the results either restates `measured.md` or is marked as an inference with its basis.
 
 ## Typical failures
 

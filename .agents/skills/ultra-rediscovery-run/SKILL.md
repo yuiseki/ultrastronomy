@@ -15,6 +15,16 @@ The steps are the same for every mission. What differs is in `missions/<mission>
 
 A person wants to contribute a run, or wants to see what ultrastronomy does. No astronomy knowledge is assumed, of them or of you.
 
+## Inputs
+
+- The person's budget, in their words.
+- Which mission, from the table in `AGENTS.md`. If they have no preference, `ztf-known-periods`.
+- Their go-ahead for the network requests, given in advance or at step 4.
+
+## Tools and data
+
+The `ultra` command does every step that touches data; the table below is the whole list. The data comes from public services that need no account: Fink for `ztf-nuclear-transients`, IRSA and VSX for `ztf-known-periods`. You never call them yourself.
+
 ## Before you start
 
 1. Get the person's budget, in their words: how long, or how many steps, and when to stop. If they already gave one, use it as written and do not ask again. Measure time by the clock, waiting included. Do not estimate how much AI usage is left; you cannot see it.
@@ -39,9 +49,11 @@ Stop after step 8. Committing the record and opening a pull request publish it u
 
 Read the mission's reading skill before you interpret any number in step 5 or write step 6: `ultra-periods` for `ztf-known-periods`, `ultra-alert-photometry` for `ztf-nuclear-transients`.
 
+If a command refuses, fails or stays silent for long, read the `ultra-troubleshoot` skill before trying again. For what to tell the person, before, during and after, read `ultra-explain`. If they ask about one flagged object, read `ultra-follow-up`.
+
 After step 4, look at the counts per group that `fetch` prints. Fewer objects than asked for means some weeks or patches had too few such objects. That is a fact about the sample, to be reported, not an error to retry.
 
-## What success looks like
+## Success
 
 - `ultra gates` exits 0.
 - The verdict is whatever the locked rule gave: `supported`, `rejected` and `undecided` are all valid results. A rejected claim with a passing record is a contribution.

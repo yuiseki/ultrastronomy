@@ -12,6 +12,18 @@ The program measures and writes the measurements down. You add two things: what 
 
 Step 6 onwards of `ultra-rediscovery-run`: `results.json` and `measured.md` exist.
 
+## Inputs
+
+- `runs/<name>/measured.md` and `results.json`, written by `ultra evaluate`.
+- The locked `plan.json`: the claim and the other explanations you wrote before the data.
+- `log.jsonl`: failed attempts that belong under "Not verified".
+
+## Tools and data
+
+- `uv run ultra gates runs/<name>`: recomputes everything and checks what you wrote.
+- [references/gates.md](references/gates.md): each gate, what makes it fail, and what to do.
+- `uv run ultra export runs/<name>`: copies the record to `contributions/` once the gates pass.
+
 ## The three sections
 
 `report.md` starts with the line `# Run <name>`, where `<name>` is the run's directory name, followed by exactly these three `## ` headings, in this order. Nothing else comes before `## Measured`. In your two sections use paragraphs, `- ` lists and `### ` sub-headings only: no links, images, tables, quotes, code blocks or HTML.
@@ -40,8 +52,8 @@ There is no `measured` kind: measured statements are the program's. At least one
 1. Read `runs/<name>/measured.md`. Read the mission's reading skill if you have not: `ultra-periods` for `ztf-known-periods`, `ultra-alert-photometry` for `ztf-nuclear-transients`.
 2. Write `runs/<name>/claims.json`.
 3. Write `runs/<name>/report.md`: the line `# Run <name>`, then the three sections.
-4. Run `uv run ultra gates runs/<name>`. Fix what it names. Never edit `results.json` or `measured.md`; if they look wrong, run `ultra evaluate` again and report the problem.
-5. Tell the person, in plain words: what was looked for, what was measured, what you infer, what was not checked, what a next run could do.
+4. Run `uv run ultra gates runs/<name>`. Fix what it names, starting with the first failing gate: [references/gates.md](references/gates.md) has each one. Never edit `results.json` or `measured.md`; if they look wrong, run `ultra evaluate` again and report the problem.
+5. Tell the person, in plain words: what was looked for, what was measured, what you infer, what was not checked, what a next run could do. The `ultra-explain` skill has the wording.
 6. Run `uv run ultra export runs/<name>`. Stop there. Committing and opening a pull request is the person's decision.
 
 ## What goes under "Not verified"
@@ -66,6 +78,10 @@ The known objects were re-found, not found. An object that passed the screen, or
 Do not call anything a candidate, a detection of something, or consistent with being something. Those are the first steps of an announcement, and a run has no way to take the later ones: classification needs a spectrum, and reporting goes through the Transient Name Server and the people who work on that kind of object.
 
 The `wording_lint` gate flags words such as "discovered", "confirmed", "novel", "first detection". It is a tripwire. It cannot tell "this is not a discovery" from "this is a discovery", and it can be evaded. If it fires, do not reword until it passes: the sentence is probably saying more than the run measured. Say what was measured and what was not checked, and leave the rest out.
+
+## Success
+
+`ultra gates` exits 0, the record is in `contributions/<name>/`, and a stranger reading only your two sections would learn nothing the run did not measure.
 
 ## Typical failures
 

@@ -21,6 +21,13 @@ Do not open cached light curves (anything under `.cache/`), `results.json` of th
 
 Leave `mission`, `kind` and `data.source` as `ultra init` wrote them.
 
+## Tools and data
+
+- `uv run ultra init <name> --mission <mission> --ai-budget "<their words>"` writes the empty plan.
+- `uv run ultra status runs/<name>` lists every field that is still not ready.
+- `uv run ultra lock runs/<name>` freezes it.
+- `contributions/*/plan.json`: the seeds already used, and how others worded their plans.
+
 ## The fields
 
 | Field | What to write |
@@ -51,7 +58,7 @@ Write the ones that apply to this run. Leave out the ones that do not. The first
 
 ## Success
 
-`uv run ultra lock runs/<name>` prints a timestamp. If it refuses, it lists every field that is not ready.
+`uv run ultra lock runs/<name>` prints a timestamp. If it refuses, it lists every field that is not ready; the `ultra-troubleshoot` skill explains the other refusals.
 
 ## Verification
 

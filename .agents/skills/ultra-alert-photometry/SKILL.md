@@ -12,6 +12,23 @@ You do not need astronomy to run the harness. You do need this page before you e
 
 Before writing anything about why objects passed or failed, and before answering a person's question about a light curve.
 
+## Inputs
+
+- `runs/<name>/results.json` and `measured.md` of a `ztf-nuclear-transients` run.
+- The question you are about to answer, or the sentence you are about to write.
+
+## Tools and data
+
+| In `results.json` | Meaning |
+|---|---|
+| `objects[].score` | How many of the six criteria the object met |
+| `objects[].met` | Which ones, by name |
+| `objects[].n_det` | The number of positive detections in g and r |
+| `objects[].label`, `role` | The group the object was counted in |
+| `criteria_met` | Per group, how many objects met each criterion |
+
+`src/ultrastronomy/score.py` defines the criteria. Do not query Fink yourself and do not open `.cache/`: what the harness downloaded is all a run may use.
+
 ## What an alert is
 
 ZTF photographs the sky, subtracts an older reference image, and issues an alert for each place where the difference is significant. An object's alerts are therefore a list of the nights it differed enough from the reference. A night with no alert is not a measurement of "nothing": the field may not have been observed.
@@ -40,6 +57,10 @@ No other column is requested. In particular `d:tns` and `d:cdsxmatch` are never 
 - Much about known active galaxies. Their nuclei are central, blue and long-lived on their own, so a large share of them pass.
 - The real mix of the sky. The background is the same number of objects per class, while the real stream is mostly the `Unknown` class.
 - How faint a real flare can be. The injection test places ideal flares in ideal hosts on a made-up observing schedule. It shows where the criteria stop working on clean data, mostly because the colour slope can no longer be measured.
+
+## Success
+
+Every sentence you write about a number says which field it came from or is marked as your inference, and no sentence explains an object by what you know about it from elsewhere.
 
 ## Typical failures
 
