@@ -1,0 +1,18 @@
+{
+  "vsx60:482203300002924": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=245.404160&dec=1.490659&radius=0.016667&format=json",
+    "checked_at": "2026-12-01T11:53:41Z",
+    "body": "{\"VSXObjects\":{\"VSXObject\":[{\"Name\":\"CSS_J162136.9+012926\",\"RA2000\":\"245.40412\",\"Declination2000\":\"1.49067\",\"VariabilityType\":\"RRAB\",\"Period\":\"0.5982475\",\"Epoch\":\"2453465.1225\",\"MaxMag\":\"17.422 CV\",\"MinMag\":\"(0.78) CV\",\"Category\":\"Variable\",\"OID\":\"294110\",\"Constellation\":\"Ser\"}]}}",
+    "error": null
+  },
+  "ps1mean:482203300002924": {
+    "ok": true,
+    "status": 200,
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.json?ra=245.404160&dec=1.490659&radius=0.001&columns=[objID,nDetections,gMeanPSFMag,rMeanPSFMag,iMeanPSFMag]",
+    "checked_at": "2026-12-01T11:53:42Z",
+    "body": "{ \"info\" :[{\"name\": \"objID\", \"type\": \"long\", \"db_type\": \"INTEGER\", \"column_name\": \"objID\", \"description\": \"Unique object identifier.\", \"unit\": \"NULL\", \"ucd\": \"meta.id;meta.main\", \"utype\": \"NULL\", \"datatype\": \"long\", \"size\": \"8\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"5\", \"arraysize\": \"NULL\", \"search_priority\": \"5\", \"default_value\": \"NULL\"}, {\"name\": \"nDetections\", \"type\": \"short\", \"db_type\": \"INTEGER\", \"column_name\": \"nDetections\", \"description\": \"Number of single epoch detections in all filters.\", \"unit\": \"NULL\", \"ucd\": \"meta.code\", \"utype\": \"caom:ps1.catalogEntity.nObs\", \"datatype\": \"short\", \"size\": \"2\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"39\", \"arraysize\": \"NULL\", \"search_priority\": \"39\", \"default_value\": \"-999\"}, {\"name\": \"gMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"gMeanPSFMag\", \"description\": \"Mean PSF magnitude from g filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"46\", \"arraysize\": \"NULL\", \"search_priority\": \"46\", \"default_value\": \"-999\"}, {\"name\": \"rMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"rMeanPSFMag\", \"description\": \"Mean PSF magnitude from r filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"62\", \"arraysize\": \"NULL\", \"search_priority\": \"62\", \"default_value\": \"-999\"}, {\"name\": \"iMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"iMeanPSFMag\", \"description\": \"Mean PSF magnitude from i filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"78\", \"arraysize\": \"NULL\", \"search_priority\": \"78\", \"default_value\": \"-999\"}], \"data\":[[\"109782454045749436\", 1, -999.0, -999.0, -999.0], [\"109782454041769221\", 80, 17.833900451660156, 17.541500091552734, 17.439599990844727]]}",
+    "error": null
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "patch_id": "hats-n5-7831-p003",
+  "completed_at": "2026-12-01T11:53:43Z",
+  "elapsed_sec": 468.42,
+  "partition": [
+    5,
+    0,
+    7831
+  ],
+  "ra_center": 245.35,
+  "dec_center": 1.65,
+  "radius_deg": 0.22,
+  "quality_filter": "catflags == 0",
+  "n_r_in_cone": 3731,
+  "n_g_in_cone": 1502,
+  "n_eligible_searched": 638,
+  "patch_log10_fap_threshold": -8.0,
+  "cumulative_n_searched": 1755,
+  "cumulative_log10_fap_threshold": -9.0,
+  "n_flagged": 3,
+  "n_surviving_unresolved": 0,
+  "n_rejected": 3,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-482203300002924",
+      "objectid": 482203300002924,
+      "ra": 245.4041595,
+      "dec": 1.4906589,
+      "n_points_r": 673,
+      "r_med": 17.499,
+      "period_r": 0.598261,
+      "log10_fap_r": -95.396,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-482103300002031",
+        "n_points": 405,
+        "med_mag": 17.7742,
+        "period": 0.598263,
+        "log10_fap": -57.534,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "CSS_J162136.9+012926",
+              "RA2000": "245.40412",
+              "Declination2000": "1.49067",
+              "VariabilityType": "RRAB",
+              "Period": "0.5982475",
+              "Epoch": "2453465.1225",
+              "MaxMag": "17.422 CV",
+              "MinMag": "(0.78) CV",
+              "Category": "Variable",
+              "OID": "294110",
+              "Constellation": "Ser",
+              "sep_arcsec": 0.148
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-482203300021469",
+      "objectid": 482203300021469,
+      "ra": 245.2822723,
+      "dec": 1.4472473,
+      "n_points_r": 671,
+      "r_med": 16.5297,
+      "period_r": 0.49692,
+      "log10_fap_r": -45.628,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-482103300002477",
+        "n_points": 405,
+        "med_mag": 16.7339,
+        "period": 0.987736,
+        "log10_fap": -12.393,
+        "harmonic_match": true
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-482203300001801",
+      "objectid": 482203300001801,
+      "ra": 245.4038391,
+      "dec": 1.5697107,
+      "n_points_r": 672,
+      "r_med": 15.8686,
+      "period_r": 0.166388,
+      "log10_fap_r": -9.407,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-482103300001195",
+        "n_points": 405,
+        "med_mag": 16.7483,
+        "period": 0.482476,
+        "log10_fap": -1.867,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    }
+  ]
+}
