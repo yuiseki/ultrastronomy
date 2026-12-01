@@ -1,0 +1,250 @@
+{
+  "computed_at": "2026-12-01T07:13:35Z",
+  "method": "Check 2: VSX (30 arcsec), VizieR CfA mirror Chen+2020 J/ApJS/249/18/table2 (5 arcsec), ESA Gaia DR3 TAP gaia_source (3 arcsec) & vari_summary (5 arcsec), plus cached ZTF 5-arcsec neighbours",
+  "objects": [
+    {
+      "id": "ZTFDR-736206400040315",
+      "ra": 4.102476,
+      "dec": 46.029287,
+      "r_med": 20.31,
+      "ztf_neighbours_5arcsec": [],
+      "brighter_ztf_neighbour": false,
+      "vsx_30arcsec": {
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=4.102476&dec=46.029287&radius=0.008333&format=json",
+        "sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+        "hits": []
+      },
+      "chen2020_5arcsec": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=4.102476+%2B46.029287&-c.rs=5&-out.max=10",
+        "sha256": "2ab06af4e7119e90990bd41bc4ce1d31a3a723a18e9e5c353192ff9e9c3d2a53",
+        "n_rows": 0,
+        "rows": []
+      },
+      "gaia_source_3arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      },
+      "gaia_vari_summary_5arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      }
+    },
+    {
+      "id": "ZTFDR-797216300000746",
+      "ra": 262.596376,
+      "dec": 57.586996,
+      "r_med": 21.058,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-796213300010174",
+          "sep_arcsec": 0.461,
+          "r_med": 21.127,
+          "n_points": 679,
+          "brighter": false
+        }
+      ],
+      "brighter_ztf_neighbour": false,
+      "vsx_30arcsec": {
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=262.596376&dec=57.586996&radius=0.008333&format=json",
+        "sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+        "hits": []
+      },
+      "chen2020_5arcsec": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=262.596376+%2B57.586996&-c.rs=5&-out.max=10",
+        "sha256": "8f4dfe90e36227a813a2020bd93f4f3538c57f41d577e0f40faa58baf1c012fa",
+        "n_rows": 0,
+        "rows": []
+      },
+      "gaia_source_3arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      },
+      "gaia_vari_summary_5arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      }
+    },
+    {
+      "id": "ZTFDR-796213300010174",
+      "ra": 262.596163,
+      "dec": 57.586937,
+      "r_med": 21.127,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-797216300000746",
+          "sep_arcsec": 0.461,
+          "r_med": 21.058,
+          "n_points": 403,
+          "brighter": true
+        }
+      ],
+      "brighter_ztf_neighbour": true,
+      "vsx_30arcsec": {
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=262.596163&dec=57.586937&radius=0.008333&format=json",
+        "sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+        "hits": []
+      },
+      "chen2020_5arcsec": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=262.596163+%2B57.586937&-c.rs=5&-out.max=10",
+        "sha256": "c790e39f07ca7d3b4fe5918b2b579b9e7cd40437be83b351d16be927e4c163d3",
+        "n_rows": 0,
+        "rows": []
+      },
+      "gaia_source_3arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      },
+      "gaia_vari_summary_5arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      }
+    },
+    {
+      "id": "ZTFDR-530201300009293",
+      "ra": 224.319316,
+      "dec": 8.812242,
+      "r_med": 20.512,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1525210300002872",
+          "sep_arcsec": 0.311,
+          "r_med": 20.521,
+          "n_points": 34,
+          "brighter": false
+        }
+      ],
+      "brighter_ztf_neighbour": false,
+      "vsx_30arcsec": {
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=224.319316&dec=8.812242&radius=0.008333&format=json",
+        "sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+        "hits": []
+      },
+      "chen2020_5arcsec": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=224.319316+%2B8.812242&-c.rs=5&-out.max=10",
+        "sha256": "50a97d89a67de03d0adc0e2469a9bac2d051088cff4e2169f255864082b1568d",
+        "n_rows": 0,
+        "rows": []
+      },
+      "gaia_source_3arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      },
+      "gaia_vari_summary_5arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      }
+    },
+    {
+      "id": "ZTFDR-382206400136116",
+      "ra": 267.911819,
+      "dec": -10.83564,
+      "r_med": 19.849,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1375215400016776",
+          "sep_arcsec": 3.927,
+          "r_med": 20.651,
+          "n_points": 2,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-1375215400065018",
+          "sep_arcsec": 4.098,
+          "r_med": 18.644,
+          "n_points": 5,
+          "brighter": true
+        },
+        {
+          "oid": "ZTFDR-1375215400154462",
+          "sep_arcsec": 0.397,
+          "r_med": 19.901,
+          "n_points": 4,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-382206400056743",
+          "sep_arcsec": 4.655,
+          "r_med": 20.655,
+          "n_points": 276,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-382206400091518",
+          "sep_arcsec": 4.086,
+          "r_med": 18.657,
+          "n_points": 590,
+          "brighter": true
+        }
+      ],
+      "brighter_ztf_neighbour": true,
+      "vsx_30arcsec": {
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=267.911819&dec=-10.83564&radius=0.008333&format=json",
+        "sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+        "hits": []
+      },
+      "chen2020_5arcsec": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=267.911819+-10.835640&-c.rs=5&-out.max=10",
+        "sha256": "c73460a2603c98566ffbad2629f36cfe5e3045927b79ecaf6acc438f93a2679f",
+        "n_rows": 0,
+        "rows": []
+      },
+      "gaia_source_3arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      },
+      "gaia_vari_summary_5arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      }
+    },
+    {
+      "id": "ZTFDR-382206400157832",
+      "ra": 267.920013,
+      "dec": -10.840919,
+      "r_med": 20.383,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1375215400125258",
+          "sep_arcsec": 3.52,
+          "r_med": 20.402,
+          "n_points": 2,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-382206400145465",
+          "sep_arcsec": 4.978,
+          "r_med": 21.171,
+          "n_points": 25,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-382206400156380",
+          "sep_arcsec": 2.923,
+          "r_med": 20.205,
+          "n_points": 389,
+          "brighter": true
+        }
+      ],
+      "brighter_ztf_neighbour": true,
+      "vsx_30arcsec": {
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=267.920013&dec=-10.840919&radius=0.008333&format=json",
+        "sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+        "hits": []
+      },
+      "chen2020_5arcsec": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=267.920013+-10.840919&-c.rs=5&-out.max=10",
+        "sha256": "5645b3541b757ba514ef865972243b7ecd53d83c805852efa2a9011871e739f0",
+        "n_rows": 0,
+        "rows": []
+      },
+      "gaia_source_3arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      },
+      "gaia_vari_summary_5arcsec": {
+        "error": "Gaia TAP XML response: <!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta name=\"theme-color\" content=\"#060b1a\">\n    <title>Gaia Science Archive \u2014 DR1 Release</title>\n    <link rel=\"icon\"\n      type=\"image/svg+xml\"\n      href",
+        "n_rows": null
+      }
+    }
+  ]
+}

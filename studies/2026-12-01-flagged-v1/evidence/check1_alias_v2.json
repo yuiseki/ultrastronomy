@@ -1,0 +1,299 @@
+{
+  "computed_at": "2026-12-01T07:08:39Z",
+  "method": "periods2.masked + periods2.best_periods on cached r-band light curves",
+  "objects": [
+    {
+      "id": "ZTFDR-736206400040315",
+      "origin": "contributions/2026-12-01-claude",
+      "provenance_sha256": "378e5180d8906b848f0aeb1088221fa8dda744054cae5152d570cfc8b1011b93",
+      "ra": 4.102476,
+      "dec": 46.029287,
+      "r_med": 20.31,
+      "n_points": 802,
+      "v1_period": 0.994669,
+      "v1_log10_fap": -17.617,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.01 c/d of 1 c/d (f=1.005360 c/d)",
+      "v2_period": 0.19956,
+      "v2_log10_fap": -9.786,
+      "v2_flagged_1e3": true,
+      "ztf_neighbours_5arcsec": [],
+      "check1_outcome": "candidate"
+    },
+    {
+      "id": "ZTFDR-797216300000746",
+      "origin": "contributions/2026-11-23-qoder",
+      "provenance_sha256": "22212c28ea1a2cab9499a92851403dc2ab461bfcd416af51d2f9b7f4c1ea056c",
+      "ra": 262.596376,
+      "dec": 57.586996,
+      "r_med": 21.058,
+      "n_points": 403,
+      "v1_period": 29.537164,
+      "v1_log10_fap": -7.905,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.005 c/d of 0+f_moon=0.033863 c/d (f=0.033856 c/d)",
+      "v2_period": 0.33652,
+      "v2_log10_fap": -5.699,
+      "v2_flagged_1e3": true,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-796213300010174",
+          "sep_arcsec": 0.461,
+          "r_med": 21.127,
+          "n_points": 679,
+          "brighter": false
+        }
+      ],
+      "check1_outcome": "candidate"
+    },
+    {
+      "id": "ZTFDR-796213300010174",
+      "origin": "contributions/2026-11-23-qoder",
+      "provenance_sha256": "4edc72c7db35478fb79a8483cb9848107a57c87cdb06f7afa8cefe1ddf86efb9",
+      "ra": 262.596163,
+      "dec": 57.586937,
+      "r_med": 21.127,
+      "n_points": 679,
+      "v1_period": 1.034975,
+      "v1_log10_fap": -7.578,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.005 c/d of 1-f_moon=0.966137 c/d (f=0.966207 c/d)",
+      "v2_period": 0.336517,
+      "v2_log10_fap": -3.985,
+      "v2_flagged_1e3": true,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-797216300000746",
+          "sep_arcsec": 0.461,
+          "r_med": 21.058,
+          "n_points": 403,
+          "brighter": true
+        }
+      ],
+      "check1_outcome": "candidate"
+    },
+    {
+      "id": "ZTFDR-822206100012290",
+      "origin": "contributions/2026-12-01-opencode-v1",
+      "provenance_sha256": "8e161ead5dc45a498d6170b82b537352b6b1c21b25dfb98374249d8f1ec1defb",
+      "ra": 222.683702,
+      "dec": 61.331209,
+      "r_med": 21.134,
+      "n_points": 290,
+      "v1_period": 29.467468,
+      "v1_log10_fap": -7.204,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.005 c/d of 0+f_moon=0.033863 c/d (f=0.033936 c/d)",
+      "v2_period": 0.329022,
+      "v2_log10_fap": -2.458,
+      "v2_flagged_1e3": false,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1827215400008397",
+          "sep_arcsec": 0.297,
+          "r_med": 21.048,
+          "n_points": 5,
+          "brighter": true
+        }
+      ],
+      "check1_outcome": "rejected:alias_or_schedule"
+    },
+    {
+      "id": "ZTFDR-736206400014262",
+      "origin": "contributions/2026-12-01-claude",
+      "provenance_sha256": "72f734d466473adee214a2223c797dc1c87fdc15b1d450c83d861cc60f36b2da",
+      "ra": 4.098308,
+      "dec": 46.015984,
+      "r_med": 20.694,
+      "n_points": 810,
+      "v1_period": 29.560691,
+      "v1_log10_fap": -6.997,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.005 c/d of 0+f_moon=0.033863 c/d (f=0.033829 c/d)",
+      "v2_period": 0.243804,
+      "v2_log10_fap": -2.689,
+      "v2_flagged_1e3": false,
+      "ztf_neighbours_5arcsec": [],
+      "check1_outcome": "rejected:alias_or_schedule"
+    },
+    {
+      "id": "ZTFDR-530201300009245",
+      "origin": "contributions/2026-12-01-claude",
+      "provenance_sha256": "874c9af0fd3f518136d8bcc3e20589e5ef2bfc10711213c14fa47cfb1defb7b8",
+      "ra": 224.317314,
+      "dec": 8.817271,
+      "r_med": 19.988,
+      "n_points": 451,
+      "v1_period": 0.994551,
+      "v1_log10_fap": -6.537,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.01 c/d of 1 c/d (f=1.005479 c/d)",
+      "v2_period": 0.199567,
+      "v2_log10_fap": -1.863,
+      "v2_flagged_1e3": false,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1525210300002829",
+          "sep_arcsec": 1.037,
+          "r_med": 19.962,
+          "n_points": 34,
+          "brighter": true
+        }
+      ],
+      "check1_outcome": "rejected:alias_or_schedule"
+    },
+    {
+      "id": "ZTFDR-530201300009293",
+      "origin": "contributions/2026-12-01-claude",
+      "provenance_sha256": "f9b855ba0128d122c01a1ee54a0ce9faabfdd8cc95327d83e9607d08e4cf17d0",
+      "ra": 224.319316,
+      "dec": 8.812242,
+      "r_med": 20.512,
+      "n_points": 402,
+      "v1_period": 0.332413,
+      "v1_log10_fap": -6.216,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.01 c/d of 3 c/d (f=3.008306 c/d)",
+      "v2_period": 0.19956,
+      "v2_log10_fap": -5.036,
+      "v2_flagged_1e3": true,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1525210300002872",
+          "sep_arcsec": 0.311,
+          "r_med": 20.521,
+          "n_points": 34,
+          "brighter": false
+        }
+      ],
+      "check1_outcome": "candidate"
+    },
+    {
+      "id": "ZTFDR-382206400136116",
+      "origin": "contributions/2026-12-01-claude",
+      "provenance_sha256": "064605f5f28dcbf04658f048f51f5ed2459f54b08819861bac3c20d1e039d927",
+      "ra": 267.911819,
+      "dec": -10.83564,
+      "r_med": 19.849,
+      "n_points": 451,
+      "v1_period": 0.994531,
+      "v1_log10_fap": -3.874,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.01 c/d of 1 c/d (f=1.005499 c/d)",
+      "v2_period": 0.249316,
+      "v2_log10_fap": -3.022,
+      "v2_flagged_1e3": true,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1375215400016776",
+          "sep_arcsec": 3.927,
+          "r_med": 20.651,
+          "n_points": 2,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-1375215400065018",
+          "sep_arcsec": 4.098,
+          "r_med": 18.644,
+          "n_points": 5,
+          "brighter": true
+        },
+        {
+          "oid": "ZTFDR-1375215400154462",
+          "sep_arcsec": 0.397,
+          "r_med": 19.901,
+          "n_points": 4,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-382206400056743",
+          "sep_arcsec": 4.655,
+          "r_med": 20.655,
+          "n_points": 276,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-382206400091518",
+          "sep_arcsec": 4.086,
+          "r_med": 18.657,
+          "n_points": 590,
+          "brighter": true
+        }
+      ],
+      "check1_outcome": "candidate"
+    },
+    {
+      "id": "ZTFDR-758211200001071",
+      "origin": "contributions/2026-12-01-opencode-v1",
+      "provenance_sha256": "3689fb670416e0e61f0fdf6bb42e802f28a09acefdd75cd1fca70debc9248b14",
+      "ra": 212.833611,
+      "dec": 49.434139,
+      "r_med": 21.117,
+      "n_points": 307,
+      "v1_period": 1.035005,
+      "v1_log10_fap": -3.101,
+      "in_v2_mask": true,
+      "mask_reason": "within 0.005 c/d of 1-f_moon=0.966137 c/d (f=0.966179 c/d)",
+      "v2_period": 22.116824,
+      "v2_log10_fap": -2.839,
+      "v2_flagged_1e3": false,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1794205400025379",
+          "sep_arcsec": 0.381,
+          "r_med": 21.323,
+          "n_points": 6,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-1795208300007949",
+          "sep_arcsec": 0.61,
+          "r_med": 20.904,
+          "n_points": 9,
+          "brighter": true
+        }
+      ],
+      "check1_outcome": "rejected:alias_or_schedule"
+    },
+    {
+      "id": "ZTFDR-382206400157832",
+      "origin": "contributions/2026-12-01-claude",
+      "provenance_sha256": "6603f45263ac866504eb4426a57072499c5811f3044d01685424f2df1f286b31",
+      "ra": 267.920013,
+      "dec": -10.840919,
+      "r_med": 20.383,
+      "n_points": 136,
+      "v1_period": 0.368914,
+      "v1_log10_fap": -3.276,
+      "in_v2_mask": false,
+      "mask_reason": "outside v2 mask (f=2.710659 c/d)",
+      "v2_period": 0.368914,
+      "v2_log10_fap": -3.276,
+      "v2_flagged_1e3": true,
+      "ztf_neighbours_5arcsec": [
+        {
+          "oid": "ZTFDR-1375215400125258",
+          "sep_arcsec": 3.52,
+          "r_med": 20.402,
+          "n_points": 2,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-382206400145465",
+          "sep_arcsec": 4.978,
+          "r_med": 21.171,
+          "n_points": 25,
+          "brighter": false
+        },
+        {
+          "oid": "ZTFDR-382206400156380",
+          "sep_arcsec": 2.923,
+          "r_med": 20.205,
+          "n_points": 389,
+          "brighter": true
+        }
+      ],
+      "check1_outcome": "candidate"
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+[
+  {
+    "id": "ZTFDR-736206400040315",
+    "origin": "contributions/2026-12-01-claude",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-12-01-claude/results.json (sha256=378e5180d8906b84): v1 period=0.994669 d, log10_fap=-17.617, n_points=802, r_med=20.31"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.01 c/d of 1 c/d (f=1.005360 c/d), but periods2 retained peak at P=0.19956 d (log10_fap=-9.786)"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:19:30Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 P=0.994669 d (within 0.01 c/d of 1 c/d (f=1.005360 c/d)) and residual v2 P=0.19956 d (f=5.01102 c/d, within 0.22% of 1/5 day sidereal harmonic, 0.001 c/d outside v2's 0.01 c/d fixed mask); VSX(30\")=0, Chen+2020(5\")=0, Gaia DR3(3\")=0, PS1(3\")=0"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-797216300000746",
+    "origin": "contributions/2026-11-23-qoder",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-11-23-qoder/results.json (sha256=22212c28ea1a2cab): v1 period=29.537164 d, log10_fap=-7.905, n_points=403, r_med=21.058"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.005 c/d of 0+f_moon=0.033863 c/d (f=0.033856 c/d), but periods2 retained peak at P=0.33652 d (log10_fap=-5.699)"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:19:30Z",
+        "recorded_by": "agent",
+        "reason": "not_reproduced",
+        "evidence": [
+          {
+            "kind": "external",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check3_gband.json: IRSA ZTF g-band ZTFDR-796113300000696 has n_points=256 with v2_log10_fap=-0.375 (not significant; matches_v1=none, matches_v2=none)",
+            "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE%20262.596376%2057.586996%200.000833&BANDNAME=g&FORMAT=csv&BAD_CATFLAGS_MASK=32768"
+          },
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.005 c/d of 0+f_moon=0.033863 c/d (f=0.033856 c/d); residual v2 peak P=0.33652 d (f=2.97159 c/d) is also within 0.3% of a high-order daily/lunar harmonic; Gaia DR3(3\")=0, PS1(3\")=0"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-796213300010174",
+    "origin": "contributions/2026-11-23-qoder",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-11-23-qoder/results.json (sha256=4edc72c7db35478f): v1 period=1.034975 d, log10_fap=-7.578, n_points=679, r_med=21.127"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.005 c/d of 1-f_moon=0.966137 c/d (f=0.966207 c/d), but periods2 retained peak at P=0.336517 d (log10_fap=-3.985)"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:13:35Z",
+        "recorded_by": "agent",
+        "reason": "neighbour_or_blend",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check2_catalogues.json: brighter ZTF neighbour ZTFDR-797216300000746 (r_med=21.058 vs 21.127) at 0.461 arcsec; VSX(30\")=0, Chen+2020(5\")=0, GaiaVar(5\")=0"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-822206100012290",
+    "origin": "contributions/2026-12-01-opencode-v1",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-12-01-opencode-v1/results.json (sha256=8e161ead5dc45a49): v1 period=29.467468 d, log10_fap=-7.204, n_points=290, r_med=21.134"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.005 c/d of 0+f_moon=0.033863 c/d (f=0.033936 c/d); periods2 best log10_fap=-2.458 (not flagged below 10^-3)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-736206400014262",
+    "origin": "contributions/2026-12-01-claude",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-12-01-claude/results.json (sha256=72f734d466473ade): v1 period=29.560691 d, log10_fap=-6.997, n_points=810, r_med=20.694"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.005 c/d of 0+f_moon=0.033863 c/d (f=0.033829 c/d); periods2 best log10_fap=-2.689 (not flagged below 10^-3)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-530201300009245",
+    "origin": "contributions/2026-12-01-claude",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-12-01-claude/results.json (sha256=874c9af0fd3f5181): v1 period=0.994551 d, log10_fap=-6.537, n_points=451, r_med=19.988"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.01 c/d of 1 c/d (f=1.005479 c/d); periods2 best log10_fap=-1.863 (not flagged below 10^-3)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-530201300009293",
+    "origin": "contributions/2026-12-01-claude",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-12-01-claude/results.json (sha256=f9b855ba0128d122): v1 period=0.332413 d, log10_fap=-6.216, n_points=402, r_med=20.512"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.01 c/d of 3 c/d (f=3.008306 c/d), but periods2 retained peak at P=0.19956 d (log10_fap=-5.036)"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:19:30Z",
+        "recorded_by": "agent",
+        "reason": "not_reproduced",
+        "evidence": [
+          {
+            "kind": "external",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check3_gband.json: IRSA ZTF g-band ZTFDR-530101300000403 has n_points=130 with v2_log10_fap=-0.031 (not significant; matches_v1=none, matches_v2=none)",
+            "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE%20224.319316%208.812242%200.000833&BANDNAME=g&FORMAT=csv&BAD_CATFLAGS_MASK=32768"
+          },
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.01 c/d of 3 c/d (f=3.008306 c/d); residual v2 peak P=0.19956 d (f=5.01102 c/d) is also within 0.3% of a high-order daily/lunar harmonic; Gaia DR3(3\")=0, PS1(3\")=0"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-382206400136116",
+    "origin": "contributions/2026-12-01-claude",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-12-01-claude/results.json (sha256=064605f5f28dcbf0): v1 period=0.994531 d, log10_fap=-3.874, n_points=451, r_med=19.849"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.01 c/d of 1 c/d (f=1.005499 c/d), but periods2 retained peak at P=0.249316 d (log10_fap=-3.022)"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:13:35Z",
+        "recorded_by": "agent",
+        "reason": "neighbour_or_blend",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check2_catalogues.json: brighter ZTF neighbour ZTFDR-1375215400065018 (r_med=18.644 vs 19.849) at 4.098 arcsec; VSX(30\")=0, Chen+2020(5\")=0, GaiaVar(5\")=0"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-758211200001071",
+    "origin": "contributions/2026-12-01-opencode-v1",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-12-01-opencode-v1/results.json (sha256=3689fb670416e0e6): v1 period=1.035005 d, log10_fap=-3.101, n_points=307, r_med=21.117"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 within 0.005 c/d of 1-f_moon=0.966137 c/d (f=0.966179 c/d); periods2 best log10_fap=-2.839 (not flagged below 10^-3)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-382206400157832",
+    "origin": "contributions/2026-12-01-claude",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "contributions/2026-12-01-claude/results.json (sha256=6603f45263ac8665): v1 period=0.368914 d, log10_fap=-3.276, n_points=136, r_med=20.383"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T07:08:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check1_alias_v2.json: v1 outside v2 mask (f=2.710659 c/d), but periods2 retained peak at P=0.368914 d (log10_fap=-3.276)"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T07:13:35Z",
+        "recorded_by": "agent",
+        "reason": "neighbour_or_blend",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-flagged-v1/evidence/check2_catalogues.json: brighter ZTF neighbour ZTFDR-382206400156380 (r_med=20.205 vs 20.383) at 2.923 arcsec; VSX(30\")=0, Chen+2020(5\")=0, GaiaVar(5\")=0"
+          },
+          {
+            "kind": "external",
+            "source": "IRSA ZTF g-band (ZTFDR-382106400090745): n_points=2, v2_log10_fap=None",
+            "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE%20267.920013%20-10.840919%200.000833&BANDNAME=g&FORMAT=csv&BAD_CATFLAGS_MASK=32768"
+          }
+        ]
+      }
+    ]
+  }
+]
