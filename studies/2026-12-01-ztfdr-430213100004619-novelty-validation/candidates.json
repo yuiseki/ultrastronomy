@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ZTFDR-430213100004619",
+    "origin": "studies/2026-12-01-hats-n5-7831-p007",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T13:25:38Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-hats-n5-7831-p007/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band n=546, P=6.180168 d, log10_fap=-39.749"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T13:47:41Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-ztfdr-430213100004619-novelty-validation/evidence/novelty-validation.json: ZTF g-band match P=6.183755 d (log10_fap=-9.934, g amp 0.080 > r amp 0.063), 5 comparison stars constant (max forced amp 0.0026 mag), zero prior reports in live VSX, SIMBAD, 11 targeted VizieR catalogues, Arevalo+2026 (nonvar-star), arXiv, OpenAlex, and web search."
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-01T13:47:41Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-ztfdr-430213100004619-atlas-validation/plan.md: pre-registered ATLAS Forced Photometry independent validation plan locked and submitted via machine queue studies/atlas-job-queue.json."
+          }
+        ]
+      }
+    ]
+  }
+]

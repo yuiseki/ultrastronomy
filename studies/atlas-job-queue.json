@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T13:13:04Z",
+  "updated_at": "2026-12-01T13:48:49Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -45,6 +45,28 @@
       "completed_at": null,
       "notes": "Zero-prior novelty candidate from hats-n5-7831-p006 (P=0.663738 d, r=16.42, Arevalo+2026=nonvar-star). Submitted under blanket ATLAS API pre-approval.",
       "updated_at": "2026-12-01T13:13:04Z"
+    },
+    {
+      "job_key": "gaia-4408522284236062592-reduced",
+      "gaia_dr3_id": "4408522284236062592",
+      "ztf_id": "ZTFDR-430213100004619",
+      "ra_j2000": 244.898258,
+      "dec_j2000": 0.713057,
+      "mjd_min": 57200.0,
+      "use_reduced": true,
+      "plan_path": "studies/2026-12-01-ztfdr-430213100004619-atlas-validation/plan.md",
+      "status": "submitted",
+      "task_id": 5425086,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5425086/",
+      "result_url": null,
+      "local_file": null,
+      "sha256": null,
+      "validation_study": null,
+      "verdict": null,
+      "submitted_at": "2026-12-01T13:48:49Z",
+      "completed_at": null,
+      "notes": "Zero-prior M-dwarf candidate #2 from hats-n5-7831-p007 (P=6.180 d, r=16.69, 27.1\" isolated, Arevalo+2026=nonvar-star).",
+      "updated_at": "2026-12-01T13:48:49Z"
     }
   ]
 }
