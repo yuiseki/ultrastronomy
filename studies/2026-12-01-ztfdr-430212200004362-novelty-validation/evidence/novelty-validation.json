@@ -1,0 +1,538 @@
+{
+  "validated_at": "2026-12-01T14:17:53Z",
+  "gaia_dr3_id": "4409349323138564352",
+  "j2000": {
+    "ra_deg": 238.6931863,
+    "dec_deg": -1.22527863,
+    "ra_hms": "15 54 46.365",
+    "dec_dms": "-01 13 31.00",
+    "shift_arcsec": 0.0168
+  },
+  "aliases": [
+    "Gaia DR3 4409349323138564352",
+    "Gaia DR2 4409349323138564352",
+    "4409349323138564352",
+    "TIC 188342465",
+    "2MASS J15544635-0113309"
+  ],
+  "crossids": {
+    "gaiadr3": {
+      "catalogue": "I/355/gaiadr3",
+      "radius_arcsec": 5.0,
+      "ok": true,
+      "checked_at": "2026-12-01T14:17:15Z",
+      "n": 1,
+      "rows": [
+        {
+          "_r": "0.000",
+          "Source": "4409349323138564352",
+          "RA_ICRS": "238.69318677018",
+          "DE_ICRS": "-01.22527398153",
+          "Plx": "0.1793",
+          "e_Plx": "0.0473",
+          "pmRA": "0.105",
+          "pmDE": "1.047",
+          "Gmag": "16.321745",
+          "BP-RP": "0.559030",
+          "RUWE": "0.932",
+          "VarFlag": "NOT_AVAILABLE",
+          "Teff": "7627.8",
+          "logg": "4.2817",
+          "[Fe/H]": "-0.6311"
+        }
+      ],
+      "error": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=238.6931868-1.2252740&-c.rs=5.0&-out.max=20&-out.add=_r&-out=Source%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CpmRA%2CpmDE%2CGmag%2CBP-RP%2CRUWE%2CVarFlag%2CTeff%2Clogg%2C%5BFe%2FH%5D"
+    },
+    "gedr3dis": {
+      "catalogue": "I/352/gedr3dis",
+      "radius_arcsec": 5.0,
+      "ok": true,
+      "checked_at": "2026-12-01T14:17:16Z",
+      "n": 1,
+      "rows": [
+        {
+          "_r": "0.000",
+          "Source": "4409349323138564352",
+          "rgeo": "4699.37354000",
+          "b_rgeo": "3837.47852000",
+          "B_rgeo": "5839.95557000",
+          "rpgeo": "4553.85645000",
+          "b_rpgeo": "4105.68945000",
+          "B_rpgeo": "5252.80762000"
+        }
+      ],
+      "error": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F352%2Fgedr3dis&-c=238.6931868-1.2252740&-c.rs=5.0&-out.max=20&-out.add=_r&-out=Source%2Crgeo%2Cb_rgeo%2CB_rgeo%2Crpgeo%2Cb_rpgeo%2CB_rpgeo"
+    },
+    "tic82": {
+      "catalogue": "IV/39/tic82",
+      "radius_arcsec": 5.0,
+      "ok": true,
+      "checked_at": "2026-12-01T14:17:18Z",
+      "n": 1,
+      "rows": [
+        {
+          "_r": "0.002",
+          "TIC": "188342465",
+          "2MASS": "15544635-0113309",
+          "WISEA": "",
+          "GAIA": "4409349323138564352",
+          "Tmag": "16.042",
+          "Teff": "7268.0",
+          "Rad": "1.291",
+          "Mass": "1.640"
+        }
+      ],
+      "error": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=238.6931863-1.2252786&-c.rs=5.0&-out.max=20&-out.add=_r&-out=TIC%2C2MASS%2CWISEA%2CGAIA%2CTmag%2CTeff%2CRad%2CMass"
+    },
+    "twomass": {
+      "catalogue": "II/246/out",
+      "radius_arcsec": 5.0,
+      "ok": true,
+      "checked_at": "2026-12-01T14:17:20Z",
+      "n": 1,
+      "rows": [
+        {
+          "_r": "0.160",
+          "2MASS": "15544635-0113309",
+          "RAJ2000": "238.693142",
+          "DEJ2000": "-01.225276",
+          "Jmag": "15.465",
+          "Hmag": "15.350",
+          "Kmag": "15.164"
+        }
+      ],
+      "error": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout&-c=238.6931863-1.2252786&-c.rs=5.0&-out.max=20&-out.add=_r&-out=2MASS%2CRAJ2000%2CDEJ2000%2CJmag%2CHmag%2CKmag"
+    },
+    "allwise": {
+      "catalogue": "II/328/allwise",
+      "radius_arcsec": 5.0,
+      "ok": true,
+      "checked_at": "2026-12-01T14:17:22Z",
+      "n": 0,
+      "rows": [],
+      "error": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F328%2Fallwise&-c=238.6931863-1.2252786&-c.rs=5.0&-out.max=20&-out.add=_r&-out=AllWISE%2CW1mag%2CW2mag%2Cvar"
+    },
+    "ps1_dr2": {
+      "catalogue": "II/389/ps1_dr2",
+      "radius_arcsec": 5.0,
+      "ok": true,
+      "checked_at": "2026-12-01T14:17:23Z",
+      "n": 1,
+      "rows": [
+        {
+          "_r": "0.015",
+          "objID": "106532386932190114",
+          "gmag": "16.5091",
+          "rmag": "16.3632",
+          "imag": "16.3320",
+          "zmag": "16.3298"
+        }
+      ],
+      "error": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F389%2Fps1_dr2&-c=238.6931863-1.2252786&-c.rs=5.0&-out.max=20&-out.add=_r&-out=objID%2Cgmag%2Crmag%2Cimag%2Czmag"
+    },
+    "sdss16": {
+      "catalogue": "V/154/sdss16",
+      "radius_arcsec": 5.0,
+      "ok": true,
+      "checked_at": "2026-12-01T14:17:25Z",
+      "n": 7,
+      "rows": [
+        {
+          "_r": "0.024",
+          "objID": "1237648595577143400",
+          "umag": "17.770",
+          "gmag": "16.499",
+          "rmag": "16.334",
+          "imag": "16.293",
+          "zmag": "16.289"
+        },
+        {
+          "_r": "0.024",
+          "objID": "1237648595577143401",
+          "umag": "17.770",
+          "gmag": "16.500",
+          "rmag": "16.334",
+          "imag": "16.293",
+          "zmag": "16.290"
+        },
+        {
+          "_r": "0.012",
+          "objID": "1237648702990647418",
+          "umag": "17.766",
+          "gmag": "16.530",
+          "rmag": "16.351",
+          "imag": "16.299",
+          "zmag": "16.294"
+        },
+        {
+          "_r": "0.012",
+          "objID": "1237648702990647419",
+          "umag": "17.764",
+          "gmag": "16.530",
+          "rmag": "16.350",
+          "imag": "16.299",
+          "zmag": "16.291"
+        },
+        {
+          "_r": "1.119",
+          "objID": "1237648702990712834",
+          "umag": "",
+          "gmag": "",
+          "rmag": "",
+          "imag": "",
+          "zmag": ""
+        },
+        {
+          "_r": "0.048",
+          "objID": "1237655499216650317",
+          "umag": "17.780",
+          "gmag": "16.525",
+          "rmag": "16.354",
+          "imag": "16.315",
+          "zmag": "16.284"
+        },
+        {
+          "_r": "0.048",
+          "objID": "1237655499216650318",
+          "umag": "17.780",
+          "gmag": "16.525",
+          "rmag": "16.353",
+          "imag": "16.314",
+          "zmag": "16.284"
+        }
+      ],
+      "error": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F154%2Fsdss16&-c=238.6931863-1.2252786&-c.rs=5.0&-out.max=20&-out.add=_r&-out=objID%2Cumag%2Cgmag%2Crmag%2Cimag%2Czmag"
+    },
+    "gaia_nb30": {
+      "catalogue": "I/355/gaiadr3",
+      "radius_arcsec": 30.0,
+      "ok": true,
+      "checked_at": "2026-12-01T14:17:26Z",
+      "n": 6,
+      "rows": [
+        {
+          "_r": "26.810",
+          "Source": "4409349250119652736",
+          "Gmag": "19.073960",
+          "BP-RP": "1.509588"
+        },
+        {
+          "_r": "29.296",
+          "Source": "4409349254419086720",
+          "Gmag": "17.883900",
+          "BP-RP": "2.595880"
+        },
+        {
+          "_r": "23.425",
+          "Source": "4409349254419087232",
+          "Gmag": "16.536590",
+          "BP-RP": "0.983069"
+        },
+        {
+          "_r": "23.196",
+          "Source": "4409349318839130112",
+          "Gmag": "20.079424",
+          "BP-RP": "2.089918"
+        },
+        {
+          "_r": "0.000",
+          "Source": "4409349323138564352",
+          "Gmag": "16.321745",
+          "BP-RP": "0.559030"
+        },
+        {
+          "_r": "7.337",
+          "Source": "4409349323138671616",
+          "Gmag": "19.003551",
+          "BP-RP": "2.614580"
+        }
+      ],
+      "error": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=238.6931868-1.2252740&-c.rs=30.0&-out.max=20&-out.add=_r&-out=Source%2CGmag%2CBP-RP"
+    }
+  },
+  "vsx_unrestricted": {
+    "cones": {
+      "cone_60": {
+        "ok": true,
+        "n": 0,
+        "objects": [],
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=238.693186&dec=-1.225279&radius=0.016667&format=json",
+        "checked_at": "2026-12-01T14:17:30Z"
+      },
+      "cone_180": {
+        "ok": true,
+        "n": 1,
+        "objects": [
+          {
+            "Name": "ZTF J155444.32-011552.0",
+            "RA2000": "238.68467",
+            "Declination2000": "-1.26445",
+            "VariabilityType": "EW",
+            "Period": "0.3341040",
+            "Epoch": "2458334.675",
+            "MaxMag": "16.960 r",
+            "MinMag": "(0.298) r",
+            "Discoverer": "Zwicky Transient Facility (ZTF)",
+            "Category": "Variable",
+            "OID": "1719696",
+            "Constellation": "Ser"
+          }
+        ],
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=238.693186&dec=-1.225279&radius=0.050000&format=json",
+        "checked_at": "2026-12-01T14:17:31Z"
+      },
+      "cone_360": {
+        "ok": true,
+        "n": 2,
+        "objects": [
+          {
+            "Name": "ZTF J155444.32-011552.0",
+            "RA2000": "238.68467",
+            "Declination2000": "-1.26445",
+            "VariabilityType": "EW",
+            "Period": "0.3341040",
+            "Epoch": "2458334.675",
+            "MaxMag": "16.960 r",
+            "MinMag": "(0.298) r",
+            "Discoverer": "Zwicky Transient Facility (ZTF)",
+            "Category": "Variable",
+            "OID": "1719696",
+            "Constellation": "Ser"
+          },
+          {
+            "Name": "Gaia DR3 4409367533799907968",
+            "RA2000": "238.72989",
+            "Declination2000": "-1.14011",
+            "ProperMotionRA": "5.5260",
+            "ProperMotionDec": "-29.1230",
+            "VariabilityType": "RS",
+            "Period": "0.59878",
+            "MaxMag": "15.85 G",
+            "MinMag": "16.01 G",
+            "SpectralType": "K",
+            "Discoverer": "Gaia collaboration",
+            "Category": "Variable",
+            "OID": "5695181",
+            "Constellation": "Ser"
+          }
+        ],
+        "url": "https://vsx.aavso.org/index.php?view=api.list&ra=238.693186&dec=-1.225279&radius=0.100000&format=json",
+        "checked_at": "2026-12-01T14:17:31Z"
+      }
+    },
+    "identifiers": [
+      {
+        "ident": "Gaia DR3 4409349323138564352",
+        "ok": true,
+        "found": false
+      },
+      {
+        "ident": "Gaia DR2 4409349323138564352",
+        "ok": true,
+        "found": false
+      },
+      {
+        "ident": "4409349323138564352",
+        "ok": true,
+        "found": false
+      },
+      {
+        "ident": "TIC 188342465",
+        "ok": true,
+        "found": false
+      },
+      {
+        "ident": "2MASS J15544635-0113309",
+        "ok": true,
+        "found": false
+      }
+    ]
+  },
+  "simbad": {
+    "cone_15": {
+      "ok": true,
+      "n": 0,
+      "rows": [],
+      "checked_at": "2026-12-01T14:17:35Z"
+    },
+    "cone_60": {
+      "ok": true,
+      "n": 0,
+      "rows": [],
+      "checked_at": "2026-12-01T14:17:36Z"
+    },
+    "by_id": {
+      "ok": true,
+      "n": 0,
+      "rows": [],
+      "checked_at": "2026-12-01T14:17:36Z"
+    }
+  },
+  "literature_apis": {
+    "nasa_ads_status": 401,
+    "arxiv": [
+      {
+        "term": "4409349323138564352",
+        "ok": true,
+        "n": 0
+      },
+      {
+        "term": "430212200004362",
+        "ok": true,
+        "n": 0
+      },
+      {
+        "term": "TIC 188342465",
+        "ok": true,
+        "n": 0
+      },
+      {
+        "term": "2MASS J15544635-0113309",
+        "ok": true,
+        "n": 0
+      }
+    ],
+    "openalex": [
+      {
+        "term": "4409349323138564352",
+        "ok": true,
+        "n": 0
+      },
+      {
+        "term": "430212200004362",
+        "ok": true,
+        "n": 0
+      },
+      {
+        "term": "TIC 188342465",
+        "ok": true,
+        "n": 0
+      },
+      {
+        "term": "2MASS J15544635-0113309",
+        "ok": true,
+        "n": 0
+      }
+    ]
+  },
+  "ztf_analysis": {
+    "r_n": 475,
+    "g_n": 335,
+    "r_periods2": {
+      "period": 0.421176,
+      "log10_fap": -16.185,
+      "n_points": 475
+    },
+    "g_periods2": {
+      "period": 0.421191,
+      "log10_fap": -10.465,
+      "n_points": 335
+    },
+    "epoch_min_hjd": 2459710.01983,
+    "fit_r_P": {
+      "mean": 16.3428,
+      "mag_max_bright": 16.3293,
+      "mag_min_faint": 16.357,
+      "ptp_amp": 0.0278,
+      "ph_min": 0.0,
+      "t0_min": 2459710.0198274483,
+      "chi2_red": 1.534
+    },
+    "fit_g_P": {
+      "mean": 16.5264,
+      "mag_max_bright": 16.5144,
+      "mag_min_faint": 16.5391,
+      "ptp_amp": 0.0247,
+      "ph_min": 0.9575212393803099,
+      "t0_min": 2459710.423112414,
+      "chi2_red": 1.16
+    },
+    "fit_r_2P_chi2_red": 1.47,
+    "fit_r_halfP_chi2_red": 1.91,
+    "seasons_r": [
+      {
+        "year": 2018,
+        "n": 29,
+        "mean": 16.3405,
+        "ptp_amp": 0.0447,
+        "ph_min_rel": -0.011
+      },
+      {
+        "year": 2019,
+        "n": 61,
+        "mean": 16.3383,
+        "ptp_amp": 0.0327,
+        "ph_min_rel": -0.1274
+      },
+      {
+        "year": 2020,
+        "n": 46,
+        "mean": 16.3396,
+        "ptp_amp": 0.0257,
+        "ph_min_rel": -0.094
+      },
+      {
+        "year": 2021,
+        "n": 89,
+        "mean": 16.3402,
+        "ptp_amp": 0.0363,
+        "ph_min_rel": 0.038
+      },
+      {
+        "year": 2022,
+        "n": 65,
+        "mean": 16.3385,
+        "ptp_amp": 0.0372,
+        "ph_min_rel": 0.089
+      },
+      {
+        "year": 2023,
+        "n": 75,
+        "mean": 16.3471,
+        "ptp_amp": 0.017,
+        "ph_min_rel": -0.073
+      },
+      {
+        "year": 2024,
+        "n": 64,
+        "mean": 16.3456,
+        "ptp_amp": 0.0277,
+        "ph_min_rel": -0.0835
+      },
+      {
+        "year": 2025,
+        "n": 46,
+        "mean": 16.3524,
+        "ptp_amp": 0.0316,
+        "ph_min_rel": 0.1179
+      }
+    ],
+    "comparison_stars": []
+  },
+  "ps1_dr2_detections": {
+    "ok": true,
+    "objID": "106532386932190114",
+    "n_detections": 90,
+    "checked_at": "2026-12-01T14:17:42Z"
+  },
+  "archival_cutouts": {
+    "legacy_dr10": {
+      "url": "https://www.legacysurvey.org/viewer/jpeg-cutout?ra=238.693186&dec=-1.225279&size=360&layer=ls-dr10&pixscale=0.5",
+      "sha256": "07e906d0e1f5aebc47796474290ad82edda5bccd943e325956bbbae7c22b213b",
+      "bytes": 63518
+    },
+    "ps1_gri": {
+      "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=238.693186&dec=-1.225279&size=240&format=jpg&red=%2Frings.v3.skycell%2F1292%2F068%2Frings.v3.skycell.1292.068.stk.i.unconv.fits&green=%2Frings.v3.skycell%2F1292%2F068%2Frings.v3.skycell.1292.068.stk.r.unconv.fits&blue=%2Frings.v3.skycell%2F1292%2F068%2Frings.v3.skycell.1292.068.stk.g.unconv.fits",
+      "sha256": "0d99d1c1fa48304fb82bbc819574527ecf95e33fcbc6d70f45f3783c5586153f",
+      "bytes": 14540
+    }
+  }
+}
