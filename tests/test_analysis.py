@@ -49,9 +49,9 @@ def test_the_second_version_of_the_period_search_is_pooled_apart(tmp_path):
     assert "Runs: 2. Stars, each counted once: 2." in periods_markdown(tmp_path, "ztf-known-periods-v2")
 
 
-def test_results_md_has_a_section_for_the_second_version_even_without_runs():
+def test_results_md_has_a_section_for_the_second_version_even_without_runs(tmp_path):
     missions = {m: M.load_mission(m) for m in cli.MISSIONS}
-    text = results_markdown(ROOT / "contributions", missions, cli.pool(ROOT / "contributions"))
+    text = results_markdown(tmp_path, missions, cli.pool(tmp_path))
     v2 = missions["ztf-known-periods-v2"]["title"]
     assert f"## {v2}" in text
     section = text.split(f"## {v2}", 1)[1].split("\n## ", 1)[0]

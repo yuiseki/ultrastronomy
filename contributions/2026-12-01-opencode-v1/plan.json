@@ -1,0 +1,29 @@
+{
+  "mission": "ztf-known-periods",
+  "kind": "replication",
+  "claim": "At a false-alarm probability below 10^-5, the catalogued period is found for a larger share of variable stars catalogued without ZTF than the share of stars not catalogued that are flagged.",
+  "decision_rule": {
+    "threshold": 5,
+    "primary_stratum": "not catalogued"
+  },
+  "rationale": "The level e=5 is the middle of the four levels the mission reports (3, 5, 10, 20) and is the level used by earlier runs of this mission. It was chosen before any light curve of this sample was read, and the same level is used for both the version 1 and version 2 runs so that the two searches can be compared star by star on the same sample. The sample is the mission default of 8 patches and 2 stars per group per patch; the seed 604117 is new and was picked without looking at any data.",
+  "failure_interpretation": "If the result is rejected or undecided, then on this sample the search does not separate catalogued variables from uncatalogued stars at 10^-5. I will not change the level, the stratum, the seed, the number of patches or the matching rule to recover the claim, and I will not exclude stars whose flagged period lies near one day.",
+  "alternative_explanations": [
+    "Incomplete catalogue: VSX does not list every variable, so some uncatalogued stars that are flagged may be real variables; the flag rate is therefore not a false-alarm rate.",
+    "Catalogue errors: a catalogued period that is not found may be wrong in the catalogue, or the star may have changed.",
+    "Selection: only variables between magnitude 13.5 and 19 with catalogued periods of 0.11 to 90 days are used, which is where this search can work; finding them says less about other kinds of variable.",
+    "Observation effort: whether a period is detectable depends on how often that field was observed and on the baseline, not only on the star.",
+    "Sampling: stars from the same patch share a ZTF field and its observing history and are not independent; the rule treats them as if they were, and sparse patches contribute fewer stars than asked.",
+    "Chance: at most about 2 background stars per patch and a handful of catalogued stars per patch, so the intervals are wide.",
+    "Threshold choice: e=5 was chosen from the mission's reported levels and matches earlier runs whose background results I had seen; e=3, 10 and 20 are also printed."
+  ],
+  "seen_before_lock": "The mission READMEs for ztf-known-periods and ztf-known-periods-v2, including their summaries of earlier runs and the note that version 2's mask widths were chosen after six flagged uncatalogued stars of version 1 had been seen. The plans in contributions/*/plan.json, whose seen_before_lock and rationale sections quote earlier results (for example 5 of 15 against 0 of 11, and 6 of 10 against 2 of 12 at level 5), and whose seeds I used to avoid repeats. The output of `uv run ultra demo`, which is synthetic. The ultra-rediscovery-run, ultra-plan, ultra-periods, ultra-report and ultra-explain skills. No light curve, VSX listing or result of the patches this seed selects.",
+  "ai_budget": "My budget: 75 minutes by the clock for everything, and at most 60 network requests per run. You have my go-ahead for those requests in advance; tell me the number and continue. Stop after both exports. Do not commit anything.",
+  "data": {
+    "source": "irsa",
+    "seed": 604117,
+    "patches": 8,
+    "per_stratum": 2,
+    "max_requests": 60
+  }
+}

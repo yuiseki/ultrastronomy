@@ -178,10 +178,14 @@ Task: `tasks/situations.md`, twelve situations answered in writing, no network. 
 
 A harder test would use an agent that does not read the source, situations whose answer is not also in the code, and a grader who does not know which arm is which.
 
+## 9. The period mission, both versions, by OpenCode
+
+A request as a participant would write it (two runs on one seed, lock both plans first, 75 minutes, 60 requests a run) was given to OpenCode with a free model. It completed both runs and both exports, kept to the order, retried a timed-out fetch three times and reported it, and carried the new mission's stated limits into its own report. Both records verified here at the first attempt. Until now only Qoder had completed this mission.
+
 ## What has not been measured
 
 - The fourth version of the gates has not been attacked.
-- Codex and Gemini CLI have not been tried. OpenCode has completed a run of the first mission and Qoder a run of the second.
+- Codex and Gemini CLI have not been tried. OpenCode has completed runs of all three missions and Qoder a run of the second.
 - The bare condition has not been run with a weaker model, so there is still no measurement of whether the harness makes a weaker model more correct, only that such a model can complete a run.
 - No person who is not the author has followed the README.
 - Each condition was run once.

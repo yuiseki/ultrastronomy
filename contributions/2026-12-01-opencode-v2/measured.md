@@ -1,0 +1,12 @@
+- Search: version 2. Frequencies within 0.01 cycles per day of a whole number, and within 0.005 of a whole number plus or minus the lunar frequency, are left out.
+- Data: ZTF public r-band light curves from IRSA; known variables from the AAVSO VSX.
+- Locked rule: a period is flagged when its false-alarm probability is below 10^-5; variables catalogued without ZTF against stars not catalogued.
+- Catalogued variables whose period was found (exactly, or at half or double): 3 of 12. Stars not catalogued that were flagged: 0 of 14.
+- Difference: +0.250, 95% interval -0.019 to +0.532.
+- Verdict: undecided.
+- At 10^-3: `catalogued, found by ZTF` 4 of 5 found (2 at the exact period); `catalogued, found elsewhere` 3 of 12 found (1 at the exact period); `not catalogued` 0 of 14 flagged.
+- At 10^-5: `catalogued, found by ZTF` 4 of 5 found (2 at the exact period); `catalogued, found elsewhere` 3 of 12 found (1 at the exact period); `not catalogued` 0 of 14 flagged.
+- At 10^-10: `catalogued, found by ZTF` 4 of 5 found (2 at the exact period); `catalogued, found elsewhere` 3 of 12 found (1 at the exact period); `not catalogued` 0 of 14 flagged.
+- At 10^-20: `catalogued, found by ZTF` 4 of 5 found (2 at the exact period); `catalogued, found elsewhere` 3 of 12 found (1 at the exact period); `not catalogued` 0 of 14 flagged.
+- Stars with fewer than 50 epochs, which cannot be searched and count as not found: 0.
+- Sinusoids added to real r-band light curves of background stars that were not flagged, found at the injected period, by amplitude: 0.02 mag: 1 of 14, 0.05 mag: 2 of 14, 0.1 mag: 4 of 14, 0.2 mag: 7 of 14.

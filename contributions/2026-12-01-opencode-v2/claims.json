@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "inferred",
+    "text": "At the locked level of 10^-5 the version 2 search found the catalogued period for 3 of the 12 stars catalogued without ZTF and flagged 0 of the 14 stars not catalogued. The difference in shares is +0.250 with a 95% interval from -0.019 to +0.532, so the locked rule gives undecided.",
+    "basis": "measured.md: 3 of 12, 0 of 14, difference +0.250, interval -0.019 to +0.532, verdict undecided."
+  },
+  {
+    "kind": "inferred",
+    "text": "The group whose periods came from ZTF itself was found much more often (4 of 5) than the group catalogued elsewhere (3 of 12); as the mission says, that group is not part of the recall.",
+    "basis": "measured.md at 10^-5: found by ZTF 4 of 5, found elsewhere 3 of 12; mission README says the ZTF-catalogued group is reported separately and is not added to the recall."
+  },
+  {
+    "kind": "inferred",
+    "text": "On the same 31 stars, the version 1 run at the same level found the same 3 of 12 catalogued-elsewhere periods but flagged 1 of 14 uncatalogued stars, while version 2 flagged none. On this sample the wider mask therefore removed the one uncatalogued flag without changing the catalogued-elsewhere count; one star is not a rate.",
+    "basis": "runs/2026-12-01-opencode-v1/measured.md at 10^-5 and this run's measured.md at 10^-5, both on seed 604117 with the same patches."
+  },
+  {
+    "kind": "inferred",
+    "text": "The injection suggests that even fairly large sinusoidal signals were often not recovered in these background light curves: at 0.2 mag 7 of 14 were found, and at 0.02 mag 1 of 14. Some of the catalogued periods that were missed may therefore reflect the sensitivity and sampling of these light curves, though the injection uses sinusoids and not real variable shapes.",
+    "basis": "measured.md injection line; the ultra-periods skill warns that the injection is not a measure of sensitivity to real variables."
+  },
+  {
+    "kind": "unverified",
+    "text": "The uncatalogued star ZTFDR-822206100012290, which version 1 flagged at 10^-5 near 29.47 days, was not flagged by version 2. Nothing in this run examined what it is or whether its version 1 flag came from the star or from the observing pattern.",
+    "basis": "runs/2026-12-01-opencode-v1/results.json and this run's results.json; the mission says a flagged uncatalogued star could be an unlisted variable, a catalogue match outside the search radius, or a systematic, and the run cannot tell which."
+  },
+  {
+    "kind": "unverified",
+    "text": "Whether the catalogued periods are correct, and why each catalogued period that was not found was missed, are not checked. The run cannot separate too few epochs, low amplitude, a period near one day, a period inside the wider mask, a non-sinusoidal shape and a wrong catalogue value.",
+    "basis": "mission READMEs for both versions; ultra-periods skill."
+  },
+  {
+    "kind": "unverified",
+    "text": "The share of uncatalogued stars flagged is not a false-alarm rate, because VSX is incomplete and some of those stars may be real variables.",
+    "basis": "mission README and ultra-periods skill."
+  },
+  {
+    "kind": "unverified",
+    "text": "The groups came out smaller than the 16 asked for: 12 catalogued elsewhere, 5 catalogued by ZTF and 14 not catalogued. Some patches had too few such stars; the cause is not known.",
+    "basis": "fetch summary and provenance.json."
+  },
+  {
+    "kind": "unverified",
+    "text": "Stars from the same patch share a ZTF field and its observing history and are not independent, so the interval treats them as more independent than they are.",
+    "basis": "mission README known limits."
+  },
+  {
+    "kind": "unverified",
+    "text": "The version 2 mask widths were chosen after six flagged uncatalogued stars of version 1 had been seen, so they are not blind; the wider mask also removes about 3.9 percent of the searched frequency range, where a real variable can no longer be found at that period.",
+    "basis": "missions/ztf-known-periods-v2/README.md, sections on how the widths were chosen and on known limits."
+  },
+  {
+    "kind": "unverified",
+    "text": "The injection adds sinusoids to real light curves; it does not measure sensitivity to real variable shapes such as eclipses or pulsations.",
+    "basis": "measured.md injection line; ultra-periods skill."
+  }
+]
