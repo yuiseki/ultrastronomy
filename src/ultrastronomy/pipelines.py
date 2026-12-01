@@ -98,4 +98,7 @@ def pipeline(mission: dict):
     if kind == "periods2":
         from .mission_periods2 import Periods2
         return Periods2()
+    if kind == "discovery_periods":
+        from .mission_discovery import DiscoveryPeriods
+        return DiscoveryPeriods()
     return Screen()

@@ -132,6 +132,8 @@ def cmd_evaluate(a) -> int:
         return 1
     results = P.compute(objects, provenance, plan, mission)
     write_json(run / "results.json", results)
+    if "candidates" in results:
+        write_json(run / "candidates.json", results["candidates"])
     (run / "measured.md").write_text(P.measured_markdown(results), encoding="utf-8")
     log(run, "evaluate", verdict=results["decision"]["verdict"])
     if "recall_vs_load" in results:
@@ -243,6 +245,8 @@ def cmd_export(a) -> int:
     dest.mkdir(parents=True)
     for name in SHARED:
         shutil.copy(run / name, dest / name)
+    if (run / "candidates.json").exists():
+        shutil.copy(run / "candidates.json", dest / "candidates.json")
     log(run, "export", to=str(dest))
     if Path(a.contributions_dir) == Path("contributions"):
         cmd_results(argparse.Namespace(contributions_dir=a.contributions_dir, write=True))

@@ -49,6 +49,9 @@ COMPUTE = {
     # Version 2 of the period search: new modules beside version 1's, which it imports.
     "periods2": ("periods.py", "periods2.py", "catalogues.py", "mission_periods.py", "mission_periods2.py",
                  "intervals.py", "fink.py", "mission.py"),
+    # Stage 2 discovery search: new module beside version 2's.
+    "discovery_periods": ("periods.py", "periods2.py", "catalogues.py", "mission_periods.py",
+                          "mission_discovery.py", "fink.py", "mission.py"),
 }
 
 

@@ -28,6 +28,7 @@
 | Gate | Checks | Usual cause of a failure | Do |
 |---|---|---|---|
 | `results_recomputed` | Computing again from the data and the plan gives exactly `results.json` | `results.json` was edited, or written by another version of the code | `ultra evaluate` again. Never edit it |
+| `candidates_valid` | For discovery missions: `candidates.json` exists, equals the recomputed candidate list, and passes `ultra candidates` | `candidates.json` is missing, edited by hand, or has an invalid state transition | `ultra evaluate` again. Never edit it by hand |
 | `measured_is_generated` | `measured.md` and the text under `## Measured` are the program's text, unchanged | The text was tidied while pasting: a rounded digit, a changed line break, a table | `ultra evaluate` again, then paste `measured.md` in full |
 
 ## About what you wrote

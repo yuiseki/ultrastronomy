@@ -1,0 +1,19 @@
+{
+  "id": "ztf-uncatalogued-periods",
+  "kind": "discovery_periods",
+  "title": "Search uncatalogued ZTF stars for periodic signals with version 2 of the period search",
+  "question": "Among ZTF r-band stars of magnitude 13.5 to 19 with at least 100 epochs that have no VSX entry within 5 arcseconds, which show a periodic signal under version 2 of the period search at a threshold set for the number of stars searched, and survive the pre-registered automatic rejection checks?",
+  "ground_truth": "ground_truth.tsv",
+  "ground_truth_source": "None (discovery search); VSX (up to vsx_max_oid) is queried per patch for exclusion and automatic catalogued rejection",
+  "positive_groups": [],
+  "strata": ["not catalogued"],
+  "data_source": "the IRSA ZTF light-curve service and the AAVSO VSX",
+  "data_source_id": "irsa",
+  "seconds_per_request": 12,
+  "plan_defaults": {"patches": 15, "max_requests": 40},
+  "threshold_range": [3, 30],
+  "light_curves_until": "2026-01-01",
+  "vsx_max_oid": 10800000,
+  "patch_radius_deg": 0.3,
+  "search_radius_deg": 0.05
+}

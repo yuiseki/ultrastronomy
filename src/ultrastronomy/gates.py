@@ -18,6 +18,7 @@ import re
 import unicodedata
 from pathlib import Path
 
+from . import candidates as C
 from .pipelines import pipeline
 from .run import changed_since_lock, file_sha256, parse_time, read_json
 
@@ -169,6 +170,17 @@ def run_gates(run: Path, mission: dict, cache: Path | None = None) -> list[dict]
     differing = sorted(k for k in set(again) | set(results) if again.get(k) != results.get(k))
     gates.append(_gate("results_recomputed", not differing,
                        f"results.json differs from a recomputation in: {differing}. Run `ultra evaluate` again; do not edit it"))
+
+    if "candidates" in again:
+        cand_path = run / "candidates.json"
+        if not cand_path.exists():
+            gates.append(_gate("candidates_valid", False, "candidates.json is missing; run `ultra evaluate` again"))
+        else:
+            on_disk_cands = read_json(cand_path)
+            c_probs = C.problems(on_disk_cands)
+            same_cands = on_disk_cands == again["candidates"]
+            detail = "; ".join(c_probs) if c_probs else ("" if same_cands else "candidates.json differs from recomputation")
+            gates.append(_gate("candidates_valid", not c_probs and same_cands, detail))
 
     # 8. The Measured section, and measured.md itself, are the program's text, unchanged.
     measured = P.measured_markdown(again).strip()
