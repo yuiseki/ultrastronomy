@@ -1,0 +1,41 @@
+{
+  "computed_at": "2026-12-01T09:19:32Z",
+  "paramp_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fparamp&-c=244.123474+%2B0.674405&-c.rs=3.0&-out.max=5&-out.add=_r&-sort=_r&-out=Source%2CTeff%2Cb_Teff%2CB_Teff%2Clogg%2Cb_logg%2CB_logg%2C%5BFe%2FH%5D%2CDist%2CAG%2CE%28BP-RP%29%2CRad%2CLum-Flame%2CMass-Flame%2CAge-Flame",
+  "paramp_sha256": "acc0538e9c1ddeca7ed7a4720ceed82e35300930b6246259cf7c2e58f88d6308",
+  "paramp_rows": [],
+  "bailer_jones_2021_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F352%2Fgedr3dis&-c=244.123474+%2B0.674405&-c.rs=3.0&-out.max=5&-out.add=_r&-sort=_r&-out=Source%2Crgeo%2Cb_rgeo%2CB_rgeo%2Crpgeo%2Cb_rpgeo%2CB_rpgeo%2CFlag",
+  "bailer_jones_2021_sha256": "b331857fca7399cf8dd9e8ba7677afb1e04639ade60f552b58a8b55d32190c23",
+  "bailer_jones_2021_row": {
+    "_r": "0.076",
+    "Source": "4408556953212027520",
+    "rgeo": "419.07833900",
+    "b_rgeo": "407.37634300",
+    "B_rgeo": "429.18795800",
+    "rpgeo": "414.20413200",
+    "b_rpgeo": "404.66729700",
+    "B_rpgeo": "423.14669800",
+    "Flag": "10033"
+  },
+  "derived_distance_and_cmd": {
+    "naive_inv_plx_pc": 422.4,
+    "bj21_rgeo_pc": 419.078339,
+    "bj21_rgeo_68pct_pc": [
+      407.376343,
+      429.187958
+    ],
+    "bj21_rpgeo_pc": 414.204132,
+    "bj21_rpgeo_68pct_pc": [
+      404.667297,
+      423.146698
+    ],
+    "M_G_observed": 8.566,
+    "M_G_observed_68pct": [
+      8.52,
+      8.617
+    ],
+    "AG_gspphot": 0.5039,
+    "E_BPRP_gspphot": 0.2943,
+    "M_G_dereddened_gspphot": 8.062,
+    "BP_RP_dereddened_gspphot": 1.914
+  }
+}

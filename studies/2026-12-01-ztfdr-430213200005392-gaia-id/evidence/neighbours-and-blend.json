@@ -1,0 +1,364 @@
+{
+  "computed_at": "2026-12-01T09:19:32Z",
+  "gaia_30arcsec_total": 3,
+  "gaia_neighbours": [
+    {
+      "source_id": "4408557155071498880",
+      "sep_arcsec": 25.505,
+      "Gmag": 20.981344,
+      "BP_RP": 0.767082,
+      "delta_G_mag": 4.329,
+      "flux_ratio_neighbour_to_target": 0.0186,
+      "within_ztf_2arcsec": false,
+      "within_atlas_7arcsec": false,
+      "within_asassn_17arcsec": false
+    },
+    {
+      "source_id": "4408557159370460288",
+      "sep_arcsec": 28.564,
+      "Gmag": 17.467875,
+      "BP_RP": 0.915833,
+      "delta_G_mag": 0.816,
+      "flux_ratio_neighbour_to_target": 0.4718,
+      "within_ztf_2arcsec": false,
+      "within_atlas_7arcsec": false,
+      "within_asassn_17arcsec": false
+    }
+  ],
+  "counts_by_radius": {
+    "gaia_within_2arcsec": 0,
+    "gaia_within_7arcsec": 0,
+    "gaia_within_17arcsec": 0
+  },
+  "ztf_dr24_objects_30arcsec": [
+    {
+      "oid": "ZTFDR-430213200005392",
+      "filtercode": "zr",
+      "sep_arcsec": 0.006,
+      "medianmag": 16.822,
+      "ngoodobs": 761
+    },
+    {
+      "oid": "ZTFDR-430113200003532",
+      "filtercode": "zg",
+      "sep_arcsec": 0.016,
+      "medianmag": 18.23,
+      "ngoodobs": 336
+    },
+    {
+      "oid": "ZTFDR-1475205100002998",
+      "filtercode": "zr",
+      "sep_arcsec": 0.042,
+      "medianmag": 16.809,
+      "ngoodobs": 71
+    },
+    {
+      "oid": "ZTFDR-1475105100002019",
+      "filtercode": "zg",
+      "sep_arcsec": 0.115,
+      "medianmag": 18.225,
+      "ngoodobs": 23
+    },
+    {
+      "oid": "ZTFDR-1475205100016089",
+      "filtercode": "zr",
+      "sep_arcsec": 8.059,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475105100002042",
+      "filtercode": "zg",
+      "sep_arcsec": 9.617,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475205100031337",
+      "filtercode": "zr",
+      "sep_arcsec": 13.985,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430213200005330",
+      "filtercode": "zr",
+      "sep_arcsec": 17.353,
+      "medianmag": 21.221,
+      "ngoodobs": 7
+    },
+    {
+      "oid": "ZTFDR-430213200033418",
+      "filtercode": "zr",
+      "sep_arcsec": 17.705,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430213200036616",
+      "filtercode": "zr",
+      "sep_arcsec": 17.949,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475205100002917",
+      "filtercode": "zr",
+      "sep_arcsec": 19.362,
+      "medianmag": 21.477,
+      "ngoodobs": 2
+    },
+    {
+      "oid": "ZTFDR-430213200005325",
+      "filtercode": "zr",
+      "sep_arcsec": 19.485,
+      "medianmag": 21.352,
+      "ngoodobs": 15
+    },
+    {
+      "oid": "ZTFDR-1475205100026940",
+      "filtercode": "zr",
+      "sep_arcsec": 19.609,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430213200022386",
+      "filtercode": "zr",
+      "sep_arcsec": 20.292,
+      "medianmag": 21.108,
+      "ngoodobs": 2
+    },
+    {
+      "oid": "ZTFDR-1475105100030938",
+      "filtercode": "zg",
+      "sep_arcsec": 20.573,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475205100023108",
+      "filtercode": "zr",
+      "sep_arcsec": 20.835,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475205100031310",
+      "filtercode": "zr",
+      "sep_arcsec": 20.841,
+      "medianmag": 20.603,
+      "ngoodobs": 1
+    },
+    {
+      "oid": "ZTFDR-1475205100031354",
+      "filtercode": "zr",
+      "sep_arcsec": 21.367,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430113200030869",
+      "filtercode": "zg",
+      "sep_arcsec": 22.027,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430213200022406",
+      "filtercode": "zr",
+      "sep_arcsec": 22.159,
+      "medianmag": 21.207,
+      "ngoodobs": 17
+    },
+    {
+      "oid": "ZTFDR-430113200009988",
+      "filtercode": "zg",
+      "sep_arcsec": 22.274,
+      "medianmag": 21.71,
+      "ngoodobs": 7
+    },
+    {
+      "oid": "ZTFDR-1475105100010722",
+      "filtercode": "zg",
+      "sep_arcsec": 22.498,
+      "medianmag": 21.538,
+      "ngoodobs": 1
+    },
+    {
+      "oid": "ZTFDR-1475205100002963",
+      "filtercode": "zr",
+      "sep_arcsec": 22.504,
+      "medianmag": 21.564,
+      "ngoodobs": 1
+    },
+    {
+      "oid": "ZTFDR-1475105100010750",
+      "filtercode": "zg",
+      "sep_arcsec": 22.741,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475205100002887",
+      "filtercode": "zr",
+      "sep_arcsec": 22.794,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430213200027166",
+      "filtercode": "zr",
+      "sep_arcsec": 23.085,
+      "medianmag": 21.154,
+      "ngoodobs": 12
+    },
+    {
+      "oid": "ZTFDR-1475105100020792",
+      "filtercode": "zg",
+      "sep_arcsec": 23.488,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430213200015297",
+      "filtercode": "zr",
+      "sep_arcsec": 23.942,
+      "medianmag": 21.068,
+      "ngoodobs": 62
+    },
+    {
+      "oid": "ZTFDR-430213200030145",
+      "filtercode": "zr",
+      "sep_arcsec": 24.913,
+      "medianmag": 21.01,
+      "ngoodobs": 33
+    },
+    {
+      "oid": "ZTFDR-1475205100026936",
+      "filtercode": "zr",
+      "sep_arcsec": 24.932,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430113200003466",
+      "filtercode": "zg",
+      "sep_arcsec": 25.141,
+      "medianmag": 21.277,
+      "ngoodobs": 39
+    },
+    {
+      "oid": "ZTFDR-1475105100001945",
+      "filtercode": "zg",
+      "sep_arcsec": 25.446,
+      "medianmag": 21.213,
+      "ngoodobs": 2
+    },
+    {
+      "oid": "ZTFDR-1475205100016067",
+      "filtercode": "zr",
+      "sep_arcsec": 25.46,
+      "medianmag": 21.05,
+      "ngoodobs": 6
+    },
+    {
+      "oid": "ZTFDR-1475205100002880",
+      "filtercode": "zr",
+      "sep_arcsec": 25.542,
+      "medianmag": 20.916,
+      "ngoodobs": 12
+    },
+    {
+      "oid": "ZTFDR-430113200030872",
+      "filtercode": "zg",
+      "sep_arcsec": 25.604,
+      "medianmag": 21.383,
+      "ngoodobs": 1
+    },
+    {
+      "oid": "ZTFDR-430213200015225",
+      "filtercode": "zr",
+      "sep_arcsec": 25.632,
+      "medianmag": 20.843,
+      "ngoodobs": 174
+    },
+    {
+      "oid": "ZTFDR-1475105100002013",
+      "filtercode": "zg",
+      "sep_arcsec": 25.826,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475105100023568",
+      "filtercode": "zg",
+      "sep_arcsec": 26.184,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-430113200009999",
+      "filtercode": "zg",
+      "sep_arcsec": 26.305,
+      "medianmag": 21.721,
+      "ngoodobs": 1
+    },
+    {
+      "oid": "ZTFDR-430213200033404",
+      "filtercode": "zr",
+      "sep_arcsec": 28.213,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475205100002894",
+      "filtercode": "zr",
+      "sep_arcsec": 28.551,
+      "medianmag": 17.421,
+      "ngoodobs": 71
+    },
+    {
+      "oid": "ZTFDR-1475105100001952",
+      "filtercode": "zg",
+      "sep_arcsec": 28.56,
+      "medianmag": 17.923,
+      "ngoodobs": 23
+    },
+    {
+      "oid": "ZTFDR-430113200003474",
+      "filtercode": "zg",
+      "sep_arcsec": 28.641,
+      "medianmag": 17.917,
+      "ngoodobs": 337
+    },
+    {
+      "oid": "ZTFDR-430213200005304",
+      "filtercode": "zr",
+      "sep_arcsec": 28.643,
+      "medianmag": 17.423,
+      "ngoodobs": 757
+    },
+    {
+      "oid": "ZTFDR-1475105100001936",
+      "filtercode": "zg",
+      "sep_arcsec": 28.753,
+      "medianmag": 0.0,
+      "ngoodobs": 0
+    },
+    {
+      "oid": "ZTFDR-1475205100016010",
+      "filtercode": "zr",
+      "sep_arcsec": 29.57,
+      "medianmag": 21.016,
+      "ngoodobs": 3
+    },
+    {
+      "oid": "ZTFDR-430213200027144",
+      "filtercode": "zr",
+      "sep_arcsec": 29.863,
+      "medianmag": 21.191,
+      "ngoodobs": 17
+    }
+  ]
+}

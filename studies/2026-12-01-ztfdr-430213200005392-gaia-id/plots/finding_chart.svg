@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="590" viewBox="0 0 560 590">
+<style>text{font-family:monospace,sans-serif;fill:#111827}.t{font-size:13px;font-weight:bold}.lbl{font-size:10px;fill:#374151}.leg{font-size:10px;fill:#1f2937}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16" y="24" class="t">Finding Chart: ZTFDR-430213200005392 (Gaia DR3, +-35 arcsec)</text>
+<rect x="55" y="55" width="450" height="450" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<line x1="472.9" y1="55" x2="472.9" y2="505" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<line x1="55" y1="472.9" x2="505" y2="472.9" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="472.9" y="519" text-anchor="middle" class="lbl">-30"</text>
+<text x="49" y="475.9" text-anchor="end" class="lbl">-30"</text>
+<line x1="408.6" y1="55" x2="408.6" y2="505" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<line x1="55" y1="408.6" x2="505" y2="408.6" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="408.6" y="519" text-anchor="middle" class="lbl">-20"</text>
+<text x="49" y="411.6" text-anchor="end" class="lbl">-20"</text>
+<line x1="344.3" y1="55" x2="344.3" y2="505" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<line x1="55" y1="344.3" x2="505" y2="344.3" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="344.3" y="519" text-anchor="middle" class="lbl">-10"</text>
+<text x="49" y="347.3" text-anchor="end" class="lbl">-10"</text>
+<line x1="280.0" y1="55" x2="280.0" y2="505" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<line x1="55" y1="280.0" x2="505" y2="280.0" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="280.0" y="519" text-anchor="middle" class="lbl">+0"</text>
+<text x="49" y="283.0" text-anchor="end" class="lbl">+0"</text>
+<line x1="215.7" y1="55" x2="215.7" y2="505" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<line x1="55" y1="215.7" x2="505" y2="215.7" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="215.7" y="519" text-anchor="middle" class="lbl">+10"</text>
+<text x="49" y="218.7" text-anchor="end" class="lbl">+10"</text>
+<line x1="151.4" y1="55" x2="151.4" y2="505" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<line x1="55" y1="151.4" x2="505" y2="151.4" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="151.4" y="519" text-anchor="middle" class="lbl">+20"</text>
+<text x="49" y="154.4" text-anchor="end" class="lbl">+20"</text>
+<line x1="87.1" y1="55" x2="87.1" y2="505" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<line x1="55" y1="87.1" x2="505" y2="87.1" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="87.1" y="519" text-anchor="middle" class="lbl">+30"</text>
+<text x="49" y="90.1" text-anchor="end" class="lbl">+30"</text>
+<text x="280.0" y="535" text-anchor="middle" class="lbl">Delta RA cos(Dec) [arcsec]  (East &lt;-- )</text>
+<text x="14" y="280.0" text-anchor="middle" class="lbl" transform="rotate(-90 14 280.0)">Delta Dec [arcsec]  (North --&gt;)</text>
+<circle cx="280.0" cy="280.0" r="12.9" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="2,2"/>
+<text x="289.3" y="270.7" class="lbl" fill="#dc2626">ZTF 2"</text>
+<circle cx="280.0" cy="280.0" r="45.0" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="312.4" y="247.6" class="lbl" fill="#2563eb">ATLAS 7"</text>
+<circle cx="280.0" cy="280.0" r="109.3" fill="none" stroke="#d97706" stroke-width="1.2" stroke-dasharray="6,4"/>
+<text x="358.7" y="201.3" class="lbl" fill="#d97706">ASAS-SN 17"</text>
+<circle cx="279.8" cy="280.4" r="4.0" fill="#dc2626" fill-opacity="0.85"/>
+<line x1="265.8" y1="280.4" x2="272.8" y2="280.4" stroke="#dc2626" stroke-width="1.5"/>
+<line x1="286.8" y1="280.4" x2="293.8" y2="280.4" stroke="#dc2626" stroke-width="1.5"/>
+<line x1="279.8" y1="266.4" x2="279.8" y2="273.4" stroke="#dc2626" stroke-width="1.5"/>
+<line x1="279.8" y1="287.4" x2="279.8" y2="294.4" stroke="#dc2626" stroke-width="1.5"/>
+<text x="286.8" y="277.4" class="lbl">Target G=16.65</text>
+<circle cx="339.5" cy="127.2" r="2.2" fill="#0f172a" fill-opacity="0.85"/>
+<circle cx="403.4" cy="144.0" r="3.7" fill="#0f172a" fill-opacity="0.85"/>
+<text x="410.0" y="141.0" class="lbl">G=17.47 (28.6")</text>
+<line x1="469" y1="91" x2="469" y2="69" stroke="#111827" stroke-width="1.5"/>
+<text x="469" y="66" text-anchor="middle" class="lbl">N</text>
+<line x1="469" y1="91" x2="447" y2="91" stroke="#111827" stroke-width="1.5"/>
+<text x="443" y="94" text-anchor="end" class="lbl">E</text>
+<line x1="73.0" y1="487.0" x2="137.3" y2="487.0" stroke="#111827" stroke-width="2.5"/>
+<text x="105.1" y="482.0" text-anchor="middle" class="lbl">10"</text>
+<text x="55" y="576" class="leg">Target ZTF r/g positions overlap within 0.002" of centre; Gaia DR3 epoch 2016.0 shown.</text>
+</svg>
