@@ -19,16 +19,48 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 
 | Queue ID | Target Identifier | Scientific State | Prior Lit. / External Reg. | Action Required | Priority | Queue Status |
 |---|---|---|---|---|---|---|
-| `HQ-002` | `Gaia DR3 4408609661049194368` (`ZTFDR-430213100003325`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 36 tables; Arévalo+ 2026=`nonvar-star`) | **VSX First-Slot Submission Review** (ZTF `r`/`g` + ATLAS Task `5424960` `o`/`c` all blindly recovered $P = 0.6637\text{ d}$) | **High (#1 First-Slot)** | `pending_human` |
-| `HQ-003` | `Gaia DR3 4408522284236062592` (`ZTFDR-430213100004619`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/11 VizieR tables; Arévalo+ 2026=`nonvar-star`) | **VSX Submission Review** (M2–M3 dwarf, `27.1"` isolated; ZTF `r`/`g` + ATLAS Task `5425086` `o`/`c` blindly recovered $P = 6.180\text{ d}$, `log10FAP = -56.5`) | **High (#2 Candidate)** | `pending_human` |
-| `HQ-004` | `Gaia DR3 4409349323138564352` (`ZTFDR-430212200004362`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 38 tables; Arévalo+ 2026=`nonvar-star`) | **VSX Submission Review** (A/F star `Teff=7628 K`, `23.3"` isolated; ZTF `r`/`g` + ATLAS Task `5425223` `o` blindly recovered $P = 0.421182\text{ d}$, 5-MAD `log10FAP = -35.4`) | **High (#3 Candidate)** | `pending_human` |
+| `HQ-003` | `Gaia DR3 4408522284236062592` (`ZTFDR-430213100004619`) | **`independently_supported`** | **Zero prior reports** (VSX/SIMBAD/20-keyword VizieR sweep/21 targeted tables = 0; Arévalo+ 2026=`nonvar-star`) | **VSX First-Slot Submission Review (Dossier Ready)** — M2–M3 dwarf, `27.1"` isolated; 4-band blind recovery $P = 6.18186 \pm 0.00033\text{ d}$ (`0.22σ` ZTF *r* vs ATLAS *o*), synchronized 2018–2025 spot evolution (`ROT` / `BY:`) | **Highest (#1 First-Slot)** | `pending_human` |
+| `HQ-002` | `Gaia DR3 4408609661049194368` (`ZTFDR-430213100003325`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 36 tables; Arévalo+ 2026=`nonvar-star`) | **VSX Submission Review (Runner-Up #2)** — Late-K dwarf, `17.4"` isolated; ZTF `r`/`g` + ATLAS Task `5424960` `o`/`c` all blindly recovered $P = 0.6637\text{ d}$ | **High (#2 Runner-Up)** | `pending_human` |
+| `HQ-004` | `Gaia DR3 4409349323138564352` (`ZTFDR-430212200004362`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 38 tables; Arévalo+ 2026=`nonvar-star`) | **VSX Submission Review** — A/F star `Teff=7628 K`, `23.3"` isolated; ZTF `r`/`g` + ATLAS Task `5425223` `o` blindly recovered $P = 0.421182\text{ d}$, 5-MAD `log10FAP = -35.4` | **High (#3 Candidate)** | `pending_human` |
 | `HQ-001` | `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`) | `independently_supported` | Not in VSX/SIMBAD; prior ML class in Arévalo+ 2026 (no period) | VSX submission review (first-slot selection **on hold** while prioritizing higher-novelty unreported candidates) | **Medium (On Hold)** | `on_hold` |
-
-*(Note: `HQ-002` — ATLAS Forced Photometry for zero-prior candidate `Gaia DR3 4408609661049194368` — was moved to the machine-managed queue `studies/atlas-job-queue.json` under blanket ATLAS API pre-approval. Once ATLAS validation completes, a VSX human-review item will be opened here.)*
 
 ---
 
 ## Active Items
+
+### `HQ-003`: VSX First-Slot Submission Review for `Gaia DR3 4408522284236062592` (`ZTFDR-430213100004619`) — **Priority #1**
+
+- **Target Identifier**: `Gaia DR3 4408522284236062592` / `ZTFDR-430213100004619` (*r*) / `ZTFDR-430113100003177` (*g*) / `2MASS J16193558+0042472` / `TIC 326820886` / `AllWISE J161935.56+004246.9`
+- **Current Scientific State**: `independently_supported` (ZTF DR24 `catflags == 0` *r* `n=546`, *g* `n=337` + ATLAS Forced Photometry Task `5425086` *o* `n=3220`, *c* `n=774`; 4-band weighted $P = 6.18186 \pm 0.00033\text{ d}$, ZTF *r* vs ATLAS *o* agree to `0.22σ`; synchronized 2018–2025 spot amplitude/phase/mean-brightness evolution; blue-ward increasing amplitude; 5 same-field comparison stars constant to $\le 0.0026\text{ mag}$)
+- **Prior Literature / External Registration Status**:
+  - **Not registered** in unrestricted live AAVSO VSX (`60"`/`180"`/`360"` + 6 aliases) or SIMBAD (`15"`/`60"` + aliases).
+  - **Zero prior variability/period/rotation reports** across 20-keyword VizieR all-catalogue sweep (`ok=True` for all 20), 21 targeted variability/rotation catalogues, arXiv, OpenAlex, and web search. Explicitly classified `nonvar-star` in Arévalo et al. (2026).
+- **Required Human Action & Reason**:
+  1. Visually inspect the 3 dossier figures (`plots/vsx-phase-folded-4band.png`, `plots/vsx-seasonal-and-wavelength.png`, `plots/finding-chart-archival.png`).
+  2. Run a quick manual NASA ADS check (`ui.adsabs.harvard.edu`, as unauthenticated API returned HTTP 401).
+  3. Confirm classification choice (**`ROT`** recommended as conservative primary type; **`BY:`** as physical dM subtype alternative) and primary passband (**`ZR`** `16.63–16.74` [2022 peak] / `16.66–16.72` [all-time] vs **`ATLAS o`** `16.16–16.25` / `16.20–16.24`).
+  4. Submit personally via your activated AAVSO VSX account (agents must not submit).
+- **Target URLs & Concrete Input Values**:
+  - VSX Submission Portal: `https://vsx.aavso.org/index.php?view=submit.top` (login required)
+  - Manual ADS check: `https://ui.adsabs.harvard.edu/search/q=%224408522284236062592%22%20OR%20%2216193558%2B0042472%22%20OR%20%22326820886%22`
+  - **J2000 Coordinates**: `16 19 35.58 +00 42 47.0` (`244.898258, +0.713057`, `Ser`)
+  - **Proper Motion**: `pmRA = -8.58 mas/yr`, `pmDec = -6.33 mas/yr`
+  - **Type**: `ROT` *(recommended)* or `BY:`
+  - **Period**: `6.1819 d` (`6.18186 ± 0.00033 d`)
+  - **Epoch (Min, HJD)**: `2459805.25` (`2459805.245`)
+  - **Magnitude Range (choose primary)**: `16.63 – 16.74 ZR` (2022 peak; all-time `16.66 – 16.72 ZR`) or `16.16 – 16.25 o` (all-time `16.20 – 16.24 o`)
+  - **Remarks & References**: Copy from `studies/2026-12-02-ztfdr-430213100004619-vsx-dossier/vsx-submission-form.md`
+- **Expected Outcome / Artifact**:
+  - Accepted VSX OID / URL (allowing human to record `externally_confirmed` in `candidates.json`), moderator feedback, or human decision.
+- **Related Study Records**:
+  - **VSX Dossier & Readiness**: `studies/2026-12-02-ztfdr-430213100004619-vsx-dossier/` (`vsx-submission-form.md`, `vsx-readiness.md`, `plots/`, `evidence/`)
+  - **ATLAS Validation (Task `5425086`)**: `studies/2026-12-01-ztfdr-430213100004619-atlas-validation/report.md`
+  - **Novelty & Comparison Stars**: `studies/2026-12-01-ztfdr-430213100004619-novelty-validation/report.md`
+  - **Discovery Patch**: `studies/2026-12-01-hats-n5-7831-p007/`
+- **Priority**: **Highest (#1 First-Slot)** (Runner-up: `HQ-002`)
+- **Status**: `pending_human`
+
+---
 
 ### `HQ-001`: VSX Submission Review for `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`)
 

@@ -1,0 +1,315 @@
+{
+  "checked_at": "2026-12-01T19:59:02Z",
+  "gaia_dr3_id": "4408522284236062592",
+  "coord_j2000": "244.8982584+0.7130573",
+  "radius_arcsec": 5.0,
+  "keyword_all_catalogue_sweep": {
+    "variable": {
+      "ok": true,
+      "n_tables": 5,
+      "error": null,
+      "tables": [
+        "I/355/gaiadr3",
+        "I/355/paramsup",
+        "I/355/xpsummary",
+        "I/355/xpcont",
+        "J/A+A/705/A247/catalog"
+      ]
+    },
+    "variability": {
+      "ok": true,
+      "n_tables": 5,
+      "error": null,
+      "tables": [
+        "I/355/gaiadr3",
+        "I/355/paramsup",
+        "I/355/xpsummary",
+        "I/355/xpcont",
+        "J/A+A/705/A247/catalog"
+      ]
+    },
+    "period": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "rotation": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "rotational": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "flare": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "activity": {
+      "ok": true,
+      "n_tables": 1,
+      "error": null,
+      "tables": [
+        "J/A+A/705/A247/catalog"
+      ]
+    },
+    "spotted": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "eclipsing": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "binary": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "ZTF": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "ATLAS": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "ASAS": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "CRTS": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "Catalina": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "PTF": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "TESS": {
+      "ok": true,
+      "n_tables": 1,
+      "error": null,
+      "tables": [
+        "IV/39/tic82"
+      ]
+    },
+    "M dwarf": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "low-mass": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    },
+    "chromospheric": {
+      "ok": true,
+      "n_tables": 0,
+      "error": null,
+      "tables": []
+    }
+  },
+  "unique_tables_found_in_sweep": [
+    {
+      "table": "I/355/gaiadr3",
+      "n_rows": 1,
+      "resource_description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)",
+      "table_description": "Gaia DR3 source catalog (1811709771 sources)"
+    },
+    {
+      "table": "I/355/paramsup",
+      "n_rows": 1,
+      "resource_description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)",
+      "table_description": "Additional parameters from the Apsis processing chain, compared to the main table astrophysical parameters, from modules that produce more than one result for a parameter (47302061"
+    },
+    {
+      "table": "I/355/xpcont",
+      "n_rows": 1,
+      "resource_description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)",
+      "table_description": "Mean BP and RP spectra based on the continuous representation in basis functions (219197643 rows) (gaia_dr3_xpcont)"
+    },
+    {
+      "table": "I/355/xpsummary",
+      "n_rows": 1,
+      "resource_description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)",
+      "table_description": "Auxiliary information about the mean BP/RP spectrum (219197643 sources) (xp_summary)"
+    },
+    {
+      "table": "IV/39/tic82",
+      "n_rows": 1,
+      "resource_description": "TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)",
+      "table_description": "Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.2 (TIC-8.2), outpout (on a total of 1,727,987,580 sources)"
+    },
+    {
+      "table": "J/A+A/705/A247/catalog",
+      "n_rows": 1,
+      "resource_description": "Custom ZTF photometry for classification (Arevalo+, 2026)",
+      "table_description": "Coordinates, some light curve features, classifications and their probabilities"
+    }
+  ],
+  "targeted_variability_rotation_catalogues": {
+    "B/vsx/vsx": {
+      "ok": true,
+      "radius_arcsec": 30.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "B/gcvs/gcvs_cat": {
+      "ok": true,
+      "radius_arcsec": 30.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/ApJS/249/18/table2": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/ApJS/249/18/table3": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/AJ/156/241/table4": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "II/366/catv2021": {
+      "ok": true,
+      "radius_arcsec": 20.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/MNRAS/477/3145/table1": {
+      "ok": true,
+      "radius_arcsec": 20.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "I/358/varisum": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "I/358/vrmod": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "I/358/veb": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "I/358/vclassre": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/AJ/164/251/table1": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/A+A/705/A247/catalog": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 1,
+      "sample_lines": [
+        "_r\tOID\tRAJ2000\tDEJ2000\tmagMean\tnEpochs\tTimeRange\tPvar\tStd\tGPDRWtau\tpredInitClass\tpredInitClassProb\tpredVarClass\tpredVarClassProb\tpredClass\tpredClassProb\tCleanAgnCand",
+        "arcsec\t \tdeg\tdeg\tmag\t \td\t \tmag\td\t \t \t \t \t \t \t",
+        "------\t----------------------\t---------------\t---------------\t-----\t---\t-------\t------------\t------\t------------\t-------------\t------\t----------\t------\t--------------\t------\t-",
+        " 0.207\t1455_000430_zg_c13_q1 \t244.89821523174\t+00.71301949949\t18.34\t 86\t1516.89\t 8.49335e-01\t 0.029\t 4.60000e-02\tnonvar-star  \t 0.873\tNone      \t      \tnonvar-star   \t 0.873\t0"
+      ]
+    },
+    "J/ApJS/213/9/table3": {
+      "ok": true,
+      "radius_arcsec": 15.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/MNRAS/469/3688/table2": {
+      "ok": true,
+      "radius_arcsec": 15.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/ApJ/821/93/table2": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/ApJ/834/85/table1": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/AJ/160/90/table1": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/ApJS/268/4/table2": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/A+A/674/A25/table1": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    },
+    "J/MNRAS/506/2269/catalog": {
+      "ok": true,
+      "radius_arcsec": 10.0,
+      "n": 0,
+      "sample_lines": []
+    }
+  }
+}
