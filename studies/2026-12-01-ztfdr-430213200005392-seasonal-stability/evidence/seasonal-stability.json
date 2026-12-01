@@ -1,0 +1,716 @@
+{
+  "computed_at": "2026-12-01T10:05:37Z",
+  "P_days": 0.634616,
+  "2P_days": 1.269232,
+  "bands": {
+    "r": {
+      "oid": "ZTFDR-430213200005392",
+      "n_total": 560,
+      "n_seasons_total": 11,
+      "n_seasons_ge15": 9,
+      "global_fit_P": {
+        "c0_mag": 16.8192,
+        "e_c0_mag": 0.0014,
+        "p2p_amp_mag": 0.0784,
+        "e_p2p_amp_mag": 0.0038,
+        "phase_min_cycles": -0.0402,
+        "e_phase_min_cycles": 0.008,
+        "wrms_mag": 0.03247,
+        "chi2": 1633.84,
+        "dof": 557,
+        "reduced_chi2": 2.933
+      },
+      "global_fit_2P": {
+        "p2p_harm1_2P_mag": 0.0088,
+        "p2p_harm2_P_mag": 0.078,
+        "ratio_A1_over_A2": 0.113,
+        "wrms_mag": 0.03232,
+        "chi2": 1618.71,
+        "dof": 555,
+        "reduced_chi2": 2.917
+      },
+      "constancy_tests_P": {
+        "phase_min_cycles": {
+          "n_seasons": 9,
+          "weighted_mean": -0.01024,
+          "min": -0.1669,
+          "max": 0.0856,
+          "ptp_range": 0.2525,
+          "chi2": 196.71,
+          "dof": 8,
+          "reduced_chi2": 24.589
+        },
+        "p2p_amplitude_mag": {
+          "n_seasons": 9,
+          "weighted_mean": 0.08862,
+          "min": 0.023,
+          "max": 0.148,
+          "ptp_range": 0.125,
+          "chi2": 217.6,
+          "dof": 8,
+          "reduced_chi2": 27.2
+        },
+        "mean_mag_c0": {
+          "n_seasons": 9,
+          "weighted_mean": 16.82078,
+          "min": 16.8102,
+          "max": 16.8448,
+          "ptp_range": 0.0346,
+          "chi2": 88.59,
+          "dof": 8,
+          "reduced_chi2": 11.074
+        },
+        "nested_global_vs_seasonal_P": {
+          "global_chi2": 1633.84,
+          "seasonal_chi2_sum": 896.27,
+          "delta_chi2": 737.57,
+          "extra_params": 24,
+          "seasonal_dof": 512,
+          "f_statistic": 17.556
+        }
+      },
+      "seasons": [
+        {
+          "season_idx": 0,
+          "year": 2018,
+          "n": 23,
+          "hmjd_min": 58198.42,
+          "hmjd_max": 58362.13,
+          "span_days": 163.71,
+          "fit_P": {
+            "c0_mag": 16.8275,
+            "e_c0_mag": 0.0045,
+            "p2p_amp_mag": 0.0705,
+            "e_p2p_amp_mag": 0.0127,
+            "phase_min_cycles": -0.1669,
+            "e_phase_min_cycles": 0.0283,
+            "wrms_mag": 0.01949,
+            "chi2": 24.11,
+            "dof": 20,
+            "reduced_chi2": 1.206
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0264,
+            "p2p_harm2_P_mag": 0.0676,
+            "ratio_A1_over_A2": 0.39,
+            "wrms_mag": 0.0174,
+            "chi2": 19.22,
+            "dof": 18,
+            "reduced_chi2": 1.068
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 1,
+          "year": 2019,
+          "n": 20,
+          "hmjd_min": 58480.55,
+          "hmjd_max": 58491.58,
+          "span_days": 11.02,
+          "fit_P": {
+            "c0_mag": 16.8227,
+            "e_c0_mag": 0.0098,
+            "p2p_amp_mag": 0.023,
+            "e_p2p_amp_mag": 0.0203,
+            "phase_min_cycles": 0.0856,
+            "e_phase_min_cycles": 0.2997,
+            "wrms_mag": 0.03715,
+            "chi2": 76.18,
+            "dof": 17,
+            "reduced_chi2": 4.481
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.4963,
+            "p2p_harm2_P_mag": 0.2268,
+            "ratio_A1_over_A2": 2.188,
+            "wrms_mag": 0.03506,
+            "chi2": 67.84,
+            "dof": 15,
+            "reduced_chi2": 4.522
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 2,
+          "year": 2019,
+          "n": 48,
+          "hmjd_min": 58557.55,
+          "hmjd_max": 58770.11,
+          "span_days": 212.56,
+          "fit_P": {
+            "c0_mag": 16.8252,
+            "e_c0_mag": 0.0034,
+            "p2p_amp_mag": 0.1194,
+            "e_p2p_amp_mag": 0.0096,
+            "phase_min_cycles": -0.0566,
+            "e_phase_min_cycles": 0.0125,
+            "wrms_mag": 0.02215,
+            "chi2": 65.22,
+            "dof": 45,
+            "reduced_chi2": 1.449
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0049,
+            "p2p_harm2_P_mag": 0.121,
+            "ratio_A1_over_A2": 0.04,
+            "wrms_mag": 0.02208,
+            "chi2": 64.82,
+            "dof": 43,
+            "reduced_chi2": 1.507
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 3,
+          "year": 2020,
+          "n": 39,
+          "hmjd_min": 58849.57,
+          "hmjd_max": 59064.28,
+          "span_days": 214.71,
+          "fit_P": {
+            "c0_mag": 16.8235,
+            "e_c0_mag": 0.0035,
+            "p2p_amp_mag": 0.1393,
+            "e_p2p_amp_mag": 0.0091,
+            "phase_min_cycles": -0.038,
+            "e_phase_min_cycles": 0.0106,
+            "wrms_mag": 0.01575,
+            "chi2": 27.05,
+            "dof": 36,
+            "reduced_chi2": 0.752
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0126,
+            "p2p_harm2_P_mag": 0.1392,
+            "ratio_A1_over_A2": 0.09,
+            "wrms_mag": 0.01519,
+            "chi2": 25.15,
+            "dof": 34,
+            "reduced_chi2": 0.74
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 4,
+          "year": 2020,
+          "n": 8,
+          "hmjd_min": 59126.11,
+          "hmjd_max": 59130.11,
+          "span_days": 4.01,
+          "fit_P": null,
+          "fit_2P": null,
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 5,
+          "year": 2021,
+          "n": 96,
+          "hmjd_min": 59217.57,
+          "hmjd_max": 59505.09,
+          "span_days": 287.52,
+          "fit_P": {
+            "c0_mag": 16.8102,
+            "e_c0_mag": 0.0023,
+            "p2p_amp_mag": 0.148,
+            "e_p2p_amp_mag": 0.0066,
+            "phase_min_cycles": 0.058,
+            "e_phase_min_cycles": 0.0073,
+            "wrms_mag": 0.02262,
+            "chi2": 136.41,
+            "dof": 93,
+            "reduced_chi2": 1.467
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0109,
+            "p2p_harm2_P_mag": 0.1501,
+            "ratio_A1_over_A2": 0.073,
+            "wrms_mag": 0.0223,
+            "chi2": 132.62,
+            "dof": 91,
+            "reduced_chi2": 1.457
+          },
+          "blind_periods2": {
+            "period": 0.63442,
+            "log10_fap": -12.158,
+            "n_points": 96
+          }
+        },
+        {
+          "season_idx": 6,
+          "year": 2022,
+          "n": 92,
+          "hmjd_min": 59600.52,
+          "hmjd_max": 59871.09,
+          "span_days": 270.57,
+          "fit_P": {
+            "c0_mag": 16.8263,
+            "e_c0_mag": 0.0025,
+            "p2p_amp_mag": 0.0368,
+            "e_p2p_amp_mag": 0.0065,
+            "phase_min_cycles": 0.023,
+            "e_phase_min_cycles": 0.0307,
+            "wrms_mag": 0.02204,
+            "chi2": 123.38,
+            "dof": 89,
+            "reduced_chi2": 1.386
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0026,
+            "p2p_harm2_P_mag": 0.0366,
+            "ratio_A1_over_A2": 0.07,
+            "wrms_mag": 0.02202,
+            "chi2": 123.13,
+            "dof": 87,
+            "reduced_chi2": 1.415
+          },
+          "blind_periods2": {
+            "period": 0.635087,
+            "log10_fap": -1.947,
+            "n_points": 92
+          }
+        },
+        {
+          "season_idx": 7,
+          "year": 2022,
+          "n": 13,
+          "hmjd_min": 59936.56,
+          "hmjd_max": 59951.56,
+          "span_days": 15.0,
+          "fit_P": null,
+          "fit_2P": null,
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 8,
+          "year": 2023,
+          "n": 92,
+          "hmjd_min": 60016.47,
+          "hmjd_max": 60236.09,
+          "span_days": 219.63,
+          "fit_P": {
+            "c0_mag": 16.8143,
+            "e_c0_mag": 0.0032,
+            "p2p_amp_mag": 0.0563,
+            "e_p2p_amp_mag": 0.0091,
+            "phase_min_cycles": -0.1062,
+            "e_phase_min_cycles": 0.0262,
+            "wrms_mag": 0.03044,
+            "chi2": 236.44,
+            "dof": 89,
+            "reduced_chi2": 2.657
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0159,
+            "p2p_harm2_P_mag": 0.0554,
+            "ratio_A1_over_A2": 0.288,
+            "wrms_mag": 0.02989,
+            "chi2": 228.03,
+            "dof": 87,
+            "reduced_chi2": 2.621
+          },
+          "blind_periods2": {
+            "period": 0.317441,
+            "log10_fap": -3.726,
+            "n_points": 92
+          }
+        },
+        {
+          "season_idx": 9,
+          "year": 2024,
+          "n": 76,
+          "hmjd_min": 60306.56,
+          "hmjd_max": 60567.15,
+          "span_days": 260.59,
+          "fit_P": {
+            "c0_mag": 16.8119,
+            "e_c0_mag": 0.0029,
+            "p2p_amp_mag": 0.0724,
+            "e_p2p_amp_mag": 0.0078,
+            "phase_min_cycles": -0.1247,
+            "e_phase_min_cycles": 0.0184,
+            "wrms_mag": 0.02402,
+            "chi2": 122.16,
+            "dof": 73,
+            "reduced_chi2": 1.673
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0114,
+            "p2p_harm2_P_mag": 0.0721,
+            "ratio_A1_over_A2": 0.158,
+            "wrms_mag": 0.02371,
+            "chi2": 119.05,
+            "dof": 71,
+            "reduced_chi2": 1.677
+          },
+          "blind_periods2": {
+            "period": 0.634636,
+            "log10_fap": -5.372,
+            "n_points": 76
+          }
+        },
+        {
+          "season_idx": 10,
+          "year": 2025,
+          "n": 53,
+          "hmjd_min": 60664.57,
+          "hmjd_max": 60932.14,
+          "span_days": 267.57,
+          "fit_P": {
+            "c0_mag": 16.8448,
+            "e_c0_mag": 0.0036,
+            "p2p_amp_mag": 0.0732,
+            "e_p2p_amp_mag": 0.01,
+            "phase_min_cycles": -0.0572,
+            "e_phase_min_cycles": 0.0217,
+            "wrms_mag": 0.02438,
+            "chi2": 85.32,
+            "dof": 50,
+            "reduced_chi2": 1.706
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0086,
+            "p2p_harm2_P_mag": 0.0731,
+            "ratio_A1_over_A2": 0.118,
+            "wrms_mag": 0.02415,
+            "chi2": 83.72,
+            "dof": 48,
+            "reduced_chi2": 1.744
+          },
+          "blind_periods2": {
+            "period": 0.387779,
+            "log10_fap": -2.87,
+            "n_points": 53
+          }
+        }
+      ]
+    },
+    "g": {
+      "oid": "ZTFDR-430113200003532",
+      "n_total": 332,
+      "n_seasons_total": 9,
+      "n_seasons_ge15": 8,
+      "global_fit_P": {
+        "c0_mag": 18.2307,
+        "e_c0_mag": 0.003,
+        "p2p_amp_mag": 0.0911,
+        "e_p2p_amp_mag": 0.0085,
+        "phase_min_cycles": -0.0283,
+        "e_phase_min_cycles": 0.0144,
+        "wrms_mag": 0.05313,
+        "chi2": 696.24,
+        "dof": 329,
+        "reduced_chi2": 2.116
+      },
+      "global_fit_2P": {
+        "p2p_harm1_2P_mag": 0.0136,
+        "p2p_harm2_P_mag": 0.0914,
+        "ratio_A1_over_A2": 0.149,
+        "wrms_mag": 0.05293,
+        "chi2": 691.09,
+        "dof": 327,
+        "reduced_chi2": 2.113
+      },
+      "constancy_tests_P": {
+        "phase_min_cycles": {
+          "n_seasons": 8,
+          "weighted_mean": -0.00905,
+          "min": -0.1349,
+          "max": 0.1168,
+          "ptp_range": 0.2517,
+          "chi2": 69.41,
+          "dof": 7,
+          "reduced_chi2": 9.915
+        },
+        "p2p_amplitude_mag": {
+          "n_seasons": 8,
+          "weighted_mean": 0.11108,
+          "min": 0.0243,
+          "max": 0.1656,
+          "ptp_range": 0.1413,
+          "chi2": 35.2,
+          "dof": 7,
+          "reduced_chi2": 5.029
+        },
+        "mean_mag_c0": {
+          "n_seasons": 8,
+          "weighted_mean": 18.23148,
+          "min": 18.2214,
+          "max": 18.2473,
+          "ptp_range": 0.0259,
+          "chi2": 8.69,
+          "dof": 7,
+          "reduced_chi2": 1.242
+        },
+        "nested_global_vs_seasonal_P": {
+          "global_chi2": 696.24,
+          "seasonal_chi2_sum": 543.64,
+          "delta_chi2": 152.6,
+          "extra_params": 21,
+          "seasonal_dof": 307,
+          "f_statistic": 4.104
+        }
+      },
+      "seasons": [
+        {
+          "season_idx": 0,
+          "year": 2018,
+          "n": 27,
+          "hmjd_min": 58203.35,
+          "hmjd_max": 58345.18,
+          "span_days": 141.83,
+          "fit_P": {
+            "c0_mag": 18.2473,
+            "e_c0_mag": 0.0098,
+            "p2p_amp_mag": 0.123,
+            "e_p2p_amp_mag": 0.0287,
+            "phase_min_cycles": -0.1349,
+            "e_phase_min_cycles": 0.0342,
+            "wrms_mag": 0.04712,
+            "chi2": 42.87,
+            "dof": 24,
+            "reduced_chi2": 1.786
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0364,
+            "p2p_harm2_P_mag": 0.1076,
+            "ratio_A1_over_A2": 0.338,
+            "wrms_mag": 0.04597,
+            "chi2": 40.8,
+            "dof": 22,
+            "reduced_chi2": 1.855
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 1,
+          "year": 2019,
+          "n": 1,
+          "hmjd_min": 58493.54,
+          "hmjd_max": 58493.54,
+          "span_days": 0.0,
+          "fit_P": null,
+          "fit_2P": null,
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 2,
+          "year": 2019,
+          "n": 32,
+          "hmjd_min": 58560.48,
+          "hmjd_max": 58761.1,
+          "span_days": 200.61,
+          "fit_P": {
+            "c0_mag": 18.2385,
+            "e_c0_mag": 0.0069,
+            "p2p_amp_mag": 0.1167,
+            "e_p2p_amp_mag": 0.0195,
+            "phase_min_cycles": -0.0985,
+            "e_phase_min_cycles": 0.027,
+            "wrms_mag": 0.03692,
+            "chi2": 32.04,
+            "dof": 29,
+            "reduced_chi2": 1.105
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0204,
+            "p2p_harm2_P_mag": 0.1129,
+            "ratio_A1_over_A2": 0.181,
+            "wrms_mag": 0.03624,
+            "chi2": 30.87,
+            "dof": 27,
+            "reduced_chi2": 1.143
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 3,
+          "year": 2020,
+          "n": 28,
+          "hmjd_min": 58854.56,
+          "hmjd_max": 59064.19,
+          "span_days": 209.64,
+          "fit_P": {
+            "c0_mag": 18.2285,
+            "e_c0_mag": 0.0109,
+            "p2p_amp_mag": 0.1105,
+            "e_p2p_amp_mag": 0.0325,
+            "phase_min_cycles": -0.0201,
+            "e_phase_min_cycles": 0.0415,
+            "wrms_mag": 0.05332,
+            "chi2": 59.36,
+            "dof": 25,
+            "reduced_chi2": 2.374
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0868,
+            "p2p_harm2_P_mag": 0.0627,
+            "ratio_A1_over_A2": 1.385,
+            "wrms_mag": 0.05097,
+            "chi2": 54.23,
+            "dof": 23,
+            "reduced_chi2": 2.358
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 4,
+          "year": 2021,
+          "n": 55,
+          "hmjd_min": 59232.54,
+          "hmjd_max": 59462.17,
+          "span_days": 229.64,
+          "fit_P": {
+            "c0_mag": 18.2257,
+            "e_c0_mag": 0.0056,
+            "p2p_amp_mag": 0.1656,
+            "e_p2p_amp_mag": 0.015,
+            "phase_min_cycles": 0.0786,
+            "e_phase_min_cycles": 0.015,
+            "wrms_mag": 0.03789,
+            "chi2": 60.01,
+            "dof": 52,
+            "reduced_chi2": 1.154
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0111,
+            "p2p_harm2_P_mag": 0.1678,
+            "ratio_A1_over_A2": 0.066,
+            "wrms_mag": 0.03771,
+            "chi2": 59.44,
+            "dof": 50,
+            "reduced_chi2": 1.189
+          },
+          "blind_periods2": {
+            "period": 1.740151,
+            "log10_fap": -4.563,
+            "n_points": 55
+          }
+        },
+        {
+          "season_idx": 5,
+          "year": 2022,
+          "n": 47,
+          "hmjd_min": 59600.54,
+          "hmjd_max": 59830.15,
+          "span_days": 229.61,
+          "fit_P": {
+            "c0_mag": 18.2304,
+            "e_c0_mag": 0.0093,
+            "p2p_amp_mag": 0.0243,
+            "e_p2p_amp_mag": 0.0235,
+            "phase_min_cycles": 0.1168,
+            "e_phase_min_cycles": 0.1753,
+            "wrms_mag": 0.05616,
+            "chi2": 109.57,
+            "dof": 44,
+            "reduced_chi2": 2.49
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.06,
+            "p2p_harm2_P_mag": 0.0209,
+            "ratio_A1_over_A2": 2.877,
+            "wrms_mag": 0.05309,
+            "chi2": 97.94,
+            "dof": 42,
+            "reduced_chi2": 2.332
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 6,
+          "year": 2023,
+          "n": 44,
+          "hmjd_min": 60043.39,
+          "hmjd_max": 60186.17,
+          "span_days": 142.78,
+          "fit_P": {
+            "c0_mag": 18.2214,
+            "e_c0_mag": 0.0083,
+            "p2p_amp_mag": 0.0392,
+            "e_p2p_amp_mag": 0.0256,
+            "phase_min_cycles": -0.0814,
+            "e_phase_min_cycles": 0.0885,
+            "wrms_mag": 0.0521,
+            "chi2": 89.44,
+            "dof": 41,
+            "reduced_chi2": 2.181
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0137,
+            "p2p_harm2_P_mag": 0.0382,
+            "ratio_A1_over_A2": 0.359,
+            "wrms_mag": 0.05186,
+            "chi2": 88.6,
+            "dof": 39,
+            "reduced_chi2": 2.272
+          },
+          "blind_periods2": null
+        },
+        {
+          "season_idx": 7,
+          "year": 2024,
+          "n": 50,
+          "hmjd_min": 60327.52,
+          "hmjd_max": 60551.15,
+          "span_days": 223.63,
+          "fit_P": {
+            "c0_mag": 18.2265,
+            "e_c0_mag": 0.0063,
+            "p2p_amp_mag": 0.1053,
+            "e_p2p_amp_mag": 0.0173,
+            "phase_min_cycles": -0.0862,
+            "e_phase_min_cycles": 0.027,
+            "wrms_mag": 0.04166,
+            "chi2": 65.24,
+            "dof": 47,
+            "reduced_chi2": 1.388
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.0194,
+            "p2p_harm2_P_mag": 0.1072,
+            "ratio_A1_over_A2": 0.181,
+            "wrms_mag": 0.04101,
+            "chi2": 63.21,
+            "dof": 45,
+            "reduced_chi2": 1.405
+          },
+          "blind_periods2": {
+            "period": 0.387869,
+            "log10_fap": -1.895,
+            "n_points": 50
+          }
+        },
+        {
+          "season_idx": 8,
+          "year": 2025,
+          "n": 48,
+          "hmjd_min": 60691.52,
+          "hmjd_max": 60932.16,
+          "span_days": 240.65,
+          "fit_P": {
+            "c0_mag": 18.2414,
+            "e_c0_mag": 0.0074,
+            "p2p_amp_mag": 0.118,
+            "e_p2p_amp_mag": 0.0214,
+            "phase_min_cycles": -0.0407,
+            "e_phase_min_cycles": 0.0275,
+            "wrms_mag": 0.04918,
+            "chi2": 85.11,
+            "dof": 45,
+            "reduced_chi2": 1.891
+          },
+          "fit_2P": {
+            "p2p_harm1_2P_mag": 0.054,
+            "p2p_harm2_P_mag": 0.1131,
+            "ratio_A1_over_A2": 0.477,
+            "wrms_mag": 0.04584,
+            "chi2": 73.93,
+            "dof": 43,
+            "reduced_chi2": 1.719
+          },
+          "blind_periods2": null
+        }
+      ]
+    }
+  }
+}

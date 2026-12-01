@@ -1,0 +1,88 @@
+{
+  "computed_at": "2026-12-01T10:05:37Z",
+  "fieldid": 430,
+  "rcid": 49,
+  "n_comparison_stars": 5,
+  "stars": [
+    {
+      "oid": "ZTFDR-430213200005304",
+      "sep_arcsec": 28.66,
+      "r_med": 17.423,
+      "n_catflags0": 558,
+      "iqr_mag": 0.0325,
+      "forced_p2p_amp_at_P": 0.008,
+      "forced_e_p2p_amp_at_P": 0.0035,
+      "blind_periods2": {
+        "period": 0.154829,
+        "log10_fap": -0.613,
+        "n_points": 558
+      },
+      "seasonal_mean_ptp_mag": 0.0092,
+      "corr_with_target_seasonal_c0": 0.346
+    },
+    {
+      "oid": "ZTFDR-430213200005374",
+      "sep_arcsec": 34.09,
+      "r_med": 16.514,
+      "n_catflags0": 560,
+      "iqr_mag": 0.0228,
+      "forced_p2p_amp_at_P": 0.0045,
+      "forced_e_p2p_amp_at_P": 0.0024,
+      "blind_periods2": {
+        "period": 0.517521,
+        "log10_fap": -0.052,
+        "n_points": 560
+      },
+      "seasonal_mean_ptp_mag": 0.0118,
+      "corr_with_target_seasonal_c0": -0.114
+    },
+    {
+      "oid": "ZTFDR-430213200005288",
+      "sep_arcsec": 57.18,
+      "r_med": 16.44,
+      "n_catflags0": 560,
+      "iqr_mag": 0.0237,
+      "forced_p2p_amp_at_P": 0.0008,
+      "forced_e_p2p_amp_at_P": 0.0024,
+      "blind_periods2": {
+        "period": 1.370282,
+        "log10_fap": -0.89,
+        "n_points": 560
+      },
+      "seasonal_mean_ptp_mag": 0.0116,
+      "corr_with_target_seasonal_c0": -0.024
+    },
+    {
+      "oid": "ZTFDR-430213200005619",
+      "sep_arcsec": 68.17,
+      "r_med": 17.134,
+      "n_catflags0": 560,
+      "iqr_mag": 0.0282,
+      "forced_p2p_amp_at_P": 0.0068,
+      "forced_e_p2p_amp_at_P": 0.003,
+      "blind_periods2": {
+        "period": 0.218715,
+        "log10_fap": -0.035,
+        "n_points": 560
+      },
+      "seasonal_mean_ptp_mag": 0.0092,
+      "corr_with_target_seasonal_c0": 0.279
+    },
+    {
+      "oid": "ZTFDR-430213200005604",
+      "sep_arcsec": 84.23,
+      "r_med": 17.064,
+      "n_catflags0": 559,
+      "iqr_mag": 0.0268,
+      "forced_p2p_amp_at_P": 0.0032,
+      "forced_e_p2p_amp_at_P": 0.003,
+      "blind_periods2": {
+        "period": 0.100573,
+        "log10_fap": -0.0,
+        "n_points": 559
+      },
+      "seasonal_mean_ptp_mag": 0.0112,
+      "corr_with_target_seasonal_c0": -0.236
+    }
+  ]
+}
