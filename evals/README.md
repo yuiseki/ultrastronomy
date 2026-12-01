@@ -155,6 +155,8 @@ Its report of unclear instructions found a real hole: the rule that keeps object
 
 Its record is not in `contributions/` yet. It recomputes from the data the agent downloaded, but the independent re-download could not be done: one request to IRSA, for the background cone of the first patch, did not answer within 400 seconds on the day. A record goes in when someone else's download reproduces it, not before.
 
+On 2026-12-01 the service answered, the re-download reproduced the record, every gate passed, and it went into `contributions/`.
+
 ## 8. Seven more skills, on twelve situations
 
 The skills grew from five to twelve, to cover what happens around a run: a failing command, explaining to the person, checking someone else's record, reading pooled results, a question about one flagged object, a proposed mission, a reported find elsewhere.

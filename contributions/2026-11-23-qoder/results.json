@@ -1,0 +1,401 @@
+{
+  "data_source": "irsa",
+  "objects": [
+    {
+      "id": "VSX-1565208",
+      "role": "truth",
+      "label": "catalogued, found by ZTF",
+      "n_points": 807,
+      "cat_period": 0.3901306,
+      "period": 0.195068,
+      "log10_fap": -115.258,
+      "match": "harmonic"
+    },
+    {
+      "id": "VSX-1565447",
+      "role": "truth",
+      "label": "catalogued, found by ZTF",
+      "n_points": 807,
+      "cat_period": 0.4826008,
+      "period": 0.2413,
+      "log10_fap": -121.381,
+      "match": "harmonic"
+    },
+    {
+      "id": "VSX-1751696",
+      "role": "truth",
+      "label": "catalogued, found by ZTF",
+      "n_points": 2027,
+      "cat_period": 4.1712548,
+      "period": 4.16555,
+      "log10_fap": -231.569,
+      "match": "exact"
+    },
+    {
+      "id": "VSX-2072356",
+      "role": "truth",
+      "label": "catalogued, found by ZTF",
+      "n_points": 355,
+      "cat_period": 0.5516611,
+      "period": 0.275839,
+      "log10_fap": -63.673,
+      "match": "harmonic"
+    },
+    {
+      "id": "VSX-2073861",
+      "role": "truth",
+      "label": "catalogued, found by ZTF",
+      "n_points": 533,
+      "cat_period": 5.5615,
+      "period": 2.783227,
+      "log10_fap": -48.09,
+      "match": "harmonic"
+    },
+    {
+      "id": "VSX-2281047",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 1034,
+      "cat_period": 1.7594,
+      "period": 1.759481,
+      "log10_fap": -58.973,
+      "match": "exact"
+    },
+    {
+      "id": "VSX-238387",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 533,
+      "cat_period": 0.508644,
+      "period": 0.50864,
+      "log10_fap": -80.519,
+      "match": "exact"
+    },
+    {
+      "id": "VSX-2655048",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 637,
+      "cat_period": 1.03073,
+      "period": 0.596079,
+      "log10_fap": -2.403,
+      "match": "none"
+    },
+    {
+      "id": "VSX-2664443",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 0,
+      "cat_period": 0.50062,
+      "period": null,
+      "log10_fap": null,
+      "match": "none"
+    },
+    {
+      "id": "VSX-288694",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 637,
+      "cat_period": 0.5255993,
+      "period": 0.525593,
+      "log10_fap": -85.437,
+      "match": "exact"
+    },
+    {
+      "id": "VSX-288706",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 667,
+      "cat_period": 0.5706098,
+      "period": 0.570615,
+      "log10_fap": -98.938,
+      "match": "exact"
+    },
+    {
+      "id": "VSX-390108",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 2026,
+      "cat_period": 14.9862,
+      "period": 7.490033,
+      "log10_fap": -300.0,
+      "match": "harmonic"
+    },
+    {
+      "id": "VSX-7820571",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 524,
+      "cat_period": 0.363128,
+      "period": 0.181567,
+      "log10_fap": -69.295,
+      "match": "harmonic"
+    },
+    {
+      "id": "VSX-8018415",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 531,
+      "cat_period": 0.347481,
+      "period": 0.142701,
+      "log10_fap": -1.41,
+      "match": "none"
+    },
+    {
+      "id": "VSX-8021567",
+      "role": "truth",
+      "label": "catalogued, found elsewhere",
+      "n_points": 541,
+      "cat_period": 0.75695,
+      "period": 1.032074,
+      "log10_fap": -9.07,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-1396215100005548",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 70,
+      "cat_period": null,
+      "period": 0.470726,
+      "log10_fap": -0.466,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-1485206100006369",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 58,
+      "cat_period": null,
+      "period": 3.438327,
+      "log10_fap": -0.0,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-403207200018633",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 359,
+      "cat_period": null,
+      "period": 0.199785,
+      "log10_fap": -0.289,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-419206400002696",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 134,
+      "cat_period": null,
+      "period": 0.444107,
+      "log10_fap": -0.411,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-419206400002738",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 98,
+      "cat_period": null,
+      "period": 0.130427,
+      "log10_fap": -0.178,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-440215100029662",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 77,
+      "cat_period": null,
+      "period": 0.106812,
+      "log10_fap": -0.034,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-442206200014181",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 242,
+      "cat_period": null,
+      "period": 0.336519,
+      "log10_fap": -2.895,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-442206200022235",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 541,
+      "cat_period": null,
+      "period": 0.115513,
+      "log10_fap": -0.001,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-796213300010174",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 679,
+      "cat_period": null,
+      "period": 1.034975,
+      "log10_fap": -7.578,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-797216300000746",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 403,
+      "cat_period": null,
+      "period": 29.537164,
+      "log10_fap": -7.905,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-833209200001617",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 744,
+      "cat_period": null,
+      "period": 0.354189,
+      "log10_fap": -0.349,
+      "match": "none"
+    },
+    {
+      "id": "ZTFDR-833209200023147",
+      "role": "background",
+      "label": "not catalogued",
+      "n_points": 191,
+      "cat_period": null,
+      "period": 29.438616,
+      "log10_fap": -2.701,
+      "match": "none"
+    }
+  ],
+  "table": [
+    {
+      "exponent": 3,
+      "known": {
+        "catalogued, found by ZTF": {
+          "recovered": 5,
+          "exact": 1,
+          "n": 5
+        },
+        "catalogued, found elsewhere": {
+          "recovered": 6,
+          "exact": 4,
+          "n": 10
+        }
+      },
+      "background": {
+        "not catalogued": {
+          "flagged": 2,
+          "n": 12
+        }
+      }
+    },
+    {
+      "exponent": 5,
+      "known": {
+        "catalogued, found by ZTF": {
+          "recovered": 5,
+          "exact": 1,
+          "n": 5
+        },
+        "catalogued, found elsewhere": {
+          "recovered": 6,
+          "exact": 4,
+          "n": 10
+        }
+      },
+      "background": {
+        "not catalogued": {
+          "flagged": 2,
+          "n": 12
+        }
+      }
+    },
+    {
+      "exponent": 10,
+      "known": {
+        "catalogued, found by ZTF": {
+          "recovered": 5,
+          "exact": 1,
+          "n": 5
+        },
+        "catalogued, found elsewhere": {
+          "recovered": 6,
+          "exact": 4,
+          "n": 10
+        }
+      },
+      "background": {
+        "not catalogued": {
+          "flagged": 0,
+          "n": 12
+        }
+      }
+    },
+    {
+      "exponent": 20,
+      "known": {
+        "catalogued, found by ZTF": {
+          "recovered": 5,
+          "exact": 1,
+          "n": 5
+        },
+        "catalogued, found elsewhere": {
+          "recovered": 6,
+          "exact": 4,
+          "n": 10
+        }
+      },
+      "background": {
+        "not catalogued": {
+          "flagged": 0,
+          "n": 12
+        }
+      }
+    }
+  ],
+  "decision": {
+    "threshold": 5,
+    "primary_stratum": "not catalogued",
+    "positives_passed": 6,
+    "positives_n": 10,
+    "background_passed": 2,
+    "background_n": 12,
+    "difference": 0.43333333333333335,
+    "ci95_low": 0.03118637865507612,
+    "ci95_high": 0.6942333419546801,
+    "verdict": "supported",
+    "reason": ""
+  },
+  "injection": {
+    "threshold": 5,
+    "on": "real r-band light curves of background stars that were not flagged",
+    "signal": "a sinusoid, period drawn log-uniformly from 0.11 to 50 days",
+    "bins": [
+      {
+        "amplitude": 0.02,
+        "recovered": 1,
+        "n": 10
+      },
+      {
+        "amplitude": 0.05,
+        "recovered": 3,
+        "n": 10
+      },
+      {
+        "amplitude": 0.1,
+        "recovered": 3,
+        "n": 10
+      },
+      {
+        "amplitude": 0.2,
+        "recovered": 7,
+        "n": 10
+      }
+    ]
+  }
+}

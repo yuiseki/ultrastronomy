@@ -1,0 +1,72 @@
+[
+  {
+    "kind": "inferred",
+    "text": "On this sample the search found the catalogued period of about three in five of the variables that were catalogued without ZTF, and flagged about one in six uncatalogued stars. The difference between the two shares is large enough that the locked rule calls it supported, but the lower end of its 95% interval is close to zero (about +0.03), so a larger sample sampled from the same archive could plausibly show little or no difference.",
+    "basis": "measured.md: 6 of 10 found in `catalogued, found elsewhere`, 2 of 12 flagged in `not catalogued`, difference +0.433 with 95% interval +0.031 to +0.694. The interval is read as the uncertainty of the comparison; its proximity to zero is the reason for the caveat."
+  },
+  {
+    "kind": "inferred",
+    "text": "The comparison is in the same direction at every level the text reports. At 10^-3 and 10^-5 the numbers equal those at the locked level; at 10^-10 and 10^-20 the found-elsewhere count stays at 6 while the flagged background falls to 0.",
+    "basis": "measured.md: the four threshold lines. Only the `not catalogued` flagged count changes across levels (2, 2, 0, 0); the found counts do not."
+  },
+  {
+    "kind": "inferred",
+    "text": "Four of the 6 found in the found-elsewhere group were at the exact catalogued period; the other 2 matched at half the catalogued period, which the mission counts as found on purpose because an eclipsing pair can look like that. In the `found by ZTF` group only 1 of the 5 matches was at the exact period and the other 4 at half it.",
+    "basis": "measured.md: 4 exact of 6 in `found elsewhere`, 1 exact of 5 in `found by ZTF`, at every level; results.json: the remaining matches in both groups have match `harmonic`."
+  },
+  {
+    "kind": "inferred",
+    "text": "The injection suggests this run's light curves are short or noisy: even a 0.2-magnitude sinusoid was found less than three times in four, and a 0.1-magnitude one less than a third of the time. Some of the four found-elsewhere misses may be faint rather than mis-measured in the catalogue, but the run cannot say which.",
+    "basis": "measured.md injection line (0.02 mag: 1 of 10, 0.05: 3 of 10, 0.1: 3 of 10, 0.2: 7 of 10). The attribution of individual misses is an inference, not a measurement."
+  },
+  {
+    "kind": "inferred",
+    "text": "The `found by ZTF` group is reported separately and is not part of the headline recall: all 5 were found, but a period derived from ZTF data being found again in ZTF data mostly shows agreement between programs.",
+    "basis": "measured.md threshold lines and the ultra-periods skill, 'Reading the three groups'."
+  },
+  {
+    "kind": "unverified",
+    "text": "ZTFDR-796213300010174, an uncatalogued star, was flagged at 10^-5. Nothing in this run examined it.",
+    "basis": "results.json: role not VSX, log10_fap -7.578 at threshold 5. Flagged means the light curve is not white noise; it is not a statement that the star varies or what it might be."
+  },
+  {
+    "kind": "unverified",
+    "text": "ZTFDR-797216300000746, an uncatalogued star, was flagged at 10^-5. Nothing in this run examined it.",
+    "basis": "results.json: log10_fap -7.905 at threshold 5. Same caveat as above."
+  },
+  {
+    "kind": "unverified",
+    "text": "Whether any object is what its label says. The search flags periodic signal in a light curve; it does not check identity, position, age, variability type or whether the catalogued period itself is correct.",
+    "basis": "The harness compares periods and positions only; no spectra, no cross-matching beyond VSX within 5 arcseconds."
+  },
+  {
+    "kind": "unverified",
+    "text": "What the background flag rate would be on other patches. VSX is incomplete, so some flagged uncatalogued stars may be real variables not in the catalogue; the run cannot tell these from systematics. The 2 of 12 is a share of uncatalogued stars flagged, not a false-alarm rate.",
+    "basis": "missions/ztf-known-periods/README.md 'Known limits'; ultra-periods skill 'Reading the three groups'."
+  },
+  {
+    "kind": "unverified",
+    "text": "Whether the sensitivity on the real sky matches the injection: the injection adds ideal sinusoids to the real light curves of these background stars, and real variables include eclipsing pairs and non-sinusoidal pulsators that a sinusoid does not represent.",
+    "basis": "The injection uses a sinusoid model; the mission README and the ultra-periods skill both say this is not the search's sensitivity to real variables."
+  },
+  {
+    "kind": "unverified",
+    "text": "Why specific catalogued variables were not found. Four of the ten found-elsewhere stars were not recovered; the possible causes (too few epochs, period near one day, low amplitude, non-sinusoidal shape, catalogue error) cannot be told apart in this run.",
+    "basis": "ultra-periods skill, 'Reading the three groups' and 'Typical failures'."
+  },
+  {
+    "kind": "unverified",
+    "text": "One star had fewer than 50 epochs and was not searched; it counts as not found. The run does not say which cause applied to the misses.",
+    "basis": "measured.md: 'Stars with fewer than 50 epochs, which cannot be searched and count as not found: 1'."
+  },
+  {
+    "kind": "unverified",
+    "text": "The result is a single sample of 8 patches with 10 positives and 12 background stars; stars in one patch share a field and observing history, and the 95% interval treats them as independent, so the interval is likely narrower than the true uncertainty.",
+    "basis": "mission README 'Known limits' (shared patches); decision interval computed as if independent."
+  },
+  {
+    "kind": "unverified",
+    "text": "Problems with the harness or skills met in this run are listed under 'Not verified' in the report; none stopped the run.",
+    "basis": "report.md '### Harness and skills' sub-heading."
+  }
+]

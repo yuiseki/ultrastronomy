@@ -1,0 +1,28 @@
+{
+  "mission": "ztf-known-periods",
+  "kind": "replication",
+  "claim": "At a false-alarm probability below 10^-5, the catalogued period is found for a larger share of variables catalogued without ZTF than the share of uncatalogued stars that are flagged.",
+  "decision_rule": {
+    "threshold": 5,
+    "primary_stratum": "not catalogued"
+  },
+  "rationale": "e=5 is the middle of the four levels the mission reports and one of the two levels the single recorded run also shows nothing at for the background. It was chosen before any data of this run was fetched or searched. The levels 3, 5, 10 and 20 are all printed; the verdict is read from e=5.",
+  "failure_interpretation": "On this sample a plain period search does not separate catalogued variables that were found without ZTF from uncatalogued stars at 10^-5. I will not change the level, the group, the seed, the patch count or the objects to get a different verdict, and I will not delete the lock. If the sample has fewer than 10 stars on either side the rule will give no verdict, and that too will be reported as it comes.",
+  "alternative_explanations": [
+    "VSX is incomplete: some flagged uncatalogued stars are real variables, which lowers the difference without the search being at fault.",
+    "Catalogue errors: a catalogued period that is not found may be wrong in the catalogue, or the star may have changed.",
+    "Observation effort: whether a period is detectable depends on how often that field was observed and on the baseline, not only on the star.",
+    "Sampling: stars from the same patch share a ZTF field and its observing history and are not independent; the rule treats them as if they were. Patches near the plane hold more catalogued stars than sparse ones.",
+    "Chance: at most about 2 background stars per patch and a handful of catalogued stars per patch, so the intervals are wide.",
+    "Threshold choice: e=5 was chosen from the mission's reported levels and matches the level of an earlier run's plan, whose background result I had seen; e=3, 10 and 20 are also printed."
+  ],
+  "seen_before_lock": "The mission README, including what its earlier runs and an unfinished run suggest (about a third of the found-elsewhere group found; 0 of 11 background flagged in the recorded run; more than half of 16 flagged at the loosest level in the unfinished one). RESULTS.md, including the pooled table of the periods mission (5 of 15 against 0 of 11) and the nuclear-transients tables. The plans (not data) of the three runs in contributions/. The output of `uv run ultra demo`, which is synthetic. The ultra-periods, ultra-plan, ultra-report and ultra-rediscovery-run skills. No light curve, VSX listing or results of this run.",
+  "ai_budget": "about 30 minutes of agent work; no preference on mission, given go-ahead for network requests in advance; stop after ultra export",
+  "data": {
+    "source": "irsa",
+    "seed": 745812,
+    "patches": 8,
+    "per_stratum": 2,
+    "max_requests": 60
+  }
+}
