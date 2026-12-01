@@ -1,0 +1,356 @@
+{
+  "epochs": {
+    "J2000_2MASS": {
+      "epoch": 2000.0,
+      "dt_from_2016_yr": -16.0,
+      "ra_deg": 244.12352328,
+      "dec_deg": 0.67441194,
+      "ra_hms": "16 16 29.646",
+      "dec_dms": "+00 40 27.88",
+      "shift_from_2016_arcsec": 0.1662
+    },
+    "AllWISE_2010.5": {
+      "epoch": 2010.5,
+      "dt_from_2016_yr": -5.5,
+      "ra_deg": 244.12349788,
+      "dec_deg": 0.6743954,
+      "ra_hms": "16 16 29.639",
+      "dec_dms": "+00 40 27.82",
+      "shift_from_2016_arcsec": 0.0571
+    },
+    "PS1_2012.0": {
+      "epoch": 2012.0,
+      "dt_from_2016_yr": -4.0,
+      "ra_deg": 244.12349425,
+      "dec_deg": 0.67439304,
+      "ra_hms": "16 16 29.639",
+      "dec_dms": "+00 40 27.81",
+      "shift_from_2016_arcsec": 0.0416
+    },
+    "Gaia_DR3_2016.0": {
+      "epoch": 2016.0,
+      "dt_from_2016_yr": 0.0,
+      "ra_deg": 244.12348458,
+      "dec_deg": 0.67438674,
+      "ra_hms": "16 16 29.636",
+      "dec_dms": "+00 40 27.79",
+      "shift_from_2016_arcsec": 0.0
+    },
+    "ZTF_mid_2021.5": {
+      "epoch": 2021.5,
+      "dt_from_2016_yr": 5.5,
+      "ra_deg": 244.12347128,
+      "dec_deg": 0.67437808,
+      "ra_hms": "16 16 29.633",
+      "dec_dms": "+00 40 27.76",
+      "shift_from_2016_arcsec": 0.0571
+    },
+    "Current_2026.9": {
+      "epoch": 2026.9,
+      "dt_from_2016_yr": 10.9,
+      "ra_deg": 244.12345822,
+      "dec_deg": 0.67436957,
+      "ra_hms": "16 16 29.630",
+      "dec_dms": "+00 40 27.73",
+      "shift_from_2016_arcsec": 0.1133
+    }
+  },
+  "discovered_aliases": [
+    "Gaia DR3 4408556953212027520",
+    "Gaia DR2 4408556953212027520",
+    "4408556953212027520",
+    "TIC 315624336",
+    "2MASS J16162963+0040278",
+    "AllWISE J161629.63+004027.8",
+    "PSO 108802441234759712",
+    "SDSS 1237648675069100678"
+  ],
+  "vizier_crossids": {
+    "I/355/gaiadr3": {
+      "catalogue": "I/355/gaiadr3",
+      "query_ra_deg": 244.12348458,
+      "query_dec_deg": 0.67438674,
+      "radius_arcsec": 5.0,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=244.1234846%2B0.6743867&-c.rs=5.0&-out.max=10&-out.add=_r&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CBP-RP%2CVarFlag%2CRUWE",
+      "checked_at": "2026-12-01T10:50:33Z",
+      "ok": true,
+      "n_matches": 1,
+      "rows": [
+        {
+          "_r": "0.000",
+          "Source": "4408556953212027520",
+          "RA_ICRS": "244.12348457894",
+          "DE_ICRS": "+00.67438674136",
+          "Gmag": "16.652296",
+          "BP-RP": "2.208558",
+          "VarFlag": "NOT_AVAILABLE",
+          "RUWE": "1.024"
+        }
+      ],
+      "error": null,
+      "label": "Gaia DR3",
+      "epoch_used": 2016.0
+    },
+    "I/347/gaia2dis": {
+      "catalogue": "I/347/gaia2dis",
+      "query_ra_deg": 244.12348458,
+      "query_dec_deg": 0.67438674,
+      "radius_arcsec": 5.0,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F347%2Fgaia2dis&-c=244.1234846%2B0.6743867&-c.rs=5.0&-out.max=10&-out.add=_r&-out=%2A%2A",
+      "checked_at": "2026-12-01T10:50:36Z",
+      "ok": true,
+      "n_matches": 1,
+      "rows": [
+        {
+          "_r": "0.005",
+          "Source": "4408556953212027520",
+          "RA_ICRS": "244.12348579731",
+          "DE_ICRS": "+00.67438753819",
+          "rest": "442.199181116122986",
+          "b_rest": "424.324041533802983",
+          "B_rest": "461.617271715385982",
+          "rlen": "1280.94239104974",
+          "ResFlag": "1",
+          "ModFlag": "1"
+        }
+      ],
+      "error": null,
+      "label": "Gaia DR2 Distances (Bailer-Jones+ 2018)",
+      "epoch_used": 2016.0
+    },
+    "IV/39/tic82": {
+      "catalogue": "IV/39/tic82",
+      "query_ra_deg": 244.12352328,
+      "query_dec_deg": 0.67441194,
+      "radius_arcsec": 5.0,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=244.1235233%2B0.6744119&-c.rs=5.0&-out.max=10&-out.add=_r&-out=TIC%2CRAJ2000%2CDEJ2000%2C2MASS%2CWISEA%2CGAIA%2CobjID%2CTmag%2CTeff%2CRad%2CMass",
+      "checked_at": "2026-12-01T10:50:37Z",
+      "ok": true,
+      "n_matches": 1,
+      "rows": [
+        {
+          "_r": "0.000",
+          "TIC": "315624336",
+          "RAJ2000": "244.12352333342",
+          "DEJ2000": "+00.67441202182",
+          "2MASS": "16162963+0040278",
+          "WISEA": "J161629.63+004027.8",
+          "GAIA": "4408556953212027520",
+          "objID": "1237655551279104478",
+          "Tmag": "15.574",
+          "Teff": "3622.0",
+          "Rad": "0.608",
+          "Mass": "0.595"
+        }
+      ],
+      "error": null,
+      "label": "TESS Input Catalog v8.2",
+      "epoch_used": 2000.0
+    },
+    "II/246/out": {
+      "catalogue": "II/246/out",
+      "query_ra_deg": 244.12352328,
+      "query_dec_deg": 0.67441194,
+      "radius_arcsec": 5.0,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout&-c=244.1235233%2B0.6744119&-c.rs=5.0&-out.max=10&-out.add=_r&-out=2MASS%2CRAJ2000%2CDEJ2000%2CJmag%2CHmag%2CKmag",
+      "checked_at": "2026-12-01T10:50:40Z",
+      "ok": true,
+      "n_matches": 1,
+      "rows": [
+        {
+          "_r": "0.115",
+          "2MASS": "16162963+0040278",
+          "RAJ2000": "244.123492",
+          "DEJ2000": "+00.674405",
+          "Jmag": "14.152",
+          "Hmag": "13.396",
+          "Kmag": "13.245"
+        }
+      ],
+      "error": null,
+      "label": "2MASS Point Source Catalogue",
+      "epoch_used": 2000.0
+    },
+    "II/328/allwise": {
+      "catalogue": "II/328/allwise",
+      "query_ra_deg": 244.12349788,
+      "query_dec_deg": 0.6743954,
+      "radius_arcsec": 5.0,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F328%2Fallwise&-c=244.1234979%2B0.6743954&-c.rs=5.0&-out.max=10&-out.add=_r&-out=AllWISE%2CRAJ2000%2CDEJ2000%2CW1mag%2CW2mag%2Cvar",
+      "checked_at": "2026-12-01T10:50:41Z",
+      "ok": true,
+      "n_matches": 1,
+      "rows": [
+        {
+          "_r": "0.103",
+          "AllWISE": "J161629.63+004027.8",
+          "RAJ2000": "244.1234692",
+          "DEJ2000": "+00.6743971",
+          "W1mag": "13.113",
+          "W2mag": "13.080",
+          "var": "00nn"
+        }
+      ],
+      "error": null,
+      "label": "AllWISE",
+      "epoch_used": 2010.5
+    },
+    "II/389/ps1_dr2": {
+      "catalogue": "II/389/ps1_dr2",
+      "query_ra_deg": 244.12349425,
+      "query_dec_deg": 0.67439304,
+      "radius_arcsec": 5.0,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F389%2Fps1_dr2&-c=244.1234942%2B0.6743930&-c.rs=5.0&-out.max=10&-out.add=_r&-out=objID%2CRAJ2000%2CDEJ2000%2Cgmag%2Crmag%2Cimag%2Czmag",
+      "checked_at": "2026-12-01T10:50:43Z",
+      "ok": true,
+      "n_matches": 1,
+      "rows": [
+        {
+          "_r": "0.011",
+          "objID": "108802441234759712",
+          "RAJ2000": "244.12349249884",
+          "DEJ2000": "+00.67439559088",
+          "gmag": "18.1579",
+          "rmag": "16.9422",
+          "imag": "16.0363",
+          "zmag": "15.5734"
+        }
+      ],
+      "error": null,
+      "label": "Pan-STARRS1 DR2",
+      "epoch_used": 2012.0
+    },
+    "V/154/sdss16": {
+      "catalogue": "V/154/sdss16",
+      "query_ra_deg": 244.12352328,
+      "query_dec_deg": 0.67441194,
+      "radius_arcsec": 5.0,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F154%2Fsdss16&-c=244.1235233%2B0.6744119&-c.rs=5.0&-out.max=10&-out.add=_r&-out=objID%2CRA_ICRS%2CDE_ICRS%2Cumag%2Cgmag%2Crmag%2Cimag%2Czmag",
+      "checked_at": "2026-12-01T10:50:44Z",
+      "ok": true,
+      "n_matches": 8,
+      "rows": [
+        {
+          "_r": "0.008",
+          "objID": "1237648675069100678",
+          "RA_ICRS": "244.123524",
+          "DE_ICRS": "+00.674410",
+          "umag": "20.694",
+          "gmag": "18.395",
+          "rmag": "16.965",
+          "imag": "16.044",
+          "zmag": "15.495"
+        },
+        {
+          "_r": "0.037",
+          "objID": "1237648675069100679",
+          "RA_ICRS": "244.123514",
+          "DE_ICRS": "+00.674408",
+          "umag": "20.737",
+          "gmag": "18.400",
+          "rmag": "16.966",
+          "imag": "16.047",
+          "zmag": "15.495"
+        },
+        {
+          "_r": "4.819",
+          "objID": "1237648675069100680",
+          "RA_ICRS": "244.122568",
+          "DE_ICRS": "+00.673474",
+          "umag": "24.394",
+          "gmag": "25.400",
+          "rmag": "23.605",
+          "imag": "21.694",
+          "zmag": "20.307"
+        },
+        {
+          "_r": "0.037",
+          "objID": "1237648675069100682",
+          "RA_ICRS": "244.123514",
+          "DE_ICRS": "+00.674408",
+          "umag": "20.737",
+          "gmag": "18.400",
+          "rmag": "16.967",
+          "imag": "16.047",
+          "zmag": "15.497"
+        },
+        {
+          "_r": "0.045",
+          "objID": "1237655551279104477",
+          "RA_ICRS": "244.123516",
+          "DE_ICRS": "+00.674402",
+          "umag": "21.011",
+          "gmag": "18.474",
+          "rmag": "17.054",
+          "imag": "16.075",
+          "zmag": "15.515"
+        },
+        {
+          "_r": "0.074",
+          "objID": "1237655551279104478",
+          "RA_ICRS": "244.123503",
+          "DE_ICRS": "+00.674407",
+          "umag": "21.012",
+          "gmag": "18.475",
+          "rmag": "17.057",
+          "imag": "16.082",
+          "zmag": "15.517"
+        },
+        {
+          "_r": "0.167",
+          "objID": "1237655551279169715",
+          "RA_ICRS": "244.123519",
+          "DE_ICRS": "+00.674458",
+          "umag": "",
+          "gmag": "",
+          "rmag": "",
+          "imag": "",
+          "zmag": ""
+        },
+        {
+          "_r": "0.198",
+          "objID": "1237655551279169716",
+          "RA_ICRS": "244.123506",
+          "DE_ICRS": "+00.674464",
+          "umag": "",
+          "gmag": "",
+          "rmag": "",
+          "imag": "",
+          "zmag": ""
+        }
+      ],
+      "error": null,
+      "label": "SDSS DR16",
+      "epoch_used": 2000.0
+    }
+  },
+  "simbad": {
+    "by_identifier": {
+      "ok": true,
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT b.main_id, b.ra, b.dec, b.otype, i.id FROM basic AS b JOIN ident AS i ON b.oid = i.oidref WHERE i.id IN ('Gaia DR3 4408556953212027520', 'Gaia DR2 4408556953212027520', '4408556953212027520', 'TIC 315624336', '2MASS J16162963+0040278', 'AllWISE J161629.63+004027.8', 'PSO 108802441234759712', 'SDSS 1237648675069100678')",
+      "checked_at": "2026-12-01T10:50:53Z",
+      "n_matches": 0,
+      "rows": [],
+      "error": null
+    },
+    "cone_15arcsec": {
+      "ok": true,
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT main_id, ra, dec, otype, DISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 244.1235233, 0.6744119)) * 3600.0 AS sep_arcsec FROM basic WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 244.1235233, 0.6744119, 0.0041667)) = 1 ORDER BY sep_arcsec ASC",
+      "checked_at": "2026-12-01T10:50:53Z",
+      "n_matches": 0,
+      "rows": [],
+      "error": null
+    },
+    "cone_60arcsec": {
+      "ok": true,
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT main_id, ra, dec, otype, DISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 244.1235233, 0.6744119)) * 3600.0 AS sep_arcsec FROM basic WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 244.1235233, 0.6744119, 0.0166667)) = 1 ORDER BY sep_arcsec ASC",
+      "checked_at": "2026-12-01T10:50:54Z",
+      "n_matches": 0,
+      "rows": [],
+      "error": null
+    }
+  }
+}

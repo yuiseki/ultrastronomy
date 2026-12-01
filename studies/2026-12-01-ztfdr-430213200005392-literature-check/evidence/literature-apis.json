@@ -1,0 +1,141 @@
+{
+  "nasa_ads_api": {
+    "service": "NASA ADS API v1 (unauthenticated)",
+    "url": "https://api.adsabs.harvard.edu/v1/search/query?q=%224408556953212027520%22&fl=bibcode%2Ctitle%2Cyear",
+    "checked_at": "2026-12-01T10:52:37Z",
+    "ok": false,
+    "http_status": 401,
+    "error": "HTTPError 401: UNAUTHORIZED",
+    "note": "ADS API requires a personal Bearer token; unauthenticated query recorded honestly as unavailable."
+  },
+  "arxiv_api": [
+    {
+      "term": "4408556953212027520",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%224408556953212027520%22&max_results=5",
+      "checked_at": "2026-12-01T10:52:38Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "430213200005392",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22430213200005392%22&max_results=5",
+      "checked_at": "2026-12-01T10:52:38Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "108802441234759712",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22108802441234759712%22&max_results=5",
+      "checked_at": "2026-12-01T10:52:38Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "1424_000430_zg_c13_q2",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%221424_000430_zg_c13_q2%22&max_results=5",
+      "checked_at": "2026-12-01T10:52:38Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "TIC 315624336",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22TIC+315624336%22&max_results=5",
+      "checked_at": "2026-12-01T10:52:38Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "2MASS J16162963+0040278",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%222MASS+J16162963%2B0040278%22&max_results=5",
+      "checked_at": "2026-12-01T10:52:39Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "AllWISE J161629.63+004027.8",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22AllWISE+J161629.63%2B004027.8%22&max_results=5",
+      "checked_at": "2026-12-01T10:52:39Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    }
+  ],
+  "openalex_api": [
+    {
+      "term": "4408556953212027520",
+      "url": "https://api.openalex.org/works?search=4408556953212027520&per-page=5",
+      "checked_at": "2026-12-01T10:52:39Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "430213200005392",
+      "url": "https://api.openalex.org/works?search=430213200005392&per-page=5",
+      "checked_at": "2026-12-01T10:52:39Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "108802441234759712",
+      "url": "https://api.openalex.org/works?search=108802441234759712&per-page=5",
+      "checked_at": "2026-12-01T10:52:40Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "1424_000430_zg_c13_q2",
+      "url": "https://api.openalex.org/works?search=1424_000430_zg_c13_q2&per-page=5",
+      "checked_at": "2026-12-01T10:52:40Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "TIC 315624336",
+      "url": "https://api.openalex.org/works?search=TIC+315624336&per-page=5",
+      "checked_at": "2026-12-01T10:52:40Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "2MASS J16162963+0040278",
+      "url": "https://api.openalex.org/works?search=2MASS+J16162963%2B0040278&per-page=5",
+      "checked_at": "2026-12-01T10:52:41Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    },
+    {
+      "term": "AllWISE J161629.63+004027.8",
+      "url": "https://api.openalex.org/works?search=AllWISE+J161629.63%2B004027.8&per-page=5",
+      "checked_at": "2026-12-01T10:52:41Z",
+      "ok": true,
+      "n_matches": 0,
+      "titles": [],
+      "error": null
+    }
+  ]
+}

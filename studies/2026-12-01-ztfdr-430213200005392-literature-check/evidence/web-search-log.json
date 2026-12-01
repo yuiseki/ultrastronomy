@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-01T10:51:03Z",
+  "method": "Agent web search supplementing unauthenticated NASA ADS API (HTTP 401)",
+  "queries": [
+    {
+      "query": "\"4408556953212027520\" OR \"2MASS J16162963+0040278\" OR \"TIC 315624336\"",
+      "result_summary": "No dedicated variable-star study or individual-object paper returned; identifiers recognized only as survey catalogue entries (Gaia DR3, 2MASS, TIC).",
+      "variability_report_found": false
+    },
+    {
+      "query": "site:ui.adsabs.harvard.edu \"4408556953212027520\" OR \"16162963+0040278\" OR \"315624336\"",
+      "result_summary": "0 matching records indexed in public web search of ui.adsabs.harvard.edu for these identifiers.",
+      "variability_report_found": false
+    },
+    {
+      "query": "\"16 16 29.6\" \"+00 40 27\" OR \"244.1235\" \"0.6744\" variable OR rotation OR period",
+      "result_summary": "No matching variable-star paper or catalogue entry returned by coordinate string.",
+      "variability_report_found": false
+    },
+    {
+      "query": "\"Arevalo\" \"Custom ZTF photometry for classification\" \"705\" \"A247\"",
+      "result_summary": "Identified P. Arevalo, P. Sanchez-Saez, B. Sotomayor, P. Lira, F. E. Bauer, and S. Rios (2026), 'Unlocking AGN Variability with Custom ZTF Photometry for High-Fidelity Light Curves and Robust Selection', A&A 705, A247 (arXiv:2510.06898), matching VizieR table J/A+A/705/A247/catalog.",
+      "variability_report_found": true
+    }
+  ],
+  "limitations": [
+    "Web search of ui.adsabs.harvard.edu is not equivalent to an authenticated NASA ADS API full-text query.",
+    "Large machine-readable tables not indexed by web crawlers or VizieR cannot be excluded."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "cone_60arcsec": {
+    "radius_arcsec": 60.0,
+    "radius_deg": 0.016667,
+    "max_oid_cutoff": null,
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=244.123523&dec=0.674412&radius=0.016667&format=json",
+    "checked_at": "2026-12-01T10:50:46Z",
+    "ok": true,
+    "n_matches": 0,
+    "objects": [],
+    "error": null
+  },
+  "cone_180arcsec": {
+    "radius_arcsec": 180.0,
+    "radius_deg": 0.05,
+    "max_oid_cutoff": null,
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=244.123523&dec=0.674412&radius=0.050000&format=json",
+    "checked_at": "2026-12-01T10:50:47Z",
+    "ok": true,
+    "n_matches": 0,
+    "objects": [],
+    "error": null
+  },
+  "cone_360arcsec_sanity": {
+    "radius_arcsec": 360.0,
+    "radius_deg": 0.1,
+    "max_oid_cutoff": null,
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=244.123523&dec=0.674412&radius=0.100000&format=json",
+    "checked_at": "2026-12-01T10:50:47Z",
+    "ok": true,
+    "n_matches": 1,
+    "objects": [
+      {
+        "Name": "Gaia DR3 4408556609614625792",
+        "RA2000": "244.21255",
+        "Declination2000": "0.68141",
+        "ProperMotionRA": "29.1860",
+        "ProperMotionDec": "-56.2220",
+        "VariabilityType": "ROT",
+        "MaxMag": "15.21 G",
+        "MinMag": "15.28 G",
+        "SpectralType": "M",
+        "Discoverer": "Gaia collaboration",
+        "Category": "Variable",
+        "OID": "5828125",
+        "Constellation": "Ser"
+      }
+    ],
+    "error": null
+  },
+  "identifier_lookups": [
+    {
+      "ident": "Gaia DR3 4408556953212027520",
+      "url": "https://vsx.aavso.org/index.php?view=api.object&ident=Gaia%20DR3%204408556953212027520&format=json",
+      "checked_at": "2026-12-01T10:50:48Z",
+      "ok": true,
+      "found": false,
+      "response": {
+        "VSXObject": []
+      },
+      "error": null
+    },
+    {
+      "ident": "Gaia DR2 4408556953212027520",
+      "url": "https://vsx.aavso.org/index.php?view=api.object&ident=Gaia%20DR2%204408556953212027520&format=json",
+      "checked_at": "2026-12-01T10:50:48Z",
+      "ok": true,
+      "found": false,
+      "response": {
+        "VSXObject": []
+      },
+      "error": null
+    },
+    {
+      "ident": "4408556953212027520",
+      "url": "https://vsx.aavso.org/index.php?view=api.object&ident=4408556953212027520&format=json",
+      "checked_at": "2026-12-01T10:50:49Z",
+      "ok": true,
+      "found": false,
+      "response": {
+        "VSXObject": []
+      },
+      "error": null
+    },
+    {
+      "ident": "TIC 315624336",
+      "url": "https://vsx.aavso.org/index.php?view=api.object&ident=TIC%20315624336&format=json",
+      "checked_at": "2026-12-01T10:50:50Z",
+      "ok": true,
+      "found": false,
+      "response": {
+        "VSXObject": []
+      },
+      "error": null
+    },
+    {
+      "ident": "2MASS J16162963+0040278",
+      "url": "https://vsx.aavso.org/index.php?view=api.object&ident=2MASS%20J16162963%2B0040278&format=json",
+      "checked_at": "2026-12-01T10:50:50Z",
+      "ok": true,
+      "found": false,
+      "response": {
+        "VSXObject": []
+      },
+      "error": null
+    },
+    {
+      "ident": "AllWISE J161629.63+004027.8",
+      "url": "https://vsx.aavso.org/index.php?view=api.object&ident=AllWISE%20J161629.63%2B004027.8&format=json",
+      "checked_at": "2026-12-01T10:50:51Z",
+      "ok": true,
+      "found": false,
+      "response": {
+        "VSXObject": []
+      },
+      "error": null
+    },
+    {
+      "ident": "PSO 108802441234759712",
+      "url": "https://vsx.aavso.org/index.php?view=api.object&ident=PSO%20108802441234759712&format=json",
+      "checked_at": "2026-12-01T10:50:52Z",
+      "ok": true,
+      "found": false,
+      "response": {
+        "VSXObject": []
+      },
+      "error": null
+    },
+    {
+      "ident": "SDSS 1237648675069100678",
+      "url": "https://vsx.aavso.org/index.php?view=api.object&ident=SDSS%201237648675069100678&format=json",
+      "checked_at": "2026-12-01T10:50:52Z",
+      "ok": true,
+      "found": false,
+      "response": {
+        "VSXObject": []
+      },
+      "error": null
+    }
+  ]
+}
