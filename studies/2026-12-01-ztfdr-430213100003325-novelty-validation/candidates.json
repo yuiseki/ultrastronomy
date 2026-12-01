@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ZTFDR-430213100003325",
+    "origin": "studies/2026-12-01-hats-n5-7831-p006",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T12:47:36Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-hats-n5-7831-p006/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band n=545, P=0.663738 d, log10_fap=-40.324"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T12:47:36Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-ztfdr-430213100003325-novelty-validation/evidence/novelty-validation.json: ZTF g-band exact match P=0.663738 d (log10_fap=-7.935), 5 comparison stars constant (max forced amp 0.0094 mag), zero prior variability reports across live VSX, SIMBAD, VizieR (36 tables; Arevalo+2026 classified as nonvar-star), arXiv, and OpenAlex."
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-01T12:50:21Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-ztfdr-430213100003325-novelty-validation/evidence/novelty-validation.json: anonymous PS1 DR2 has only 3 detections (insufficient for period recovery); queued as HQ-002 in HUMAN_QUEUE.md for human-approved ATLAS Forced Photometry independent validation."
+          }
+        ]
+      }
+    ]
+  }
+]

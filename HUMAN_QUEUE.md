@@ -18,11 +18,37 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 
 | Queue ID | Target Identifier | Scientific State | Prior Lit. / External Reg. | Action Required | Priority | Queue Status |
 |---|---|---|---|---|---|---|
+| `HQ-002` | `Gaia DR3 4408609661049194368` (`ZTFDR-430213100003325`) | `unresolved` | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 36 tables; Arévalo+ 2026=`nonvar-star`) | **Approve & submit ATLAS Forced Photometry** (`c`/`o`) for independent validation (#1 candidate for first VSX slot) | **High (#1 First-Slot)** | `pending_human` |
 | `HQ-001` | `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`) | `independently_supported` | Not in VSX/SIMBAD; prior ML class in Arévalo+ 2026 (no period) | VSX submission review (first-slot selection **on hold** while prioritizing higher-novelty unreported candidates) | **Medium (On Hold)** | `on_hold` |
 
 ---
 
 ## Active Items
+
+### `HQ-002`: ATLAS Forced Photometry Request for Zero-Prior Candidate `Gaia DR3 4408609661049194368` (`ZTFDR-430213100003325`)
+
+- **Target Identifier**: `Gaia DR3 4408609661049194368` / `ZTFDR-430213100003325` (*r*) / `ZTFDR-430113100002355` (*g*) / `TIC 270573075` / `2MASS J16212618+0048449` / `AllWISE J162126.18+004845.0`
+- **Current Scientific State**: `unresolved` (ZTF DR24 `catflags == 0` *r*-band `n=545`, $P = 0.663738\text{ d}$, $\log_{10}\text{FAP} = -40.324$; *g*-band `n=340`, exact match $P = 0.663738\text{ d}$, $\log_{10}\text{FAP} = -7.935$; 3× 8-year seasonal starspot amplitude cycle `0.037 -> 0.111 mag`; 5 same-field comparison stars constant with forced $A \le 0.0094\text{ mag}$; late-K dwarf `Teff ≈ 4169 K`, `G = 16.43`, `d ≈ 449 pc`, `RUWE = 0.941`, isolated within `17.4"`).
+- **Prior Literature / External Registration Status**:
+  - **Zero prior variability, period, or classification reports** in unrestricted live AAVSO VSX (`60"`/`180"` + 6 aliases), SIMBAD (`15"`/`60"` + 6 aliases), 11 targeted VizieR variability tables, all 36 VizieR tables within `5"` (Arévalo et al. 2026 explicitly classified it as `nonvar-star`), arXiv, OpenAlex, and public web searches.
+  - Anonymous Pan-STARRS1 DR2 has only 3 detections (insufficient for period recovery).
+- **Required Human Action & Reason**:
+  - Approve and submit an **ATLAS Forced Photometry** request (following `.agents/skills/ultra-atlas-photometry/SKILL.md`) to obtain independent non-ZTF *c*/*o*-band time-series photometry. At `G = 16.43` (`r = 16.42`, isolated within `17.4"`), ATLAS is expected to recover $P = 0.663738\text{ d}$ with very high S/N, promoting this zero-prior candidate to `independently_supported` as the **#1 candidate for the first VSX submission slot**.
+- **Target URLs & Concrete Input Values**:
+  - ATLAS Forced Photometry Portal: `https://fallingstar-data.com/forcedphot/` (or authenticated REST API with human-approved `FORCEDPHOT_API_TOKEN`)
+  - **RA (J2000, deg)**: `245.359139` (`16 21 26.193`)
+  - **Dec (J2000, deg)**: `+0.812494` (`+00 48 44.98`)
+  - **Image type**: **Reduced image** (`use_reduced=True`, required for persistent stellar variables; do NOT use difference images)
+  - **MJD range**: `57200` to current MJD (full ATLAS baseline)
+- **Expected Outcome / Artifact**:
+  - Task ID URL (`https://fallingstar-data.com/forcedphot/queue/<TASK_ID>/`) and downloaded result file stored outside git at `/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job<TASK_ID>.txt` for pre-registered independent validation.
+- **Related Study Records**:
+  - Deep Validation & Plots: `studies/2026-12-01-ztfdr-430213100003325-novelty-validation/report.md`, `plots/finding-chart-archival.png`, `plots/phase-folded-ztf-rg.png`, `plots/seasonal-stability.png`
+  - Discovery Patch: `studies/2026-12-01-hats-n5-7831-p006/report.md`
+- **Priority**: High (#1 First-Slot Candidate)
+- **Status**: `pending_human`
+
+---
 
 ### `HQ-001`: VSX Submission Review for `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`)
 
