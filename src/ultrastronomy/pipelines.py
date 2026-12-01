@@ -91,7 +91,11 @@ class Screen:
 
 
 def pipeline(mission: dict):
-    if mission.get("kind", "screen") == "periods":
+    kind = mission.get("kind", "screen")
+    if kind == "periods":
         from .mission_periods import Periods
         return Periods()
+    if kind == "periods2":
+        from .mission_periods2 import Periods2
+        return Periods2()
     return Screen()

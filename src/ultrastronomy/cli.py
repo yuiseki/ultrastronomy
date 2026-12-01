@@ -16,6 +16,9 @@ from .pipelines import pipeline
 from .intervals import wilson
 from .run import lock, log, new_plan, plan_problems, read_json, require_lock, write_json
 
+# The missions RESULTS.md reports on, in its order.
+MISSIONS = ("ztf-nuclear-transients", "ztf-known-periods", "ztf-known-periods-v2")
+
 SHARED = ["plan.json", "plan.lock", "log.jsonl", "provenance.json", "results.json", "measured.md",
           "claims.json", "report.md"]
 
@@ -283,7 +286,7 @@ def cmd_pool(a) -> int:
 
 def cmd_results(a) -> int:
     from .analysis import results_markdown
-    missions = {m: M.load_mission(m) for m in ("ztf-nuclear-transients", "ztf-known-periods")}
+    missions = {m: M.load_mission(m) for m in MISSIONS}
     text = results_markdown(Path(a.contributions_dir), missions, pool(Path(a.contributions_dir)))
     if a.write:
         Path("RESULTS.md").write_text(text, encoding="utf-8")

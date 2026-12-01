@@ -23,7 +23,7 @@ A person wants to contribute a run, or wants to see what ultrastronomy does. No 
 
 ## Tools and data
 
-The `ultra` command does every step that touches data; the table below is the whole list. The data comes from public services that need no account: Fink for `ztf-nuclear-transients`, IRSA and VSX for `ztf-known-periods`. You never call them yourself.
+The `ultra` command does every step that touches data; the table below is the whole list. The data comes from public services that need no account: Fink for `ztf-nuclear-transients`, IRSA and VSX for `ztf-known-periods` and `ztf-known-periods-v2`. You never call them yourself.
 
 ## Before you start
 
@@ -47,7 +47,7 @@ Run every command from the repository root. `ultra status runs/<name>` tells you
 
 Stop after step 8. Committing the record and opening a pull request publish it under the person's name: ask them first.
 
-Read the mission's reading skill before you interpret any number in step 5 or write step 6: `ultra-periods` for `ztf-known-periods`, `ultra-alert-photometry` for `ztf-nuclear-transients`.
+Read the mission's reading skill before you interpret any number in step 5 or write step 6: `ultra-periods` for `ztf-known-periods` and `ztf-known-periods-v2`, `ultra-alert-photometry` for `ztf-nuclear-transients`.
 
 If a command refuses, fails or stays silent for long, read the `ultra-troubleshoot` skill before trying again. For what to tell the person, before, during and after, read `ultra-explain`. If they ask about one flagged object, read `ultra-follow-up`.
 

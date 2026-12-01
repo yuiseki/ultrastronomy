@@ -1,7 +1,8 @@
 from pathlib import Path
 
 from ultrastronomy import cli, mission as M
-from ultrastronomy.analysis import SCREENS, ablation, results_markdown
+from ultrastronomy.analysis import SCREENS, ablation, periods_markdown, results_markdown
+from ultrastronomy.run import write_json
 
 ROOT = Path(__file__).resolve().parents[1]
 ALL = {"galaxy_host": True, "nuclear": True, "long_lived": True, "well_sampled": True,
@@ -30,6 +31,28 @@ def test_supernova_candidates_among_the_known_objects_are_not_positives():
 
 def test_results_md_is_what_the_records_give():
     """RESULTS.md is generated. If this fails, run `uv run ultra results --write`."""
-    missions = {m: M.load_mission(m) for m in ("ztf-nuclear-transients", "ztf-known-periods")}
+    missions = {m: M.load_mission(m) for m in cli.MISSIONS}
     expected = results_markdown(ROOT / "contributions", missions, cli.pool(ROOT / "contributions"))
     assert (ROOT / "RESULTS.md").read_text(encoding="utf-8") == expected
+
+
+def test_the_second_version_of_the_period_search_is_pooled_apart(tmp_path):
+    def record(name, mission, star):
+        (tmp_path / name).mkdir()
+        write_json(tmp_path / name / "plan.json", {"mission": mission})
+        write_json(tmp_path / name / "results.json", {"data_source": "irsa", "objects": [
+            {"id": star, "role": "background", "label": "not catalogued", "log10_fap": -30.0, "match": "none"}]})
+    record("a", "ztf-known-periods", "ZTFDR-1")
+    record("b", "ztf-known-periods-v2", "ZTFDR-2")
+    record("c", "ztf-known-periods-v2", "ZTFDR-1")
+    assert "Runs: 1. Stars, each counted once: 1." in periods_markdown(tmp_path, "ztf-known-periods")
+    assert "Runs: 2. Stars, each counted once: 2." in periods_markdown(tmp_path, "ztf-known-periods-v2")
+
+
+def test_results_md_has_a_section_for_the_second_version_even_without_runs():
+    missions = {m: M.load_mission(m) for m in cli.MISSIONS}
+    text = results_markdown(ROOT / "contributions", missions, cli.pool(ROOT / "contributions"))
+    v2 = missions["ztf-known-periods-v2"]["title"]
+    assert f"## {v2}" in text
+    section = text.split(f"## {v2}", 1)[1].split("\n## ", 1)[0]
+    assert "No runs yet." in section

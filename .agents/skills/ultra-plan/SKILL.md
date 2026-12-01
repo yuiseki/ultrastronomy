@@ -48,7 +48,7 @@ The rule is applied by the program to the difference in pass rates, positives mi
 
 ## Other explanations to consider
 
-Write the ones that apply to this run. Leave out the ones that do not. The first five below are about `ztf-nuclear-transients`; for `ztf-known-periods` take them from that mission's README (an incomplete catalogue, wrong catalogued periods, the selection by brightness and period) and keep the one about chance.
+Write the ones that apply to this run. Leave out the ones that do not. The first five below are about `ztf-nuclear-transients`; for `ztf-known-periods` and `ztf-known-periods-v2` take them from that mission's README (an incomplete catalogue, wrong catalogued periods, the selection by brightness and period) and keep the one about chance.
 
 - Circularity: the known objects were chosen by a classifier and by eye for looking like this, and the threshold used by earlier runs was picked after their scores had been seen. The positive side is the same 19 objects in every run. A new run repeats the background side only; it is not an independent replication of the recall.
 - Observation effort: the number of detections and the duration depend on how often that field was observed, not only on the object.

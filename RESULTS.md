@@ -17,6 +17,12 @@ Found: flagged, and within 1% of the catalogued period or of half or double it. 
 
 The first group is the test: those periods were measured by other telescopes. The second group's periods came from ZTF data in the first place, so finding them again mostly shows that two programs agree.
 
+## Re-find the catalogued periods of known variable stars in ZTF light curves, version 2 of the period search
+
+No runs yet.
+
+The same groups and the same rule as above, with a period search that also leaves out frequencies near whole cycles per day and near the lunar month. Its records are pooled here and never with the first version's.
+
 ## Re-find the overlooked nuclear transients of the ZTF archive
 
 ### Background pass rates

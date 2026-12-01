@@ -1,20 +1,21 @@
 ---
 name: ultra-periods
-description: What a period search on a ZTF light curve does and how its results mislead - Lomb-Scargle power, false-alarm probability, half and double periods, one-day aliases, catalogue errors, and what a flagged star does and does not mean. Use before interpreting a run of the ztf-known-periods mission, before choosing its threshold, before explaining why a catalogued period was or was not found, or whenever a variable star, a period, VSX or a periodogram is involved.
+description: What a period search on a ZTF light curve does and how its results mislead - Lomb-Scargle power, false-alarm probability, half and double periods, one-day aliases, catalogue errors, and what a flagged star does and does not mean. Use before interpreting a run of the ztf-known-periods or ztf-known-periods-v2 mission, before choosing its threshold, before explaining why a catalogued period was or was not found, or whenever a variable star, a period, VSX or a periodogram is involved.
 license: Apache-2.0
 ---
 
 # ultra-periods
 
-Read this before you choose the threshold of a `ztf-known-periods` run, and before you say what its numbers mean. The mission's own README has the definitions; this is how to read them.
+Read this before you choose the threshold of a `ztf-known-periods` or `ztf-known-periods-v2` run, and before you say what its numbers mean. The mission's own README has the definitions; this is how to read them.
 
 ## When to use
 
-A run of the mission `ztf-known-periods`: when writing the plan, and when writing your two sections of the report.
+A run of the mission `ztf-known-periods` or of its version 2, `ztf-known-periods-v2`: when writing the plan, and when writing your two sections of the report.
 
 ## Inputs
 
 - `missions/ztf-known-periods/README.md`: the definitions.
+- For version 2, also `missions/ztf-known-periods-v2/README.md`: what its search leaves out, and why its widths are not blind.
 - Before the lock: nothing else. After `ultra evaluate`: `runs/<name>/measured.md` and `results.json`.
 
 ## Tools and data
@@ -28,7 +29,7 @@ A run of the mission `ztf-known-periods`: when writing the plan, and when writin
 | `objects[].n_points` | The number of measurements searched |
 | `table` | The counts at 10^-3, 10^-5, 10^-10 and 10^-20 |
 
-`src/ultrastronomy/periods.py` is the search. Do not query IRSA or VSX yourself and do not open `.cache/`.
+`src/ultrastronomy/periods.py` is the search; version 2 uses `periods2.py`, the same search with a wider mask. Do not query IRSA or VSX yourself and do not open `.cache/`.
 
 ## What the search does
 
@@ -50,6 +51,8 @@ Two stars that eclipse each other dim twice per orbit. If the two dips look alik
 ## The one-day problem
 
 A telescope on the ground observes at night, so its measurements repeat every day. Anything that changes with the time of night shows up as a period of one day, half a day, a third of a day. The search leaves out a narrow band around those. A true variable with a period there is lost, and a systematic just outside the band can still be flagged.
+
+Version 2 (`ztf-known-periods-v2`) widens the band to 0.01 cycles per day and also leaves out the lunar month and its daily aliases: about 4 percent of the frequencies instead of 1. Its widths were chosen after seeing six flagged stars of version 1's records, so only new stars test it. Never pool or compare the two versions' numbers except run against run on the same seed, and say which version every number comes from.
 
 ## Reading the three groups
 

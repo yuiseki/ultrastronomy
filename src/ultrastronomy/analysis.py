@@ -132,6 +132,7 @@ def periods_markdown(contributions: Path, mission_id: str) -> str:
 def results_markdown(contributions: Path, missions: dict, pooled: dict) -> str:
     """RESULTS.md: where each mission stands, generated from the records."""
     screen, periods = missions["ztf-nuclear-transients"], missions["ztf-known-periods"]
+    periods2 = missions["ztf-known-periods-v2"]
     objects = pooled_objects(contributions)
     positives = [o for o in objects if o["role"] == "truth" and o["label"] in screen["positive_groups"]]
     return "\n".join([
@@ -144,6 +145,12 @@ def results_markdown(contributions: Path, missions: dict, pooled: dict) -> str:
         periods_markdown(contributions, periods["id"]),
         "The first group is the test: those periods were measured by other telescopes. The second group's periods came from ZTF data in the first place, "
         "so finding them again mostly shows that two programs agree.",
+        "",
+        f"## {periods2['title']}",
+        "",
+        periods_markdown(contributions, periods2["id"]),
+        "The same groups and the same rule as above, with a period search that also leaves out frequencies near whole cycles per day "
+        "and near the lunar month. Its records are pooled here and never with the first version's.",
         "",
         f"## {screen['title']}",
         "",

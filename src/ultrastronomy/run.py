@@ -46,6 +46,9 @@ def file_sha256(path: Path) -> str:
 COMPUTE = {
     "screen": ("lightcurve.py", "score.py", "intervals.py", "synth.py", "fink.py", "mission.py"),
     "periods": ("periods.py", "catalogues.py", "mission_periods.py", "intervals.py", "fink.py", "mission.py"),
+    # Version 2 of the period search: new modules beside version 1's, which it imports.
+    "periods2": ("periods.py", "periods2.py", "catalogues.py", "mission_periods.py", "mission_periods2.py",
+                 "intervals.py", "fink.py", "mission.py"),
 }
 
 

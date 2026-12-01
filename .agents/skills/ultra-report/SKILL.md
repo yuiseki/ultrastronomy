@@ -49,7 +49,7 @@ There is no `measured` kind: measured statements are the program's. At least one
 
 ## Steps
 
-1. Read `runs/<name>/measured.md`. Read the mission's reading skill if you have not: `ultra-periods` for `ztf-known-periods`, `ultra-alert-photometry` for `ztf-nuclear-transients`.
+1. Read `runs/<name>/measured.md`. Read the mission's reading skill if you have not: `ultra-periods` for `ztf-known-periods` and `ztf-known-periods-v2`, `ultra-alert-photometry` for `ztf-nuclear-transients`.
 2. Write `runs/<name>/claims.json`.
 3. Write `runs/<name>/report.md`: the line `# Run <name>`, then the three sections.
 4. Run `uv run ultra gates runs/<name>`. Fix what it names, starting with the first failing gate: [references/gates.md](references/gates.md) has each one. Never edit `results.json` or `measured.md`; if they look wrong, run `ultra evaluate` again and report the problem.
@@ -69,7 +69,7 @@ At the least, for every mission:
 
 For `ztf-nuclear-transients` also: the real inspection load (classes are sampled in equal numbers, a busy one from a single night); that the positives are the same known objects in every run, selected for looking like this; sensitivity on the real sky (the injection is ideal flares on a made-up schedule).
 
-For `ztf-known-periods` also: why each catalogued period was missed (the run cannot tell the causes apart); whether the catalogued periods are right; that the share of uncatalogued stars flagged is not a false-alarm rate; sensitivity to real variables (the injection adds sinusoids).
+For `ztf-known-periods` and `ztf-known-periods-v2` also: why each catalogued period was missed (the run cannot tell the causes apart); whether the catalogued periods are right; that the share of uncatalogued stars flagged is not a false-alarm rate; sensitivity to real variables (the injection adds sinusoids).
 
 ## Wording
 
