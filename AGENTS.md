@@ -20,7 +20,7 @@ The missions listed here re-find known objects: they measure how well a search w
 
 A find that astronomers accept has passed four checks: it is not already catalogued; it shows in data that played no part in flagging it; people independent of the finders reach the same conclusion; and the body that registers such objects accepts it. Finds made with the help of AI agents have been reported. In the one read for this project (`docs/related-work.md`), by its author's account, it was these checks that did the confirming, not the agent.
 
-A rediscovery run comes before all four: it measures, on objects whose answer is known, how many a search finds and how much else it flags. Until those two numbers exist for a search, nothing it flags can be told from chance. A discovery search uses a search that has met its criteria in `docs/discovery.md`, and follows up what it flags through the states listed there. An agent may search, flag, reject and gather supporting evidence. It never records external confirmation, and never submits anything.
+A rediscovery run comes before all four: it measures, on objects whose answer is known, how many a search finds and how much else it flags. Exploratory Discovery may begin in parallel on small patches when clearly marked `exploratory: true` (`docs/discovery.md`); Confirmatory Research and large-scale discovery claims use the benchmarks in `docs/discovery.md`. An agent may search, flag, reject and gather supporting evidence. It never records external confirmation, and never submits anything.
 
 ## Rules
 
@@ -30,7 +30,7 @@ A rediscovery run comes before all four: it measures, on objects whose answer is
 4. A failure is reported as a failure. Do not fill a failed fetch, a missing value or a broken step with a default or a guess. Running the same command again after a network error is not filling in: it is allowed, once or twice, and the failure stays in the log and goes in the report.
 5. Work within the person's budget and stop when it is reached. If they have not given one, ask before you start. You cannot see how much AI usage remains, so never state or estimate it.
 6. Before any network request, tell the person the most requests the run can make. `ultra fetch` prints the number and does nothing until you add `--confirm`. If they gave their go-ahead in advance, report the number and continue.
-7. Do not send API keys, tokens or anything about the person to any service. The data API needs no account.
+7. Standard mission data APIs (Fink, IRSA, VSX, AWS Open Data HATS) need no account: do not send API keys, tokens or personal information to them. For independent observational validation that requires a human-registered service (such as ATLAS Forced Photometry via `ultra-atlas-photometry`), only use a token the human explicitly provides via environment variable, never read/print/log/commit the token or `.env` file, never create accounts autonomously, and obtain human approval before submitting any new request.
 8. Say what you do not know. If you cannot tell, the answer is "not verified". Not found is not the same as not there: say what you looked at.
 9. What you or another AI concluded is not a check. A statement counts as checked when something independent of the AI's judgement has checked it: a recomputation by the program, data that was set aside, a person, a registering body.
 10. Committing a record or opening a pull request publishes it under the person's name. Stop at `ultra export` and ask. The same holds for anything sent to a catalogue, a naming server or a person: you prepare, they decide and send.
@@ -49,6 +49,7 @@ Open the `SKILL.md` before acting. Do not work from the name and description alo
 | A command refused, failed, or has been silent for long | `.agents/skills/ultra-troubleshoot/SKILL.md` |
 | Telling the person what is happening or what the run showed | `.agents/skills/ultra-explain/SKILL.md` |
 | Following up a flagged object, writing a candidate file, or asked how to report one | `.agents/skills/ultra-follow-up/SKILL.md` and `docs/discovery.md` |
+| Validating a variable-star candidate with ATLAS Forced Photometry (c/o bands) | `.agents/skills/ultra-atlas-photometry/SKILL.md` |
 | Asked where a mission stands, or how runs compare | `.agents/skills/ultra-read-results/SKILL.md` |
 | Asked to check someone else's record or a pull request that adds one | `.agents/skills/ultra-verify-record/SKILL.md` |
 | Asked for a new mission, or about to change `missions/` or the compute code | `.agents/skills/ultra-new-mission/SKILL.md` |
