@@ -20,7 +20,7 @@ The person points at an object under "Not verified" and asks what it is, or asks
 
 ## Tools and data
 
-The run's own files are all the harness offers. It has no tool for looking at one object more closely, and that is deliberate: a run measures a method. Everything further happens outside the run and outside this repository.
+A rediscovery run measures a method; its record is never changed to add follow-up. Follow-up is a separate study with its own directory under `studies/<name>/`: a plan, a candidate file checked by `uv run ultra candidates studies/<name>/candidates.json`, and the evidence. `docs/discovery.md` defines the states and what each change of state needs.
 
 | In `results.json` | Meaning |
 |---|---|
@@ -83,19 +83,29 @@ What a person can still do is look the position up: the Transient Name Server an
 
 Be plain with the person: this mission has no road from a flagged object to a confirmed one that can be walked at home.
 
+## A validation study
+
+You may carry out the checks above yourself, as a study.
+
+1. Write `studies/<name>/plan.md` before reading any new data: which objects, which checks in which order, what result moves an object to which state. If the objects' periods or scores were seen before the plan, mark the study exploratory and say what was seen.
+2. Keep apart the data that flagged the object and the data that checks it. Only data that played no part in flagging (another survey, another filter over another span, a catalogue) can support it.
+3. Use the harness's search code on the new data, unchanged. Do not tune it per star.
+4. Record every object in `candidates.json` with every step and its evidence. Rejections stay in the file; they are results.
+5. Run `uv run ultra candidates studies/<name>/candidates.json` until it reports `ok`.
+6. Write `studies/<name>/report.md` with the three sections of a run report: what was computed, what you infer, what was not checked.
+
 ## What you do not do
 
-- Say or suggest what the object is, or how likely.
-- Run extra analysis on the object inside the run, or add anything about it to the record beyond the line under "Not verified".
-- Submit, report, post or email anything to a catalogue, a server, a mailing list or a person. Not on request either: a submission carries the person's name and must be their act, made with their own understanding of each check.
-- Write the object up anywhere in this repository as a find, a candidate or a lead.
+- Say what an object is beyond what the evidence in its history shows.
+- Change a rediscovery record to add follow-up.
+- Move an object to `externally_confirmed`. Only a person records that, after the registering body has accepted it.
+- Submit, report, post or email anything to a catalogue, a server, a mailing list or a person, even on request: a submission carries the person's name and must be their act. You may prepare the evidence it would need.
+- Call anything discovered, new or confirmed. Use the states.
 - Fill in a check you could not make with "probably fine".
-
-If the person decides to pursue an object themselves, you can explain each check, help them read what they find, and say when a check has failed. The work, the judgement and the name on the submission are theirs.
 
 ## Success
 
-The person knows what the run holds about the object, what it could be, that nothing has been checked, what checking would involve, and who decides. They have not been told, and do not believe, that it is a discovery.
+The person knows what is held about the object, what it could be, which checks were made and which were not, and who decides. Every object of a study has a state backed by evidence, and `ultra candidates` reports `ok`. Nobody has been told that anything is a discovery.
 
 ## Typical failures
 

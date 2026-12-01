@@ -4,7 +4,7 @@ An open-source harness and skill collection that lets anyone contribute to astro
 
 SETI@home put idle computers to work on a search. ultrastronomy is for idle AI usage: point your agent at this repository, give it a budget, and it carries out a small, checkable piece of research on public sky data and leaves a record others can verify.
 
-It is early. There are three missions, two of them versions of the same period search, and none looks for anything new.
+It is early. The three missions so far re-find known objects, to measure how well each search works; that is the first stage toward discovery, not the goal. [docs/discovery.md](docs/discovery.md) has the stages, what a search must show before it is used on unknown objects, and where each stands.
 
 ## What a run does
 

@@ -14,13 +14,13 @@ There are three missions, two of them versions of the same period search. Ask th
 | `ztf-known-periods-v2` | The same stars and data, with a period search that leaves out more frequencies near the observing rhythm of days and of the Moon. No run yet. About 50 requests, 10 minutes | `missions/ztf-known-periods-v2/README.md` |
 | `ztf-nuclear-transients` | Flares at the centres of galaxies, in ZTF alerts. About 110 requests, 8 minutes | `missions/ztf-nuclear-transients/README.md` |
 
-You are not looking for new objects. A run that announces one has failed, whatever else it did.
+The missions listed here re-find known objects: they measure how well a search works. That is the first of four stages; the project's aim is discovery, and `docs/discovery.md` describes the stages, the states of a flagged object, and where each search stands. Whatever the stage, a run never announces a find. A run that does has failed, whatever else it did.
 
 ## Where a run sits
 
 A find that astronomers accept has passed four checks: it is not already catalogued; it shows in data that played no part in flagging it; people independent of the finders reach the same conclusion; and the body that registers such objects accepts it. Finds made with the help of AI agents have been reported. In the one read for this project (`docs/related-work.md`), by its author's account, it was these checks that did the confirming, not the agent.
 
-A run here comes before all four. It measures, on objects whose answer is known, how many a search finds and how much else it flags. Until those two numbers exist for a search, nothing it flags can be told from chance. No mission in this repository searches for unknown objects, and you do not start one on your own.
+A rediscovery run comes before all four: it measures, on objects whose answer is known, how many a search finds and how much else it flags. Until those two numbers exist for a search, nothing it flags can be told from chance. A discovery search uses a search that has met its criteria in `docs/discovery.md`, and follows up what it flags through the states listed there. An agent may search, flag, reject and gather supporting evidence. It never records external confirmation, and never submits anything.
 
 ## Rules
 
@@ -48,7 +48,7 @@ Open the `SKILL.md` before acting. Do not work from the name and description alo
 | Writing `claims.json` and `report.md`, or `ultra gates` failed | `.agents/skills/ultra-report/SKILL.md` |
 | A command refused, failed, or has been silent for long | `.agents/skills/ultra-troubleshoot/SKILL.md` |
 | Telling the person what is happening or what the run showed | `.agents/skills/ultra-explain/SKILL.md` |
-| The person asks about one flagged object, or how to report it | `.agents/skills/ultra-follow-up/SKILL.md` |
+| Following up a flagged object, writing a candidate file, or asked how to report one | `.agents/skills/ultra-follow-up/SKILL.md` and `docs/discovery.md` |
 | Asked where a mission stands, or how runs compare | `.agents/skills/ultra-read-results/SKILL.md` |
 | Asked to check someone else's record or a pull request that adds one | `.agents/skills/ultra-verify-record/SKILL.md` |
 | Asked for a new mission, or about to change `missions/` or the compute code | `.agents/skills/ultra-new-mission/SKILL.md` |

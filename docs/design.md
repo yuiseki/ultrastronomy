@@ -6,7 +6,7 @@ Let a person with an AI agent and some spare usage do a small piece of astronomy
 
 ## Non-goals
 
-- Finding new objects. The first mission only re-finds known ones.
+- Announcing finds. The project searches for unknown objects once a search has been measured on known ones (`docs/discovery.md`); confirming a find is the registering body's work, and submitting is a person's.
 - A central server, accounts, a job scheduler, or a layer over AI providers. A participant uses the agent they already have.
 - Moving or pooling usage limits or credits between people. Providers' terms decide that, not this project.
 - Classifying objects. The screen ranks; classification needs spectra and people.

@@ -53,7 +53,7 @@ Only after stage 2 has produced a recovery rate and a false-match rate, and only
 - Then the body that registers such objects, under its current submission rules, read at the time and not remembered.
 - A submission is made by a person, under their name, after they have understood the evidence. An agent prepares; it does not submit.
 
-This repository has no mission at stage 3, no gate that could check one, and no skill that tells an agent how to run one. A proposal to add one starts from the numbers of a stage 2, which do not exist yet.
+No mission in this repository is at stage 3 yet. `docs/discovery.md` specifies the first one (`ztf-uncatalogued-periods`), the criteria its search must meet first, and the state model and `ultra candidates` check that follow-up uses.
 
 ## One reported case, read against the stages
 

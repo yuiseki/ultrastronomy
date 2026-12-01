@@ -35,7 +35,7 @@ Say four things, in a few sentences:
 1. What will be looked at: objects whose answer astronomers already know.
 2. Why: a search that cannot re-find the known ones cannot be trusted on unknown ones, and nobody has yet measured how well this search does.
 3. What it costs: the number of requests `ultra fetch` printed, the minutes that takes, and that it uses their AI usage for as long as you work. You cannot see how much usage they have left; do not guess.
-4. What it will not do: find new objects. Say this before they ask.
+4. What it will not do: a rediscovery run measures a search on known objects and does not look for new ones. That measurement is what makes a later search for unknown objects trustworthy (`docs/discovery.md`). Say this before they ask.
 
 ## While it runs
 

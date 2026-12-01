@@ -72,7 +72,7 @@ There is no correct value. Small e (3) finds more catalogued periods and flags m
 
 ## What a flagged, uncatalogued star is not
 
-It is not a new variable star, a candidate, or a find. It is an entry in a list of stars someone could look at. The steps from there to a catalogue entry are a person's: inspect the folded light curve, check other surveys and catalogues, rule out a neighbouring star and an instrumental period, and follow the submission guidelines of VSX, where moderators decide. A run does none of this and submits nothing.
+It is not a new variable star or a find. In the states of `docs/discovery.md` it is `flagged`, and in a rediscovery run it stays at that. A validation study (the `ultra-follow-up` skill) can take it further. The steps from there to a catalogue entry are a person's: inspect the folded light curve, check other surveys and catalogues, rule out a neighbouring star and an instrumental period, and follow the submission guidelines of VSX, where moderators decide. A run does none of this and submits nothing.
 
 List such stars under "Not verified" by identifier. Say nothing about what they might be.
 

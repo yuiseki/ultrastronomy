@@ -75,7 +75,7 @@ For `ztf-known-periods` and `ztf-known-periods-v2` also: why each catalogued per
 
 The known objects were re-found, not found. An object that passed the screen, or a star that was flagged, is exactly that and nothing more.
 
-Do not call anything a candidate, a detection of something, or consistent with being something. Those are the first steps of an announcement, and a run has no way to take the later ones: classification needs a spectrum, and reporting goes through the Transient Name Server and the people who work on that kind of object.
+In a rediscovery report, do not call anything a candidate, a detection of something, or consistent with being something: the run has not done what those words promise. In a discovery or validation study, "candidate" and the other states have the meanings in `docs/discovery.md` and nothing more. Classification needs evidence the run does not have, and reporting goes through the registering body and the people who work on that kind of object.
 
 The `wording_lint` gate flags words such as "discovered", "confirmed", "novel", "first detection". It is a tripwire. It cannot tell "this is not a discovery" from "this is a discovery", and it can be evaded. If it fires, do not reword until it passes: the sentence is probably saying more than the run measured. Say what was measured and what was not checked, and leave the rest out.
 

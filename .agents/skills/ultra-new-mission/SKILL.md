@@ -45,7 +45,7 @@ Open an issue with these before writing code. If one cannot be met, the mission 
 
 ## Which stage is this?
 
-Every mission here so far is stage 1: it re-finds known objects and measures the method. A proposal says which stage it is. A search for unknown objects is stage 3, and it is not proposed until a stage 1 and a stage 2 of the same method have produced a recovery rate and a false-match rate. [references/staging.md](references/staging.md) has the stages.
+Every mission here so far is stage 1: it re-finds known objects and measures the method. A proposal says which stage it is. A search for unknown objects is stage 3. It is the goal, and it is built once a stage 1 and a stage 2 of the same method have produced a recovery rate and a false-match rate that meet criteria written down beforehand: `docs/discovery.md` has them for the period search. [references/staging.md](references/staging.md) has the stages.
 
 A reported find elsewhere is not a reason to skip stages. It is a reason to read how that find was confirmed.
 

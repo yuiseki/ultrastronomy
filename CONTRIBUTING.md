@@ -33,6 +33,10 @@ A gate that let a wrong record through is fixed by tightening the gate and addin
 
 A mission needs four things before any code: a list of known objects with a licence that allows copying it, a public data source with terms that allow this use, a screen taken from published criteria, and a statement of how the known objects were selected. Open an issue with those first.
 
+## 4. A validation study
+
+Taking objects that a verified record flagged and checking them with data that played no part in flagging them. See `studies/README.md` and `docs/discovery.md`. A study that rejects every object is as welcome as any other.
+
 ## Ground rules
 
 - Tests first for anything that computes a number. `uv run pytest` must pass.
