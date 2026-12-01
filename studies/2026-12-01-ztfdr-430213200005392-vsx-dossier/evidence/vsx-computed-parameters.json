@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-12-01T11:09:34Z",
+  "target_gaia_dr3": "4408556953212027520",
+  "period_adopted_days": 0.634617,
+  "period_uncertainty_days": 3e-06,
+  "period_inputs": {
+    "ztf_r": {
+      "period": 0.634616,
+      "err": 4.5e-06
+    },
+    "atlas_o": {
+      "period": 0.634618,
+      "err": 4e-06
+    }
+  },
+  "epoch_min_hjd": 2459741.02699,
+  "epoch_min_uncertainty_days": 0.00291,
+  "epoch_convention": "Minimum light (faintest magnitude = phase 0.0, VSX convention for dark-spotted ROT/BY variables)",
+  "time_conversion": {
+    "ztf_dr24_hats": "HJD = HMJD + 2400000.5 (no double heliocentric correction)",
+    "atlas_forcedphot": "HJD = MJD + 2400000.5 + astropy heliocentric light_travel_time (range -372.6 to 469.7 s)"
+  },
+  "bands": {
+    "ztf_r": {
+      "n_points": 560,
+      "hjd_min": 2458198.92004,
+      "hjd_max": 2460932.63811,
+      "median_mag": 16.821,
+      "p05_p95_range": [
+        16.7527,
+        16.8911
+      ],
+      "all_time_2harm": {
+        "mag_max_bright": 16.7794,
+        "mag_min_faint": 16.8622,
+        "ptp_amplitude": 0.0828,
+        "phase_of_min_rel_t0": 0.0205
+      },
+      "season_2021_2harm": {
+        "n_points": 96,
+        "mag_max_bright": 16.7395,
+        "mag_min_faint": 16.8969,
+        "ptp_amplitude": 0.1574,
+        "phase_of_min_rel_t0": 0.1154
+      }
+    },
+    "ztf_g": {
+      "n_points": 332,
+      "hjd_min": 2458203.847,
+      "hjd_max": 2460932.6649,
+      "median_mag": 18.2301,
+      "p05_p95_range": [
+        18.1302,
+        18.3346
+      ],
+      "all_time_2harm": {
+        "mag_max_bright": 18.1845,
+        "mag_min_faint": 18.2755,
+        "ptp_amplitude": 0.0911,
+        "phase_of_min_rel_t0": -0.0145
+      },
+      "season_2021_2harm": {
+        "n_points": 55,
+        "mag_max_bright": 18.1502,
+        "mag_min_faint": 18.3241,
+        "ptp_amplitude": 0.174,
+        "phase_of_min_rel_t0": 0.1199
+      }
+    },
+    "atlas_o": {
+      "n_points": 2796,
+      "hjd_min": 2457825.11886,
+      "hjd_max": 2460955.24163,
+      "median_mag": 16.441,
+      "p05_p95_range": [
+        16.361,
+        16.531
+      ],
+      "all_time_2harm": {
+        "mag_max_bright": 16.4107,
+        "mag_min_faint": 16.4803,
+        "ptp_amplitude": 0.0696,
+        "phase_of_min_rel_t0": 0.0
+      },
+      "season_2021_2harm": {
+        "n_points": 251,
+        "mag_max_bright": 16.3898,
+        "mag_min_faint": 16.5072,
+        "ptp_amplitude": 0.1174,
+        "phase_of_min_rel_t0": 0.1449
+      }
+    },
+    "atlas_c": {
+      "n_points": 648,
+      "hjd_min": 2457817.13512,
+      "hjd_max": 2460940.7919,
+      "median_mag": 17.521,
+      "p05_p95_range": [
+        17.4144,
+        17.6466
+      ],
+      "all_time_2harm": {
+        "mag_max_bright": 17.4723,
+        "mag_min_faint": 17.5687,
+        "ptp_amplitude": 0.0964,
+        "phase_of_min_rel_t0": -0.0425
+      },
+      "season_2021_2harm": {
+        "n_points": 100,
+        "mag_max_bright": 17.4442,
+        "mag_min_faint": 17.6112,
+        "ptp_amplitude": 0.167,
+        "phase_of_min_rel_t0": 0.1134
+      }
+    }
+  },
+  "archival_images": {
+    "legacy_dr10": {
+      "url": "https://www.legacysurvey.org/viewer/jpeg-cutout?ra=244.123523&dec=0.674412&size=360&layer=ls-dr10&pixscale=0.5",
+      "checked_at": "2026-12-01T11:09:29Z",
+      "fov_arcsec": 180.0,
+      "pixscale_arcsec": 0.5,
+      "sha256": "38535b53b27c59597ecfeb0aa211a7365af55d9f441b776e04d432f932276b02",
+      "bytes": 56409
+    },
+    "ps1_gri": {
+      "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=244.123523&dec=0.674412&size=240&format=jpg&red=%2Frings.v3.skycell%2F1383%2F014%2Frings.v3.skycell.1383.014.stk.i.unconv.fits&green=%2Frings.v3.skycell%2F1383%2F014%2Frings.v3.skycell.1383.014.stk.r.unconv.fits&blue=%2Frings.v3.skycell%2F1383%2F014%2Frings.v3.skycell.1383.014.stk.g.unconv.fits",
+      "filenames_url": "https://ps1images.stsci.edu/cgi-bin/ps1filenames.py?ra=244.123523&dec=0.674412&filters=gri",
+      "checked_at": "2026-12-01T11:09:31Z",
+      "fov_arcsec": 60.0,
+      "pixscale_arcsec": 0.25,
+      "sha256": "5e9896951ddfbd2d19a1511cb911f3b83927e3e077b114fd24c0edde4a4cd263",
+      "bytes": 4124
+    }
+  },
+  "plots": [
+    "plots/finding-chart-archival.png",
+    "plots/vsx-phase-folded-4band.png",
+    "plots/vsx-phase-folded-2021-vs-2p.png"
+  ]
+}
