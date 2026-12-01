@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:37:47Z",
+  "updated_at": "2026-12-01T14:51:37Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -111,6 +111,28 @@
       "completed_at": null,
       "notes": "Zero-prior nearby M3-M4 dwarf candidate #4 from hats-n5-7832-p011 (P=43.620 d, r=17.25, d=149 pc, 15.96\" isolated, Arevalo+2026=nonvar-star).",
       "updated_at": "2026-12-01T14:37:47Z"
+    },
+    {
+      "job_key": "gaia-4409202744493607168-reduced",
+      "gaia_dr3_id": "4409202744493607168",
+      "ztf_id": "ZTFDR-430211200007048",
+      "ra_j2000": 240.253792,
+      "dec_j2000": -1.362134,
+      "mjd_min": 57200.0,
+      "use_reduced": true,
+      "plan_path": "studies/2026-12-01-ztfdr-430211200007048-atlas-validation/plan.md",
+      "status": "submitted",
+      "task_id": 5425389,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5425389/",
+      "result_url": null,
+      "local_file": null,
+      "sha256": null,
+      "validation_study": null,
+      "verdict": null,
+      "submitted_at": "2026-12-01T14:51:37Z",
+      "completed_at": null,
+      "notes": "Zero-prior nearby M1-M2 dwarf candidate #5 from hats-n5-7832-p013 (P=2.679 d, r=16.72, d=234 pc, absent from Arevalo+2026; 6.26\" neighbour confirmed non-variable).",
+      "updated_at": "2026-12-01T14:51:37Z"
     }
   ]
 }
