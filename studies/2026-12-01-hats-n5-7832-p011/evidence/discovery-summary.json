@@ -1,0 +1,903 @@
+{
+  "patch_id": "hats-n5-7832-p011",
+  "completed_at": "2026-12-01T14:29:50Z",
+  "elapsed_sec": 723.89,
+  "partition": [
+    5,
+    0,
+    7832
+  ],
+  "ra_center": 238.0,
+  "dec_center": -1.2,
+  "radius_deg": 0.45,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 7497,
+  "n_g_in_cone": 1887,
+  "n_eligible_searched": 1003,
+  "patch_log10_fap_threshold": -9.0,
+  "cumulative_n_searched": 9500,
+  "cumulative_log10_fap_threshold": -9.0,
+  "n_flagged": 7,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 6,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-430212200002392",
+      "objectid": 430212200002392,
+      "ra": 238.3035126,
+      "dec": -1.0423353,
+      "n_points_r": 474,
+      "r_med": 16.9032,
+      "period_r": 0.413844,
+      "log10_fap_r": -65.138,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-430112200001648",
+        "n_points": 335,
+        "med_mag": 17.4715,
+        "period": 0.41385,
+        "log10_fap": -39.606,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 4409416324628550272",
+              "RA2000": "238.30353",
+              "Declination2000": "-1.04236",
+              "ProperMotionRA": "-3.0780",
+              "ProperMotionDec": "-3.3670",
+              "VariabilityType": "E",
+              "Period": "0.82769",
+              "MaxMag": "16.87 G",
+              "MinMag": "17.32 G",
+              "SpectralType": "G",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "5686293",
+              "Constellation": "Ser",
+              "sep_arcsec": 0.109
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-429209100002248",
+      "objectid": 429209100002248,
+      "ra": 238.3035126,
+      "dec": -1.0423225,
+      "n_points_r": 406,
+      "r_med": 16.8916,
+      "period_r": 0.413836,
+      "log10_fap_r": -50.902,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-430112200001648",
+        "n_points": 335,
+        "med_mag": 17.4715,
+        "period": 0.41385,
+        "log10_fap": -39.606,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 4409416324628550272",
+              "RA2000": "238.30353",
+              "Declination2000": "-1.04236",
+              "ProperMotionRA": "-3.0780",
+              "ProperMotionDec": "-3.3670",
+              "VariabilityType": "E",
+              "Period": "0.82769",
+              "MaxMag": "16.87 G",
+              "MinMag": "17.32 G",
+              "SpectralType": "G",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "5686293",
+              "Constellation": "Ser",
+              "sep_arcsec": 0.149
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-429209100003286",
+      "objectid": 429209100003286,
+      "ra": 238.1300812,
+      "dec": -1.1448143,
+      "n_points_r": 405,
+      "r_med": 17.0489,
+      "period_r": 0.179737,
+      "log10_fap_r": -50.413,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-429109100002180",
+        "n_points": 322,
+        "med_mag": 17.624,
+        "period": 0.179738,
+        "log10_fap": -20.145,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 4409392444610144000",
+              "RA2000": "238.13009",
+              "Declination2000": "-1.14486",
+              "ProperMotionRA": "-0.7100",
+              "ProperMotionDec": "-1.9680",
+              "VariabilityType": "E",
+              "Period": "0.359473",
+              "EclipseDuration": "8.0",
+              "MaxMag": "17.05 G",
+              "MinMag": "17.20 G",
+              "SpectralType": "F",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "5682611",
+              "Constellation": "Ser",
+              "sep_arcsec": 0.168
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-429209100001265",
+      "objectid": 429209100001265,
+      "ra": 238.1483612,
+      "dec": -0.9458936,
+      "n_points_r": 406,
+      "r_med": 15.5816,
+      "period_r": 0.65234,
+      "log10_fap_r": -34.637,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-429109100000807",
+        "n_points": 322,
+        "med_mag": 15.7896,
+        "period": 0.65236,
+        "log10_fap": -31.656,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 4409430205962626048",
+              "RA2000": "238.14837",
+              "Declination2000": "-0.94590",
+              "ProperMotionRA": "-4.6400",
+              "ProperMotionDec": "-9.9840",
+              "VariabilityType": "DSCT|GDOR|SXPHE",
+              "Period": "0.65231",
+              "MaxMag": "15.53 G",
+              "MinMag": "15.60 G",
+              "SpectralType": "F",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "5683038",
+              "Constellation": "Ser",
+              "sep_arcsec": 0.039
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-430212200003000",
+      "objectid": 430212200003000,
+      "ra": 238.3616791,
+      "dec": -1.0988221,
+      "n_points_r": 458,
+      "r_med": 17.6371,
+      "period_r": 0.110838,
+      "log10_fap_r": -13.559,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-430112200002080",
+        "n_points": 334,
+        "med_mag": 17.8686,
+        "period": 0.276599,
+        "log10_fap": -0.128,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-430212200004571",
+      "objectid": 430212200004571,
+      "ra": 238.4013977,
+      "dec": -1.2445579,
+      "n_points_r": 473,
+      "r_med": 17.2494,
+      "period_r": 43.620473,
+      "log10_fap_r": -11.375,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-430112200003160",
+        "n_points": 329,
+        "med_mag": 18.8543,
+        "period": 43.522215,
+        "log10_fap": -0.703,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/vrmod@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "_r": "0.143",
+                "recno": "24860400",
+                "OID": "1493_000429_zg_c09_q1",
+                "RAJ2000": "238.40140287151",
+                "DEJ2000": "-01.24459736633",
+                "magMean": "19.23",
+                "nEpochs": "96",
+                "TimeRange": "1536.96",
+                "Pvar": "9.89102e-01",
+                "Std": "0.047",
+                "GPDRWtau": "3.72960e+02",
+                "predInitClass": "nonvar-star",
+                "predInitClassProb": "0.523",
+                "predVarClass": "None",
+                "predVarClassProb": "",
+                "predClass": "nonvar-star",
+                "predClassProb": "0.523",
+                "CleanAgnCand": "0"
+              },
+              {
+                "_r": "0.146",
+                "recno": "25131621",
+                "OID": "1511_000430_zg_c12_q2",
+                "RAJ2000": "238.40138355950",
+                "DEJ2000": "-01.24459595292",
+                "magMean": "19.24",
+                "nEpochs": "107",
+                "TimeRange": "1522.00",
+                "Pvar": "9.43087e-01",
+                "Std": "0.041",
+                "GPDRWtau": "9.63880e+01",
+                "predInitClass": "nonvar-star",
+                "predInitClassProb": "0.547",
+                "predVarClass": "None",
+                "predVarClassProb": "",
+                "predClass": "nonvar-star",
+                "predClassProb": "0.547",
+                "CleanAgnCand": "0"
+              }
+            ],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.101",
+                "Source": "4409339564973024000",
+                "RA_ICRS": "238.40140650459",
+                "DE_ICRS": "-01.24458460123",
+                "Plx": "6.6460",
+                "e_Plx": "0.0626",
+                "pmRA": "-24.639",
+                "pmDE": "1.012",
+                "Gmag": "16.685343",
+                "BP-RP": "3.000302",
+                "RUWE": "0.907",
+                "VarFlag": "NOT_AVAILABLE",
+                "Teff": "3373.6"
+              }
+            ],
+            "error": null
+          },
+          "I/355/gaiadr3@30": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "_r": "15.921",
+                "Source": "4409339560675732096",
+                "Gmag": "20.934850",
+                "BP-RP": "1.665775"
+              },
+              {
+                "_r": "0.101",
+                "Source": "4409339564973024000",
+                "Gmag": "16.685343",
+                "BP-RP": "3.000302"
+              }
+            ],
+            "error": null
+          },
+          "I/352/gedr3dis@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.101",
+                "Source": "4409339564973024000",
+                "rgeo": "149.50805700",
+                "rpgeo": "148.96197500"
+              }
+            ],
+            "error": null
+          },
+          "IV/39/tic82@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.432",
+                "TIC": "188333282",
+                "2MASS": "15533635-0114406",
+                "WISEA": "J155336.33-011440.5",
+                "GAIA": "4409339564973024000",
+                "Tmag": "15.348"
+              }
+            ],
+            "error": null
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "not_found_in_searched_catalogues",
+      "external_registration_status": "not_registered_in_vsx_simbad"
+    },
+    {
+      "id": "ZTFDR-429209100016066",
+      "objectid": 429209100016066,
+      "ra": 238.1411133,
+      "dec": -1.0347393,
+      "n_points_r": 406,
+      "r_med": 17.5997,
+      "period_r": 3.205771,
+      "log10_fap_r": -10.487,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:B/vsx/vsx,B/gcvs/gcvs_cat"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-429109100010992",
+        "n_points": 280,
+        "med_mag": 18.8466,
+        "period": 0.156635,
+        "log10_fap": -1.014,
+        "harmonic_match": false
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "matches": [
+            {
+              "Name": "V0373 Ser",
+              "AUID": "000-BFM-166",
+              "RA2000": "238.14613",
+              "Declination2000": "-1.03136",
+              "ProperMotionRA": "-13.9090",
+              "ProperMotionDec": "-23.5480",
+              "VariabilityType": "ACV",
+              "MaxMag": "7.96 V",
+              "MinMag": "(0.02)u",
+              "SpectralType": "A0p",
+              "Category": "Variable",
+              "OID": "34964",
+              "Constellation": "Ser",
+              "sep_arcsec": 21.773
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "21.78",
+                "recno": "4336339",
+                "OID": "34964",
+                "Name": "V0373 Ser",
+                "V": "0",
+                "RAJ2000": "238.14613",
+                "DEJ2000": "-1.03136",
+                "Type": "ACV",
+                "l_max": "",
+                "max": "7.960",
+                "u_max": "",
+                "n_max": "V",
+                "f_min": "Y",
+                "l_min": "",
+                "min": "0.020",
+                "u_min": "",
+                "n_min": "u",
+                "Epoch": "",
+                "u_Epoch": "",
+                "l_Period": "",
+                "Period": "",
+                "u_Period": "",
+                "Sp": "A0p",
+                "n_OID": "B"
+              }
+            ],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "21.76",
+                "recno": "55177",
+                "VarNum": "760373",
+                "m_VarNum": "",
+                "GCVS": "V0373 Ser",
+                "n_GCVS": "x",
+                "RAJ2000": "15 52 35.07",
+                "DEJ2000": "-01 01 52.9",
+                "u_DEJ2000": "",
+                "VarType": "ACV",
+                "l_magMax": "",
+                "magMax": "7.960",
+                "u_magMax": "",
+                "l_Min1": "(",
+                "Min1": "0.020",
+                "u_Min1": "",
+                "n_Min1": "u",
+                "l_Min2": "",
+                "Min2": "",
+                "u_Min2": "",
+                "n_Min2": "",
+                "flt": "V",
+                "Epoch": "",
+                "u_Epoch": "",
+                "Year": "",
+                "u_Year": "",
+                "l_Period": "",
+                "Period": "",
+                "u_Period": "",
+                "n_Period": "",
+                "M-m/D": "",
+                "u_M-m/D": "",
+                "n_M-m/D": "",
+                "SpType": "",
+                "Ref1": "77117",
+                "Ref2": "DM",
+                "Exists": "",
+                "pmRA": "-0.016",
+                "pmDE": "-0.026",
+                "Ep-coor": "2000.000",
+                "u_Ident": "",
+                "Ident": "Hip",
+                "VarTypeII": "",
+                "VarName": "V0373 Ser",
+                "AFOEV": "AFOEV",
+                "Simbad": "Simbad"
+              }
+            ],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/vrmod@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.129",
+                "Source": "4409405432591255680",
+                "RA_ICRS": "238.14110762970",
+                "DE_ICRS": "-01.03477461936",
+                "Plx": "5.4558",
+                "e_Plx": "0.1050",
+                "pmRA": "-13.187",
+                "pmDE": "-22.450",
+                "Gmag": "17.171616",
+                "BP-RP": "2.883396",
+                "RUWE": "0.991",
+                "VarFlag": "NOT_AVAILABLE",
+                "Teff": "3328.0"
+              }
+            ],
+            "error": null
+          },
+          "I/355/gaiadr3@30": {
+            "ok": true,
+            "n": 3,
+            "rows": [
+              {
+                "_r": "11.953",
+                "Source": "4409405432591255296",
+                "Gmag": "20.049074",
+                "BP-RP": "0.888006"
+              },
+              {
+                "_r": "0.129",
+                "Source": "4409405432591255680",
+                "Gmag": "17.171616",
+                "BP-RP": "2.883396"
+              },
+              {
+                "_r": "21.367",
+                "Source": "4409405462651886464",
+                "Gmag": "7.944915",
+                "BP-RP": "0.223538"
+              }
+            ],
+            "error": null
+          },
+          "I/352/gedr3dis@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.129",
+                "Source": "4409405432591255680",
+                "rgeo": "181.51429700",
+                "rpgeo": "181.38874800"
+              }
+            ],
+            "error": null
+          },
+          "IV/39/tic82@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.302",
+                "TIC": "188314817",
+                "2MASS": "15523387-0102047",
+                "WISEA": "J155233.88-010204.7",
+                "GAIA": "4409405432591255680",
+                "Tmag": "15.844"
+              }
+            ],
+            "error": null
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 21,
+          "tables": [
+            {
+              "table": "I/297/out",
+              "description": "NOMAD Catalog (Zacharias+ 2005)"
+            },
+            {
+              "table": "I/304/out",
+              "description": "Carlsberg Meridian Catalog 14 (CMC14) (CMC, 2006)"
+            },
+            {
+              "table": "I/305/out",
+              "description": "The Guide Star Catalog, Version 2.3.2 (GSC2.3) (STScI, 2006)"
+            },
+            {
+              "table": "I/327/cmc15",
+              "description": "Carlsberg Meridian Catalog 15 (CMC15) (CMC, 2011)"
+            },
+            {
+              "table": "I/331/apop",
+              "description": "Absolute Proper motions Outside the Plane (APOP) (Qi+, 2015)"
+            },
+            {
+              "table": "I/347/gaia2dis",
+              "description": "Distances to 1.33 billion stars in Gaia DR2 (Bailer-Jones+, 2018)"
+            },
+            {
+              "table": "I/352/gedr3dis",
+              "description": "Distances to 1.47 billion stars in Gaia EDR3 (Bailer-Jones+, 2021)"
+            },
+            {
+              "table": "I/355/gaiadr3",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "I/355/paramsup",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "II/246/out",
+              "description": "2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)"
+            },
+            {
+              "table": "II/328/allwise",
+              "description": "AllWISE Data Release (Cutri+ 2013)"
+            },
+            {
+              "table": "II/381/hlsp_ps1_tm",
+              "description": "PS1-PSC, Point Source Catalog (Miller+, 2021)"
+            },
+            {
+              "table": "II/389/ps1_dr2",
+              "description": "The Pan-STARRS release 1 (PS1) Survey - DR2 (Magnier+, 2025)"
+            },
+            {
+              "table": "IV/39/tic82",
+              "description": "TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)"
+            },
+            {
+              "table": "V/139/sdss9",
+              "description": "The SDSS Photometric Catalog, Release 9 (Adelman-McCarthy+, 2012)"
+            },
+            {
+              "table": "V/154/sdss16",
+              "description": "Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)"
+            },
+            {
+              "table": "VI/42/out",
+              "description": "Identification of a Constellation From Position (Roman 1987)"
+            },
+            {
+              "table": "B/denis/denis",
+              "description": "The DENIS database (DENIS Consortium, 2005)"
+            },
+            {
+              "table": "J/A+A/705/A78/tablea1",
+              "description": "Dwarf galaxies within the Kilo Degree Survey (Venhola+, 2026)"
+            },
+            {
+              "table": "J/AJ/158/93/table2",
+              "description": "Regression of stellar effective temperatures in GaiaDR2 (Bai+, 2019)"
+            },
+            {
+              "table": "J/AJ/159/84/table2",
+              "description": "Machine-learning regression of extinction in Gaia DR2 (Bai+, 2020)"
+            }
+          ]
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:B/vsx/vsx,B/gcvs/gcvs_cat",
+      "external_registration_status": "registered_in_vsx"
+    }
+  ]
+}
