@@ -1,0 +1,11 @@
+- Data: ZTF public r-band light curves from IRSA; known variables from the AAVSO VSX.
+- Locked rule: a period is flagged when its false-alarm probability is below 10^-5; variables catalogued without ZTF against stars not catalogued.
+- Catalogued variables whose period was found (exactly, or at half or double): 14 of 23. Stars not catalogued that were flagged: 4 of 22.
+- Difference: +0.427, 95% interval +0.141 to +0.628.
+- Verdict: supported.
+- At 10^-3: `catalogued, found by ZTF` 4 of 5 found (0 at the exact period); `catalogued, found elsewhere` 14 of 23 found (6 at the exact period); `not catalogued` 6 of 22 flagged.
+- At 10^-5: `catalogued, found by ZTF` 4 of 5 found (0 at the exact period); `catalogued, found elsewhere` 14 of 23 found (6 at the exact period); `not catalogued` 4 of 22 flagged.
+- At 10^-10: `catalogued, found by ZTF` 4 of 5 found (0 at the exact period); `catalogued, found elsewhere` 14 of 23 found (6 at the exact period); `not catalogued` 1 of 22 flagged.
+- At 10^-20: `catalogued, found by ZTF` 4 of 5 found (0 at the exact period); `catalogued, found elsewhere` 13 of 23 found (6 at the exact period); `not catalogued` 0 of 22 flagged.
+- Stars with fewer than 50 epochs, which cannot be searched and count as not found: 1.
+- Sinusoids added to real r-band light curves of background stars that were not flagged, found at the injected period, by amplitude: 0.02 mag: 3 of 18, 0.05 mag: 6 of 18, 0.1 mag: 8 of 18, 0.2 mag: 12 of 18.

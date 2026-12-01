@@ -1,0 +1,27 @@
+{
+  "mission": "ztf-known-periods",
+  "kind": "replication",
+  "claim": "At a false-alarm probability below 10^-5, the period search finds the catalogued period of variable stars catalogued without ZTF more often than it flags stars that no catalogue lists as variable.",
+  "decision_rule": {
+    "threshold": 5,
+    "primary_stratum": "not catalogued"
+  },
+  "rationale": "A replication on new patches of sky. The level 5 and the stratum are the ones the recorded run 2026-11-23-periods-first locked; they are copied from it, not chosen afresh. More patches than the default (14 instead of 8) because earlier runs ended near the minimum of 10 stars a side.",
+  "failure_interpretation": "If rejected or undecided, then on this sample the search does not separate catalogued variables from uncatalogued stars at this level. I will not change the level, the stratum, the seed, the number of patches or the matching rule to recover the claim, and I will not exclude stars whose flagged period lies near one day.",
+  "alternative_explanations": [
+    "Incomplete catalogue: VSX does not list every variable, so some uncatalogued stars that are flagged may be real variables; the difference then understates or misstates what the search does.",
+    "Selection: the catalogued stars were found by earlier surveys because their variation was large and regular, which is also what a periodogram finds most easily. Finding them says less about fainter or irregular variables.",
+    "Sampling of the light curves: catalogued and uncatalogued stars of one patch share an observing history, and a patch with many epochs raises the flag rate of both groups. Stars are not independent draws.",
+    "Chance: a few dozen stars from 14 patches.",
+    "The level was taken from a run whose results I had seen; this run tests it on new sky but the choice was not blind."
+  ],
+  "seen_before_lock": "Everything about this mission: I wrote its code and its README. The results of the recorded run 2026-11-23-periods-first (seed 90210) in full, including three earlier computations of the same sample. The results of another agent's completed but unrecorded run (seed 745812: 6 of 10 found, 2 of 12 flagged at level 5) and of its unfinished run, where many uncatalogued stars were flagged at periods near one day, half a day and a month. RESULTS.md. No light curve, catalogue list or result of the patches this seed selects.",
+  "ai_budget": "The person asked the agent to carry out research directly and stated no limit. The agent set its own: one run, at most 100 requests, about 40 minutes, stop after the export.",
+  "data": {
+    "source": "irsa",
+    "seed": 388570,
+    "patches": 14,
+    "per_stratum": 2,
+    "max_requests": 100
+  }
+}
