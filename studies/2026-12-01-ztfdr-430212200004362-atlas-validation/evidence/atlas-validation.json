@@ -1,0 +1,94 @@
+{
+  "validated_at": "2026-12-01T14:54:23Z",
+  "task_id": 5425223,
+  "task_url": "https://fallingstar-data.com/forcedphot/queue/5425223/",
+  "local_file": "/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job5425223.txt",
+  "sha256": "07fc380f2eb353af44dac932ca8db23b9d2f27e293d261401a55c91c60ad201d",
+  "gaia_dr3_id": "4409349323138564352",
+  "ztf_id": "ZTFDR-430212200004362",
+  "p_target": 0.421176,
+  "epoch_min_hjd": 2459787.06917,
+  "verdict": "independently_supported",
+  "bands": {
+    "o": {
+      "quality": {
+        "n_raw": 3274,
+        "n_err0": 3274,
+        "n_pos_snr5": 3134,
+        "n_clean": 3128,
+        "n_after_clip": 3128,
+        "median_mag": 16.327,
+        "median_dm": 0.021,
+        "median_mag5sig": 19.0
+      },
+      "quality_5mad": {
+        "n_raw": 3274,
+        "n_err0": 3274,
+        "n_pos_snr5": 3134,
+        "n_clean": 3128,
+        "n_after_clip": 3084,
+        "median_mag": 16.327,
+        "median_dm": 0.02,
+        "median_mag5sig": 19.01
+      },
+      "blind_periods2": {
+        "period": 0.421182,
+        "log10_fap": -17.436,
+        "n_points": 3128
+      },
+      "blind_match": "exact",
+      "blind_periods2_5mad": {
+        "period": 0.421182,
+        "log10_fap": -35.377,
+        "n_points": 3084
+      },
+      "blind_match_5mad": "exact",
+      "fit_2harm_5mad": {
+        "mag_max_bright": 16.3114,
+        "mag_min_faint": 16.3424,
+        "ptp_amp": 0.031,
+        "t0_min_hjd": 2459787.069172543
+      }
+    },
+    "c": {
+      "quality": {
+        "n_raw": 820,
+        "n_err0": 820,
+        "n_pos_snr5": 800,
+        "n_clean": 798,
+        "n_after_clip": 798,
+        "median_mag": 16.412,
+        "median_dm": 0.016,
+        "median_mag5sig": 19.52
+      },
+      "quality_5mad": {
+        "n_raw": 820,
+        "n_err0": 820,
+        "n_pos_snr5": 800,
+        "n_clean": 798,
+        "n_after_clip": 785,
+        "median_mag": 16.412,
+        "median_dm": 0.016,
+        "median_mag5sig": 19.53
+      },
+      "blind_periods2": {
+        "period": 0.207028,
+        "log10_fap": -0.851,
+        "n_points": 798
+      },
+      "blind_match": "none",
+      "blind_periods2_5mad": {
+        "period": 0.355534,
+        "log10_fap": -6.118,
+        "n_points": 785
+      },
+      "blind_match_5mad": "none",
+      "fit_2harm_5mad": {
+        "mag_max_bright": 16.3925,
+        "mag_min_faint": 16.4234,
+        "ptp_amp": 0.0309,
+        "t0_min_hjd": 2459787.0965356915
+      }
+    }
+  }
+}
