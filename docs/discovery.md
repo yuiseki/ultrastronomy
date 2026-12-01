@@ -64,16 +64,40 @@ Evidence: four verified records of `ztf-known-periods` (142 stars) and one of `z
 
 Verdict: version 1 is not ready. Its flags are dominated by the observing schedule. Version 2 is plausible but tested on one pair. The search may be used for discovery once version 2 meets the criteria below on stars that no record used to design it.
 
-## Criteria for a period search to enter discovery
+## Three distinct modes of research
 
-Set from what a reviewer of the candidate list needs, not from what any run achieved. Each holds on the pooled verified records of the version in question, made after its mask was fixed.
+Discovery readiness criteria are not gates that forbid starting a search; they are criteria for what a **confirmatory** claim requires. ultrastronomy separates three modes:
 
-1. At least 50 independently catalogued variables and 50 uncatalogued stars, from at least 20 patches. Below that the intervals are too wide to plan follow-up cost.
-2. Recall on independently catalogued variables with the lower end of its 95% interval above 30 percent at the level used for discovery. Below that most real variables are missed and a null result says nothing.
-3. Among uncatalogued stars flagged at that level, at most one in five with a period inside 2 percent of a schedule or lunar alias. Above that the list is mostly systematics.
-4. The level for discovery accounts for the number of stars searched: 10^-(e + log10 N) for N stars, with e from the rediscovery runs.
+| Mode | Purpose | Requirements | What it may claim |
+|---|---|---|---|
+| **Exploratory Discovery** | Search for unknown candidate objects worth follow-up | May start with an imperfect or partially measured method. Must declare `exploratory: true`, record hypotheses, thresholds, trials, and failures | Flagged objects and candidates with evidence; never a confirmed discovery |
+| **Confirmatory Research** | Test a fixed hypothesis or measure a method's performance | Pre-registered plan locked before data, unused sky/data, multiple-testing and selection-bias accounting, independent recomputation | Supported / rejected / undecided claims on the pre-registered question |
+| **External Confirmation** | Accepted astronomical registration | Performed by people and the registering body (VSX, TNS, MPC) | Public catalogue entry or designation |
 
-No version meets 1 yet. The next agent's first task is to get there (see "Handover").
+Rediscovery and Exploratory Discovery run **in parallel** as an iterative scientific cycle:
+1. Measure the search on known objects (Rediscovery)
+2. Search uncatalogued stars for candidates (Exploratory Discovery)
+3. Follow up candidates with independent data (Validation)
+4. Analyse failure modes (aliases, blends, faint limits)
+5. Improve the method in a new version
+6. Re-evaluate on unused data (Confirmatory Research)
+
+### Scientific distinctions that hold in every mode
+
+- **Low recall is not low candidate reliability**: a search that misses half of known variables can still produce genuine candidates; recall governs completeness, not the truth of an individual object.
+- **Alias proximity or missing external data is not proof of constancy**: a star near a daily/lunar alias or too faint for Gaia/ASAS-SN is unconfirmed or deprioritised, not proven non-variable.
+- **Operational triage is not scientific refutation**: dropping a candidate from follow-up to save effort (e.g., due to crowding or schedule proximity) is an operational decision and must not be reported as disproving variability.
+
+## Criteria for confirmatory performance claims and large-scale discovery
+
+The criteria below (formerly treated as a hard gate blocking all discovery) are **provisional benchmarks for confirmatory performance claims** and for planning follow-up cost on large-scale automated searches. They do **not** block small-scale Exploratory Discovery.
+
+1. At least 50 independently catalogued variables and 50 uncatalogued stars, from at least 20 patches (so confidence intervals are narrow enough to budget follow-up).
+2. Recall on independently catalogued variables with the lower end of its 95% interval above 30 percent at the operating threshold.
+3. Among uncatalogued stars flagged at that level, at most one in five with a period inside 2 percent of a schedule or lunar alias.
+4. The threshold accounts for the number of stars searched: $10^{-(e + \log_{10} N)}$ for $N$ stars.
+
+Exploratory Discovery with `ztf-uncatalogued-periods` may begin immediately on small patches (marked `exploratory: true`), while version 2 rediscovery runs continue in parallel to meet criteria 1–4 for confirmatory claims.
 
 ## The discovery mission, as designed
 

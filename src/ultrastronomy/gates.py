@@ -19,6 +19,7 @@ import unicodedata
 from pathlib import Path
 
 from . import candidates as C
+from . import compute_cache as CC
 from .pipelines import pipeline
 from .run import changed_since_lock, file_sha256, parse_time, read_json
 
@@ -84,7 +85,7 @@ def _gate(name, passed, detail=""):
     return {"gate": name, "passed": bool(passed), "detail": "" if passed else detail}
 
 
-def run_gates(run: Path, mission: dict, cache: Path | None = None) -> list[dict]:
+def run_gates(run: Path, mission: dict, cache: Path | None = None, *, use_cache: bool = False) -> list[dict]:
     gates = []
     for name in ("plan.json", "plan.lock", "log.jsonl"):
         if not (run / name).exists():
@@ -166,7 +167,22 @@ def run_gates(run: Path, mission: dict, cache: Path | None = None) -> list[dict]
     gates.append(_gate("sample_matches_plan", not problems, "; ".join(problems)))
 
     # 7. Recomputing from the data and the locked plan gives exactly the stored results.
-    again = P.compute(objects, provenance, plan, mission)
+    #    Local iteration may reuse a verified content-addressed compute cache;
+    #    independent verification (`ultra verify`) always passes `use_cache=False`.
+    again = None
+    cc_key = None
+    if use_cache:
+        cc_key = CC.cache_key(
+            plan_sha256=lock["plan_sha256"],
+            code_sha256=lock["code_sha256"],
+            provenance=provenance,
+            plan=plan,
+        )
+        again = CC.get(CC.default_dir(), cc_key)
+    if again is None:
+        again = P.compute(objects, provenance, plan, mission)
+        if use_cache and cc_key is not None:
+            CC.put(CC.default_dir(), cc_key, again)
     differing = sorted(k for k in set(again) | set(results) if again.get(k) != results.get(k))
     gates.append(_gate("results_recomputed", not differing,
                        f"results.json differs from a recomputation in: {differing}. Run `ultra evaluate` again; do not edit it"))

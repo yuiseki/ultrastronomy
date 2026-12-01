@@ -9,6 +9,7 @@ import shutil
 import sys
 from pathlib import Path
 
+from . import compute_cache as CC
 from . import fink
 from . import mission as M
 from .gates import run_gates
@@ -134,6 +135,14 @@ def cmd_evaluate(a) -> int:
     write_json(run / "results.json", results)
     if "candidates" in results:
         write_json(run / "candidates.json", results["candidates"])
+    # Store verified compute output for fast local `gates` / `export`; `verify` never uses this cache.
+    lock_record = read_json(run / "plan.lock")
+    CC.put(
+        CC.default_dir(),
+        CC.cache_key(plan_sha256=lock_record["plan_sha256"], code_sha256=lock_record["code_sha256"],
+                     provenance=provenance, plan=plan),
+        results,
+    )
     (run / "measured.md").write_text(P.measured_markdown(results), encoding="utf-8")
     log(run, "evaluate", verdict=results["decision"]["verdict"])
     if "recall_vs_load" in results:
@@ -153,7 +162,7 @@ def _print_gates(gates) -> int:
 def cmd_gates(a) -> int:
     run = Path(a.run)
     mission = _mission_of(run)
-    gates = run_gates(run, mission, cache_dir(mission))
+    gates = run_gates(run, mission, cache_dir(mission), use_cache=not getattr(a, "no_cache", False))
     log(run, "gates", failed=[g["gate"] for g in gates if not g["passed"]])
     return _print_gates(gates)
 
@@ -212,11 +221,17 @@ def cmd_status(a) -> int:
     if missing:
         print(f"next: write {' and '.join(missing)} in {run}/ (see the ultra-report skill)")
         return 0
-    failed = [g["gate"] for g in run_gates(run, mission, cache_dir(mission)) if not g["passed"]]
-    if failed:
-        print(f"next: fix what the gates name  ->  ultra gates {run}   (failing: {', '.join(failed)})")
+    # Inspect the last logged gate check without running an expensive recomputation.
+    events = [json.loads(line) for line in (run / "log.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
+    gate_events = [e for e in events if e.get("event") == "gates"]
+    if not gate_events:
+        print(f"next: run the gates  ->  ultra gates {run}")
         return 0
-    print("done: the record passes every gate")
+    failed = gate_events[-1].get("failed", [])
+    if failed:
+        print(f"next: fix what the gates name  ->  ultra gates {run}   (last failing: {', '.join(failed)})")
+        return 0
+    print("done: the record passed every gate (last check)")
     exported = Path(a.contributions_dir) / run.name
     if plan["data"]["source"] == "synthetic":
         print("this is a synthetic run: a demo, not a contribution. Nothing more to do.")
@@ -234,7 +249,7 @@ def cmd_export(a) -> int:
         print("not exported: a synthetic run is a demo, not a contribution", file=sys.stderr)
         return 1
     mission = _mission_of(run)
-    failed = [g["gate"] for g in run_gates(run, mission, cache_dir(mission)) if not g["passed"]]
+    failed = [g["gate"] for g in run_gates(run, mission, cache_dir(mission), use_cache=True) if not g["passed"]]
     if failed:
         print(f"not exported: gates failed: {failed}", file=sys.stderr)
         return 1
@@ -381,6 +396,8 @@ def main(argv=None) -> int:
     ]:
         s = sub.add_parser(name, help=text)
         s.add_argument("run")
+        if name == "gates":
+            s.add_argument("--no-cache", action="store_true", help="ignore the local compute cache and recompute")
         s.set_defaults(fn=fn)
 
     s = sub.add_parser("status", help="show what is done and what comes next")

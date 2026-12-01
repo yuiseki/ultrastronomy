@@ -65,7 +65,17 @@ Stated plainly, because the first version of this document claimed more than the
 - Sentences in `## Inferred` and `## Not verified` are free text. They can be wrong, and can contain numbers nobody compared with anything.
 - `ultra pool` trusts the records in `contributions/`. They get there through review.
 
-## Review
+## Review and verification levels
+
+Verification is not one check. ultrastronomy separates five distinct levels so that repeating a download is never confused with independent astronomical validation:
+
+| Level | Question | Mechanism | Guarantees / Does not guarantee |
+|---|---|---|---|
+| **1. Structural** | Are the plan, lock, log, report, and candidate files well-formed? | `ultra status` (no recomputation), `ultra candidates` | Fast (<0.1 s); guarantees format and state transitions, not numbers or data |
+| **2. Integrity** | Do local files match their recorded digests (e.g., official HATS `md5sums.txt`, `provenance.json` SHA-256)? | `md5sum -c`, `data_matches_provenance` | Detects corruption or local edits; does not prove a participant's unverified cache matches the archive |
+| **3. Recomputational** | Do the recorded numbers and measured text follow deterministically from the locked plan and input data? | Local `ultra gates` (may reuse verified content-addressed compute cache); `ultra verify` (always `use_cache=False`, independent recomputation) | Guarantees arithmetic reproducibility; does not check whether the archive served different data |
+| **4. Independent source** | Does a fresh copy from a trusted public distribution (IRSA/Fink API or official AWS Open Data HATS snapshot verified against IRSA `md5sums.txt`) reproduce the record? | `ultra verify <record> --refetch --confirm` or independent HATS partition verification | Detects forged caches; still uses the same underlying survey data, so it is **not** independent observational confirmation |
+| **5. Independent observational validation** | Does a different filter or an independent survey (Gaia, Pan-STARRS, ASAS-SN, etc.) show the same astrophysical signal? | Follow-up study under `studies/` | Required for `independently_supported`; external registration (`externally_confirmed`) remains a human and registering-body act |
 
 A contribution is a pull request. The reviewer runs:
 
@@ -73,7 +83,7 @@ A contribution is a pull request. The reviewer runs:
 uv run ultra verify contributions/<name> --refetch --confirm
 ```
 
-That downloads the sampled weeks and every object in the record's provenance again, derives the sample, checks the hashes, recomputes the results and the measured text, and runs the remaining gates. Then the reviewer reads the two free-text sections. A record that cannot be recomputed is not merged.
+That downloads the sampled weeks and every object in the record's provenance again, derives the sample, checks the hashes, recomputes the results and the measured text (always ignoring any local compute cache), and runs the remaining gates. Then the reviewer reads the two free-text sections. A record that cannot be recomputed is not merged.
 
 Alerts are cut at the mission's `alerts_until` date and sorted before hashing, so that an object which kept alerting gives the same rows later. If Fink reprocesses its archive the hashes will change; the gate reports that as a mismatch, and the record then needs a new run.
 
