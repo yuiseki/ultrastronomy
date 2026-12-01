@@ -1,0 +1,165 @@
+"""Persistent registry of explored ZTF DR24 HATS sky regions, cumulative trials, and checkpoints.
+
+This module is outside the compute lock (like `candidates.py`) and does not alter
+any frozen mission code or historical research records.
+"""
+
+from __future__ import annotations
+
+import json
+import math
+from dataclasses import asdict, dataclass, field
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def angular_sep_deg(ra1: float, dec1: float, ra2: float, dec2: float) -> float:
+    """Great-circle angular separation in degrees."""
+    r1, d1 = math.radians(ra1), math.radians(dec1)
+    r2, d2 = math.radians(ra2), math.radians(dec2)
+    sin_d = math.sin(0.5 * (d2 - d1))
+    sin_r = math.sin(0.5 * (r2 - r1))
+    a = sin_d * sin_d + math.cos(d1) * math.cos(d2) * sin_r * sin_r
+    a = min(1.0, max(0.0, a))
+    return math.degrees(2.0 * math.asin(math.sqrt(a)))
+
+
+def bonferroni_log10_fap_threshold(n_trials: int, base_exponent: int = 5) -> float:
+    """Bonferroni look-elsewhere threshold: -(base_exponent + ceil(log10(max(n, 1))))."""
+    n = max(int(n_trials), 1)
+    return -float(base_exponent + math.ceil(math.log10(n)))
+
+
+@dataclass
+class PatchRecord:
+    patch_id: str
+    study_dir: str
+    partition: list[int]  # [Norder, Dir, Npix]
+    ra_deg: float
+    dec_deg: float
+    radius_deg: float
+    algorithm: str
+    quality_filter: str
+    n_searched: int
+    patch_log10_fap_threshold: float
+    cumulative_n_searched: int
+    cumulative_log10_fap_threshold: float
+    n_flagged: int
+    n_candidates: int
+    n_rejected: int
+    surviving_ids: list[str] = field(default_factory=list)
+    status: str = "completed"  # "in_progress" | "completed"
+    checkpoint: dict[str, Any] = field(default_factory=dict)
+    recorded_at: str = field(default_factory=utc_now)
+
+
+class ExplorationRegistry:
+    """Tracks explored HATS patches, prevents overlap/duplicate candidates, and computes cumulative trials."""
+
+    def __init__(self, path: Path) -> None:
+        self.path = Path(path)
+        self.data: dict[str, Any] = {
+            "schema_version": 1,
+            "updated_at": utc_now(),
+            "cumulative_n_searched": 0,
+            "cumulative_log10_fap_threshold": bonferroni_log10_fap_threshold(1),
+            "known_candidate_ids": [],
+            "patches": [],
+        }
+        if self.path.exists():
+            self.data = json.loads(self.path.read_text(encoding="utf-8"))
+
+    @property
+    def patches(self) -> list[dict[str, Any]]:
+        return self.data.get("patches", [])
+
+    def cumulative_n_searched(self) -> int:
+        return sum(int(p.get("n_searched", 0)) for p in self.patches)
+
+    def check_overlap(
+        self,
+        ra_deg: float,
+        dec_deg: float,
+        radius_deg: float,
+        min_buffer_deg: float = 0.0,
+    ) -> list[dict[str, Any]]:
+        """Return list of existing patches that overlap the proposed cone."""
+        overlaps: list[dict[str, Any]] = []
+        for p in self.patches:
+            sep = angular_sep_deg(ra_deg, dec_deg, float(p["ra_deg"]), float(p["dec_deg"]))
+            min_allowed = float(p["radius_deg"]) + float(radius_deg) + float(min_buffer_deg)
+            if sep < min_allowed:
+                overlaps.append(
+                    {
+                        "patch_id": p["patch_id"],
+                        "separation_deg": round(sep, 6),
+                        "min_allowed_deg": round(min_allowed, 6),
+                    }
+                )
+        return overlaps
+
+    def is_known_candidate(self, object_id: str) -> bool:
+        return str(object_id) in set(self.data.get("known_candidate_ids", []))
+
+    def add_or_update_patch(self, rec: PatchRecord, *, allow_overlap: bool = False) -> None:
+        existing_idx = next(
+            (i for i, p in enumerate(self.patches) if p["patch_id"] == rec.patch_id),
+            None,
+        )
+        if existing_idx is None and not allow_overlap:
+            overlaps = self.check_overlap(rec.ra_deg, rec.dec_deg, rec.radius_deg)
+            if overlaps:
+                raise ValueError(f"Proposed patch {rec.patch_id} overlaps existing patch(es): {overlaps}")
+
+        rec_dict = asdict(rec)
+        if existing_idx is not None:
+            self.data["patches"][existing_idx] = rec_dict
+        else:
+            self.data["patches"].append(rec_dict)
+
+        # Recompute cumulative totals and deduplicated candidate set
+        cum_n = self.cumulative_n_searched()
+        self.data["cumulative_n_searched"] = cum_n
+        self.data["cumulative_log10_fap_threshold"] = bonferroni_log10_fap_threshold(cum_n)
+        known = set(self.data.get("known_candidate_ids", []))
+        for p in self.data["patches"]:
+            for cid in p.get("surviving_ids", []):
+                known.add(str(cid))
+        self.data["known_candidate_ids"] = sorted(known)
+        self.data["updated_at"] = utc_now()
+
+    def save(self) -> None:
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(
+            json.dumps(self.data, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+
+    def render_ledger_markdown(self) -> str:
+        lines = [
+            "# ZTF DR24 HATS Exploration Ledger",
+            "",
+            f"- **Last updated**: `{self.data['updated_at']}`",
+            f"- **Total patches recorded**: `{len(self.patches)}`",
+            f"- **Cumulative stars searched**: `{self.data['cumulative_n_searched']}`",
+            f"- **Cumulative Bonferroni threshold**: `log10_fap < {self.data['cumulative_log10_fap_threshold']:.1f}`",
+            f"- **Unique surviving candidate IDs**: `{len(self.data.get('known_candidate_ids', []))}`",
+            "",
+            "| Patch ID | Partition | Center (RA, Dec) | Radius | Algorithm | Filter | Searched | Patch Thr. | Cum. N | Flagged | Surviving | Status |",
+            "|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---|",
+        ]
+        for p in self.patches:
+            part = f"({p['partition'][0]},{p['partition'][1]},{p['partition'][2]})"
+            lines.append(
+                f"| `{p['patch_id']}` | `{part}` | `({p['ra_deg']:.4f}, {p['dec_deg']:+.4f})` | "
+                f"`{p['radius_deg']:.2f}°` | `{p['algorithm']}` | `{p['quality_filter']}` | "
+                f"{p['n_searched']} | `{p['patch_log10_fap_threshold']:.1f}` | "
+                f"{p['cumulative_n_searched']} | {p['n_flagged']} | {p['n_candidates']} | `{p['status']}` |"
+            )
+        lines.append("")
+        return "\n".join(lines)

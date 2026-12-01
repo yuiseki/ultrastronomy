@@ -49,6 +49,7 @@ Open the `SKILL.md` before acting. Do not work from the name and description alo
 | A command refused, failed, or has been silent for long | `.agents/skills/ultra-troubleshoot/SKILL.md` |
 | Telling the person what is happening or what the run showed | `.agents/skills/ultra-explain/SKILL.md` |
 | Following up a flagged object, writing a candidate file, or asked how to report one | `.agents/skills/ultra-follow-up/SKILL.md` and `docs/discovery.md` |
+| Running continuous autonomous Exploratory Discovery across unexplored ZTF DR24 HATS regions and managing `HUMAN_QUEUE.md` | `.agents/skills/ultra-autonomous-discovery/SKILL.md` |
 | Validating a variable-star candidate with ATLAS Forced Photometry (c/o bands) | `.agents/skills/ultra-atlas-photometry/SKILL.md` |
 | Asked where a mission stands, or how runs compare | `.agents/skills/ultra-read-results/SKILL.md` |
 | Asked to check someone else's record or a pull request that adds one | `.agents/skills/ultra-verify-record/SKILL.md` |
