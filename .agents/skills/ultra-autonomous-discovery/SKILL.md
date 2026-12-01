@@ -44,8 +44,8 @@ Never conflate these four orthogonal states:
    - (c) **Low alias/blending risk** (far from daily/lunar aliases, isolated in Gaia DR3 within `7"`–`17"`)
    - (d) **Ease of independent validation** (suitable brightness `12–17.5 mag` and declination for ATLAS `c`/`o`, TESS, or ASAS-SN)
    - (e) **Relatively clear physical classification** (CMD position, morphology, colour)
-5. **Selective deep follow-up**: Reserve detailed physical characterization, archival cutouts, and independent-archive validation for top-ranked novelty candidates.
-6. **Non-blocking queueing**: Append human-gated requests (ATLAS photometry or VSX review) to `HUMAN_QUEUE.md` and move on to the next candidate or unexplored patch.
+5. **Selective deep follow-up & non-blocking ATLAS machine queue**: Reserve detailed physical characterization, archival cutouts, and independent-archive validation for top-ranked novelty candidates. Once a candidate passes novelty screening and ZTF `catflags == 0` quality/period verification, lock its ATLAS validation `plan.md`, submit a deduplicated ATLAS Forced Photometry request via `src/ultrastronomy/atlas_queue.py`, record its Task ID in `studies/atlas-job-queue.json` (machine-managed queue, NOT `HUMAN_QUEUE.md`), and immediately continue exploring other regions while periodically polling completed tasks.
+6. **Human queue strictly for scientific review & external submission**: Use `HUMAN_QUEUE.md` exclusively for human scientific review and external catalogue submissions (e.g., AAVSO VSX dossiers). Never submit externally, create accounts, or wait for human response before advancing to the next patch.
 7. **Handling prior-reported stars**: Remove prior-reported stars (including unperiodized ML classifications such as Arévalo+ 2026) from the **first-slot novelty priority queue**, while **preserving their scientific support state and research records** (never mislabel them as negative results or discard their dossiers).
 
 ## Success

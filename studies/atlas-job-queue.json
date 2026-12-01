@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-01T13:13:04Z",
+  "jobs": [
+    {
+      "job_key": "gaia-4408556953212027520-reduced",
+      "gaia_dr3_id": "4408556953212027520",
+      "ztf_id": "ZTFDR-430213200005392",
+      "ra_j2000": 244.123523,
+      "dec_j2000": 0.674412,
+      "mjd_min": 57800.0,
+      "use_reduced": true,
+      "plan_path": "studies/2026-12-01-ztfdr-430213200005392-atlas-validation/plan.md",
+      "status": "validated",
+      "task_id": 5424357,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5424357/",
+      "result_url": "https://fallingstar-data.com/forcedphot/static/results/job5424357.txt",
+      "local_file": "/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job5424357.txt",
+      "sha256": "2d523e9bc66972e5",
+      "validation_study": "studies/2026-12-01-ztfdr-430213200005392-atlas-validation",
+      "verdict": "independently_supported",
+      "submitted_at": null,
+      "completed_at": "2026-12-01T10:36:05Z",
+      "notes": "Pre-existing validated task; prior ML classification in Arevalo+2026 (HQ-001 on hold for first VSX slot).",
+      "updated_at": "2026-12-01T13:13:03Z"
+    },
+    {
+      "job_key": "gaia-4408609661049194368-reduced",
+      "gaia_dr3_id": "4408609661049194368",
+      "ztf_id": "ZTFDR-430213100003325",
+      "ra_j2000": 245.359139,
+      "dec_j2000": 0.812494,
+      "mjd_min": 57200.0,
+      "use_reduced": true,
+      "plan_path": "studies/2026-12-01-ztfdr-430213100003325-atlas-validation/plan.md",
+      "status": "submitted",
+      "task_id": 5424960,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5424960/",
+      "result_url": null,
+      "local_file": null,
+      "sha256": null,
+      "validation_study": null,
+      "verdict": null,
+      "submitted_at": "2026-12-01T13:13:04Z",
+      "completed_at": null,
+      "notes": "Zero-prior novelty candidate from hats-n5-7831-p006 (P=0.663738 d, r=16.42, Arevalo+2026=nonvar-star). Submitted under blanket ATLAS API pre-approval.",
+      "updated_at": "2026-12-01T13:13:04Z"
+    }
+  ]
+}
