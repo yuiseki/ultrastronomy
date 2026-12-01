@@ -296,6 +296,16 @@ def cmd_results(a) -> int:
     return 0
 
 
+def cmd_candidates(a) -> int:
+    """Check the structure of a candidate file: states, transitions, evidence."""
+    from .candidates import problems
+    found = problems(read_json(Path(a.file)))
+    for p in found:
+        print(p)
+    print("ok" if not found else f"{len(found)} problems")
+    return 1 if found else 0
+
+
 def cmd_demo(a) -> int:
     """The whole pipeline on synthetic data: no network, nothing to install beyond this package."""
     run = Path(a.runs_dir) / f"demo-seed{a.seed}"
@@ -398,6 +408,10 @@ def main(argv=None) -> int:
     s.add_argument("--contributions-dir", default="contributions")
     s.add_argument("--write", action="store_true", help="write RESULTS.md instead of printing")
     s.set_defaults(fn=cmd_results)
+
+    s = sub.add_parser("candidates", help="check a candidate file: states, transitions and evidence")
+    s.add_argument("file")
+    s.set_defaults(fn=cmd_candidates)
 
     a = p.parse_args(argv)
     return a.fn(a)
