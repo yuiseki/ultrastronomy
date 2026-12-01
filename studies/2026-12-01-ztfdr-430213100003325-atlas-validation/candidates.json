@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ZTFDR-430213100003325",
+    "origin": "studies/2026-12-01-hats-n5-7831-p006",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T12:47:36Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-hats-n5-7831-p006/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band n=545, P=0.663738 d, log10_fap=-40.324"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T12:47:36Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-ztfdr-430213100003325-novelty-validation/evidence/novelty-validation.json: ZTF g-band exact match P=0.663738 d (log10_fap=-7.935), 5 comparison stars constant, zero prior variability reports across live VSX, SIMBAD, VizieR (36 tables; Arevalo+2026=nonvar-star), arXiv, OpenAlex, and web search."
+          }
+        ]
+      },
+      {
+        "state": "independently_supported",
+        "at": "2026-12-01T13:52:44Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "external",
+            "source": "ATLAS Forced Photometry Task 5424960 (sha256=f1a80abb1fe12fc4): o-band n=3323 blind periods2 P=0.662922 d log10_fap=-20.645 (match=exact) and 5-MAD n=3297 P=0.663713 d log10_fap=-28.913 (match=exact); c-band n=798 blind P=0.668060 d log10_fap=-7.432 (match=exact).",
+            "url": "https://fallingstar-data.com/forcedphot/queue/5424960/"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -19,6 +19,7 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 
 | Queue ID | Target Identifier | Scientific State | Prior Lit. / External Reg. | Action Required | Priority | Queue Status |
 |---|---|---|---|---|---|---|
+| `HQ-002` | `Gaia DR3 4408609661049194368` (`ZTFDR-430213100003325`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 36 tables; Arévalo+ 2026=`nonvar-star`) | **VSX First-Slot Submission Review** (ZTF `r`/`g` + ATLAS Task `5424960` `o`/`c` all blindly recovered $P = 0.6637\text{ d}$) | **High (#1 First-Slot)** | `pending_human` |
 | `HQ-001` | `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`) | `independently_supported` | Not in VSX/SIMBAD; prior ML class in Arévalo+ 2026 (no period) | VSX submission review (first-slot selection **on hold** while prioritizing higher-novelty unreported candidates) | **Medium (On Hold)** | `on_hold` |
 
 *(Note: `HQ-002` — ATLAS Forced Photometry for zero-prior candidate `Gaia DR3 4408609661049194368` — was moved to the machine-managed queue `studies/atlas-job-queue.json` under blanket ATLAS API pre-approval. Once ATLAS validation completes, a VSX human-review item will be opened here.)*
