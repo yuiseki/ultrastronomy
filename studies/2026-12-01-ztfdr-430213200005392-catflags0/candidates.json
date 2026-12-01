@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ZTFDR-430213200005392",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-hats-exploratory-discovery/evidence/discovery_summary.json: r-band mask_32768 (n=560) P=0.634616 d, log10_fap=-47.226"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-hats-exploratory-discovery/candidates.json: passed pre-registered automatic checks"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-01T09:12:28Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-01-ztfdr-430213200005392-catflags0/evidence/period-analysis.json: ZTF DR24 HATS catflags==0 (MD5-verified): r n=560 P=0.634616 d log10_fap=-47.226; g n=332 P=0.634615 d log10_fap=-14.282. Remains unresolved pending non-ZTF independent photometry and astrometric/finding-chart checks."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "computed_at": "2026-12-01T09:12:28Z",
+  "baseline_commit": "7a2a184aa32a31df26f94cfd553095c80d79a553",
+  "baseline_study": "studies/2026-12-01-hats-exploratory-discovery",
+  "dataset": "ZTF DR24",
+  "dataset_doi": "10.26131/IRSA598",
+  "partition": "dataset/Norder=5/Dir=0/Npix=7831/part0.snappy.parquet",
+  "partition_md5_expected": "2d54ffe8a0fddf7bef216bf863421fe5",
+  "partition_md5_verified": true,
+  "time_convention": "lightcurve.hmjd = HJD - 2400000.5 (Heliocentric Modified Julian Date)",
+  "until_hmjd": 61041.0,
+  "sql_query": "SELECT objectid, filterid, fieldid, rcid, objra, objdec, nepochs, lightcurve.hmjd AS hmjd, lightcurve.mag AS mag, lightcurve.magerr AS magerr, lightcurve.catflags AS catflags FROM read_parquet('/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7831/part0.snappy.parquet') WHERE objectid IN (430213200005392, 430113200003532)",
+  "objects": {
+    "r": {
+      "oid": 430213200005392,
+      "filterid": 2,
+      "objra": 244.12347412109375,
+      "objdec": 0.6744053959846497,
+      "nepochs_dr24": 614
+    },
+    "g": {
+      "oid": 430113200003532,
+      "filterid": 1,
+      "objra": 244.12347412109375,
+      "objdec": 0.6744059920310974,
+      "nepochs_dr24": 367
+    }
+  }
+}

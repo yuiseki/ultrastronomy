@@ -1,0 +1,38 @@
+{
+  "computed_at": "2026-12-01T09:12:28Z",
+  "until_hmjd": 61041.0,
+  "bands": {
+    "r": {
+      "oid": "ZTFDR-430213200005392",
+      "n_dr24_total": 614,
+      "n_unfiltered_cut": 614,
+      "n_mask_32768_cut": 560,
+      "n_catflags_zero_cut": 560,
+      "dropped_from_mask_to_zero": 0,
+      "catflags_counts_dr24_total": {
+        "0": 560,
+        "32768": 54
+      },
+      "catflags_counts_hmjd_cut": {
+        "0": 560,
+        "32768": 54
+      }
+    },
+    "g": {
+      "oid": "ZTFDR-430113200003532",
+      "n_dr24_total": 367,
+      "n_unfiltered_cut": 367,
+      "n_mask_32768_cut": 332,
+      "n_catflags_zero_cut": 332,
+      "dropped_from_mask_to_zero": 0,
+      "catflags_counts_dr24_total": {
+        "0": 332,
+        "32768": 35
+      },
+      "catflags_counts_hmjd_cut": {
+        "0": 332,
+        "32768": 35
+      }
+    }
+  }
+}
