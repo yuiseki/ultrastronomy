@@ -1,0 +1,67 @@
+{
+  "computed_at": "2026-12-01T09:51:38Z",
+  "target": {
+    "gaia_dr3": "4408556953212027520",
+    "ztf_r": "ZTFDR-430213200005392",
+    "ra_j2000": 244.123523,
+    "dec_j2000": 0.674412
+  },
+  "surveys": {
+    "ATLAS": {
+      "forced_photometry_status": 403,
+      "forced_photometry_available_anonymously": false,
+      "reason": "HTTPError 403: {\"detail\":\"You do not have permission to perform this action.\"}",
+      "heinze2018_variable_catalogue_10arcsec": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F241%2Ftable4&-c=244.123523+%2B0.674412&-c.rs=10.0&-out.max=10",
+        "sha256": "a0b078507d9ea04289b009e9ce9139ded2d50fe16e523b0634cf45286a610151",
+        "n_rows": 0
+      }
+    },
+    "ASAS-SN": {
+      "skypatrol_precomputed_status": 200,
+      "skypatrol_precomputed_count": 0,
+      "variable_catalogue_17arcsec": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=244.123523+%2B0.674412&-c.rs=17.0&-out.max=10",
+        "sha256": "07fa57094f1fd681108efb085651d14967b60b9091c3c406edc6ab443a88b252",
+        "n_rows": 0
+      },
+      "depth_note": "ZTF g=18.23 is near/below typical ASAS-SN g/V detection limit (~16.5-18.0 mag)."
+    },
+    "TESS_TGLC": {
+      "tesscut_url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=244.123523&dec=0.674412",
+      "tesscut_status": 200,
+      "sectors": [],
+      "available": false,
+      "reason": "Zero TESS sectors cover (RA=244.1235, Dec=+0.6744) in MAST TESSCut."
+    },
+    "Gaia_DR3_Epoch_Photometry": {
+      "varflag": "NOT_AVAILABLE",
+      "varisum_matches": 0,
+      "datalink_status": 200,
+      "datalink_note": "Not released in Gaia DR3 epoch photometry (VarFlag=NOT_AVAILABLE) and ESA archive returned HTML maintenance page."
+    },
+    "NEOWISE_R": {
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync?QUERY=SELECT+mjd%2C+w1mpro%2C+w1sigmpro%2C+qual_frame%2C+saa_sep%2C+moon_masked+FROM+neowiser_p1bs_psd+WHERE+CONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+244.123523%2C+0.674412%2C+0.000833%29%29%3D1&FORMAT=csv",
+      "status": 200,
+      "error": null,
+      "sha256": "d713233fae185d66338197c5aa6ffa3d2bc0dc26927ce2d497978a11e255a8f5",
+      "n_total": 288,
+      "n_good_w1": 281,
+      "periods2_w1": {
+        "period": 0.257625,
+        "log10_fap": -0.003,
+        "n_points": 281
+      },
+      "match": "none"
+    },
+    "PanSTARRS1_DR2": {
+      "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.json?ra=244.123523&dec=0.674412&radius=0.001&pagesize=500",
+      "sha256": "f6875f56e81d28cc7c3b09c78985ce339ae2ad66d9dbb32e0458e87102a34c20",
+      "status": 200,
+      "n_raw_detections": 84,
+      "n_clean_psfQF_ge_0_85": 81,
+      "time_scale": "MJD (UTC, obsTime)",
+      "available": true
+    }
+  }
+}

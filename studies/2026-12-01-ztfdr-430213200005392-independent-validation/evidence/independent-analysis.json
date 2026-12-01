@@ -1,0 +1,179 @@
+{
+  "computed_at": "2026-12-01T09:51:38Z",
+  "target_periods_days": {
+    "P": 0.634616,
+    "2P": 1.269232
+  },
+  "panstarrs1_dr2": {
+    "n_clean": 81,
+    "span_days": 1802.01,
+    "rayleigh_resolution_d": 0.0002235,
+    "median_magerr": 0.0053,
+    "by_band": {
+      "g": {
+        "n": 12,
+        "median_mag": 18.1562,
+        "median_err_mag": 0.0115,
+        "iqr_mag": 0.0427,
+        "span_days": 1126.91,
+        "fourier_1_at_P": {
+          "n_harmonics": 1,
+          "wrms_mag": 0.01958,
+          "chi2_const": 51.91,
+          "chi2_model": 32.57,
+          "delta_chi2": 19.35,
+          "dof": 9,
+          "reduced_chi2": 3.619,
+          "model_amplitude_mag": 0.0415
+        },
+        "fourier_2_at_2P": {
+          "n_harmonics": 2,
+          "wrms_mag": 0.01908,
+          "chi2_const": 51.91,
+          "chi2_model": 30.92,
+          "delta_chi2": 21.0,
+          "dof": 7,
+          "reduced_chi2": 4.417,
+          "model_amplitude_mag": 0.0814
+        }
+      },
+      "i": {
+        "n": 23,
+        "median_mag": 16.0366,
+        "median_err_mag": 0.0035,
+        "iqr_mag": 0.059,
+        "span_days": 1473.04,
+        "fourier_1_at_P": {
+          "n_harmonics": 1,
+          "wrms_mag": 0.0805,
+          "chi2_const": 12701.68,
+          "chi2_model": 12020.5,
+          "delta_chi2": 681.18,
+          "dof": 20,
+          "reduced_chi2": 601.025,
+          "model_amplitude_mag": 0.0506
+        },
+        "fourier_2_at_2P": {
+          "n_harmonics": 2,
+          "wrms_mag": 0.0799,
+          "chi2_const": 12701.68,
+          "chi2_model": 11842.24,
+          "delta_chi2": 859.44,
+          "dof": 18,
+          "reduced_chi2": 657.902,
+          "model_amplitude_mag": 0.0665
+        }
+      },
+      "r": {
+        "n": 18,
+        "median_mag": 16.9289,
+        "median_err_mag": 0.0054,
+        "iqr_mag": 0.0479,
+        "span_days": 1464.86,
+        "fourier_1_at_P": {
+          "n_harmonics": 1,
+          "wrms_mag": 0.05073,
+          "chi2_const": 2245.35,
+          "chi2_model": 1563.32,
+          "delta_chi2": 682.03,
+          "dof": 15,
+          "reduced_chi2": 104.221,
+          "model_amplitude_mag": 0.1042
+        },
+        "fourier_2_at_2P": {
+          "n_harmonics": 2,
+          "wrms_mag": 0.05042,
+          "chi2_const": 2245.35,
+          "chi2_model": 1544.07,
+          "delta_chi2": 701.27,
+          "dof": 13,
+          "reduced_chi2": 118.775,
+          "model_amplitude_mag": 0.1154
+        }
+      },
+      "y": {
+        "n": 12,
+        "median_mag": 15.3349,
+        "median_err_mag": 0.0065,
+        "iqr_mag": 0.0597,
+        "span_days": 1287.58,
+        "fourier_1_at_P": {
+          "n_harmonics": 1,
+          "wrms_mag": 0.02965,
+          "chi2_const": 284.77,
+          "chi2_model": 250.87,
+          "delta_chi2": 33.89,
+          "dof": 9,
+          "reduced_chi2": 27.875,
+          "model_amplitude_mag": 0.0365
+        },
+        "fourier_2_at_2P": {
+          "n_harmonics": 2,
+          "wrms_mag": 0.0205,
+          "chi2_const": 284.77,
+          "chi2_model": 119.86,
+          "delta_chi2": 164.91,
+          "dof": 7,
+          "reduced_chi2": 17.122,
+          "model_amplitude_mag": 0.522
+        }
+      },
+      "z": {
+        "n": 16,
+        "median_mag": 15.5735,
+        "median_err_mag": 0.0044,
+        "iqr_mag": 0.0269,
+        "span_days": 1460.02,
+        "fourier_1_at_P": {
+          "n_harmonics": 1,
+          "wrms_mag": 0.02052,
+          "chi2_const": 391.72,
+          "chi2_model": 351.14,
+          "delta_chi2": 40.57,
+          "dof": 13,
+          "reduced_chi2": 27.011,
+          "model_amplitude_mag": 0.0186
+        },
+        "fourier_2_at_2P": {
+          "n_harmonics": 2,
+          "wrms_mag": 0.01926,
+          "chi2_const": 391.72,
+          "chi2_model": 309.39,
+          "delta_chi2": 82.33,
+          "dof": 11,
+          "reduced_chi2": 28.126,
+          "model_amplitude_mag": 0.04
+        }
+      }
+    },
+    "combined_demeaned_all_bands": {
+      "n_points": 81,
+      "periods2_blind": {
+        "period": 0.251162,
+        "log10_fap": -0.0,
+        "n_points": 81
+      },
+      "periods2_match": "none",
+      "targeted_fourier_1_at_P": {
+        "n_harmonics": 1,
+        "wrms_mag": 0.06384,
+        "chi2_const": 15841.02,
+        "chi2_model": 14944.52,
+        "delta_chi2": 896.5,
+        "dof": 78,
+        "reduced_chi2": 191.596,
+        "model_amplitude_mag": 0.0437
+      },
+      "targeted_fourier_2_at_2P": {
+        "n_harmonics": 2,
+        "wrms_mag": 0.06366,
+        "chi2_const": 15841.02,
+        "chi2_model": 14859.78,
+        "delta_chi2": 981.24,
+        "dof": 76,
+        "reduced_chi2": 195.523,
+        "model_amplitude_mag": 0.0493
+      }
+    }
+  }
+}
