@@ -16,9 +16,9 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 
 ## Queue Summary
 
-| Queue ID | Target Identifier | Scientific State | External Reg. | Action Required | Priority | Queue Status |
+| Queue ID | Target Identifier | Scientific State | Prior Lit. / External Reg. | Action Required | Priority | Queue Status |
 |---|---|---|---|---|---|---|
-| `HQ-001` | `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`) | `independently_supported` | Not in VSX/SIMBAD; prior ML class in Arévalo+ 2026 | VSX submission review & optional manual submission | **High** | `pending_human` |
+| `HQ-001` | `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`) | `independently_supported` | Not in VSX/SIMBAD; prior ML class in Arévalo+ 2026 (no period) | VSX submission review (first-slot selection **on hold** while prioritizing higher-novelty unreported candidates) | **Medium (On Hold)** | `on_hold` |
 
 ---
 
@@ -56,8 +56,8 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
   - Seasonal Stability: `studies/2026-12-01-ztfdr-430213200005392-seasonal-stability/report.md`
   - Gaia Identification: `studies/2026-12-01-ztfdr-430213200005392-gaia-id/report.md`
   - ZTF `catflags == 0`: `studies/2026-12-01-ztfdr-430213200005392-catflags0/report.md`
-- **Priority**: High
-- **Status**: `pending_human`
+- **Priority**: Medium (On Hold for VSX first-slot selection; dossier and `independently_supported` scientific state are fully preserved while breadth-first search seeks candidates with zero prior variability reports)
+- **Status**: `on_hold`
 
 ---
 

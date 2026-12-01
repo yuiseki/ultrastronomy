@@ -32,10 +32,18 @@
       ],
       "status": "completed",
       "checkpoint": {
-        "last_completed_stage": "vsx_dossier_queued",
+        "last_completed_stage": "vsx_dossier_on_hold_first_slot",
         "queue_id": "HQ-001"
       },
-      "recorded_at": "2026-12-01T08:02:42Z"
+      "recorded_at": "2026-12-01T08:02:42Z",
+      "novelty_candidate_ids": [],
+      "prior_reported_ids": [
+        "ZTFDR-430213200005392"
+      ]
     }
+  ],
+  "novelty_candidate_ids": [],
+  "prior_reported_ids": [
+    "ZTFDR-430213200005392"
   ]
 }

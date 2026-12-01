@@ -53,6 +53,8 @@ class PatchRecord:
     n_candidates: int
     n_rejected: int
     surviving_ids: list[str] = field(default_factory=list)
+    novelty_candidate_ids: list[str] = field(default_factory=list)
+    prior_reported_ids: list[str] = field(default_factory=list)
     status: str = "completed"  # "in_progress" | "completed"
     checkpoint: dict[str, Any] = field(default_factory=dict)
     recorded_at: str = field(default_factory=utc_now)
@@ -127,10 +129,18 @@ class ExplorationRegistry:
         self.data["cumulative_n_searched"] = cum_n
         self.data["cumulative_log10_fap_threshold"] = bonferroni_log10_fap_threshold(cum_n)
         known = set(self.data.get("known_candidate_ids", []))
+        novelty_ids = set()
+        prior_ids = set()
         for p in self.data["patches"]:
             for cid in p.get("surviving_ids", []):
                 known.add(str(cid))
+            for cid in p.get("novelty_candidate_ids", []):
+                novelty_ids.add(str(cid))
+            for cid in p.get("prior_reported_ids", []):
+                prior_ids.add(str(cid))
         self.data["known_candidate_ids"] = sorted(known)
+        self.data["novelty_candidate_ids"] = sorted(novelty_ids)
+        self.data["prior_reported_ids"] = sorted(prior_ids)
         self.data["updated_at"] = utc_now()
 
     def save(self) -> None:
@@ -142,24 +152,29 @@ class ExplorationRegistry:
 
     def render_ledger_markdown(self) -> str:
         lines = [
-            "# ZTF DR24 HATS Exploration Ledger",
+            "# ZTF DR24 HATS Exploration Ledger (Novelty-First Breadth-First)",
             "",
+            "- **Exploration strategy**: Priority-based breadth-first search prioritizing candidates with no prior variability/period/classification reports for the scarce first AAVSO VSX submission slot.",
             f"- **Last updated**: `{self.data['updated_at']}`",
             f"- **Total patches recorded**: `{len(self.patches)}`",
             f"- **Cumulative stars searched**: `{self.data['cumulative_n_searched']}`",
             f"- **Cumulative Bonferroni threshold**: `log10_fap < {self.data['cumulative_log10_fap_threshold']:.1f}`",
-            f"- **Unique surviving candidate IDs**: `{len(self.data.get('known_candidate_ids', []))}`",
+            f"- **Unique surviving candidate IDs (all)**: `{len(self.data.get('known_candidate_ids', []))}`",
+            f"- **High-novelty candidates (no prior report in searched catalogues)**: `{len(self.data.get('novelty_candidate_ids', []))}`",
+            f"- **Prior-reported candidates (scientific state preserved, deprioritized for first VSX slot)**: `{len(self.data.get('prior_reported_ids', []))}`",
             "",
-            "| Patch ID | Partition | Center (RA, Dec) | Radius | Algorithm | Filter | Searched | Patch Thr. | Cum. N | Flagged | Surviving | Status |",
-            "|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---|",
+            "| Patch ID | Partition | Center (RA, Dec) | Radius | Algorithm | Filter | Searched | Patch Thr. | Cum. N | Flagged | Novelty | Prior-Rep. | Status |",
+            "|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---|",
         ]
         for p in self.patches:
             part = f"({p['partition'][0]},{p['partition'][1]},{p['partition'][2]})"
+            n_nov = len(p.get("novelty_candidate_ids", []))
+            n_pri = len(p.get("prior_reported_ids", []))
             lines.append(
                 f"| `{p['patch_id']}` | `{part}` | `({p['ra_deg']:.4f}, {p['dec_deg']:+.4f})` | "
                 f"`{p['radius_deg']:.2f}°` | `{p['algorithm']}` | `{p['quality_filter']}` | "
                 f"{p['n_searched']} | `{p['patch_log10_fap_threshold']:.1f}` | "
-                f"{p['cumulative_n_searched']} | {p['n_flagged']} | {p['n_candidates']} | `{p['status']}` |"
+                f"{p['cumulative_n_searched']} | {p['n_flagged']} | {n_nov} | {n_pri} | `{p['status']}` |"
             )
         lines.append("")
         return "\n".join(lines)
