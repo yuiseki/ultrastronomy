@@ -1,0 +1,287 @@
+[
+  {
+    "id": "ZTFDR-430213200003248",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200003248 (ra=244.261322, dec=0.837405, r_med=13.891, n=560): periods2 P=0.490382 d, log10_fap=-8.929 < -8"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "automatic check: within 2% of 1/2 day (0.500000 d)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-430213200003262",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200003262 (ra=244.284378, dec=0.836651, r_med=15.139, n=560): periods2 P=0.490353 d, log10_fap=-9.552 < -8"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "automatic check: within 2% of 1/2 day (0.500000 d)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-430213200003504",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200003504 (ra=244.214142, dec=0.818623, r_med=14.056, n=560): periods2 P=0.249328 d, log10_fap=-9.225 < -8"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "automatic check: within 2% of 1/4 day (0.250000 d)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-430213200003786",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200003786 (ra=244.341721, dec=0.795655, r_med=14.719, n=560): periods2 P=0.490353 d, log10_fap=-9.435 < -8"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "automatic check: within 2% of 1/2 day (0.500000 d)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-430213200004396",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200004396 (ra=244.386093, dec=0.747628, r_med=14.246, n=560): periods2 P=0.490353 d, log10_fap=-9.079 < -8"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "automatic check: within 2% of 1/2 day (0.500000 d)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-430213200004431",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200004431 (ra=244.332047, dec=0.744536, r_med=13.660, n=560): periods2 P=0.490353 d, log10_fap=-8.854 < -8"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "automatic check: within 2% of 1/2 day (0.500000 d)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-430213200004913",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200004913 (ra=244.305511, dec=0.709793, r_med=13.642, n=560): periods2 P=0.490353 d, log10_fap=-8.27 < -8"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "automatic check: within 2% of 1/2 day (0.500000 d)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-430213200005392",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200005392 (ra=244.123474, dec=0.674405, r_med=16.821, n=560): periods2 P=0.634616 d, log10_fap=-47.226 < -8"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "passed automatic checks: n=560 >= 100, outside 2% alias tolerance (f=1.575756 c/d), min_vsx=321.64\", no brighter ZTF neighbour within 5\""
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "Offline ZTF DR24 HATS g-band ZTFDR-430113200003532 (n=332): P=0.634615 d, log10_fap=-14.282, match=exact (same telescope, other filter)"
+          },
+          {
+            "kind": "external",
+            "source": "Not in VSX (30\"), Chen+2020 (5\"), or Gaia DR3 varisum (5\"); needs non-ZTF survey check",
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=244.123474+%2B0.674405&-c.rs=5&-out.max=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-430213200006588",
+    "origin": "studies/2026-12-01-hats-exploratory-discovery",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "ZTF DR24 HATS Norder=5/Dir=0/Npix=7831 (DOI 10.26131/IRSA598), ZTFDR-430213200006588 (ra=244.229019, dec=0.585101, r_med=15.545, n=560): periods2 P=0.199566 d, log10_fap=-14.231 < -8"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-01T08:02:42Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "automatic check: within 2% of 1/5 day (0.200000 d)"
+          }
+        ]
+      }
+    ]
+  }
+]
