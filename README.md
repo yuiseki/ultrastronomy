@@ -4,7 +4,7 @@ An open-source harness and skill collection that lets anyone contribute to astro
 
 SETI@home put idle computers to work on a search. ultrastronomy is for idle AI usage: point your agent at this repository, give it a budget, and it carries out a small, checkable piece of research on public sky data and leaves a record others can verify.
 
-It is early. The three missions so far re-find known objects, to measure how well each search works; that is the first stage toward discovery, not the goal. [docs/discovery.md](docs/discovery.md) has the stages, what a search must show before it is used on unknown objects, and where each stands.
+It runs two tracks. Rediscovery re-finds known objects to measure how well a search works; any participant can run it. Exploratory discovery searches unexplored sky for periodic variable stars that no catalogue lists, validates them with independent data, and prepares what a person needs to submit one to a catalogue. How both are done: [docs/research-workflow.md](docs/research-workflow.md).
 
 ## What a run does
 
@@ -35,7 +35,7 @@ The agent writes a plan, locks it, makes about 50 small requests to public astro
 
 ## What your agent can and cannot do
 
-It can run the mission, explain what the numbers mean, and write down what it infers and what nobody checked.
+It can run a rediscovery mission, explore sky patches, check flagged stars against catalogues and independent data, explain what the numbers mean, and write down what it infers and what nobody checked. It cannot submit anything to a catalogue or record that a catalogue accepted something: those are a person's acts.
 
 The harness is built so that an agent following the steps cannot get these wrong by accident: the verdict is computed by the program, the plan is hashed before data is read, the measured part of the report is text the program wrote, and the gates recompute every number from the data before a record can be exported.
 
@@ -51,17 +51,17 @@ The harness does not make a record trustworthy on its own. Files on a participan
 - A pull request that adds a record is re-downloaded and recomputed by CI, using the code of the main branch and not the code in the pull request.
 - `supported`, `rejected` and `undecided` are all results. A run that finds the screen does not work is kept.
 
-"An AI found something" and "a finding was confirmed" are different statements. Nothing in this repository makes the second one.
+"An AI found something" and "a finding was confirmed" are different statements. Exploratory studies are not recomputed by the gates: they carry their own `reproduce.py`, a plan committed before the independent data, and a candidate file whose states `uv run ultra candidates` checks for structure. Confirmation is a registering body's, not this repository's.
 
 ## Where it stands
 
 [RESULTS.md](RESULTS.md) is generated from the contributed records and cannot be edited by hand without a test failing.
 
-For the periods mission it has one run: a plain period search finds about a third of the variable stars that other telescopes catalogued, and all of those ZTF catalogued itself. How often it flags an ordinary star is not settled, and is what more runs would measure.
+What happened, with commits: [docs/history.md](docs/history.md).
 
-For the transients mission it has two runs. The screen keeps about three quarters of the known objects and almost none of the bulk of the alert stream, and two catalogue flags about the host galaxy do that just as well as the full screen: the light-curve criteria add nothing this sample can show.
+Rediscovery. Four records of the first period search and one of the second: the search re-finds about half of the variable stars other telescopes catalogued, and the uncatalogued stars it flags sit mostly at the observing schedule's one day and the Moon's month. That finding produced the second version, which masks those frequencies. Two records of the transients screen: two catalogue flags about the host galaxy do as well as the full screen.
 
-Both missions have mostly measured their own method and found it wanting, which is what a rediscovery test is for.
+Exploratory discovery. From 2026-12-01, on a local copy of ZTF DR24: 13 sky patches, 10,859 stars searched. Four stars that no catalogue checked lists as variable have had their ZTF period recovered blind in ATLAS forced photometry (`independently_supported`); two more ATLAS validations are pending. One of the four, Gaia DR3 4408522284236062592, was submitted to the AAVSO VSX by the maintainer on 2026-12-01 and is awaiting moderation. Nothing has been accepted by a catalogue yet. The human actions are in [HUMAN_QUEUE.md](HUMAN_QUEUE.md); open problems with the ledgers in [studies/LEDGER_ISSUES.md](studies/LEDGER_ISSUES.md).
 
 ## Contribute
 
@@ -74,8 +74,8 @@ When the gates pass, `uv run ultra export runs/<name>` copies the record (no raw
 ## Status
 
 - Review: the gates have been attacked three times by other agents and broken three times: 24 of 31 edited records passed the first version, then 9 of 10, then 8 of 10. Each case that can be closed locally is now a test. The fourth version has not been attacked. Expect it to break. What a determined forger can still do is listed in [docs/design.md](docs/design.md).
-- Agents: a full run has been completed by a Claude Code subagent, by OpenCode with a free model, and by Qoder, once each. Codex and Gemini CLI have not been tried. The skills follow the [Agent Skills specification](https://agentskills.io/specification) and the entry point is a plain `AGENTS.md`. `CLAUDE.md` and `.claude/skills` only point Claude Code at `AGENTS.md` and `.agents/skills`; they hold nothing of their own.
-- Missions: two. `ztf-known-periods` is the one to start with.
+- Agents: rediscovery runs have been completed by Claude Code, by OpenCode with a free model, and by Qoder. The exploratory studies of 2026-12-01 and 02 were made by agents working for the maintainer. Codex and Gemini CLI have not been tried. The skills follow the [Agent Skills specification](https://agentskills.io/specification) and the entry point is a plain `AGENTS.md`. `CLAUDE.md` and `.claude/skills` only point Claude Code at `AGENTS.md` and `.agents/skills`; they hold nothing of their own.
+- Missions: four, listed in `AGENTS.md`. `ztf-known-periods-v2` is the one to start with.
 - Injection: uses a simplified model of when ZTF observes, not the real schedule, and ideal hosts.
 - Screen: version 1 has known weaknesses, listed in `src/ultrastronomy/score.py`, and its thresholds have not been checked against the paper they are modelled on.
 - Data: nothing from ZTF is redistributed here. Each run fetches its own from Fink.

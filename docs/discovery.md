@@ -62,7 +62,7 @@ Evidence: four verified records of `ztf-known-periods` (142 stars) and one of `z
 | Leakage | Catalogue labels never reach the search; periods compared afterwards | Holds |
 | Independent data | ZTF g band (same telescope, other filter); ASAS-SN, ATLAS, Gaia DR3 variability, TESS | Exists. Access terms and depth not yet checked per survey |
 
-Verdict: version 1 is not ready. Its flags are dominated by the observing schedule. Version 2 is plausible but tested on one pair. The search may be used for discovery once version 2 meets the criteria below on stars that no record used to design it.
+Verdict on 2026-12-01: version 1 is not suited to discovery; its flags are dominated by the observing schedule. Version 2 is plausible but tested on one pair. The criteria below decide when a confirmatory claim about version 2's performance can be made; they do not decide whether exploratory search may run (next section).
 
 ## Three distinct modes of research
 
@@ -95,13 +95,13 @@ The criteria below (formerly treated as a hard gate blocking all discovery) are 
 1. At least 50 independently catalogued variables and 50 uncatalogued stars, from at least 20 patches (so confidence intervals are narrow enough to budget follow-up).
 2. Recall on independently catalogued variables with the lower end of its 95% interval above 30 percent at the operating threshold.
 3. Among uncatalogued stars flagged at that level, at most one in five with a period inside 2 percent of a schedule or lunar alias.
-4. The threshold accounts for the number of stars searched: $10^{-(e + \log_{10} N)}$ for $N$ stars.
+4. The threshold accounts for the cumulative number of stars searched: `log10 FAP < -(5 + ceil(log10 N))` (`docs/research-workflow.md`, "Many stars, one threshold").
 
 Exploratory Discovery with `ztf-uncatalogued-periods` may begin immediately on small patches (marked `exploratory: true`), while version 2 rediscovery runs continue in parallel to meet criteria 1–4 for confirmatory claims.
 
 ## The discovery mission, as designed
 
-Name: `ztf-uncatalogued-periods`. Not implemented yet; this is the specification.
+Name: `ztf-uncatalogued-periods`. Implemented in 0196e77 (`missions/ztf-uncatalogued-periods`, `src/ultrastronomy/mission_discovery.py`). The HATS exploration since 7a2a184 uses the same search and filters on local data, outside the harness's gates. The specification as written before implementation follows.
 
 - Question: among ZTF stars of magnitude 13.5 to 19 that no VSX entry lies within 5 arcseconds of, which show a periodic signal by version 2's search at a level set for the number of stars searched?
 - Search space: random patches drawn from the plan's seed, like the period missions; all stars in each patch with at least 100 epochs in r. Budget: the plan's `max_requests`; default 15 patches.
@@ -134,12 +134,6 @@ Nine are expected to be rejected as `alias_or_schedule`. Recording that, with th
 
 Coordinates are not in the records; they are in each light curve from IRSA, which `ultra verify --refetch` downloads to `.cache/verify/<record>/`.
 
-## Handover: what to do next, in order
+## Handover of 2026-12-01 (superseded)
 
-1. Verify the pending pair `2026-12-01-sonnet-v1` and `-v2` (seed 91239114, 14 patches), held in a scratch directory outside the repository because the agent that made them was stopped before verifying. If they are not available, start a new pair. Their own measured text reports, at 10^-5: version 1 11 of 22 found and 3 of 27 flagged; version 2 11 of 22 and 0 of 27. Unverified.
-2. Collect version 2 runs on new seeds until criterion 1 holds; use OpenCode for runs (its free tier lasts). Pair each with version 1 when cheap.
-3. Write the validation study of the ten stars above as `studies/2026-12-xx-flagged-v1/`: a plan (exploratory, stated), the candidate file, the evidence. Use the g band and one non-ZTF survey. Do not change any record.
-4. Implement `ztf-uncatalogued-periods` as specified, tests first, in new modules, with the cross-match decision about Chen et al. (2020) made and stated.
-5. Only when criteria 1 to 4 hold for version 2: a confirmatory discovery run.
-
-Every step goes into `notebook/` as it happens and is committed.
+The handover list written here on 2026-12-01 has been carried out or replaced: the flagged-v1 study (d083a69), the discovery mission (0196e77) and the HATS exploration followed. The pending Sonnet pair of rediscovery runs was never verified and is not in `contributions/`. Current practice is in `docs/research-workflow.md`; what happened is in `docs/history.md`; open problems are in `studies/LEDGER_ISSUES.md`.

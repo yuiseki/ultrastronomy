@@ -35,7 +35,7 @@ A mission needs four things before any code: a list of known objects with a lice
 
 ## 4. A validation study
 
-Taking objects that a verified record flagged and checking them with data that played no part in flagging them. See `studies/README.md` and `docs/discovery.md`. A study that rejects every object is as welcome as any other.
+Exploring a sky patch, or taking objects that a record or a patch flagged and checking them with data that played no part in flagging them. See `studies/README.md` and `docs/research-workflow.md`. A study that rejects every object is as welcome as any other. A study is published by a commit like a record; for a participant other than the maintainer that is their own decision.
 
 ## Ground rules
 
@@ -43,4 +43,4 @@ Taking objects that a verified record flagged and checking them with data that p
 - No raw survey data in the repository. Each run fetches its own.
 - No secrets, tokens or personal data, in code or in records.
 - Public text is in English.
-- Nothing in the repository may state or imply that an object is newly found or confirmed.
+- Nothing in the repository may state or imply that an object is newly found or confirmed. Use the states in `docs/research-workflow.md`. A submission to a catalogue is recorded as submitted, and as accepted only with the catalogue's own identifier.

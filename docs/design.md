@@ -7,7 +7,7 @@ Let a person with an AI agent and some spare usage do a small piece of astronomy
 ## Non-goals
 
 - Announcing finds. The project searches for unknown objects once a search has been measured on known ones (`docs/discovery.md`); confirming a find is the registering body's work, and submitting is a person's.
-- A central server, accounts, a job scheduler, or a layer over AI providers. A participant uses the agent they already have.
+- A central server, accounts, a distributed job scheduler, or a layer over AI providers. A participant uses the agent they already have. (The ATLAS machine queue is a local JSON file with deduplication, polled by the agent; it is not a scheduler.)
 - Moving or pooling usage limits or credits between people. Providers' terms decide that, not this project.
 - Classifying objects. The screen ranks; classification needs spectra and people.
 - A new detection algorithm. The screen is modelled on published criteria.
@@ -23,7 +23,7 @@ Three parts, each replaceable.
 | Skills | `.agents/skills/` | Tell an agent what to do next and what the numbers mean |
 | Missions | `missions/` | A question, a list of known objects, strata, and what earlier runs found |
 
-Everything is local files. A run is a directory; a contribution is a copy of that directory without raw data. The harness has one dependency (numpy) and uses the standard library for the network.
+Everything is local files. A run is a directory; a contribution is a copy of that directory without raw data. The harness declares one dependency (numpy); the HATS exploration studies also use DuckDB, which is not yet declared (`studies/LEDGER_ISSUES.md`), and uses the standard library for the network.
 
 ## Who the harness protects against
 

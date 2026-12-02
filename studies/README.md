@@ -12,3 +12,7 @@ Follow-up of objects flagged by a search: one directory per study, `studies/<dat
 States, transitions and what each needs: `docs/discovery.md`. How to carry out a study: the `ultra-follow-up` skill.
 
 A study whose objects all end `rejected` is a result: it says what that search's flags were.
+
+Rules shared by all studies (the four states, novelty checks, the cumulative threshold, independent data, ATLAS, approvals, checkpoints) are in `docs/research-workflow.md`. Problems found in the ledgers (`exploration-registry.json`, `EXPLORATION_LEDGER.md`, `atlas-job-queue.json`, `HUMAN_QUEUE.md`) go in `LEDGER_ISSUES.md`.
+
+Rediscovery rules (`measured.md`, the three fixed report sections, no identifiers under Inferred, the announcement lint) do not apply to studies. The wording rule does: no study calls an object discovered, new or confirmed.
