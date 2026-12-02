@@ -35,6 +35,8 @@ from astropy.coordinates import EarthLocation, SkyCoord
 from astropy.time import Time
 from PIL import Image
 
+from ultrastronomy import data_paths
+
 STUDY_DIR = Path(__file__).resolve().parent
 EVIDENCE_DIR = STUDY_DIR / "evidence"
 PLOTS_DIR = STUDY_DIR / "plots"
@@ -59,13 +61,13 @@ COMPANION_WB = {
 HATS_PARQUET = Path(
     os.environ.get(
         "ULTRA_ZTF_PARQUET",
-        "/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7831/part0.snappy.parquet",
+        str(data_paths.hats_partition("lc", 5, 0, 7831)),
     )
 )
 ATLAS_FILE = Path(
     os.environ.get(
         "ULTRA_ATLAS_FILE",
-        "/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job5424357.txt",
+        str(data_paths.atlas_dir() / "job5424357.txt"),
     )
 )
 R_OID = 430213200005392

@@ -4,3 +4,5 @@ __pycache__/
 *.egg-info/
 .cache/
 runs/
+# lock file of the ATLAS job queue (src/ultrastronomy/atlas_queue.py)
+*.json.lock

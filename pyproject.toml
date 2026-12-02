@@ -7,6 +7,17 @@ license = "Apache-2.0"
 requires-python = ">=3.11"
 dependencies = ["numpy>=2"]
 
+[project.optional-dependencies]
+# What the HATS studies and the scripts under studies/*/reproduce.py import beyond the core:
+# DuckDB for the local ZTF DR24 HATS Parquet (hats_store imports it lazily), matplotlib and
+# Pillow for figures, astropy for barycentric times of ATLAS photometry.
+studies = [
+    "duckdb>=1.5.5,<2",
+    "matplotlib>=3.8",
+    "pillow>=10",
+    "astropy>=6",
+]
+
 [project.scripts]
 ultra = "ultrastronomy.cli:main"
 

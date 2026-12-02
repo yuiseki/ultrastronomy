@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Autonomous Exploratory Discovery pipeline for Patch hats-n5-7831-p002.
+"""Autonomous Exploratory Discovery pipeline for Patch hats-n5-7832-p013.
 
 Implements P2-P4 efficiencies:
   - Reuses local ZTF DR24 HATS Parquet (zero download) with strict catflags == 0
@@ -7,6 +7,12 @@ Implements P2-P4 efficiencies:
   - Cheap zero-network triage (alias, local neighbour blend, local ZTF g-band) before external calls
   - Batched/cached unrestricted live VSX, SIMBAD CfA TAP, VizieR targeted + 5" all-catalogue inventory,
     Gaia DR3 astrometry/neighbours, and anonymous Pan-STARRS1 DR2 epoch photometry check
+
+Environment:
+  ULTRA_STUDY_OUT_DIR  write evidence/, candidates.json, exploration-registry.json and
+                       EXPLORATION_LEDGER.md under this directory instead of over the
+                       committed records (the registry is read from the repository and copied).
+  ULTRA_OFFLINE=1      refuse any external request not already in evidence/external-cache.json.
 """
 
 from __future__ import annotations
@@ -36,9 +42,18 @@ from ultrastronomy.exploration_registry import (
     bonferroni_log10_fap_threshold,
 )
 
+from ultrastronomy import data_paths
+
 STUDY_DIR = Path(__file__).resolve().parent
 REPO_ROOT = STUDY_DIR.parents[1]
-EVIDENCE_DIR = STUDY_DIR / "evidence"
+STUDY_REL = f"studies/{STUDY_DIR.name}"  # how records name this study
+_OUT = os.environ.get("ULTRA_STUDY_OUT_DIR", "").strip()
+OUT_DIR = Path(_OUT) if _OUT else STUDY_DIR
+REGISTRY_IN = REPO_ROOT / "studies" / "exploration-registry.json"
+REGISTRY_OUT = OUT_DIR / "exploration-registry.json" if _OUT else REGISTRY_IN
+LEDGER_OUT = OUT_DIR / "EXPLORATION_LEDGER.md" if _OUT else REPO_ROOT / "studies" / "EXPLORATION_LEDGER.md"
+OFFLINE = os.environ.get("ULTRA_OFFLINE", "") == "1"
+EVIDENCE_DIR = OUT_DIR / "evidence"
 EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
 CHECKPOINT_PATH = EVIDENCE_DIR / "checkpoint.json"
 CACHE_PATH = EVIDENCE_DIR / "external-cache.json"
@@ -57,10 +72,10 @@ MAX_WORKERS = 4
 HATS_PARQUET = Path(
     os.environ.get(
         "ULTRA_ZTF_PARQUET",
-        "/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7832/part0.snappy.parquet",
+        str(data_paths.hats_partition("lc", 5, 0, 7832)),
     )
 )
-DUCKDB_PY = os.environ.get("ULTRA_DUCKDB_PYTHON", "/home/yuiseki/anaconda3/bin/python3")
+DUCKDB_PY = os.environ.get("ULTRA_DUCKDB_PYTHON", sys.executable)
 USER_AGENT = "ultrastronomy-autonomous/1.0 (https://github.com/yuiseki/ultrastronomy)"
 
 
@@ -168,6 +183,8 @@ def run_periods2_worker(item: tuple[int, list[float], list[float], list[float]])
 def http_get_cached(cache: dict[str, Any], key: str, url: str, timeout: int = 30) -> dict[str, Any]:
     if key in cache:
         return cache[key]
+    if OFFLINE:
+        raise RuntimeError(f"ULTRA_OFFLINE=1 and no cached response for {key}")
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     ts = utc_now()
     try:
@@ -331,7 +348,10 @@ def main() -> None:
     print(f"[{utc_now()}] Starting autonomous discovery on {PATCH_ID} (RA={RA_CENTER}, Dec={DEC_CENTER}, r={RADIUS_DEG}°)")
 
     # Verify non-overlap with exploration registry
-    reg = ExplorationRegistry(REPO_ROOT / "studies" / "exploration-registry.json")
+    if REGISTRY_OUT != REGISTRY_IN:
+        REGISTRY_OUT.parent.mkdir(parents=True, exist_ok=True)
+        REGISTRY_OUT.write_text(REGISTRY_IN.read_text(encoding="utf-8"), encoding="utf-8")
+    reg = ExplorationRegistry(REGISTRY_OUT)
     overlaps = [o for o in reg.check_overlap(RA_CENTER, DEC_CENTER, RADIUS_DEG) if o["patch_id"] != PATCH_ID]
     if overlaps:
         raise RuntimeError(f"Patch {PATCH_ID} overlaps existing patch: {overlaps}")
@@ -534,7 +554,7 @@ def main() -> None:
                 "evidence": [
                     {
                         "kind": "computed",
-                        "source": f"studies/2026-12-01-hats-n5-7832-p011/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P={e['period_r']} d, log10_fap={e['log10_fap_r']}",
+                        "source": f"{STUDY_REL}/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P={e['period_r']} d, log10_fap={e['log10_fap_r']}",
                     }
                 ],
             }
@@ -551,7 +571,7 @@ def main() -> None:
                     "evidence": [
                         {
                             "kind": "computed",
-                            "source": f"studies/2026-12-01-hats-n5-7832-p011/evidence/discovery-summary.json: rejected ({'; '.join(e['local_triage_reasons'])})",
+                            "source": f"{STUDY_REL}/evidence/discovery-summary.json: rejected ({'; '.join(e['local_triage_reasons'])})",
                         }
                     ],
                 }
@@ -565,7 +585,7 @@ def main() -> None:
                     "evidence": [
                         {
                             "kind": "computed",
-                            "source": f"studies/2026-12-01-hats-n5-7832-p011/evidence/discovery-summary.json: passed local triage and unrestricted VSX/SIMBAD/VizieR known-period checks ({e['prior_literature_status']})",
+                            "source": f"{STUDY_REL}/evidence/discovery-summary.json: passed local triage and unrestricted VSX/SIMBAD/VizieR known-period checks ({e['prior_literature_status']})",
                         }
                     ],
                 }
@@ -578,7 +598,7 @@ def main() -> None:
                     "evidence": [
                         {
                             "kind": "computed",
-                            "source": "studies/2026-12-01-hats-n5-7832-p011/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)",
+                            "source": f"{STUDY_REL}/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)",
                         }
                     ],
                 }
@@ -586,12 +606,12 @@ def main() -> None:
         cand_list.append(
             {
                 "id": e["id"],
-                "origin": "studies/2026-12-01-hats-n5-7832-p011",
+                "origin": STUDY_REL,
                 "exploratory": True,
                 "history": hist,
             }
         )
-    (STUDY_DIR / "candidates.json").write_text(
+    (OUT_DIR / "candidates.json").write_text(
         json.dumps(cand_list, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
 
@@ -609,7 +629,7 @@ def main() -> None:
     reg.add_or_update_patch(
         PatchRecord(
             patch_id=PATCH_ID,
-            study_dir="studies/2026-12-01-hats-n5-7832-p011",
+            study_dir=STUDY_REL,
             partition=PARTITION,
             ra_deg=RA_CENTER,
             dec_deg=DEC_CENTER,
@@ -631,7 +651,7 @@ def main() -> None:
         )
     )
     reg.save()
-    (REPO_ROOT / "studies" / "EXPLORATION_LEDGER.md").write_text(
+    LEDGER_OUT.write_text(
         reg.render_ledger_markdown(), encoding="utf-8"
     )
 

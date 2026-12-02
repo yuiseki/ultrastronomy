@@ -26,6 +26,8 @@ sys.path.insert(0, str(REPO_ROOT / "src"))
 from ultrastronomy import mission_discovery as MD, periods2
 from ultrastronomy.atlas_queue import AtlasJob, AtlasJobQueue
 
+from ultrastronomy import data_paths
+
 STUDY_DIR = Path(__file__).resolve().parent
 EVIDENCE_DIR = STUDY_DIR / "evidence"
 PLOTS_DIR = STUDY_DIR / "plots"
@@ -45,7 +47,7 @@ HMJD_TO_HJD = 2400000.5
 ATLAS_FILE = Path(
     os.environ.get(
         "ULTRA_ATLAS_FILE",
-        f"/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job{TASK_ID}.txt",
+        str(data_paths.atlas_dir() / f"job{TASK_ID}.txt"),
     )
 )
 
@@ -254,7 +256,7 @@ def main() -> None:
         "validated_at": utc_now(),
         "task_id": TASK_ID,
         "task_url": TASK_URL,
-        "local_file": str(ATLAS_FILE),
+        "local_file": ATLAS_FILE.name,  # relative to $ULTRA_ATLAS_DIR; no machine path in records
         "sha256": sha256,
         "gaia_dr3_id": GAIA_ID,
         "ztf_id": ZTF_ID,

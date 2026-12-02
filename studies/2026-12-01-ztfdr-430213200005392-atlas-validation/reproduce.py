@@ -2,7 +2,7 @@
 """Executable reproduction script for independent ATLAS validation of Gaia DR3 4408556953212027520.
 
 Executes the pre-registered criteria in `plan.md` (and `independent-validation/plan.md`)
-on ATLAS Forced Photometry Task 5424357 (`/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job5424357.txt`).
+on ATLAS Forced Photometry Task 5424357 (`$ULTRA_ATLAS_DIR/job5424357.txt`).
 """
 
 from __future__ import annotations
@@ -19,11 +19,13 @@ import numpy as np
 
 from ultrastronomy import candidates as C, periods, periods2
 
+from ultrastronomy import data_paths
+
 STUDY_DIR = Path(__file__).resolve().parent
 EVIDENCE_DIR = STUDY_DIR / "evidence"
 PLOTS_DIR = STUDY_DIR / "plots"
 
-ATLAS_FILE = Path(os.environ.get("ULTRA_ATLAS_FILE", "/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job5424357.txt"))
+ATLAS_FILE = Path(os.environ.get("ULTRA_ATLAS_FILE", str(data_paths.atlas_dir() / "job5424357.txt")))
 TASK_ID = 5424357
 TASK_URL = f"https://fallingstar-data.com/forcedphot/queue/{TASK_ID}/"
 RESULT_URL = f"https://fallingstar-data.com/forcedphot/static/results/job{TASK_ID}.txt"
@@ -263,7 +265,7 @@ def main() -> int:
         "result_url": RESULT_URL,
         "target": {"gaia_dr3": GAIA_ID, "ztf_r": ZTF_R_OID, "ra_j2000": 244.123523, "dec_j2000": 0.674412},
         "parameters": {"mjd_min": 57800.0, "mjd_max": 61041.0, "use_reduced": True},
-        "local_file": str(ATLAS_FILE),
+        "local_file": ATLAS_FILE.name,  # relative to $ULTRA_ATLAS_DIR; no machine path in records
         "file_bytes": len(raw_bytes),
         "file_sha256": file_sha,
         "n_parsed_rows": len(all_rows),

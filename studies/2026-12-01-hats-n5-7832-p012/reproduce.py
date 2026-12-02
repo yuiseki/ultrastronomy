@@ -36,6 +36,8 @@ from ultrastronomy.exploration_registry import (
     bonferroni_log10_fap_threshold,
 )
 
+from ultrastronomy import data_paths
+
 STUDY_DIR = Path(__file__).resolve().parent
 REPO_ROOT = STUDY_DIR.parents[1]
 EVIDENCE_DIR = STUDY_DIR / "evidence"
@@ -57,10 +59,10 @@ MAX_WORKERS = 4
 HATS_PARQUET = Path(
     os.environ.get(
         "ULTRA_ZTF_PARQUET",
-        "/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7832/part0.snappy.parquet",
+        str(data_paths.hats_partition("lc", 5, 0, 7832)),
     )
 )
-DUCKDB_PY = os.environ.get("ULTRA_DUCKDB_PYTHON", "/home/yuiseki/anaconda3/bin/python3")
+DUCKDB_PY = os.environ.get("ULTRA_DUCKDB_PYTHON", sys.executable)
 USER_AGENT = "ultrastronomy-autonomous/1.0 (https://github.com/yuiseki/ultrastronomy)"
 
 

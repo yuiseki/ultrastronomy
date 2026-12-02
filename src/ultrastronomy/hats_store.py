@@ -2,7 +2,7 @@
 
 Allows multiple agents and runs on the same machine to share immutable,
 MD5-verified ZTF DR24 HATS partitions stored under a single local directory
-(default: `~/.cache/ultrastronomy/hats/ztf_dr24`, override with `ULTRA_HATS_DIR`),
+(`$ULTRA_HATS_DIR`, default `$ULTRA_DATA_DIR/hats/ztf_dr24`; see `data_paths`),
 querying them completely offline via DuckDB.
 
 Dataset DOI: 10.26131/IRSA598 (ZTF DR24 Lightcurves / Objects on AWS Open Data).
@@ -19,6 +19,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from ultrastronomy import data_paths
+
 DEFAULT_S3_BASE = "s3://ipac-irsa-ztf/ztf/enhanced/dr24"
 DATASET_DOI = "10.26131/IRSA598"
 DATA_RELEASE = "ZTF DR24"
@@ -26,7 +28,8 @@ BAD_CATFLAGS_MASK = 32768
 
 
 def default_store_dir() -> Path:
-    return Path(os.environ.get("ULTRA_HATS_DIR", str(Path.home() / "Workspaces/data/ultrastronomy/hats/ztf_dr24")))
+    """`$ULTRA_HATS_DIR`, else `$ULTRA_DATA_DIR/hats/ztf_dr24` (see `data_paths`)."""
+    return data_paths.hats_dir()
 
 
 def _spread_bits(v: int) -> int:

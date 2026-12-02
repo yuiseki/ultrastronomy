@@ -43,6 +43,8 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT / "src"))
 from ultrastronomy import mission_discovery as MD, periods2
 
+from ultrastronomy import data_paths
+
 STUDY_DIR = Path(__file__).resolve().parent
 EVIDENCE_DIR = STUDY_DIR / "evidence"
 PLOTS_DIR = STUDY_DIR / "plots"
@@ -65,13 +67,13 @@ HMJD_TO_HJD = 2400000.5
 HATS_PARQUET = Path(
     os.environ.get(
         "ULTRA_ZTF_PARQUET",
-        "/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7831/part0.snappy.parquet",
+        str(data_paths.hats_partition("lc", 5, 0, 7831)),
     )
 )
 ATLAS_FILE = Path(
     os.environ.get(
         "ULTRA_ATLAS_FILE",
-        "/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job5425086.txt",
+        str(data_paths.atlas_dir() / "job5425086.txt"),
     )
 )
 USER_AGENT = "ultrastronomy-vsx-dossier/1.0 (https://github.com/yuiseki/ultrastronomy)"
