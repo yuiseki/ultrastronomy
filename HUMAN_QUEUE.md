@@ -7,11 +7,12 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 > - Pre-approved asynchronous **ATLAS Forced Photometry** requests and polling are managed in the machine queue `studies/atlas-job-queue.json` (`src/ultrastronomy/atlas_queue.py`), **not** in this file.
 > - Agents **must never** block autonomous exploration while waiting for items in this queue or pending ATLAS jobs.
 > - Agents **must never** create external accounts, submit to AAVSO VSX, or record `externally_confirmed`.
-> - **Do not conflate four distinct states**:
->   1. **Scientific support state** (`candidates.json`: `flagged`, `candidate`, `unresolved`, `independently_supported`, `externally_confirmed`, `rejected`)
->   2. **Prior literature status** (unreported in searched catalogues vs prior automated/manual report)
->   3. **External registration status** (e.g., not registered in VSX / SIMBAD)
->   4. **Human action queue status** (`pending_human`, `in_progress`, `completed`, `declined`)
+> - **Do not conflate four distinct states.** Their values and meanings are defined once, in `docs/research-workflow.md` ("Four separate states"):
+>   1. **Scientific support state** (`candidates.json`)
+>   2. **Novelty / prior literature status**
+>   3. **External registration status** (`not_submitted`, `submitted_awaiting_review`, `revision_requested`, `accepted`, `declined`)
+>   4. **Human queue status** (`pending_human`, `on_hold`, `in_progress`, `waiting_external`, `completed`, `declined`)
+> - A VSX submission that is awaiting moderation is **not** `externally_confirmed`. Only a person records `externally_confirmed`, and only after VSX has accepted the entry and assigned it an OID.
 
 ---
 
@@ -19,7 +20,7 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 
 | Queue ID | Target Identifier | Scientific State | Prior Lit. / External Reg. | Action Required | Priority | Queue Status |
 |---|---|---|---|---|---|---|
-| `HQ-003` | `Gaia DR3 4408522284236062592` (`ZTFDR-430213100004619`) | **`independently_supported`** | **Zero prior reports** (VSX/SIMBAD/20-keyword VizieR sweep/21 targeted tables = 0; Arévalo+ 2026=`nonvar-star`) | **VSX First-Slot Submission Review (Dossier Ready)** — M2–M3 dwarf, `27.1"` isolated; 4-band blind recovery $P = 6.18186 \pm 0.00033\text{ d}$ (`0.22σ` ZTF *r* vs ATLAS *o*), synchronized 2018–2025 spot evolution (`ROT` / `BY:`) | **Highest (#1 First-Slot)** | `pending_human` |
+| `HQ-003` | `Gaia DR3 4408522284236062592` (`ZTFDR-430213100004619`) | **`independently_supported`** | **Zero prior reports** (VSX/SIMBAD/20-keyword VizieR sweep/21 targeted tables = 0; Arévalo+ 2026=`nonvar-star`) | **Submitted to VSX by a person, awaiting moderation** (revid `853640`) — M2–M3 dwarf, `27.1"` isolated; 4-band blind recovery $P = 6.18186 \pm 0.00033\text{ d}$ (`0.22σ` ZTF *r* vs ATLAS *o*), synchronized 2018–2025 spot evolution (`ROT` / `BY:`) | **First slot (in use)** | `waiting_external` |
 | `HQ-002` | `Gaia DR3 4408609661049194368` (`ZTFDR-430213100003325`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 36 tables; Arévalo+ 2026=`nonvar-star`) | **VSX Submission Review (Runner-Up #2)** — Late-K dwarf, `17.4"` isolated; ZTF `r`/`g` + ATLAS Task `5424960` `o`/`c` all blindly recovered $P = 0.6637\text{ d}$ | **High (#2 Runner-Up)** | `pending_human` |
 | `HQ-004` | `Gaia DR3 4409349323138564352` (`ZTFDR-430212200004362`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 38 tables; Arévalo+ 2026=`nonvar-star`) | **VSX Submission Review** — A/F star `Teff=7628 K`, `23.3"` isolated; ZTF `r`/`g` + ATLAS Task `5425223` `o` blindly recovered $P = 0.421182\text{ d}$, 5-MAD `log10FAP = -35.4` | **High (#3 Candidate)** | `pending_human` |
 | `HQ-001` | `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`) | `independently_supported` | Not in VSX/SIMBAD; prior ML class in Arévalo+ 2026 (no period) | VSX submission review (first-slot selection **on hold** while prioritizing higher-novelty unreported candidates) | **Medium (On Hold)** | `on_hold` |
@@ -29,6 +30,15 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 ## Active Items
 
 ### `HQ-003`: VSX First-Slot Submission Review for `Gaia DR3 4408522284236062592` (`ZTFDR-430213100004619`) — **Priority #1**
+
+- **Submission record (written 2026-12-02 from the person's own statement)**:
+  - Submitted to AAVSO VSX by the project maintainer, a person, at `2026-12-01 23:08 UTC`.
+  - VSX revision id `revid=853640`, Revision 1, status `New` at the time of the statement.
+  - VSX assigns an OID only on acceptance; until then the revid is the only identifier of the submission.
+  - Not recorded in this repository: the values actually entered in the VSX form (they may differ from the dossier's suggestions below), and any moderator response.
+  - External registration status: `submitted_awaiting_review`. Scientific state unchanged: `independently_supported`. Not `externally_confirmed`.
+  - The first-time contributor slot is **in use** until VSX approves this submission. No other VSX submission (HQ-001, HQ-002, HQ-004) can be made before that.
+  - Open issue: the unrestricted VizieR all-catalogue search around this star did not complete before submission (see `studies/LEDGER_ISSUES.md`).
 
 - **Target Identifier**: `Gaia DR3 4408522284236062592` / `ZTFDR-430213100004619` (*r*) / `ZTFDR-430113100003177` (*g*) / `2MASS J16193558+0042472` / `TIC 326820886` / `AllWISE J161935.56+004246.9`
 - **Current Scientific State**: `independently_supported` (ZTF DR24 `catflags == 0` *r* `n=546`, *g* `n=337` + ATLAS Forced Photometry Task `5425086` *o* `n=3220`, *c* `n=774`; 4-band weighted $P = 6.18186 \pm 0.00033\text{ d}$, ZTF *r* vs ATLAS *o* agree to `0.22σ`; synchronized 2018–2025 spot amplitude/phase/mean-brightness evolution; blue-ward increasing amplitude; 5 same-field comparison stars constant to $\le 0.0026\text{ mag}$)
@@ -57,8 +67,8 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
   - **ATLAS Validation (Task `5425086`)**: `studies/2026-12-01-ztfdr-430213100004619-atlas-validation/report.md`
   - **Novelty & Comparison Stars**: `studies/2026-12-01-ztfdr-430213100004619-novelty-validation/report.md`
   - **Discovery Patch**: `studies/2026-12-01-hats-n5-7831-p007/`
-- **Priority**: **Highest (#1 First-Slot)** (Runner-up: `HQ-002`)
-- **Status**: `pending_human`
+- **Priority**: **First slot (in use)** (next candidate once approved: `HQ-002`)
+- **Status**: `waiting_external` (awaiting VSX moderation; record the outcome here: accepted with OID, revision requested, or declined)
 
 ---
 

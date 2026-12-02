@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:51:37Z",
+  "updated_at": "2026-12-02T00:00:00Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -77,18 +77,18 @@
       "mjd_min": 57200.0,
       "use_reduced": true,
       "plan_path": "studies/2026-12-01-ztfdr-430212200004362-atlas-validation/plan.md",
-      "status": "submitted",
+      "status": "validated",
       "task_id": 5425223,
       "task_url": "https://fallingstar-data.com/forcedphot/queue/5425223/",
       "result_url": null,
-      "local_file": null,
-      "sha256": null,
-      "validation_study": null,
-      "verdict": null,
+      "local_file": "/home/yuiseki/Workspaces/data/ultrastronomy/atlas/job5425223.txt",
+      "sha256": "07fc380f2eb353af44dac932ca8db23b9d2f27e293d261401a55c91c60ad201d",
+      "validation_study": "studies/2026-12-01-ztfdr-430212200004362-atlas-validation",
+      "verdict": "independently_supported",
       "submitted_at": "2026-12-01T14:19:03Z",
       "completed_at": null,
-      "notes": "Zero-prior A/F-type candidate #3 from hats-n5-7832-p010 (P=0.4212 d, r=16.34, Teff=7628 K, Arevalo+2026=nonvar-star, VizieR 38 tables=0 var).",
-      "updated_at": "2026-12-01T14:19:03Z"
+      "notes": "Zero-prior A/F-type candidate #3 from hats-n5-7832-p010 (P=0.4212 d, r=16.34, Teff=7628 K, Arevalo+2026=nonvar-star, VizieR 38 tables=0 var). | Reconciled 2026-12-02 from the validation study's evidence/atlas-validation.json (validated_at 2026-12-01T14:54:23Z); result_url and completed_at were not recorded there and are left null.",
+      "updated_at": "2026-12-02T00:00:00Z"
     },
     {
       "job_key": "gaia-4409339564973024000-reduced",

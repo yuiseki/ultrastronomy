@@ -5,7 +5,7 @@ This directory contains the complete human-review AAVSO VSX first-slot submissio
 - **Prepared (UTC)**: `2026-12-01` (`2026-12-02` JST)
 - **Scientific State**: `independently_supported` (ZTF DR24 `catflags == 0` *r*/*g* + ATLAS Forced Photometry Task `5425086` *o*/*c*, 4-band blind recovery within `0.22σ`)
 - **Prior-Literature Status**: `not_found_in_searched_catalogues` (0 prior variability/period/rotation/classification reports across unrestricted live VSX, SIMBAD, 20-keyword VizieR all-catalogue sweep, 21 targeted variability/rotation catalogues, Arévalo+ 2026=`nonvar-star`, arXiv, OpenAlex, and web search)
-- **External Submission Status**: **Not submitted** (human review and personal submission required)
+- **External Submission Status**: Submitted to VSX by a person at 2026-12-01 23:08 UTC, `revid=853640`, awaiting moderation. The dossier below is as prepared before submission; what was actually entered is not recorded here. See `HUMAN_QUEUE.md` (HQ-003).
 
 ## Contents
 
