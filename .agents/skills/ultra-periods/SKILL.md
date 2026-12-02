@@ -1,6 +1,6 @@
 ---
 name: ultra-periods
-description: What a period search on a ZTF light curve does and how its results mislead - Lomb-Scargle power, false-alarm probability, half and double periods, one-day aliases, catalogue errors, and what a flagged star does and does not mean. Use before interpreting a run of the ztf-known-periods or ztf-known-periods-v2 mission, before choosing its threshold, before explaining why a catalogued period was or was not found, or whenever a variable star, a period, VSX or a periodogram is involved.
+description: What a period search on a ZTF light curve does and how its results mislead - Lomb-Scargle power, false-alarm probability, half and double periods, one-day aliases, catalogue errors, and what a flagged star does and does not mean. Use before interpreting a run of the ztf-known-periods or ztf-known-periods-v2 mission or a HATS exploration patch searched with periods2, before choosing a threshold, before explaining why a catalogued period was or was not found, or whenever a variable star, a period, VSX or a periodogram is involved.
 license: Apache-2.0
 ---
 
@@ -10,7 +10,8 @@ Read this before you choose the threshold of a `ztf-known-periods` or `ztf-known
 
 ## When to use
 
-A run of the mission `ztf-known-periods` or of its version 2, `ztf-known-periods-v2`: when writing the plan, and when writing your two sections of the report.
+- A run of the mission `ztf-known-periods` or of its version 2, `ztf-known-periods-v2`: when writing the plan, and when writing your two sections of the report.
+- A patch of the HATS exploration, which uses the same version 2 search (`periods2`): see "The exploration search" below.
 
 ## Inputs
 
@@ -72,9 +73,13 @@ There is no correct value. Small e (3) finds more catalogued periods and flags m
 
 ## What a flagged, uncatalogued star is not
 
-It is not a new variable star or a find. In the states of `docs/discovery.md` it is `flagged`, and in a rediscovery run it stays at that. A validation study (the `ultra-follow-up` skill) can take it further. The steps from there to a catalogue entry are a person's: inspect the folded light curve, check other surveys and catalogues, rule out a neighbouring star and an instrumental period, and follow the submission guidelines of VSX, where moderators decide. A run does none of this and submits nothing.
+It is not a new variable star or a find. In the states of `docs/discovery.md` it is `flagged`, and in a rediscovery run it stays at that. A study (the `ultra-follow-up` skill) can take it further: inspect the folded light curve, run the novelty checks, rule out a neighbouring star and an instrumental period, test it on independent data. The submission to VSX, where moderators decide, is a person's. A run does none of this and submits nothing.
 
-List such stars under "Not verified" by identifier. Say nothing about what they might be.
+In a rediscovery report, list such stars under "Not verified" by identifier and say nothing about what they might be.
+
+## The exploration search
+
+The exploration (`ultra-autonomous-discovery`) runs the frozen `periods2.best_periods` on local ZTF DR24 light curves with `catflags == 0` and at least 100 epochs, inside the magnitude range written in each patch's plan. Everything above about false-alarm probabilities, aliases and half and double periods applies. What differs is the number of trials: thousands of stars across many patches. A star survives only below the threshold for the cumulative number of stars searched, `log10 FAP < -(5 + ceil(log10 N))`; the per-patch threshold does not decide (`docs/research-workflow.md`, "Many stars, one threshold"). Even then the probability is too optimistic for real photometry, which is why survivors still go through the cheap checks and independent data.
 
 ## Success
 

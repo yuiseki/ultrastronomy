@@ -1,12 +1,14 @@
 ---
 name: ultra-report
-description: Write the claims and the report of an ultrastronomy run so that what the program measured, what you infer and what nobody checked stay apart, then pass the gates and export the record. Use when writing claims.json or report.md, when `ultra gates` fails, when wording a result for a person, or before exporting a run or telling anyone about an object that passed the screen.
+description: Write the claims and the report of an ultrastronomy rediscovery run (a harness record under runs/ and contributions/) so that what the program measured, what you infer and what nobody checked stay apart, then pass the gates and export the record. Use when writing a run's claims.json or report.md, when `ultra gates` fails, when wording a result for a person, or before exporting a run or telling anyone about an object that passed the screen.
 license: Apache-2.0
 ---
 
 # ultra-report
 
 The program measures and writes the measurements down. You add two things: what you read into them, and what was not checked.
+
+This skill covers harness records (`runs/`, `contributions/`) only. A study's report follows `studies/README.md`: it names its objects by Gaia DR3 id and uses the candidate states, and none of the fixed sections, the pasted `measured.md`, the identifier rule or the wording gate below apply to it (`docs/research-workflow.md`).
 
 ## When to use
 
@@ -54,7 +56,7 @@ There is no `measured` kind: measured statements are the program's. At least one
 3. Write `runs/<name>/report.md`: the line `# Run <name>`, then the three sections.
 4. Run `uv run ultra gates runs/<name>`. Fix what it names, starting with the first failing gate: [references/gates.md](references/gates.md) has each one. Never edit `results.json` or `measured.md`; if they look wrong, run `ultra evaluate` again and report the problem.
 5. Tell the person, in plain words: what was looked for, what was measured, what you infer, what was not checked, what a next run could do. The `ultra-explain` skill has the wording.
-6. Run `uv run ultra export runs/<name>`. Stop there. Committing and opening a pull request is the person's decision.
+6. Run `uv run ultra export runs/<name>`. Stop there. Committing and opening a pull request is the person's decision; only an agent running for the maintainer under their standing approval commits without asking (`docs/research-workflow.md`, "Approvals").
 
 ## What goes under "Not verified"
 

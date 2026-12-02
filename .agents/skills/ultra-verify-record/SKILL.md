@@ -1,6 +1,6 @@
 ---
 name: ultra-verify-record
-description: Check an ultrastronomy record that someone else made - download its data again, recompute it with your own copy of the code, and read the parts no program can check. Use when asked to review a pull request that adds a record under contributions/, to verify or replicate somebody's run, to decide whether a record can be trusted, or when `ultra verify` fails or exits with code 2.
+description: Check an ultrastronomy record or study that someone else made - download a record's data again and recompute it with your own copy of the code, review a study against its plan and evidence, and read the parts no program can check. Use when asked to review a pull request that adds a record under contributions/ or a study under studies/, to verify or replicate somebody's run, to decide whether a record can be trusted, or when `ultra verify` fails or exits with code 2.
 license: Apache-2.0
 compatibility: Requires Python 3.11+, uv, git, and network access to the mission's data services.
 ---
@@ -13,11 +13,12 @@ The program does half of the check. The other half is reading, and it is yours.
 
 ## When to use
 
-A record exists in `contributions/<name>/`, on a branch, in a pull request or in a folder someone sent, and a person wants to know whether it holds.
+A record exists in `contributions/<name>/`, or a study in `studies/<name>/`, on a branch, in a pull request or in a folder someone sent, and a person wants to know whether it holds. For a study, go to "Reviewing a study".
 
 ## Inputs
 
 - The record: `plan.json`, `plan.lock`, `log.jsonl`, `provenance.json`, `results.json`, `measured.md`, `claims.json`, `report.md`.
+- For a study: `plan.md`, `candidates.json`, `evidence/`, `reproduce.py`, `report.md`, and the commits that added them.
 - A checkout of the main branch that you trust. The checking code must come from there, never from the branch under review.
 - The person's go-ahead for the downloads: `ultra verify` prints the count first.
 
@@ -88,6 +89,20 @@ The gates recompute numbers and compare text. These are outside their reach.
 - Sentences that pass the wording check and still announce: hedged excitement, "worth a closer look", a guess placed among the caveats.
 - Anything personal. A record is published as it is: no names beyond what the author chose to write, no tokens, no machine paths, and an `ai_budget` that says only what they meant to share.
 - `RESULTS.md`. It is generated: `uv run ultra results` must print exactly the file.
+
+## Reviewing a study
+
+A study has no gates: nothing recomputes it for you, and `ultra candidates` checks only structure (`docs/research-workflow.md`, "What a check shows").
+
+1. Plan before data. `git log --follow studies/<name>/plan.md` and the evidence's retrieval times: was the plan committed before the independent data was read? If not, the study is exploratory, whatever it says.
+2. Rerun `reproduce.py` if the data is available to you (HATS at `$ULTRA_HATS_DIR`, ATLAS files in the ATLAS data directory), under memory and CPU limits, and compare its output with the evidence. Data you cannot get means "not rerun", not "failed".
+3. `uv run ultra candidates studies/<name>/candidates.json` reports `ok`, and each step's evidence says what the step claims.
+4. Novelty: `not_found_in_searched_catalogues` only with VSX, SIMBAD and a completed unrestricted VizieR all-catalogue cone search in the evidence; otherwise it should read `insufficiently_checked`.
+5. Independence: data called independent comes from another survey and played no part in flagging. The other ZTF band alone is not.
+6. Survival under the cumulative threshold, `-(5 + ceil(log10 N))` for the cumulative N at the time.
+7. Objects named by Gaia DR3 id, no informal labels, no machine-specific paths, no `externally_confirmed` recorded by an agent, no wording that announces a find.
+
+Problems in past ledgers go in `studies/LEDGER_ISSUES.md`; the study itself is not edited by you.
 
 ## Success
 

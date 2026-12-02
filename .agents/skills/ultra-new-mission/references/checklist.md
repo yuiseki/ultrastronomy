@@ -64,7 +64,7 @@ A search that tries many possibilities and keeps the best needs a count of the t
 
 ## Build steps
 
-1. `missions/<id>/mission.json`. Fields every mission has: `id`, `kind`, `title`, `question`, `ground_truth`, `ground_truth_source`, `positive_groups`, `strata`, `data_source`, `data_source_id`, `seconds_per_request`, `plan_defaults`, `threshold_range`, and the cutoffs. Read the two existing files.
+1. `missions/<id>/mission.json`. Fields every mission has: `id`, `kind`, `title`, `question`, `ground_truth`, `ground_truth_source`, `positive_groups`, `strata`, `data_source`, `data_source_id`, `seconds_per_request`, `plan_defaults`, `threshold_range`, and the cutoffs. Read the existing files.
 2. `missions/<id>/README.md` with the sections of the existing ones: the question, why it matters, the pieces, choosing the level, what a flagged object is not, what the first runs suggest, known limits.
 3. Tests against a fake network before any real request: write the test that a planted known object is found and a constant one is not.
 4. The fetching module. Every request goes through the request budget and the cache. A call without a budget reads the cache only and raises `FileNotFoundError` when the data is missing: the gates rely on that.

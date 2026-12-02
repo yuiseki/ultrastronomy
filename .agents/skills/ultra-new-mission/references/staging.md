@@ -1,10 +1,10 @@
 # From a known object to an unknown one, in stages
 
-A mission that only re-finds known objects is stage 1 of a longer road. This page describes the whole road, so that a proposal can say which stage it is and what it would take to reach the next one. No mission in this repository is past stage 1.
+A mission that only re-finds known objects is the first stage of a longer road. This page describes the whole road in the four stages of `docs/discovery.md` (Rediscovery, Discovery, Validation, Confirmation), so that a proposal can say which stage it is and what it would take to reach the next one. Where the project stands is in `docs/history.md`.
 
-The stages are ordered. A later one is not started until the earlier one has produced numbers.
+The stages are ordered for one method: a later one is not run as confirmatory until the earlier one has produced numbers. Work done earlier than that is marked exploratory.
 
-## Stage 0: audit
+## Before any stage: audit
 
 Before any experiment.
 
@@ -12,11 +12,11 @@ Before any experiment.
 - What exists elsewhere: tools, libraries, services? For each, the licence, the dependencies, the data it reaches, and how far you read (see the `ultra-prior-work` skill).
 - Which steps of the planned pipeline does an existing tool already do? Write the pipeline as a list and mark each step "exists", "exists but unusable here, because", or "to build".
 - What are the access terms of each data source: accounts, rate limits, licences, how long data stays available? Unknown terms are written as unknown, and checked before the first request.
-- One known object, or one small set, chosen as the target of stage 1.
+- One known object, or one small set, chosen as the first Rediscovery target.
 
-The result of stage 0 is a short note and a plan for stage 1. It may also be "this is already done better elsewhere", which ends the proposal usefully.
+The result of the audit is a short note and a plan for Rediscovery. It may also be "this is already done better elsewhere", which ends the proposal usefully.
 
-## Stage 1: recover what is known, with part of the answer hidden
+## Rediscovery, first part: recover what is known, with part of the answer hidden
 
 The smallest experiment that can fail.
 
@@ -28,11 +28,11 @@ The smallest experiment that can fail.
 - Record the cost: compute time, requests, bytes transferred, storage.
 - Record what a stranger needs to do it again: sources with retrieval time and checksum, the commit, dependency versions, parameters, seeds.
 
-Success at stage 1 is not "the known object was found". It is "the observations that were set aside were recovered by a repeatable procedure, within tolerances and false-match rates fixed beforehand".
+Success here is not "the known object was found". It is "the observations that were set aside were recovered by a repeatable procedure, within tolerances and false-match rates fixed beforehand".
 
-## Stage 2: how well, and at what price
+## Rediscovery, second part: how well, and at what price
 
-Only after stage 1 succeeded.
+Only after the first part succeeded.
 
 - How does the share recovered fall as the input gets poorer: fewer starting observations, a shorter time span, fainter objects?
 - Many trials. When a method tries many possibilities and reports the best, the best will look good by chance. Count the trials, and estimate from negatives how often a match of that quality appears with nothing there. A single hit among a huge number of trials is the case that most needs this.
@@ -42,9 +42,9 @@ Only after stage 1 succeeded.
 
 Someone else's scale is not your requirement. A report that a find took tens of billions of trials says what that search did, not what a measurement of the method needs.
 
-## Stage 3: unknown objects
+## Discovery, Validation and Confirmation: unknown objects
 
-Only after stage 2 has produced a recovery rate and a false-match rate, and only with a written standard for what a candidate must show.
+Run as confirmatory only after Rediscovery has produced a recovery rate and a false-match rate, and only with a written standard for what a candidate must show.
 
 - Check every candidate against catalogues of known objects first. Re-detecting a known object is the commonest "find".
 - Keep, per candidate: the images or detections, the measurements, the fitted solution with its residuals and uncertainty, the alternative solutions that were rejected, and the negatives.
@@ -53,7 +53,7 @@ Only after stage 2 has produced a recovery rate and a false-match rate, and only
 - Then the body that registers such objects, under its current submission rules, read at the time and not remembered.
 - A submission is made by a person, under their name, after they have understood the evidence. An agent prepares; it does not submit.
 
-No mission in this repository is at stage 3 yet. `docs/discovery.md` specifies the first one (`ztf-uncatalogued-periods`), the criteria its search must meet first, and the state model and `ultra candidates` check that follow-up uses.
+`docs/discovery.md` specifies the harness's Discovery mission (`ztf-uncatalogued-periods`) and the criteria its search must meet first. The exploration track and its validation studies, with the states and the `ultra candidates` check they use, are described in `docs/research-workflow.md`.
 
 ## One reported case, read against the stages
 
@@ -61,14 +61,14 @@ In November 2026 the author of an article reported that he, collaborators and an
 
 What it shows for this project, as a reading and not as established fact:
 
-- The confirmation came from data that had no part in forming the candidate, then from people independent of the finders, then from the registering body. That is stage 3's order.
+- The confirmation came from data that had no part in forming the candidate, then from people independent of the finders, then from the registering body. That is the order of Validation and Confirmation.
 - The absence of older detections was treated as a reason for doubt. That doubt was right in kind, even though the cause turned out to be a bug.
-- A bug in the method hid a real signal. A method tested first on known objects, with part of the answer hidden, is where such a bug shows before it matters. That is the argument for stage 1.
-- The article does not say how often chance would give one hit among that many trials. Stage 2 exists to answer that question.
+- A bug in the method hid a real signal. A method tested first on known objects, with part of the answer hidden, is where such a bug shows before it matters. That is the argument for Rediscovery.
+- The article does not say how often chance would give one hit among that many trials. The second part of Rediscovery exists to answer that question.
 
 ## Positions that move: what is different
 
-The two existing missions look at objects that stay in place. A mission on moving objects in the solar system adds problems they do not have.
+The existing missions look at objects that stay in place. A mission on moving objects in the solar system adds problems they do not have.
 
 | Step | What it involves |
 |---|---|

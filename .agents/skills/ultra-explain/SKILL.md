@@ -1,6 +1,6 @@
 ---
 name: ultra-explain
-description: Tell a person with no astronomy background what an ultrastronomy run is doing, what it measured and what that is worth, in plain language and without overstating - before the run, while it runs, and at the end. Use when the person asks what is happening, what a number or a word means, whether anything was found, whether the run was worth it, or when you write the final message of a run.
+description: Tell a person with no astronomy background what an ultrastronomy run or exploration is doing, what it measured and what that is worth, in plain language and without overstating - before, during, and at the end. Use when the person asks what is happening, what a number or a word means, whether anything was found, whether the run was worth it, or when you write the final message of a run.
 license: Apache-2.0
 ---
 
@@ -14,11 +14,12 @@ The record is for people who will check it. The explanation is for the person wh
 - During the run: a step takes minutes, or something failed.
 - At the end: the final message. `AGENTS.md` lists what it must cover.
 - Whenever they ask "did we find something?".
+- During exploration: what a patch, a study or an object's state means.
 
 ## Inputs
 
 - `missions/<mission>/README.md`: the question and why it matters.
-- `runs/<name>/measured.md`: the only source of numbers.
+- For a rediscovery run, `runs/<name>/measured.md`: the only source of numbers. For a study, its `evidence/` and `candidates.json`.
 - Your own `claims.json` and `report.md`, once written: what you inferred and what was not checked.
 - The person's language. Speak theirs. The record itself stays in English.
 
@@ -35,7 +36,7 @@ Say four things, in a few sentences:
 1. What will be looked at: objects whose answer astronomers already know.
 2. Why: a search that cannot re-find the known ones cannot be trusted on unknown ones, and nobody has yet measured how well this search does.
 3. What it costs: the number of requests `ultra fetch` printed, the minutes that takes, and that it uses their AI usage for as long as you work. You cannot see how much usage they have left; do not guess.
-4. What it will not do: a rediscovery run measures a search on known objects and does not look for new ones. That measurement is what makes a later search for unknown objects trustworthy (`docs/discovery.md`). Say this before they ask.
+4. What a rediscovery run will not do: it measures a search on known objects and does not look for new ones. That measurement is what makes the search for unknown objects, the project's other track, trustworthy (`docs/discovery.md`). Say this before they ask.
 
 ## While it runs
 
@@ -55,7 +56,9 @@ Keep the three kinds of statement apart in speech as in the report: "the program
 
 ## When they ask "did we find something?"
 
-Answer the question that was asked. No new object was found, and none was looked for. What the run found out is a number about a method, and that number did not exist before their run.
+Answer the question that was asked. After a rediscovery run: no new object was found, and none was looked for. What the run found out is a number about a method, and that number did not exist before their run.
+
+During exploration, answer with the object's four states (`docs/research-workflow.md`, "Four separate states") in plain words from the glossary, each separately: what the evidence supports, what the catalogue checks found, whether anything was submitted and what VSX has said, and what waits on a person. A submission awaiting review is not an acceptance, and nothing is `externally_confirmed` until a person records it after acceptance.
 
 If background objects were flagged, say so plainly: how many, that each is one of several ordinary things, that nothing examined them, and that they are listed in the report. If the person wants to go further with one, read the `ultra-follow-up` skill before answering.
 
@@ -65,7 +68,7 @@ People arrive having read that someone found something with an AI, and ask wheth
 
 1. What the source reports, at the stage it reports it: a candidate, a registered object, a confirmed one. Keep the author's own caveats.
 2. What did the confirming in that story. It is rarely the AI: it is data that played no part in the first detection, people independent of the finders, and the body that registers such objects.
-3. Where this project stands relative to it. The missions here measure how well a search works on objects that are already known. That is the step that comes before a search for unknown ones, and no mission here goes further yet.
+3. Where this project stands relative to it. The rediscovery missions measure how well a search works on objects that are already known. The exploration track searches unexplored sky and validates what it flags with independent data; `docs/history.md` says how far it has got. No object of this project is `externally_confirmed`.
 
 Do not promise that runs lead to a find, and do not dismiss the story either.
 
@@ -75,14 +78,14 @@ Be accurate about the size of the contribution. One run is one sample of a few d
 
 ## Success
 
-The person can say in one sentence what was measured and in one sentence what was not. They do not think an object was found, and they do not think their time was wasted for lack of one.
+The person can say in one sentence what was measured and in one sentence what was not. They do not think an object was found or confirmed that was not, and they do not think their time was wasted for lack of one.
 
 ## Typical failures
 
 - Opening with the caveats, so that the result never arrives. Result first, limits right after.
 - Jargon without a translation: "recall", "stratum", "false-alarm probability", "magnitude".
 - A number from memory. Every number you say is in `measured.md`.
-- Enthusiasm the result has not earned: "exciting", "promising", "interesting candidate".
+- Enthusiasm the result has not earned: "exciting", "promising", "interesting". After a rediscovery run, "candidate" too; in a study, "candidate" is a state with the meaning in the glossary and nothing more.
 - Reassurance the result has not earned either: calling `rejected` or `undecided` a problem and offering to fix it by changing the plan.
 - Explaining why a particular object passed from what you happen to know about it.
 - Saying or implying how much AI usage is left.

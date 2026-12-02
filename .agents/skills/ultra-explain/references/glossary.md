@@ -47,6 +47,22 @@ Use the right-hand column when you talk to the person. Use the left-hand word on
 | Alias | A false cycle length that appears because the telescope only observes at night, once a day |
 | Spectrum | The light of an object spread into its colours. It is what tells astronomers what an object is, and a run never has one |
 
-## Words not to use for anything a run produced
+## The states of an object in a study
 
-Candidate, discovery, detection of, confirmed, new, first, consistent with being. See the wording section of the `ultra-report` skill for why.
+Studies (`studies/`) follow objects up and use these words, with these meanings only. The values and who sets them are in `docs/research-workflow.md`, "Four separate states".
+
+| Term | In everyday words |
+|---|---|
+| `flagged` | The search marked it. Nothing more is known |
+| `candidate` | Marked, and not removed by the cheap automatic checks fixed beforehand |
+| `unresolved` | Checked, and the checks did not decide |
+| `independently_supported` | The same signal shows in data from another telescope that played no part in marking it, by a test written down before that data was read. Not a confirmation |
+| `rejected` | Explained by something ordinary, with the reason. Still a result |
+| `externally_confirmed` | The catalogue's moderators accepted it. Only a person records this |
+| `not_found_in_searched_catalogues` | The full set of catalogue searches ran and found nothing. Says what was searched, not that nothing exists |
+| `insufficiently_checked` | Some catalogue search did not complete, so nothing is said about whether it is known |
+| `submitted_awaiting_review` | A person sent it to VSX and the moderators have not answered yet |
+
+## Words not to use for anything a rediscovery run produced
+
+Candidate, discovery, detection of, confirmed, new, first, consistent with being. See the wording section of the `ultra-report` skill for why. In a study the states above may be used; discovery, confirmed and new may not, for anything.

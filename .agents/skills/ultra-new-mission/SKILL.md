@@ -22,7 +22,7 @@ Not during a run. A run uses a mission as it is.
 - The idea, in one sentence that names the objects and the data.
 - `CONTRIBUTING.md`, section 3: the four things a mission needs before any code.
 - `docs/related-work.md`: what was looked at and set aside, with reasons. Read it before searching again.
-- The two existing missions, as worked examples: `missions/ztf-nuclear-transients/` (kind `screen`) and `missions/ztf-known-periods/` (kind `periods`).
+- The existing missions, as worked examples: `missions/ztf-nuclear-transients/` (kind `screen`), `missions/ztf-known-periods/` (kind `periods`), its version 2, and the Discovery mission `missions/ztf-uncatalogued-periods/`.
 
 ## Tools and data
 
@@ -30,7 +30,7 @@ Not during a run. A run uses a mission as it is.
 - `src/ultrastronomy/mission.py`, `decide`: the decision rule, shared by every mission.
 - `tests/test_mission_periods.py`: how a mission is tested against a fake network.
 - [references/checklist.md](references/checklist.md): the design questions and the build steps in full.
-- [references/staging.md](references/staging.md): the stages from re-finding a known object to looking for an unknown one, what each must show before the next begins, and what changes when the objects move.
+- [references/staging.md](references/staging.md): the stages of `docs/discovery.md` (Rediscovery, Discovery, Validation, Confirmation) in practice, what each must show before the next begins, and what changes when the objects move.
 
 ## The four prerequisites
 
@@ -45,7 +45,7 @@ Open an issue with these before writing code. If one cannot be met, the mission 
 
 ## Which stage is this?
 
-Every mission here so far is stage 1: it re-finds known objects and measures the method. A proposal says which stage it is. A search for unknown objects is stage 3. It is the goal, and it is built once a stage 1 and a stage 2 of the same method have produced a recovery rate and a false-match rate that meet criteria written down beforehand: `docs/discovery.md` has them for the period search. [references/staging.md](references/staging.md) has the stages.
+A proposal says which of the four stages of `docs/discovery.md` it serves: Rediscovery, Discovery, Validation or Confirmation. The `ztf-known-periods*` and `ztf-nuclear-transients` missions are Rediscovery; `ztf-uncatalogued-periods` is a Discovery mission, to be run as confirmatory only once its method's Rediscovery numbers meet the criteria written down beforehand in `docs/discovery.md`. Exploration of HATS patches and validation of flagged objects happen in `studies/`, outside the harness (`docs/research-workflow.md`). [references/staging.md](references/staging.md) has the stages.
 
 A reported find elsewhere is not a reason to skip stages. It is a reason to read how that find was confirmed.
 

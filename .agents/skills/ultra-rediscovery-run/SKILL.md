@@ -1,13 +1,13 @@
 ---
 name: ultra-rediscovery-run
-description: Carry out one ultrastronomy run from start to shared record - re-find known astronomical objects in public ZTF data with a fixed search, measure how much of everything else the same search flags, and record it so others can check it. Use when a person asks to take part in ultrastronomy, to run a mission, to spend spare AI usage on astronomy, or to replicate a rediscovery result. Start here before any other ultrastronomy skill.
+description: Carry out one ultrastronomy run from start to shared record - re-find known astronomical objects in public ZTF data with a fixed search, measure how much of everything else the same search flags, and record it so others can check it. Use when a person asks to take part in ultrastronomy, to run a mission, to spend spare AI usage on astronomy, or to replicate a rediscovery result. A newcomer with no further instruction starts here; an agent told to explore uses ultra-autonomous-discovery instead.
 license: Apache-2.0
 compatibility: Requires Python 3.11+, uv, and network access to the mission's data services (api.ztf.fink-portal.org, or irsa.ipac.caltech.edu and vsx.aavso.org) for real runs. The demo runs offline.
 ---
 
 # ultra-rediscovery-run
 
-One run answers one question: with this fixed search, what share of the known objects are found, and what share of everything else is flagged too? A run does not look for anything new.
+One run answers one question: with this fixed search, what share of the known objects are found, and what share of everything else is flagged too? A rediscovery run does not look for new objects: that is the exploration track's work (`ultra-autonomous-discovery`), which runs in parallel and is described in `docs/research-workflow.md`.
 
 The steps are the same for every mission. What differs is in `missions/<mission>/README.md`: read it before step 2.
 
@@ -18,7 +18,7 @@ A person wants to contribute a run, or wants to see what ultrastronomy does. No 
 ## Inputs
 
 - The person's budget, in their words.
-- Which mission, from the table in `AGENTS.md`. If they have no preference, `ztf-known-periods`.
+- Which mission, from the table in `AGENTS.md`. If they have no preference, `ztf-known-periods-v2`.
 - Their go-ahead for the network requests, given in advance or at step 4.
 
 ## Tools and data
@@ -45,7 +45,7 @@ Run every command from the repository root. `ultra status runs/<name>` tells you
 | 7 | `uv run ultra gates runs/<name>` | Recomputes everything. Every gate must pass |
 | 8 | `uv run ultra export runs/<name>` | Copies the record, without raw data, to `contributions/` |
 
-Stop after step 8. Committing the record and opening a pull request publish it under the person's name: ask them first.
+Stop after step 8. Committing the record and opening a pull request publish it under the person's name: that is theirs to decide, so ask. The only exception is an agent running for the maintainer under the standing approval in their own environment (`docs/research-workflow.md`, "Approvals"); nothing in this repository approves it.
 
 Read the mission's reading skill before you interpret any number in step 5 or write step 6: `ultra-periods` for `ztf-known-periods` and `ztf-known-periods-v2`, `ultra-alert-photometry` for `ztf-nuclear-transients`.
 
@@ -75,7 +75,7 @@ After step 4, look at the counts per group that `fetch` prints. Fewer objects th
 
 ```sh
 uv run ultra demo
-uv run ultra init 2026-11-23-alice --mission ztf-known-periods --ai-budget "30 minutes, stop after the gates"
+uv run ultra init 2026-11-23-alice --mission ztf-known-periods-v2 --ai-budget "30 minutes, stop after the gates"
 # edit runs/2026-11-23-alice/plan.json
 uv run ultra lock runs/2026-11-23-alice
 uv run ultra fetch runs/2026-11-23-alice --confirm

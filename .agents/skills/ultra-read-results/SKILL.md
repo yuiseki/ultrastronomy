@@ -1,12 +1,14 @@
 ---
 name: ultra-read-results
-description: Read what all ultrastronomy runs together show - RESULTS.md, the pooled tables, the intervals, the differences between runs - and say where a mission stands without picking favourites. Use when asked what ultrastronomy has found so far, how one run compares with the others, whether a mission's question is settled, what the next run should add, or before quoting any pooled number.
+description: Read what all ultrastronomy rediscovery runs together show - RESULTS.md, the pooled tables, the intervals, the differences between runs - say where a mission stands without picking favourites, and know where the exploration's state is kept instead. Use when asked what ultrastronomy has found so far, how one run compares with the others, whether a mission's question is settled, what the next run should add, or before quoting any pooled number.
 license: Apache-2.0
 ---
 
 # ultra-read-results
 
-One run is a sample of a few dozen objects. The pooled table is what the project knows. It is small too, and it is easy to read more into it than is there.
+One run is a sample of a few dozen objects. The pooled table is what the project knows about its methods. It is small too, and it is easy to read more into it than is there.
+
+`RESULTS.md` covers the rediscovery records only. The exploration's state is elsewhere: patches, cumulative trials and checkpoints in `studies/exploration-registry.json` and `studies/EXPLORATION_LEDGER.md`, objects and their states in each study's `candidates.json` and report, human actions and VSX submissions in `HUMAN_QUEUE.md`, and milestones in `docs/history.md`. When asked what the project has found, give both, keep them apart, and give each object's states separately (`docs/research-workflow.md`, "Four separate states").
 
 ## When to use
 
@@ -17,6 +19,7 @@ A person asks where a mission stands, or you are about to compare a run with ear
 - `RESULTS.md`: generated from the records in `contributions/`. A test fails if it is out of date, so it can be quoted.
 - `contributions/*/report.md`: what each author inferred and left unchecked.
 - `missions/<mission>/README.md`, "Known limits".
+- For the exploration: the files named above. Quote them; do not recount from memory.
 
 ## Tools and data
 
@@ -83,6 +86,7 @@ Your summary gives counts and intervals from `RESULTS.md`, says whether runs agr
 - Reading "supported" in three runs as three confirmations when all three used the same known objects.
 - Averaging runs that disagree and reporting the average as the answer.
 - Proposing to fix the search because of what the pooled table shows, and then judging the fix on the same table.
+- Answering "what has been found" from `RESULTS.md` alone, or merging the exploration's `independently_supported` objects into a pooled rediscovery number.
 
 ## Verification
 
