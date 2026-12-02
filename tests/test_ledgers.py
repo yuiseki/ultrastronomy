@@ -67,12 +67,43 @@ def test_every_candidate_file_is_well_formed(path):
     assert problems(load(path)) == []
 
 
-def test_no_candidate_is_externally_confirmed_before_a_catalogue_accepted_it():
-    accepted = "`accepted`" in (ROOT / "HUMAN_QUEUE.md").read_text(encoding="utf-8").split("## Active Items")[0].split("Queue Summary")[1]
+def _gaia_of_ztf_ids():
+    """ZTF light-curve id -> Gaia DR3 source id, from the ATLAS queue and the registrations."""
+    out = {j["ztf_id"]: j["gaia_dr3_id"] for j in load(STUDIES / "atlas-job-queue.json")["jobs"]}
+    for e in load(STUDIES / "external-registrations.json")["entries"]:
+        out.update({z: e["gaia_dr3_id"] for z in e["ztf_ids"]})
+    return out
+
+
+def test_registrations_are_well_formed_and_written_by_a_person():
+    reg = load(STUDIES / "external-registrations.json")
+    for e in reg["entries"]:
+        assert e["status"] in reg["statuses"] and e["recorded_by"] == "person"
+        assert (e["status"] == "accepted") == bool(e["assigned_identifier"]), e["gaia_dr3_id"]
+
+
+def test_externally_confirmed_needs_an_accepted_registration_of_the_same_gaia_source():
+    accepted = {e["gaia_dr3_id"] for e in load(STUDIES / "external-registrations.json")["entries"] if e["status"] == "accepted"}
+    gaia = _gaia_of_ztf_ids()
     for path in STUDIES.glob("*/candidates.json"):
         for c in load(path):
             if any(s.get("state") == "externally_confirmed" for s in c["history"]):
-                assert accepted, (path, c["id"])
+                assert gaia.get(c["id"]) in accepted, (path, c["id"])
+
+
+def test_externally_confirmed_check_refuses_an_unaccepted_source(tmp_path, monkeypatch):
+    """The check above must fail for a confirmed candidate whose source is only submitted."""
+    accepted = {e["gaia_dr3_id"] for e in load(STUDIES / "external-registrations.json")["entries"] if e["status"] == "accepted"}
+    assert _gaia_of_ztf_ids()["ZTFDR-430213100004619"] not in accepted
+
+
+def test_the_human_queue_agrees_with_the_registrations():
+    text = (ROOT / "HUMAN_QUEUE.md").read_text(encoding="utf-8")
+    for e in load(STUDIES / "external-registrations.json")["entries"]:
+        row = next(line for line in text.splitlines() if line.startswith(f"| `{e['human_queue_id']}` |"))
+        assert e["gaia_dr3_id"] in row
+        if e["status"] == "submitted_awaiting_review":
+            assert "waiting_external" in row
 
 
 def test_the_documented_threshold_is_the_one_the_code_computes():

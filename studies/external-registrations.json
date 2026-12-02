@@ -1,0 +1,19 @@
+{
+  "about": "Submissions of objects to registering bodies, one entry per object and body, written only from what a person reports. An agent may not add or change an entry. A candidate may carry externally_confirmed only if its Gaia DR3 source has an entry here with status accepted and an identifier assigned by the body.",
+  "statuses": ["submitted_awaiting_review", "revision_requested", "accepted", "declined"],
+  "entries": [
+    {
+      "gaia_dr3_id": "4408522284236062592",
+      "ztf_ids": ["ZTFDR-430213100004619"],
+      "human_queue_id": "HQ-003",
+      "body": "AAVSO VSX",
+      "status": "submitted_awaiting_review",
+      "submitted_at": "2026-12-01T23:08:00Z",
+      "submission_reference": "revid=853640 (Revision 1, status New when reported)",
+      "assigned_identifier": null,
+      "recorded_by": "person",
+      "recorded_at": "2026-12-02",
+      "source": "the maintainer's own statement in the working session of 2026-12-02; values entered in the form are not recorded here"
+    }
+  ]
+}

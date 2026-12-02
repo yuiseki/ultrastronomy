@@ -45,12 +45,13 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 - **Prior Literature / External Registration Status**:
   - **Not registered** in unrestricted live AAVSO VSX (`60"`/`180"`/`360"` + 6 aliases) or SIMBAD (`15"`/`60"` + aliases).
   - **Zero prior variability/period/rotation reports** across 20-keyword VizieR all-catalogue sweep (`ok=True` for all 20), 21 targeted variability/rotation catalogues, arXiv, OpenAlex, and web search. Explicitly classified `nonvar-star` in Arévalo et al. (2026).
-- **Required Human Action & Reason**:
-  1. Visually inspect the 3 dossier figures (`plots/vsx-phase-folded-4band.png`, `plots/vsx-seasonal-and-wavelength.png`, `plots/finding-chart-archival.png`).
-  2. Run a quick manual NASA ADS check (`ui.adsabs.harvard.edu`, as unauthenticated API returned HTTP 401).
-  3. Confirm classification choice (**`ROT`** recommended as conservative primary type; **`BY:`** as physical dM subtype alternative) and primary passband (**`ZR`** `16.63–16.74` [2022 peak] / `16.66–16.72` [all-time] vs **`ATLAS o`** `16.16–16.25` / `16.20–16.24`).
-  4. Submit personally via your activated AAVSO VSX account (agents must not submit).
-- **Target URLs & Concrete Input Values**:
+- **Required Human Action now (after submission)**:
+  1. Watch the submission (revid `853640`) on VSX and record the moderators' outcome here: accepted with its OID and URL, revision requested with what was asked, or declined.
+  2. If a revision is requested: say here what is asked; an agent prepares the missing values or figures from the studies; you enter them.
+  3. If accepted: record the OID in `studies/external-registrations.json` and then, yourself, the `externally_confirmed` step in the candidate's `candidates.json`.
+  4. Before any statement about novelty to the moderators: wait for the completed all-catalogue VizieR search (`studies/LEDGER_ISSUES.md`, issue 1).
+- **Pre-submission steps (done 2026-12-01)**: inspect the dossier figures, manual ADS check, choose type and passband, submit personally. Kept below as they were prepared; what was actually entered is not recorded here.
+- **Values prepared before submission**:
   - VSX Submission Portal: `https://vsx.aavso.org/index.php?view=submit.top` (login required)
   - Manual ADS check: `https://ui.adsabs.harvard.edu/search/q=%224408522284236062592%22%20OR%20%2216193558%2B0042472%22%20OR%20%22326820886%22`
   - **J2000 Coordinates**: `16 19 35.58 +00 42 47.0` (`244.898258, +0.713057`, `Ser`)
@@ -69,6 +70,28 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
   - **Discovery Patch**: `studies/2026-12-01-hats-n5-7831-p007/`
 - **Priority**: **First slot (in use)** (next candidate once approved: `HQ-002`)
 - **Status**: `waiting_external` (awaiting VSX moderation; record the outcome here: accepted with OID, revision requested, or declined)
+
+---
+
+### `HQ-002`: VSX submission review for `Gaia DR3 4408609661049194368` (`ZTFDR-430213100003325`)
+
+- **Scientific state**: `independently_supported`. ZTF r and g, and ATLAS forced photometry task `5424960` (o and c), recover the period `0.663738 d` blind. Validation: `studies/2026-12-01-ztfdr-430213100003325-atlas-validation/report.md`.
+- **Novelty**: the novelty study reports a completed all-catalogue VizieR 5" search (36 tables), VSX and SIMBAD without a variability entry, and Arévalo et al. (2026) listing it as `nonvar-star`: `studies/2026-12-01-ztfdr-430213100003325-novelty-validation/report.md`.
+- **External registration**: `not_submitted`.
+- **Required human action**: none until the first-contributor slot is free (HQ-003 accepted). Then: an agent prepares a VSX dossier like HQ-003's; you review and decide whether to submit.
+- **Position (J2000)**: `245.359139, +0.812494`.
+- **Status**: `pending_human` (blocked by the slot).
+
+---
+
+### `HQ-004`: VSX submission review for `Gaia DR3 4409349323138564352` (`ZTFDR-430212200004362`)
+
+- **Scientific state**: `independently_supported`. ZTF r and g, and ATLAS task `5425223` in the o band, recover `0.421182 d` blind; the c band does not. Validation: `studies/2026-12-01-ztfdr-430212200004362-atlas-validation/report.md`.
+- **Novelty**: the novelty study reports a completed all-catalogue VizieR 5" search (38 tables), VSX and SIMBAD without a variability entry, and Arévalo et al. (2026) listing it as `nonvar-star`: `studies/2026-12-01-ztfdr-430212200004362-novelty-validation/report.md`.
+- **External registration**: `not_submitted`.
+- **Required human action**: none until the slot is free. Then as HQ-002.
+- **Position (J2000)**: `238.693186, -1.225279`.
+- **Status**: `pending_human` (blocked by the slot).
 
 ---
 
