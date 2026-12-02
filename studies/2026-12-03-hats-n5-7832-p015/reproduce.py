@@ -370,8 +370,9 @@ def main() -> None:
     eligible = [s for s in r_all if s["n_points"] >= MIN_POINTS and MAG_MIN <= s["med_mag"] <= MAG_MAX]
     eligible.sort(key=lambda s: s["objectid"])
     n_patch = len(eligible)
-    # Patch 14 onward uses the pre-registered sequential alpha-spending rule.
-    patch_thr = alpha_spending_log10_fap_threshold(14, n_patch)
+    # Use this patch's registry index in the pre-registered sequential rule.
+    patch_index = reg.patch_index(PATCH_ID)
+    patch_thr = alpha_spending_log10_fap_threshold(patch_index, n_patch)
     cum_n = prior_cum_n + n_patch
     cum_thr = bonferroni_log10_fap_threshold(cum_n)
     print(f"  Loaded local Parquet in {time.time()-t0:.1f}s: r_all={len(r_all)}, g_all={len(g_all)}, eligible={n_patch}")
