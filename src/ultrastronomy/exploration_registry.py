@@ -10,6 +10,7 @@ import json
 import math
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
+from fractions import Fraction
 from pathlib import Path
 from typing import Any
 
@@ -33,6 +34,34 @@ def bonferroni_log10_fap_threshold(n_trials: int, base_exponent: int = 5) -> flo
     """Bonferroni look-elsewhere threshold: -(base_exponent + ceil(log10(max(n, 1))))."""
     n = max(int(n_trials), 1)
     return -float(base_exponent + math.ceil(math.log10(n)))
+
+
+def patch_alpha_share(patch_index: int) -> Fraction:
+    """Share of the total alpha spent by patch k (1-based): 1 / (k (k + 1)).
+
+    The shares telescope, sum_{k<=K} = K / (K + 1) < 1, so any number of patches,
+    of any sizes, spends less than the total alpha. Patch k's share depends only
+    on k, never on later patches.
+    """
+    k = int(patch_index)
+    if k < 1:
+        raise ValueError(f"patch_index must be >= 1, got {patch_index}")
+    return Fraction(1, k * (k + 1))
+
+
+def alpha_spending_log10_fap_threshold(patch_index: int, n_patch: int, base_exponent: int = 5) -> float:
+    """Sequential threshold for a star in patch k with n_k stars searched.
+
+    log10 FAP < -base_exponent - log10(k (k + 1)) - log10(max(n_k, 1)):
+    total alpha 10**-base_exponent, alpha-spending share 1/(k (k + 1)) to patch k,
+    Bonferroni within the patch. The family-wise error over an unbounded
+    sequence of patches is below 10**-base_exponent (under the FAP's own null).
+    """
+    k = int(patch_index)
+    if k < 1:
+        raise ValueError(f"patch_index must be >= 1, got {patch_index}")
+    n = max(int(n_patch), 1)
+    return -float(base_exponent) - math.log10(k * (k + 1)) - math.log10(n)
 
 
 @dataclass
@@ -82,6 +111,21 @@ class ExplorationRegistry:
 
     def cumulative_n_searched(self) -> int:
         return sum(int(p.get("n_searched", 0)) for p in self.patches)
+
+    def patch_index(self, patch_id: str) -> int:
+        """1-based position of a recorded patch in the registry; the next index for a new one."""
+        for i, p in enumerate(self.patches, start=1):
+            if p["patch_id"] == patch_id:
+                return i
+        return len(self.patches) + 1
+
+    def alpha_spending_threshold(self, patch_id: str, n_patch: int, base_exponent: int = 5) -> float:
+        """Sequential (alpha-spending) threshold for this patch, recorded or new."""
+        return alpha_spending_log10_fap_threshold(self.patch_index(patch_id), n_patch, base_exponent)
+
+    def next_patch_log10_fap_threshold(self, n_patch: int, base_exponent: int = 5) -> float:
+        """Sequential threshold for a new patch appended after those recorded."""
+        return alpha_spending_log10_fap_threshold(len(self.patches) + 1, n_patch, base_exponent)
 
     def check_overlap(
         self,

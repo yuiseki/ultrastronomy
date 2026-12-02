@@ -30,7 +30,13 @@ Rediscovery rules do not apply to studies, and the reverse: `measured.md`, the r
 
 The number of trials is the cumulative number of stars searched across all patches of the exploration (`cumulative_n_searched` in the registry: eligible stars with at least 100 epochs inside each patch's magnitude range). It excludes rediscovery runs.
 
-The level a star must pass is `log10 FAP < -(5 + ceil(log10 N))` for the cumulative N at the time the patch is searched (`bonferroni_log10_fap_threshold`). This threshold decides whether a star survives. Patches up to p013 decided with the per-patch N and only recorded the cumulative test; every survivor so far also passes the cumulative one (`studies/LEDGER_ISSUES.md`, issue 2).
+From patch p014 on, the level a star must pass is the sequential rule
+
+    log10 FAP < -5 - log10(k (k + 1)) - log10(max(n_k, 1))
+
+for the k-th patch of the exploration with n_k stars searched (`alpha_spending_log10_fap_threshold` in `src/ultrastronomy/exploration_registry.py`). Patch k spends the share 1/(k(k+1)) of a total alpha of 10^-5. The shares sum to less than one for any number of patches, so the family-wise error stays below 10^-5 (under the white-noise null, which is optimistic on real data) however long the exploration runs, and no patch's threshold depends on later ones. This rule decides survival.
+
+Earlier rules, kept so old records can be read: patches p001 to p013 decided with the per-patch threshold `-(5 + ceil(log10 n_k))` and recorded the cumulative one, `-(5 + ceil(log10 N))` for the cumulative N at the time (`bonferroni_log10_fap_threshold`). The re-evaluation of their ten survivors under all three is `studies/2026-12-02-threshold-reevaluation/`: nine pass all; ZTFDR-482203300018724 fails the cumulative threshold at today's N and the sequential rule, and is not advanced on its ZTF signal alone.
 
 ## Four separate states
 
