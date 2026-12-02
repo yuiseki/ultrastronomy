@@ -16,6 +16,7 @@ Found in the audit of 2026-12-02. Each issue stays here until a commit closes it
 8. The ATLAS queue's `sha256` for tasks 5424357, 5424960 and 5425086 is 16 hexadecimal characters, a truncation; the validation studies hold the full hashes. Not changed: the truncated values are what the queue recorded.
 9. HATS studies import `duckdb`, which is not a declared dependency in `pyproject.toml`. A fresh checkout cannot rerun them without installing it.
 10. HQ-002 and HQ-004 have only summary rows in `HUMAN_QUEUE.md`, no item sections with the values a person would need.
+11. Some studies commit cached responses of external services (`evidence/external-cache.json`, up to about 4 MB, from VizieR, SIMBAD and others) and archival image cutouts (`plots/finding-chart-archival.png`, about 2 MB). `CONTRIBUTING.md` says no raw survey data in the repository. Whether these are within that rule, and within each service's terms for redistribution, has not been checked. Not removed: they are part of the records as committed.
 
 ## Repaired on 2026-12-02 (alignment with recorded evidence)
 
