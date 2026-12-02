@@ -63,7 +63,7 @@ PATCH_ID = "hats-n5-7831-p016"
 PARTITION = [5, 0, 7831]
 RA_CENTER = 244.300
 DEC_CENTER = 1.100
-RADIUS_DEG = 0.25
+RADIUS_DEG = 0.20
 UNTIL_HMJD = 61041.0
 MIN_POINTS = 100
 MAG_MIN = 15.5
@@ -73,7 +73,7 @@ MAX_WORKERS = 4
 HATS_PARQUET = Path(
     os.environ.get(
         "ULTRA_ZTF_PARQUET",
-        str(data_paths.hats_partition("lc", 5, 0, 7832)),
+        str(data_paths.hats_partition("lc", *PARTITION)),
     )
 )
 DUCKDB_PY = os.environ.get("ULTRA_DUCKDB_PYTHON", sys.executable)
