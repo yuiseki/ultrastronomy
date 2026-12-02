@@ -24,7 +24,7 @@ Rediscovery rules do not apply to studies, and the reverse: `measured.md`, the r
 
 ## Local HATS data
 
-`src/ultrastronomy/hats_store.py` reads a local copy of ZTF DR24 in HATS Parquet form, at `$ULTRA_HATS_DIR` (default under the user's home). Partitions already on disk are reused before any new one is downloaded; downloads are checked against the published MD5 sums. The raw data never enters the repository. DuckDB is used for the queries; it is not yet a declared dependency (`studies/LEDGER_ISSUES.md`).
+`src/ultrastronomy/hats_store.py` reads a local copy of ZTF DR24 in HATS Parquet form, at `$ULTRA_HATS_DIR` (default under the user's home). Partitions already on disk are reused before any new one is downloaded; downloads are checked against the published MD5 sums. The raw data never enters the repository. DuckDB is used for the queries; it and the other study dependencies install with `uv sync --extra studies`. Data locations come from `ULTRA_DATA_DIR`, `ULTRA_HATS_DIR` and `ULTRA_ATLAS_DIR` (`src/ultrastronomy/data_paths.py`).
 
 ## Many stars, one threshold
 
@@ -61,7 +61,7 @@ Data counts as independent when it played no part in flagging the object: anothe
 
 ### ATLAS forced photometry
 
-Requests go through the machine queue `studies/atlas-job-queue.json`, managed by `src/ultrastronomy/atlas_queue.py`: one job per Gaia source and settings, duplicates refused. Job states: `queued`, `submitted`, `downloaded`, `validated`, `failed`. A request is sent with `submit_atlas_task` and checked with `check_atlas_task`; nothing polls on its own. An agent checks pending tasks between patches and does not wait for them.
+Requests go through the machine queue `studies/atlas-job-queue.json`, managed by `src/ultrastronomy/atlas_queue.py`: one job per Gaia source and settings, duplicates refused. Job states: `queued`, `submitting`, `submitted`, `downloaded`, `validated`, `failed`. A job is saved as `submitting` before the request is sent, so an interrupted agent never sends it twice; a person or agent settles it with `resolve_submitting` after checking ATLAS. The queue file is saved atomically under a lock. A request is sent with `submit_atlas_task` and checked with `check_atlas_task`; nothing polls on its own. An agent checks pending tasks between patches and does not wait for them.
 
 A request may be sent only when all hold:
 
@@ -70,7 +70,7 @@ A request may be sent only when all hold:
 - its validation plan is committed;
 - the queue has no job for it.
 
-The token `FORCEDPHOT_API_TOKEN` is read from the environment by the code and never printed, logged or committed. Its presence is a credential, not an approval.
+The token `FORCEDPHOT_API_TOKEN` is read from the environment by the code and never printed, logged or committed. The code sends it only over https to `fallingstar-data.com` under `/forcedphot/`, redirects included. Its presence is a credential, not an approval.
 
 ## Human Action Queue
 

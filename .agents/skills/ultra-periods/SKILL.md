@@ -79,7 +79,7 @@ In a rediscovery report, list such stars under "Not verified" by identifier and 
 
 ## The exploration search
 
-The exploration (`ultra-autonomous-discovery`) runs the frozen `periods2.best_periods` on local ZTF DR24 light curves with `catflags == 0` and at least 100 epochs, inside the magnitude range written in each patch's plan. Everything above about false-alarm probabilities, aliases and half and double periods applies. What differs is the number of trials: thousands of stars across many patches. A star survives only below the threshold for the cumulative number of stars searched, `log10 FAP < -(5 + ceil(log10 N))`; the per-patch threshold does not decide (`docs/research-workflow.md`, "Many stars, one threshold"). Even then the probability is too optimistic for real photometry, which is why survivors still go through the cheap checks and independent data.
+The exploration (`ultra-autonomous-discovery`) runs the frozen `periods2.best_periods` on local ZTF DR24 light curves with `catflags == 0` and at least 100 epochs, inside the magnitude range written in each patch's plan. Everything above about false-alarm probabilities, aliases and half and double periods applies. What differs is the number of trials: thousands of stars across many patches. A star survives only under the sequential rule for its patch, `log10 FAP < -5 - log10(k(k+1)) - log10(max(n_k,1))` for the k-th patch with n_k stars, which keeps the total error rate bounded however many patches follow (`docs/research-workflow.md`, "Many stars, one threshold"). Even then the probability is too optimistic for real photometry, which is why survivors still go through the cheap checks and independent data.
 
 ## Success
 

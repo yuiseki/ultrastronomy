@@ -99,7 +99,7 @@ A study has no gates: nothing recomputes it for you, and `ultra candidates` chec
 3. `uv run ultra candidates studies/<name>/candidates.json` reports `ok`, and each step's evidence says what the step claims.
 4. Novelty: `not_found_in_searched_catalogues` only with VSX, SIMBAD and a completed unrestricted VizieR all-catalogue cone search in the evidence; otherwise it should read `insufficiently_checked`.
 5. Independence: data called independent comes from another survey and played no part in flagging. The other ZTF band alone is not.
-6. Survival under the cumulative threshold, `-(5 + ceil(log10 N))` for the cumulative N at the time.
+6. Survival under the rule in force for that patch (`docs/research-workflow.md`, "Many stars, one threshold"): the sequential rule from p014 on; for earlier patches, see `studies/2026-12-02-threshold-reevaluation/`.
 7. Objects named by Gaia DR3 id, no informal labels, no machine-specific paths, no `externally_confirmed` recorded by an agent, no wording that announces a find.
 
 Problems in past ledgers go in `studies/LEDGER_ISSUES.md`; the study itself is not edited by you.

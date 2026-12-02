@@ -95,7 +95,7 @@ The criteria below (formerly treated as a hard gate blocking all discovery) are 
 1. At least 50 independently catalogued variables and 50 uncatalogued stars, from at least 20 patches (so confidence intervals are narrow enough to budget follow-up).
 2. Recall on independently catalogued variables with the lower end of its 95% interval above 30 percent at the operating threshold.
 3. Among uncatalogued stars flagged at that level, at most one in five with a period inside 2 percent of a schedule or lunar alias.
-4. The threshold accounts for the cumulative number of stars searched: `log10 FAP < -(5 + ceil(log10 N))` (`docs/research-workflow.md`, "Many stars, one threshold").
+4. The threshold accounts for every patch searched so far and to come: from p014 on, the sequential rule `log10 FAP < -5 - log10(k(k+1)) - log10(max(n_k,1))` (`docs/research-workflow.md`, "Many stars, one threshold").
 
 Exploratory Discovery with `ztf-uncatalogued-periods` may begin immediately on small patches (marked `exploratory: true`), while version 2 rediscovery runs continue in parallel to meet criteria 1–4 for confirmatory claims.
 

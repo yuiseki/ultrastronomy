@@ -1,0 +1,2808 @@
+{
+ "plan": "studies/2026-12-02-vizier-allcatalogue-recheck/plan.md",
+ "started_utc": "2026-12-02T02:35:12Z",
+ "finished_utc": "2026-12-02T04:51:48Z",
+ "mirrors_in_order": [
+  "vizier.cds.unistra.fr",
+  "vizier.cfa.harvard.edu",
+  "vizier.iucaa.in",
+  "vizier.china-vo.org",
+  "vizier.idia.ac.za",
+  "vizier.nao.ac.jp"
+ ],
+ "attempt_limit_s": 300,
+ "rounds": 3,
+ "objects": [
+  {
+   "object": {
+    "label": "HQ-003",
+    "gaia_dr3": "4408522284236062592",
+    "ztf_r_oid": "430213100004619",
+    "ra": 244.89825842,
+    "dec": 0.71305731,
+    "source_record": "studies/2026-12-01-ztfdr-430213100004619-novelty-validation/evidence/novelty-validation.json"
+   },
+   "position_note": "epoch-2000 position from the novelty study (Gaia DR3 2016.0 propagated with PM), equinox J2000",
+   "query": {
+    "endpoint": "https://<mirror>/viz-bin/votable",
+    "params": [
+     [
+      "-c",
+      "244.89825842 +0.71305731"
+     ],
+     [
+      "-c.eq",
+      "J2000"
+     ],
+     [
+      "-c.r",
+      "5"
+     ],
+     [
+      "-c.u",
+      "arcsec"
+     ],
+     [
+      "-out.add",
+      "_r"
+     ],
+     [
+      "-out.max",
+      "unlimited"
+     ],
+     [
+      "-sort",
+      "_r"
+     ],
+     [
+      "-oc.form",
+      "d"
+     ]
+    ]
+   },
+   "completed": false,
+   "attempts": [
+    {
+     "round": 1,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:35:12Z",
+     "elapsed_s": 1.5,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:35:28Z",
+     "elapsed_s": 125.0,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(7827 bytes read)"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:37:48Z",
+     "elapsed_s": 135.9,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:40:19Z",
+     "elapsed_s": 136.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:42:51Z",
+     "elapsed_s": 185.6,
+     "http_status": 200,
+     "bytes": 1441661,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: no element found: line 22789, column 21"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:46:12Z",
+     "elapsed_s": 136.5,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:50:43Z",
+     "elapsed_s": 1.4,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:51:00Z",
+     "elapsed_s": 120.4,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(7826 bytes read)"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:53:15Z",
+     "elapsed_s": 135.1,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:55:45Z",
+     "elapsed_s": 136.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T02:58:17Z",
+     "elapsed_s": 178.2,
+     "http_status": 200,
+     "bytes": 1441661,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: no element found: line 22789, column 21"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:01:30Z",
+     "elapsed_s": 135.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:06:01Z",
+     "elapsed_s": 1.3,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:06:17Z",
+     "elapsed_s": 128.8,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(7826 bytes read)"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:08:41Z",
+     "elapsed_s": 135.0,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:11:11Z",
+     "elapsed_s": 136.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:13:42Z",
+     "elapsed_s": 220.8,
+     "http_status": 200,
+     "bytes": 1441661,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: no element found: line 22789, column 21"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=244.89825842%20%2B0.71305731&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:17:38Z",
+     "elapsed_s": 134.1,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    }
+   ],
+   "partial_responses_not_counted": [
+    {
+     "file": "4408522284236062592-stage1-r1-vizier.idia.ac.za.vot",
+     "bytes": 1441661,
+     "infos": {
+      "request_date": "2026-12-02T02:42:52",
+      "CatalogsExamined": "415"
+     },
+     "n_tables_complete_before_cut": 273,
+     "last_table_started": "B/mk/mktypes",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.47
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.436
+      },
+      {
+       "table": "I/263/acr_a",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.051
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.749
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.348
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.345
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.195
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.2
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.242
+      },
+      {
+       "table": "I/327/cmc15",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.122
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.102
+      },
+      {
+       "table": "I/332/kmac2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.677
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.165
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.229
+      },
+      {
+       "table": "II/313/table3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.125
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.205,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.205",
+         "AllWISE": "J161935.56+004246.9",
+         "RAJ2000": "244.8982044",
+         "DEJ2000": "+00.7130395",
+         "Im": "Im",
+         "W1mag": "12.658",
+         "e_W1mag": "0.023",
+         "W2mag": "12.545",
+         "e_W2mag": "0.026",
+         "W3mag": "11.927",
+         "e_W3mag": "",
+         "W4mag": "8.662",
+         "e_W4mag": "",
+         "Jmag": "13.645",
+         "e_Jmag": "0.026",
+         "Hmag": "12.994",
+         "e_Hmag": "0.035",
+         "Kmag": "12.740",
+         "e_Kmag": "0.029",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "6",
+         "e_pmRA": "63",
+         "pmDE": "-166",
+         "e_pmDE": "66",
+         "qph": "AAUU",
+         "d2M": "0.372",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.006
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.036
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 6,
+       "min_sep_arcsec": 0.006
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.296
+      }
+     ]
+    },
+    {
+     "file": "4408522284236062592-stage1-r2-vizier.idia.ac.za.vot",
+     "bytes": 1441661,
+     "infos": {
+      "request_date": "2026-12-02T02:58:18",
+      "CatalogsExamined": "415"
+     },
+     "n_tables_complete_before_cut": 273,
+     "last_table_started": "B/mk/mktypes",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.47
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.436
+      },
+      {
+       "table": "I/263/acr_a",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.051
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.749
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.348
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.345
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.195
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.2
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.242
+      },
+      {
+       "table": "I/327/cmc15",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.122
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.102
+      },
+      {
+       "table": "I/332/kmac2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.677
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.165
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.229
+      },
+      {
+       "table": "II/313/table3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.125
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.205,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.205",
+         "AllWISE": "J161935.56+004246.9",
+         "RAJ2000": "244.8982044",
+         "DEJ2000": "+00.7130395",
+         "Im": "Im",
+         "W1mag": "12.658",
+         "e_W1mag": "0.023",
+         "W2mag": "12.545",
+         "e_W2mag": "0.026",
+         "W3mag": "11.927",
+         "e_W3mag": "",
+         "W4mag": "8.662",
+         "e_W4mag": "",
+         "Jmag": "13.645",
+         "e_Jmag": "0.026",
+         "Hmag": "12.994",
+         "e_Hmag": "0.035",
+         "Kmag": "12.740",
+         "e_Kmag": "0.029",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "6",
+         "e_pmRA": "63",
+         "pmDE": "-166",
+         "e_pmDE": "66",
+         "qph": "AAUU",
+         "d2M": "0.372",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.006
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.036
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 6,
+       "min_sep_arcsec": 0.006
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.296
+      }
+     ]
+    },
+    {
+     "file": "4408522284236062592-stage1-r3-vizier.idia.ac.za.vot",
+     "bytes": 1441661,
+     "infos": {
+      "request_date": "2026-12-02T03:13:43",
+      "CatalogsExamined": "415"
+     },
+     "n_tables_complete_before_cut": 273,
+     "last_table_started": "B/mk/mktypes",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.47
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.436
+      },
+      {
+       "table": "I/263/acr_a",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.051
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.749
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.348
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.345
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.195
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.2
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.242
+      },
+      {
+       "table": "I/327/cmc15",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.122
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.102
+      },
+      {
+       "table": "I/332/kmac2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.677
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.165
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.229
+      },
+      {
+       "table": "II/313/table3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.125
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.205,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.205",
+         "AllWISE": "J161935.56+004246.9",
+         "RAJ2000": "244.8982044",
+         "DEJ2000": "+00.7130395",
+         "Im": "Im",
+         "W1mag": "12.658",
+         "e_W1mag": "0.023",
+         "W2mag": "12.545",
+         "e_W2mag": "0.026",
+         "W3mag": "11.927",
+         "e_W3mag": "",
+         "W4mag": "8.662",
+         "e_W4mag": "",
+         "Jmag": "13.645",
+         "e_Jmag": "0.026",
+         "Hmag": "12.994",
+         "e_Hmag": "0.035",
+         "Kmag": "12.740",
+         "e_Kmag": "0.029",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "6",
+         "e_pmRA": "63",
+         "pmDE": "-166",
+         "e_pmDE": "66",
+         "qph": "AAUU",
+         "d2M": "0.372",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.006
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.036
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 6,
+       "min_sep_arcsec": 0.006
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.171
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.296
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "object": {
+    "label": null,
+    "gaia_dr3": "4409339564973024000",
+    "ztf_r_oid": "430212200004571",
+    "ra": 238.40151603,
+    "dec": -1.2445891,
+    "source_record": "studies/2026-12-01-ztfdr-430212200004571-novelty-validation/evidence/novelty-validation.json"
+   },
+   "position_note": "epoch-2000 position from the novelty study (Gaia DR3 2016.0 propagated with PM), equinox J2000",
+   "query": {
+    "endpoint": "https://<mirror>/viz-bin/votable",
+    "params": [
+     [
+      "-c",
+      "238.40151603 -1.24458910"
+     ],
+     [
+      "-c.eq",
+      "J2000"
+     ],
+     [
+      "-c.r",
+      "5"
+     ],
+     [
+      "-c.u",
+      "arcsec"
+     ],
+     [
+      "-out.add",
+      "_r"
+     ],
+     [
+      "-out.max",
+      "unlimited"
+     ],
+     [
+      "-sort",
+      "_r"
+     ],
+     [
+      "-oc.form",
+      "d"
+     ]
+    ]
+   },
+   "completed": false,
+   "attempts": [
+    {
+     "round": 1,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:20:07Z",
+     "elapsed_s": 2.9,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:20:25Z",
+     "elapsed_s": 133.7,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(24209 bytes read)"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:22:54Z",
+     "elapsed_s": 133.8,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:25:23Z",
+     "elapsed_s": 136.6,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:27:54Z",
+     "elapsed_s": 224.6,
+     "http_status": 200,
+     "bytes": 1683325,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: unclosed token: line 26712, column 2"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:31:54Z",
+     "elapsed_s": 134.4,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:36:23Z",
+     "elapsed_s": 2.3,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:36:41Z",
+     "elapsed_s": 127.2,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(24209 bytes read)"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:39:03Z",
+     "elapsed_s": 135.5,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:41:33Z",
+     "elapsed_s": 136.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:44:05Z",
+     "elapsed_s": 209.7,
+     "http_status": 200,
+     "bytes": 1683325,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: unclosed token: line 26712, column 2"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:47:50Z",
+     "elapsed_s": 132.9,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:52:18Z",
+     "elapsed_s": 1.6,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:52:34Z",
+     "elapsed_s": 125.8,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(24209 bytes read)"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:54:55Z",
+     "elapsed_s": 133.5,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:57:24Z",
+     "elapsed_s": 136.6,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T03:59:55Z",
+     "elapsed_s": 231.4,
+     "http_status": 200,
+     "bytes": 1683325,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: unclosed token: line 26712, column 2"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=238.40151603%20-1.24458910&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:04:02Z",
+     "elapsed_s": 135.8,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    }
+   ],
+   "partial_responses_not_counted": [
+    {
+     "file": "4409339564973024000-stage1-r1-vizier.idia.ac.za.vot",
+     "bytes": 1683325,
+     "infos": {
+      "request_date": "2026-12-02T03:27:55",
+      "CatalogsExamined": "444"
+     },
+     "n_tables_complete_before_cut": 322,
+     "last_table_started": "B/denis/denis",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 1.907
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 1.545
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.969
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.231
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.231
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.316
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.153
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.192
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.067
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.382
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.174
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.36,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.360",
+         "AllWISE": "J155336.33-011440.5",
+         "RAJ2000": "238.4014163",
+         "DEJ2000": "-01.2445963",
+         "Im": "Im",
+         "W1mag": "12.476",
+         "e_W1mag": "0.022",
+         "W2mag": "12.326",
+         "e_W2mag": "0.023",
+         "W3mag": "11.909",
+         "e_W3mag": "",
+         "W4mag": "8.657",
+         "e_W4mag": "",
+         "Jmag": "13.580",
+         "e_Jmag": "0.023",
+         "Hmag": "12.908",
+         "e_Hmag": "0.023",
+         "Kmag": "12.621",
+         "e_Kmag": "0.027",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "-166",
+         "e_pmRA": "58",
+         "pmDE": "3",
+         "e_pmDE": "59",
+         "qph": "AAUU",
+         "d2M": "0.216",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.01
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 4,
+       "min_sep_arcsec": 0.021
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 10,
+       "min_sep_arcsec": 0.019
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.74
+      }
+     ]
+    },
+    {
+     "file": "4409339564973024000-stage1-r2-vizier.idia.ac.za.vot",
+     "bytes": 1683325,
+     "infos": {
+      "request_date": "2026-12-02T03:44:06",
+      "CatalogsExamined": "444"
+     },
+     "n_tables_complete_before_cut": 322,
+     "last_table_started": "B/denis/denis",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 1.907
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 1.545
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.969
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.231
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.231
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.316
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.153
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.192
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.067
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.382
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.174
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.36,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.360",
+         "AllWISE": "J155336.33-011440.5",
+         "RAJ2000": "238.4014163",
+         "DEJ2000": "-01.2445963",
+         "Im": "Im",
+         "W1mag": "12.476",
+         "e_W1mag": "0.022",
+         "W2mag": "12.326",
+         "e_W2mag": "0.023",
+         "W3mag": "11.909",
+         "e_W3mag": "",
+         "W4mag": "8.657",
+         "e_W4mag": "",
+         "Jmag": "13.580",
+         "e_Jmag": "0.023",
+         "Hmag": "12.908",
+         "e_Hmag": "0.023",
+         "Kmag": "12.621",
+         "e_Kmag": "0.027",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "-166",
+         "e_pmRA": "58",
+         "pmDE": "3",
+         "e_pmDE": "59",
+         "qph": "AAUU",
+         "d2M": "0.216",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.01
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 4,
+       "min_sep_arcsec": 0.021
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 10,
+       "min_sep_arcsec": 0.019
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.74
+      }
+     ]
+    },
+    {
+     "file": "4409339564973024000-stage1-r3-vizier.idia.ac.za.vot",
+     "bytes": 1683325,
+     "infos": {
+      "request_date": "2026-12-02T03:59:56",
+      "CatalogsExamined": "444"
+     },
+     "n_tables_complete_before_cut": 322,
+     "last_table_started": "B/denis/denis",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 1.907
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 1.545
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.969
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.231
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.231
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.316
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.153
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.192
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.067
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.382
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.174
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.36,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.360",
+         "AllWISE": "J155336.33-011440.5",
+         "RAJ2000": "238.4014163",
+         "DEJ2000": "-01.2445963",
+         "Im": "Im",
+         "W1mag": "12.476",
+         "e_W1mag": "0.022",
+         "W2mag": "12.326",
+         "e_W2mag": "0.023",
+         "W3mag": "11.909",
+         "e_W3mag": "",
+         "W4mag": "8.657",
+         "e_W4mag": "",
+         "Jmag": "13.580",
+         "e_Jmag": "0.023",
+         "Hmag": "12.908",
+         "e_Hmag": "0.023",
+         "Kmag": "12.621",
+         "e_Kmag": "0.027",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "-166",
+         "e_pmRA": "58",
+         "pmDE": "3",
+         "e_pmDE": "59",
+         "qph": "AAUU",
+         "d2M": "0.216",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.01
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 4,
+       "min_sep_arcsec": 0.021
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 10,
+       "min_sep_arcsec": 0.019
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.395
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.74
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "object": {
+    "label": null,
+    "gaia_dr3": "4409202744493607168",
+    "ztf_r_oid": "430211200007048",
+    "ra": 240.25379219,
+    "dec": -1.36213421,
+    "source_record": "studies/2026-12-01-ztfdr-430211200007048-novelty-validation/evidence/novelty-validation.json"
+   },
+   "position_note": "epoch-2000 position from the novelty study (Gaia DR3 2016.0 propagated with PM), equinox J2000",
+   "query": {
+    "endpoint": "https://<mirror>/viz-bin/votable",
+    "params": [
+     [
+      "-c",
+      "240.25379219 -1.36213421"
+     ],
+     [
+      "-c.eq",
+      "J2000"
+     ],
+     [
+      "-c.r",
+      "5"
+     ],
+     [
+      "-c.u",
+      "arcsec"
+     ],
+     [
+      "-out.add",
+      "_r"
+     ],
+     [
+      "-out.max",
+      "unlimited"
+     ],
+     [
+      "-sort",
+      "_r"
+     ],
+     [
+      "-oc.form",
+      "d"
+     ]
+    ]
+   },
+   "completed": false,
+   "attempts": [
+    {
+     "round": 1,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:06:33Z",
+     "elapsed_s": 7.7,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:06:55Z",
+     "elapsed_s": 128.4,
+     "http_status": 200,
+     "bytes": 909181,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: no element found: line 14002, column 34"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:09:19Z",
+     "elapsed_s": 134.3,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:11:48Z",
+     "elapsed_s": 136.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:14:20Z",
+     "elapsed_s": 183.1,
+     "http_status": 200,
+     "bytes": 1306493,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: no element found: line 20543, column 3"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:17:38Z",
+     "elapsed_s": 134.9,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:22:08Z",
+     "elapsed_s": 5.1,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:22:28Z",
+     "elapsed_s": 124.8,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(56977 bytes read)"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:24:48Z",
+     "elapsed_s": 135.2,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:27:18Z",
+     "elapsed_s": 136.6,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:29:49Z",
+     "elapsed_s": 233.1,
+     "http_status": 200,
+     "bytes": 1306493,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: no element found: line 20543, column 3"
+     ]
+    },
+    {
+     "round": 2,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:33:58Z",
+     "elapsed_s": 134.1,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:38:27Z",
+     "elapsed_s": 4.1,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:38:46Z",
+     "elapsed_s": 130.6,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(56977 bytes read)"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:41:11Z",
+     "elapsed_s": 134.5,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:43:41Z",
+     "elapsed_s": 136.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:46:12Z",
+     "elapsed_s": 169.6,
+     "http_status": 200,
+     "bytes": 1306494,
+     "completed": false,
+     "failure_reasons": [
+      "body does not end with </VOTABLE>",
+      "XML parse error: no element found: line 20543, column 4"
+     ]
+    },
+    {
+     "round": 3,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=240.25379219%20-1.36213421&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-02T04:49:17Z",
+     "elapsed_s": 136.2,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    }
+   ],
+   "partial_responses_not_counted": [
+    {
+     "file": "4409202744493607168-stage1-r1-vizier.cfa.harvard.edu.vot",
+     "bytes": 909181,
+     "infos": {
+      "request_date": "2026-12-02T04:06:56",
+      "CatalogsExamined": "113"
+     },
+     "n_tables_complete_before_cut": 143,
+     "last_table_started": "B/denis/denis",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 2.727
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 2.214
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 3.059
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.818
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.817
+      },
+      {
+       "table": "I/304/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.068
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.183
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.102
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.149
+      },
+      {
+       "table": "I/327/cmc15",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.071
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.08
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.141
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.117
+      },
+      {
+       "table": "II/313/table3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.173,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.173",
+         "AllWISE": "J160100.92-012143.7",
+         "RAJ2000": "240.2538370",
+         "DEJ2000": "-01.3621520",
+         "Im": "Im",
+         "W1mag": "12.487",
+         "e_W1mag": "0.117",
+         "W2mag": "12.375",
+         "e_W2mag": "0.024",
+         "W3mag": "12.443",
+         "e_W3mag": "0.514",
+         "W4mag": "9.167",
+         "e_W4mag": "",
+         "Jmag": "13.621",
+         "e_Jmag": "0.037",
+         "Hmag": "12.927",
+         "e_Hmag": "0.035",
+         "Kmag": "12.682",
+         "e_Kmag": "0.032",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "-106",
+         "e_pmRA": "52",
+         "pmDE": "-31",
+         "e_pmDE": "53",
+         "qph": "BACU",
+         "d2M": "0.271",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/336/apass9",
+       "n_rows": 1,
+       "min_sep_arcsec": 3.674
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "II/381/hlsp_ps1_tm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.132
+      },
+      {
+       "table": "II/389/ps1_dr2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.119
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.001
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.021
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 4,
+       "min_sep_arcsec": 0.013
+      },
+      {
+       "table": "V/156/dr7lrs",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/156/dr7mslrs",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "V/162/dr11l",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/162/dr11ml",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/162/dr11il",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "VI/42/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.1
+      }
+     ]
+    },
+    {
+     "file": "4409202744493607168-stage1-r1-vizier.idia.ac.za.vot",
+     "bytes": 1306493,
+     "infos": {
+      "request_date": "2026-12-02T04:14:22",
+      "CatalogsExamined": "269"
+     },
+     "n_tables_complete_before_cut": 241,
+     "last_table_started": "B/gcvs/evs_cat",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 2.727
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 2.214
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 3.059
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.818
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.817
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.183
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.102
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.149
+      },
+      {
+       "table": "I/327/cmc15",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.071
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.08
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.141
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.117
+      },
+      {
+       "table": "II/313/table3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.173,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.173",
+         "AllWISE": "J160100.92-012143.7",
+         "RAJ2000": "240.2538370",
+         "DEJ2000": "-01.3621520",
+         "Im": "Im",
+         "W1mag": "12.487",
+         "e_W1mag": "0.117",
+         "W2mag": "12.375",
+         "e_W2mag": "0.024",
+         "W3mag": "12.443",
+         "e_W3mag": "0.514",
+         "W4mag": "9.167",
+         "e_W4mag": "",
+         "Jmag": "13.621",
+         "e_Jmag": "0.037",
+         "Hmag": "12.927",
+         "e_Hmag": "0.035",
+         "Kmag": "12.682",
+         "e_Kmag": "0.032",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "-106",
+         "e_pmRA": "52",
+         "pmDE": "-31",
+         "e_pmDE": "53",
+         "qph": "BACU",
+         "d2M": "0.271",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/336/apass9",
+       "n_rows": 1,
+       "min_sep_arcsec": 3.674
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.001
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.021
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 4,
+       "min_sep_arcsec": 0.013
+      },
+      {
+       "table": "V/156/dr7lrs",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/156/dr7mslrs",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "V/162/dr11l",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/162/dr11ml",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/162/dr11il",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.373
+      }
+     ]
+    },
+    {
+     "file": "4409202744493607168-stage1-r2-vizier.idia.ac.za.vot",
+     "bytes": 1306493,
+     "infos": {
+      "request_date": "2026-12-02T04:29:51",
+      "CatalogsExamined": "269"
+     },
+     "n_tables_complete_before_cut": 241,
+     "last_table_started": "B/gcvs/evs_cat",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 2.727
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 2.214
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 3.059
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.818
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.817
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.183
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.102
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.149
+      },
+      {
+       "table": "I/327/cmc15",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.071
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.08
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.141
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.117
+      },
+      {
+       "table": "II/313/table3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.173,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.173",
+         "AllWISE": "J160100.92-012143.7",
+         "RAJ2000": "240.2538370",
+         "DEJ2000": "-01.3621520",
+         "Im": "Im",
+         "W1mag": "12.487",
+         "e_W1mag": "0.117",
+         "W2mag": "12.375",
+         "e_W2mag": "0.024",
+         "W3mag": "12.443",
+         "e_W3mag": "0.514",
+         "W4mag": "9.167",
+         "e_W4mag": "",
+         "Jmag": "13.621",
+         "e_Jmag": "0.037",
+         "Hmag": "12.927",
+         "e_Hmag": "0.035",
+         "Kmag": "12.682",
+         "e_Kmag": "0.032",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "-106",
+         "e_pmRA": "52",
+         "pmDE": "-31",
+         "e_pmDE": "53",
+         "qph": "BACU",
+         "d2M": "0.271",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/336/apass9",
+       "n_rows": 1,
+       "min_sep_arcsec": 3.674
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.001
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.021
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 4,
+       "min_sep_arcsec": 0.013
+      },
+      {
+       "table": "V/156/dr7lrs",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/156/dr7mslrs",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "V/162/dr11l",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/162/dr11ml",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/162/dr11il",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.373
+      }
+     ]
+    },
+    {
+     "file": "4409202744493607168-stage1-r3-vizier.idia.ac.za.vot",
+     "bytes": 1306494,
+     "infos": {
+      "request_date": "2026-12-02T04:46:13",
+      "CatalogsExamined": "269"
+     },
+     "n_tables_complete_before_cut": 241,
+     "last_table_started": "B/gcvs/evs_cat",
+     "tables_with_rows": [
+      {
+       "table": "I/243/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 2.727
+      },
+      {
+       "table": "I/252/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 2.214
+      },
+      {
+       "table": "I/267/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 3.059
+      },
+      {
+       "table": "I/284/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.818
+      },
+      {
+       "table": "I/297/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.817
+      },
+      {
+       "table": "I/305/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.183
+      },
+      {
+       "table": "I/317/sample",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.102
+      },
+      {
+       "table": "I/319/xpm",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.149
+      },
+      {
+       "table": "I/327/cmc15",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.071
+      },
+      {
+       "table": "I/331/apop",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.08
+      },
+      {
+       "table": "I/347/gaia2dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.141
+      },
+      {
+       "table": "I/352/gedr3dis",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/gaiadr3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/paramsup",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/xpsummary",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/xpcont",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "I/355/spectra",
+       "n_rows": 1,
+       "min_sep_arcsec": null
+      },
+      {
+       "table": "II/246/out",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.117
+      },
+      {
+       "table": "II/313/table3",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "II/328/allwise",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.173,
+       "variability_flag_hits": [
+        "field var description:Variab",
+        "field var ucd:src.var"
+       ],
+       "rows": [
+        {
+         "_r": "0.173",
+         "AllWISE": "J160100.92-012143.7",
+         "RAJ2000": "240.2538370",
+         "DEJ2000": "-01.3621520",
+         "Im": "Im",
+         "W1mag": "12.487",
+         "e_W1mag": "0.117",
+         "W2mag": "12.375",
+         "e_W2mag": "0.024",
+         "W3mag": "12.443",
+         "e_W3mag": "0.514",
+         "W4mag": "9.167",
+         "e_W4mag": "",
+         "Jmag": "13.621",
+         "e_Jmag": "0.037",
+         "Hmag": "12.927",
+         "e_Hmag": "0.035",
+         "Kmag": "12.682",
+         "e_Kmag": "0.032",
+         "ccf": "0000",
+         "ex": "0",
+         "var": "11nn",
+         "pmRA": "-106",
+         "e_pmRA": "52",
+         "pmDE": "-31",
+         "e_pmDE": "53",
+         "qph": "BACU",
+         "d2M": "0.271",
+         "2M": "2M"
+        }
+       ]
+      },
+      {
+       "table": "II/336/apass9",
+       "n_rows": 1,
+       "min_sep_arcsec": 3.674
+      },
+      {
+       "table": "II/374/table2",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "IV/39/tic82",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.001
+      },
+      {
+       "table": "V/139/sdss9",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.021
+      },
+      {
+       "table": "V/154/sdss16",
+       "n_rows": 4,
+       "min_sep_arcsec": 0.013
+      },
+      {
+       "table": "V/156/dr7lrs",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/156/dr7mslrs",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/160/shboost",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.145
+      },
+      {
+       "table": "V/162/dr11l",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/162/dr11ml",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "V/162/dr11il",
+       "n_rows": 1,
+       "min_sep_arcsec": 0.035
+      },
+      {
+       "table": "B/denis/denis",
+       "n_rows": 2,
+       "min_sep_arcsec": 0.373
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

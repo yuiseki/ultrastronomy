@@ -25,7 +25,7 @@ VSX accepts one submission at a time from a first-time contributor, and that slo
 
 ## Tools and data
 
-- `src/ultrastronomy/exploration_registry.py`: `ExplorationRegistry` (`check_overlap`, `cumulative_n_searched`, `add_or_update_patch`, `render_ledger_markdown`), `PatchRecord`, `bonferroni_log10_fap_threshold`.
+- `src/ultrastronomy/exploration_registry.py`: `ExplorationRegistry` (`check_overlap`, `cumulative_n_searched`, `add_or_update_patch`, `render_ledger_markdown`), `PatchRecord`, `alpha_spending_log10_fap_threshold` (and `bonferroni_log10_fap_threshold`, for reading old records).
 - `src/ultrastronomy/hats_store.py` (cone and id queries), `src/ultrastronomy/periods2.py` (`best_periods`, `masked`), `src/ultrastronomy/mission_discovery.py` (`near_alias_2pct`).
 - `src/ultrastronomy/atlas_queue.py` and the `ultra-atlas-photometry` skill for independent data.
 - Every computation over real data runs with memory and CPU limits, for example under `systemd-run --user --scope -q -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=400%`, with a bounded process pool.
@@ -34,8 +34,8 @@ VSX accepts one submission at a time from a first-time contributor, and that slo
 ## The loop
 
 1. Resume. Read the registry. For a patch whose checkpoint is not at its last stage, continue from `last_completed_stage`. Check pending ATLAS tasks once (`check_atlas_task`); do not wait for them.
-2. Choose a patch that `check_overlap` accepts. Write its `plan.md` before the search: patch bounds, `catflags == 0`, at least 100 epochs, the magnitude range for this patch, `periods2`, and the threshold for the cumulative N. Each patch's plan is the authority for its range; ranges have differed by patch.
-3. Search with `periods2`. A star survives only if `log10 FAP < -(5 + ceil(log10 N))` for the cumulative N (`docs/research-workflow.md`, "Many stars, one threshold"); the per-patch threshold does not decide. Update the registry and its checkpoint.
+2. Choose a patch that `check_overlap` accepts. Write its `plan.md` before the search: patch bounds, `catflags == 0`, at least 100 epochs, the magnitude range for this patch, `periods2`, and the threshold from the sequential rule for this patch's index k. Each patch's plan is the authority for its range; ranges have differed by patch.
+3. Search with `periods2`. A star survives only under the sequential rule, `log10 FAP < -5 - log10(k(k+1)) - log10(max(n_k,1))` (`alpha_spending_log10_fap_threshold`; `docs/research-workflow.md`, "Many stars, one threshold"); the old per-patch and cumulative thresholds do not decide. Update the registry and its checkpoint.
 4. Cheap local checks on survivors, no network: `near_alias_2pct` and `periods2.masked`, a brighter ZTF neighbour within 5", the g band with `catflags == 0`.
 5. Novelty checks on what is left (`docs/research-workflow.md`, "Novelty checks and what they support"). `not_found_in_searched_catalogues` needs VSX, SIMBAD and a completed unrestricted VizieR all-catalogue cone search; a keyword sweep or selected tables is not that search. Otherwise record `insufficiently_checked`.
 6. Rank for follow-up: no prior report in the completed checks, a clear signal in both ZTF bands, low alias and blending risk (isolated in Gaia DR3), suitable for independent data (brightness and declination for ATLAS), a plausible physical class. Write the ranking in the ledger with Gaia DR3 ids.
@@ -50,7 +50,7 @@ A problem found in a ledger that a ledger edit alone cannot fix goes in `studies
 
 ## Success
 
-- New patches do not overlap explored ones, each has a plan committed before its search, and survival was decided by the cumulative threshold.
+- New patches do not overlap explored ones, each has a plan committed before its search, and survival was decided by the sequential rule.
 - Each followed-up object has its four states recorded separately (`docs/research-workflow.md`, "Four separate states"), named by Gaia DR3 id.
 - The registry's checkpoints say exactly where to resume; `uv run ultra candidates` reports `ok` for every touched `candidates.json`.
 - No object is described as discovered, new or confirmed.
@@ -76,4 +76,4 @@ A problem found in a ledger that a ledger edit alone cannot fix goes in `studies
 
 ## Example
 
-Resume: the registry's last patch is checkpointed at its final stage, so choose the next non-overlapping patch, commit its plan with the cumulative threshold for the new N, search, run the cheap checks, then the novelty checks. One survivor's VizieR all-catalogue search times out: it is recorded `insufficiently_checked`, gets no ATLAS request, and is retried later. Another passes all checks and ranks first: commit its validation plan, queue the ATLAS request (this agent runs for the maintainer, whose standing approval covers it), commit the patch as a checkpoint, and go on to the next patch without waiting.
+Resume: the registry's last patch is checkpointed at its final stage, so choose the next non-overlapping patch, commit its plan with the sequential threshold for its index, search, run the cheap checks, then the novelty checks. One survivor's VizieR all-catalogue search times out: it is recorded `insufficiently_checked`, gets no ATLAS request, and is retried later. Another passes all checks and ranks first: commit its validation plan, queue the ATLAS request (this agent runs for the maintainer, whose standing approval covers it), commit the patch as a checkpoint, and go on to the next patch without waiting.
