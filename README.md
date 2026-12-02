@@ -84,4 +84,7 @@ What was measured about the harness and the skills themselves is in [evals/READM
 
 ## Licence
 
+Third-party data in `studies/` is not covered by the code licence: see [DATA_NOTICE.md](DATA_NOTICE.md).
+
+
 Apache-2.0. The list of known objects is from Quintin et al. (2026), arXiv:2511.19016, CC BY 4.0.
