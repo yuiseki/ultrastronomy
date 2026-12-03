@@ -1,0 +1,190 @@
+{
+  "patch_id": "hats-n5-363-p028",
+  "completed_at": "2026-12-03T04:42:33Z",
+  "elapsed_sec": 528.61,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 71.7,
+  "dec_center": 43.2,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 1366,
+  "n_g_in_cone": 601,
+  "n_eligible_searched": 303,
+  "patch_log10_fap_threshold": -10.39099865774348,
+  "cumulative_n_searched": 15774,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 1,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 0,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702214300008585",
+      "objectid": 702214300008585,
+      "ra": 71.7961044,
+      "dec": 43.1693039,
+      "n_points_r": 896,
+      "r_med": 16.7394,
+      "period_r": 0.63446,
+      "log10_fap_r": -35.87,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702114300005752",
+        "n_points": 491,
+        "med_mag": 17.4414,
+        "period": 0.634467,
+        "log10_fap": -19.826,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 2,
+          "matches": [
+            {
+              "Name": "Gaia DR3 204520638920670464",
+              "RA2000": "71.80355",
+              "Declination2000": "43.18250",
+              "ProperMotionRA": "-1.9890",
+              "ProperMotionDec": "-1.0370",
+              "VariabilityType": "ROT",
+              "MaxMag": "15.33 G",
+              "MinMag": "15.37 G",
+              "SpectralType": "K",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "3041066",
+              "Constellation": "Per",
+              "sep_arcsec": 51.37
+            },
+            {
+              "Name": "ASASSN-V J044713.65+430922.6",
+              "RA2000": "71.80686",
+              "Declination2000": "43.15628",
+              "VariabilityType": "SR",
+              "Period": "387",
+              "Epoch": "2457278",
+              "MaxMag": "13.40 V",
+              "MinMag": "13.55 V",
+              "Category": "Variable",
+              "OID": "794422",
+              "Constellation": "Per",
+              "sep_arcsec": 54.735
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/358/vrmod@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR returned a VOTable error response instead of TSV"
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/355/gaiadr3@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR returned a VOTable error response instead of TSV"
+          },
+          "I/352/gedr3dis@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "IV/39/tic82@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": false,
+          "complete": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": true,
+        "objID": "159800717960853833",
+        "n_detections": 78,
+        "row": {
+          "objID": "159800717960853833",
+          "nDetections": 78,
+          "gMeanPSFMag": 17.389699935913086,
+          "rMeanPSFMag": 16.803300857543945,
+          "iMeanPSFMag": 16.48200035095215
+        }
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_registered_in_vsx_simbad"
+    }
+  ]
+}
