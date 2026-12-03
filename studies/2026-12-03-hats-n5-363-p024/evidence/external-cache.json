@@ -1,0 +1,170 @@
+{
+  "vsx60:702215400013098": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=71.003777&dec=42.988846&radius=0.016667&format=json",
+    "checked_at": "2026-12-03T03:29:13Z",
+    "body": "{\"VSXObjects\":{\"VSXObject\":[{\"Name\":\"ZTF J044400.90+425919.8\",\"RA2000\":\"71.00378\",\"Declination2000\":\"42.98885\",\"VariabilityType\":\"EW\",\"Period\":\"0.3779244\",\"Epoch\":\"2458447.9083\",\"MaxMag\":\"18.050 r\",\"MinMag\":\"(0.233) r\",\"Discoverer\":\"Zwicky Transient Facility (ZTF)\",\"Category\":\"Variable\",\"OID\":\"1626840\",\"Constellation\":\"Per\"}]}}",
+    "error": null
+  },
+  "ps1mean:702215400013098": {
+    "ok": true,
+    "status": 200,
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.json?ra=71.003777&dec=42.988846&radius=0.001&columns=[objID,nDetections,gMeanPSFMag,rMeanPSFMag,iMeanPSFMag]",
+    "checked_at": "2026-12-03T03:29:14Z",
+    "body": "{ \"info\" :[{\"name\": \"objID\", \"type\": \"long\", \"db_type\": \"INTEGER\", \"column_name\": \"objID\", \"description\": \"Unique object identifier.\", \"unit\": \"NULL\", \"ucd\": \"meta.id;meta.main\", \"utype\": \"NULL\", \"datatype\": \"long\", \"size\": \"8\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"5\", \"arraysize\": \"NULL\", \"search_priority\": \"5\", \"default_value\": \"NULL\"}, {\"name\": \"nDetections\", \"type\": \"short\", \"db_type\": \"INTEGER\", \"column_name\": \"nDetections\", \"description\": \"Number of single epoch detections in all filters.\", \"unit\": \"NULL\", \"ucd\": \"meta.code\", \"utype\": \"caom:ps1.catalogEntity.nObs\", \"datatype\": \"short\", \"size\": \"2\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"39\", \"arraysize\": \"NULL\", \"search_priority\": \"39\", \"default_value\": \"-999\"}, {\"name\": \"gMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"gMeanPSFMag\", \"description\": \"Mean PSF magnitude from g filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"46\", \"arraysize\": \"NULL\", \"search_priority\": \"46\", \"default_value\": \"-999\"}, {\"name\": \"rMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"rMeanPSFMag\", \"description\": \"Mean PSF magnitude from r filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"62\", \"arraysize\": \"NULL\", \"search_priority\": \"62\", \"default_value\": \"-999\"}, {\"name\": \"iMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"iMeanPSFMag\", \"description\": \"Mean PSF magnitude from i filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"78\", \"arraysize\": \"NULL\", \"search_priority\": \"78\", \"default_value\": \"-999\"}], \"data\":[[\"159580710037847254\", 68, 19.40880012512207, 18.138099670410156, 17.555999755859375]]}",
+    "error": null
+  },
+  "vsx60:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=71.078339&dec=43.001728&radius=0.016667&format=json",
+    "checked_at": "2026-12-03T03:29:19Z",
+    "body": "{\"VSXObjects\":[]}",
+    "error": null
+  },
+  "simbad15:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+main_id%2C+ra%2C+dec%2C+otype%2C+DISTANCE%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+POINT%28%27ICRS%27%2C+71.0783386%2C+43.0017281%29%29+%2A+3600.0+AS+sep_arcsec+FROM+basic+WHERE+CONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+71.0783386%2C+43.0017281%2C+0.0041667%29%29+%3D+1+ORDER+BY+sep_arcsec+ASC",
+    "checked_at": "2026-12-03T03:29:19Z",
+    "body": "{\"metadata\":[{\"name\":\"main_id\",\"description\":\"Main identifier for an object\",\"datatype\":\"CHAR\",\"arraysize\":\"*\",\"ucd\":\"meta.id;meta.main\",\"utype\":\"mango:MangoObject.identifier\"},{\"name\":\"ra\",\"description\":\"Right ascension\",\"datatype\":\"DOUBLE\",\"unit\":\"deg\",\"ucd\":\"pos.eq.ra;meta.main\",\"utype\":\"mango:EpochPosition.longitude[CS.spaceSys=ICRS CT.epoch=J2000]\"},{\"name\":\"dec\",\"description\":\"Declination\",\"datatype\":\"DOUBLE\",\"unit\":\"deg\",\"ucd\":\"pos.eq.dec;meta.main\",\"utype\":\"mango:EpochPosition.latitude[CS.spaceSys=ICRS CT.epoch=J2000]\"},{\"name\":\"otype\",\"description\":\"Object type\",\"datatype\":\"CHAR\",\"arraysize\":\"*\",\"ucd\":\"src.class\",\"utype\":\"mango:Label.text[CT.vocabulary=https://www.ivoa.net/rdf/uat#classification]\"},{\"name\":\"sep_arcsec\",\"datatype\":\"DOUBLE\"}],\"data\":[]}",
+    "error": null
+  },
+  "viz:B/vsx/vsx@30:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=71.0783386%2B43.0017281&-c.rs=30.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:21Z",
+    "body": "Content-Type: application/x-votable+xml\nContent-Disposition: attachment; filename=vizier_votable.vot\nDocumentRef: VOTx2605593\n#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:22 [V7.6.1]\n#   Explanations and Statistics of UCDs:\t\t\tSee LINK below\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#INFO\tError=The database is not currently reachable.\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR \t\n#INFO\tError=Postgres connect error\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg_conn,     Status: STDB_ERR \t\n#INFO\tError=Couldn't connect with server\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_conn_dbms,     Status: STDB_ERR \t\n#INFO\tError=No server is available for connection\t\n#INFO\tError=Can't connect to ReferenceDirectory 'metaviz@CFA'\t\n#INFO\tQUERY_STATUS=ERROR\t\n#\n# -- no connection\n# Report from: stdb_pg,     Status: STDB_ERR\n#Postgres connect error\n#\n# -- no connection\n# Report from: stdb_pg_conn,     Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n",
+    "error": null
+  },
+  "viz:B/gcvs/gcvs_cat@30:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fgcvs%2Fgcvs_cat&-c=71.0783386%2B43.0017281&-c.rs=30.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:22Z",
+    "body": "#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:23 [V7.6.1]\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#\n#Coosys\tJ2000:\teq_FK5 J2000\n#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved\n#INFO\trequest_date=2026-12-03T03:29:23\t  Query execution date\n#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fgcvs%2Fgcvs_cat&-c=71.0783386%2B43.0017281&-c.rs=30.0&-out.max=20&-out.add=_r&-out=%2A%2A\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n",
+    "error": null
+  },
+  "viz:J/ApJS/249/18/table2@10:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=71.0783386%2B43.0017281&-c.rs=10.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:23Z",
+    "body": "Content-Type: application/x-votable+xml\nContent-Disposition: attachment; filename=vizier_votable.vot\nDocumentRef: VOTx2605923\n#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:23 [V7.6.1]\n#   Explanations and Statistics of UCDs:\t\t\tSee LINK below\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#INFO\tError=The database is not currently reachable.\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR \t\n#INFO\tError=Postgres connect error\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg_conn,     Status: STDB_ERR \t\n#INFO\tError=Couldn't connect with server\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_conn_dbms,     Status: STDB_ERR \t\n#INFO\tError=No server is available for connection\t\n#INFO\tError=Can't connect to ReferenceDirectory 'metaviz@CFA'\t\n#INFO\tQUERY_STATUS=ERROR\t\n#\n# -- no connection\n# Report from: stdb_pg,     Status: STDB_ERR\n#Postgres connect error\n#\n# -- no connection\n# Report from: stdb_pg_conn,     Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n",
+    "error": null
+  },
+  "viz:J/AJ/156/241/table4@10:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F241%2Ftable4&-c=71.0783386%2B43.0017281&-c.rs=10.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:24Z",
+    "body": "Content-Type: application/x-votable+xml\nContent-Disposition: attachment; filename=vizier_votable.vot\nDocumentRef: VOTx2606147\n#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:24 [V7.6.1]\n#   Explanations and Statistics of UCDs:\t\t\tSee LINK below\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#INFO\tError=The database is not currently reachable.\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR \t\n#INFO\tError=Postgres connect error\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg_conn,     Status: STDB_ERR \t\n#INFO\tError=Couldn't connect with server\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_conn_dbms,     Status: STDB_ERR \t\n#INFO\tError=No server is available for connection\t\n#INFO\tError=Can't connect to ReferenceDirectory 'metaviz@CFA'\t\n#INFO\tQUERY_STATUS=ERROR\t\n#\n# -- no connection\n# Report from: stdb_pg,     Status: STDB_ERR\n#Postgres connect error\n#\n# -- no connection\n# Report from: stdb_pg_conn,     Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n",
+    "error": null
+  },
+  "viz:II/366/catv2021@20:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=71.0783386%2B43.0017281&-c.rs=20.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:24Z",
+    "body": "Content-Type: application/x-votable+xml\nContent-Disposition: attachment; filename=vizier_votable.vot\nDocumentRef: VOTx2606315\n#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:25 [V7.6.1]\n#   Explanations and Statistics of UCDs:\t\t\tSee LINK below\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#INFO\tError=The database is not currently reachable.\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR \t\n#INFO\tError=Postgres connect error\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg_conn,     Status: STDB_ERR \t\n#INFO\tError=Couldn't connect with server\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_conn_dbms,     Status: STDB_ERR \t\n#INFO\tError=No server is available for connection\t\n#INFO\tError=Can't connect to ReferenceDirectory 'metaviz@CFA'\t\n#INFO\tQUERY_STATUS=ERROR\t\n#\n# -- no connection\n# Report from: stdb_pg,     Status: STDB_ERR\n#Postgres connect error\n#\n# -- no connection\n# Report from: stdb_pg_conn,     Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n",
+    "error": null
+  },
+  "viz:I/358/varisum@10:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fvarisum&-c=71.0783386%2B43.0017281&-c.rs=10.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:25Z",
+    "body": "Content-Type: application/x-votable+xml\nContent-Disposition: attachment; filename=vizier_votable.vot\nDocumentRef: VOTx2606431\n#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:26 [V7.6.1]\n#   Explanations and Statistics of UCDs:\t\t\tSee LINK below\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#INFO\tError=The database is not currently reachable.\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR \t\n#INFO\tError=Postgres connect error\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg_conn,     Status: STDB_ERR \t\n#INFO\tError=Couldn't connect with server\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_conn_dbms,     Status: STDB_ERR \t\n#INFO\tError=No server is available for connection\t\n#INFO\tError=Can't connect to ReferenceDirectory 'metaviz@CFA'\t\n#INFO\tQUERY_STATUS=ERROR\t\n#\n# -- no connection\n# Report from: stdb_pg,     Status: STDB_ERR\n#Postgres connect error\n#\n# -- no connection\n# Report from: stdb_pg_conn,     Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n",
+    "error": null
+  },
+  "viz:I/358/vrmod@10:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fvrmod&-c=71.0783386%2B43.0017281&-c.rs=10.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:26Z",
+    "body": "Content-Type: application/x-votable+xml\nContent-Disposition: attachment; filename=vizier_votable.vot\nDocumentRef: VOTx2606535\n#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:27 [V7.6.1]\n#   Explanations and Statistics of UCDs:\t\t\tSee LINK below\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#INFO\tError=The database is not currently reachable.\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR \t\n#INFO\tError=Postgres connect error\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_pg_conn,     Status: STDB_ERR \t\n#INFO\tError=Couldn't connect with server\t\n#INFO\tError= \t\n#INFO\tError= -- no connection\t\n#INFO\tError= Report from: stdb_conn_dbms,     Status: STDB_ERR \t\n#INFO\tError=No server is available for connection\t\n#INFO\tError=Can't connect to ReferenceDirectory 'metaviz@CFA'\t\n#INFO\tQUERY_STATUS=ERROR\t\n#\n# -- no connection\n# Report from: stdb_pg,     Status: STDB_ERR\n#Postgres connect error\n#\n# -- no connection\n# Report from: stdb_pg_conn,     Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n",
+    "error": null
+  },
+  "viz:J/AJ/164/251/table1@10:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F164%2F251%2Ftable1&-c=71.0783386%2B43.0017281&-c.rs=10.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:27Z",
+    "body": "#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:27 [V7.6.1]\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#\n#Coosys\tJ2000:\teq_FK5 J2000\n#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved\n#INFO\trequest_date=2026-12-03T03:29:27\t  Query execution date\n#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F164%2F251%2Ftable1&-c=71.0783386%2B43.0017281&-c.rs=10.0&-out.max=20&-out.add=_r&-out=%2A%2A\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n",
+    "error": null
+  },
+  "viz:J/A+A/705/A247/catalog@10:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F705%2FA247%2Fcatalog&-c=71.0783386%2B43.0017281&-c.rs=10.0&-out.max=20&-out.add=_r&-out=%2A%2A",
+    "checked_at": "2026-12-03T03:29:28Z",
+    "body": "#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-03T03:29:28 [V7.6.1]\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#\n#Coosys\tJ2000:\teq_FK5 J2000\n#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved\n#INFO\trequest_date=2026-12-03T03:29:28\t  Query execution date\n#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F705%2FA247%2Fcatalog&-c=71.0783386%2B43.0017281&-c.rs=10.0&-out.max=20&-out.add=_r&-out=%2A%2A\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n#INFO\t-c=071.078339+43.001728,rs=10.\t\n#Constraint -out=**\n\n#RESOURCE=yCat_37050247\n#Name: J/A+A/705/A247\n#Title: Custom ZTF photometry for classification (Arevalo+, 2026)\n#INFO\tivoid=ivo://cds.vizier/j/a+a/705/a247\t    IVOID of underlying data collection\n#INFO\tdata_ivoid=ivo://cds.vizier/j/a+a/705/a247\t    IVOID of underlying data collection\n#INFO\tcreator=Arevalo P.\t    First author or institution\n#INFO\tcites=bibcode:2026A&A...705A.247A\t    Article or Data origin sources\n#INFO\tjournal=A&A\t    Journal name\n#INFO\toriginal_date=2026\t    Year of the article publication\n#INFO\treference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/705/A247\t    Dataset landing page\n#INFO\tcitation=doi:10.26093/cds/vizier/bc-p1/lceh\t    Dataset identifier that can be used for citation\n#INFO\tpublication_date=2026-09-14\t    Date of first publication in the data centre\n#INFO\trights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html\t    Licence URI\n#Table\tJ_A_A_705_A247_catalog:\n#Name: J/A+A/705/A247/catalog\n#Title: Coordinates, some light curve features, classifications and their probabilities\n#Column\t_r\t(F6.3)\tDistance from center (071.07833860000+43.00172810000)[FK5/J2000]\t[ucd=pos.angDistance]\n#Column\trecno\t(I8)\tRecord number assigned by the VizieR team. Should Not be used for identification.\t[ucd=meta.record]\n#Column\tOID\t(A22)\tObject identifier from this work\t[ucd=meta.id;meta.main]\n#Column\tRAJ2000\t(F15.11)\tRight ascension (J2000)\t[ucd=pos.eq.ra;meta.main]\n#Column\tDEJ2000\t(F15.11)\tDeclination (J2000)\t[ucd=pos.eq.dec;meta.main]\n#Column\tmagMean\t(F5.2)\tAverage magnitude\t[ucd=phot.mag]\n#Column\tnEpochs\t(I3)\tNumber of good epochs (catflags=0)\t[ucd=meta.number]\n#Column\tTimeRange\t(F7.2)\tTotal length of light curve used\t[ucd=time.interval]\n#Column\tPvar\t(D12.5)\tProbability that the source is intrinsically variable\t[ucd=stat.fit.goodness]\n#Column\tStd\t(F6.3)\tStandard deviation of the light curve\t[ucd=stat.stdev;phot.mag]\n#Column\tGPDRWtau\t(D12.5)\tRelaxation time from DRW modeling\t[ucd=time.epoch]\n#Column\tpredInitClass\t(A13)\tPredicted class from node_init\t[ucd=meta.code.class]\n#Column\tpredInitClassProb\t(F6.3)\t? Predicted class probability from node_init\t[ucd=meta.code.class]\n#Column\tpredVarClass\t(a10)\tPredicted class from node_variable\t[ucd=meta.code.class]\n#Column\tpredVarClassProb\t(F6.3)\t? Predicted class probability from node_init\t[ucd=meta.code.class]\n#Column\tpredClass\t(a14)\tFinal predicted class\t[ucd=meta.code.class]\n#Column\tpredClassProb\t(F6.3)\tFinal predicted class probability\t[ucd=stat.fit.goodness]\n#Column\tCleanAgnCand\t(I1)\t[0/1] Flag, 1: in clean AGN catalog, 0: not in clean AGN catalog\t[ucd=meta.code]\n",
+    "error": null
+  },
+  "viz:I/355/gaiadr3@5:702215400012708": {
+    "ok": false,
+    "status": null,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=71.0783386%2B43.0017281&-c.rs=5.0&-out.max=20&-out.add=_r&-out=Source%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CpmRA%2CpmDE%2CGmag%2CBP-RP%2CRUWE%2CVarFlag%2CTeff",
+    "checked_at": "2026-12-03T03:29:29Z",
+    "body": "",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "viz:I/355/gaiadr3@30:702215400012708": {
+    "ok": false,
+    "status": null,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=71.0783386%2B43.0017281&-c.rs=30.0&-out.max=20&-out.add=_r&-out=Source%2CGmag%2CBP-RP",
+    "checked_at": "2026-12-03T03:29:59Z",
+    "body": "",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "viz:I/352/gedr3dis@5:702215400012708": {
+    "ok": false,
+    "status": null,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F352%2Fgedr3dis&-c=71.0783386%2B43.0017281&-c.rs=5.0&-out.max=20&-out.add=_r&-out=Source%2Crgeo%2Crpgeo",
+    "checked_at": "2026-12-03T03:30:30Z",
+    "body": "",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "viz:IV/39/tic82@5:702215400012708": {
+    "ok": false,
+    "status": null,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=71.0783386%2B43.0017281&-c.rs=5.0&-out.max=20&-out.add=_r&-out=TIC%2C2MASS%2CWISEA%2CGAIA%2CTmag",
+    "checked_at": "2026-12-03T03:31:00Z",
+    "body": "",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "vizinv5:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=71.0783386%2B43.0017281&-c.rs=5.0&-out.max=3&-out.add=_r",
+    "checked_at": "2026-12-03T03:31:31Z",
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n  xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\"\n  xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3\">\n <DESCRIPTION>\n   VizieR Astronomical Server vizier.cfa.harvard.edu\n    Date: 2026-12-03T03:31:31 [V7.6.1]\n   Explanations and Statistics of UCDs:\t\t\tSee LINK below\n   In case of problem, please report to:\tcds-question@unistra.fr\n </DESCRIPTION>\n<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->\n<INFO ID=\"Error\" name=\"Error\" value=\"The database is not currently reachable.\"/>\n\n<INFO name=\"Error\" value=\" \"/>\n<INFO name=\"Error\" value=\" -- no connection\"/>\n<INFO name=\"Error\" value=\" Report from: stdb_pg,     Status: STDB_ERR \"/>\n<INFO name=\"Error\" value=\"Postgres connect error\"/>\n<INFO name=\"Error\" value=\" \"/>\n<INFO name=\"Error\" value=\" -- no connection\"/>\n<INFO name=\"Error\" value=\" Report from: stdb_pg_conn,     Status: STDB_ERR \"/>\n<INFO name=\"Error\" value=\"Couldn't connect with server\"/>\n<INFO name=\"Error\" value=\" \"/>\n<INFO name=\"Error\" value=\" -- no connection\"/>\n<INFO name=\"Error\" value=\" Report from: stdb_conn_dbms,     Status: STDB_ERR \"/>\n<INFO name=\"Error\" value=\"No server is available for connection\"/>\n<INFO name=\"Error\" value=\"Can't connect to ReferenceDirectory 'metaviz@CFA'\"/>\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\n\n -- no connection\n Report from: stdb_pg,     Status: STDB_ERR\nPostgres connect error\n\n -- no connection\n Report from: stdb_pg_conn,     Status: STDB_ERR\nCouldn't connect with server\n\n -- no connection\n Report from: stdb_conn_dbms,     Status: STDB_ERR\nNo server is available for connection\nCan't connect to ReferenceDirectory 'metaviz@CFA'\n</INFO>\n<RESOURCE>\n</RESOURCE>\n</VOTABLE>\n",
+    "error": null
+  },
+  "ps1mean:702215400012708": {
+    "ok": true,
+    "status": 200,
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.json?ra=71.078339&dec=43.001728&radius=0.001&columns=[objID,nDetections,gMeanPSFMag,rMeanPSFMag,iMeanPSFMag]",
+    "checked_at": "2026-12-03T03:31:32Z",
+    "body": "{ \"info\" :[{\"name\": \"objID\", \"type\": \"long\", \"db_type\": \"INTEGER\", \"column_name\": \"objID\", \"description\": \"Unique object identifier.\", \"unit\": \"NULL\", \"ucd\": \"meta.id;meta.main\", \"utype\": \"NULL\", \"datatype\": \"long\", \"size\": \"8\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"5\", \"arraysize\": \"NULL\", \"search_priority\": \"5\", \"default_value\": \"NULL\"}, {\"name\": \"nDetections\", \"type\": \"short\", \"db_type\": \"INTEGER\", \"column_name\": \"nDetections\", \"description\": \"Number of single epoch detections in all filters.\", \"unit\": \"NULL\", \"ucd\": \"meta.code\", \"utype\": \"caom:ps1.catalogEntity.nObs\", \"datatype\": \"short\", \"size\": \"2\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"39\", \"arraysize\": \"NULL\", \"search_priority\": \"39\", \"default_value\": \"-999\"}, {\"name\": \"gMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"gMeanPSFMag\", \"description\": \"Mean PSF magnitude from g filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"46\", \"arraysize\": \"NULL\", \"search_priority\": \"46\", \"default_value\": \"-999\"}, {\"name\": \"rMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"rMeanPSFMag\", \"description\": \"Mean PSF magnitude from r filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"62\", \"arraysize\": \"NULL\", \"search_priority\": \"62\", \"default_value\": \"-999\"}, {\"name\": \"iMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"iMeanPSFMag\", \"description\": \"Mean PSF magnitude from i filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"78\", \"arraysize\": \"NULL\", \"search_priority\": \"78\", \"default_value\": \"-999\"}], \"data\":[[\"159600710791843120\", 2, -999.0, 21.476900100708008, 20.786699295043945], [\"159600710786293653\", 1, 21.423200607299805, -999.0, -999.0], [\"159600710785091652\", 1, 21.144800186157227, -999.0, -999.0], [\"159600710783262696\", 73, 18.140300750732422, 17.250099182128906, 16.743000030517578], [\"159600710775242040\", 1, -999.0, -999.0, -999.0]]}",
+    "error": null
+  },
+  "vsx60:1742207400006089": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=71.003784&dec=42.988834&radius=0.016667&format=json",
+    "checked_at": "2026-12-03T03:31:36Z",
+    "body": "{\"VSXObjects\":{\"VSXObject\":[{\"Name\":\"ZTF J044400.90+425919.8\",\"RA2000\":\"71.00378\",\"Declination2000\":\"42.98885\",\"VariabilityType\":\"EW\",\"Period\":\"0.3779244\",\"Epoch\":\"2458447.9083\",\"MaxMag\":\"18.050 r\",\"MinMag\":\"(0.233) r\",\"Discoverer\":\"Zwicky Transient Facility (ZTF)\",\"Category\":\"Variable\",\"OID\":\"1626840\",\"Constellation\":\"Per\"}]}}",
+    "error": null
+  },
+  "ps1mean:1742207400006089": {
+    "ok": true,
+    "status": 200,
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.json?ra=71.003784&dec=42.988834&radius=0.001&columns=[objID,nDetections,gMeanPSFMag,rMeanPSFMag,iMeanPSFMag]",
+    "checked_at": "2026-12-03T03:31:37Z",
+    "body": "{ \"info\" :[{\"name\": \"objID\", \"type\": \"long\", \"db_type\": \"INTEGER\", \"column_name\": \"objID\", \"description\": \"Unique object identifier.\", \"unit\": \"NULL\", \"ucd\": \"meta.id;meta.main\", \"utype\": \"NULL\", \"datatype\": \"long\", \"size\": \"8\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"5\", \"arraysize\": \"NULL\", \"search_priority\": \"5\", \"default_value\": \"NULL\"}, {\"name\": \"nDetections\", \"type\": \"short\", \"db_type\": \"INTEGER\", \"column_name\": \"nDetections\", \"description\": \"Number of single epoch detections in all filters.\", \"unit\": \"NULL\", \"ucd\": \"meta.code\", \"utype\": \"caom:ps1.catalogEntity.nObs\", \"datatype\": \"short\", \"size\": \"2\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"39\", \"arraysize\": \"NULL\", \"search_priority\": \"39\", \"default_value\": \"-999\"}, {\"name\": \"gMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"gMeanPSFMag\", \"description\": \"Mean PSF magnitude from g filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"46\", \"arraysize\": \"NULL\", \"search_priority\": \"46\", \"default_value\": \"-999\"}, {\"name\": \"rMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"rMeanPSFMag\", \"description\": \"Mean PSF magnitude from r filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"62\", \"arraysize\": \"NULL\", \"search_priority\": \"62\", \"default_value\": \"-999\"}, {\"name\": \"iMeanPSFMag\", \"type\": \"float\", \"db_type\": \"DOUBLE\", \"column_name\": \"iMeanPSFMag\", \"description\": \"Mean PSF magnitude from i filter detections.\", \"unit\": \"mag\", \"ucd\": \"phot.mag;em.opt;meta.main\", \"utype\": \"caom:ps1.catalogEntity.mag\", \"datatype\": \"float\", \"size\": \"4\", \"principal\": \"NULL\", \"indexed\": \"NULL\", \"std\": \"NULL\", \"column_index\": \"78\", \"arraysize\": \"NULL\", \"search_priority\": \"78\", \"default_value\": \"-999\"}], \"data\":[[\"159580710037847254\", 68, 19.40880012512207, 18.138099670410156, 17.555999755859375]]}",
+    "error": null
+  }
+}

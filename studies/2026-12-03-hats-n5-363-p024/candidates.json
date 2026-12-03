@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ZTFDR-702215400013098",
+    "origin": "studies/2026-12-03-hats-n5-363-p024",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T03:34:11Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-363-p024/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.188961 d, log10_fap=-140.668"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-03T03:34:11Z",
+        "recorded_by": "agent",
+        "reason": "catalogued",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-363-p024/evidence/discovery-summary.json: rejected (catalogued:VSX_live_15)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-702215400012708",
+    "origin": "studies/2026-12-03-hats-n5-363-p024",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T03:34:11Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-363-p024/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.734012 d, log10_fap=-13.832"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-03T03:34:11Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-363-p024/evidence/discovery-summary.json: passed local triage; novelty check status is insufficiently_checked"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-03T03:34:11Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-363-p024/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-1742207400006089",
+    "origin": "studies/2026-12-03-hats-n5-363-p024",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T03:34:11Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-363-p024/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.188962 d, log10_fap=-13.591"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-03T03:34:11Z",
+        "recorded_by": "agent",
+        "reason": "catalogued",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-363-p024/evidence/discovery-summary.json: rejected (catalogued:VSX_live_15)"
+          }
+        ]
+      }
+    ]
+  }
+]
