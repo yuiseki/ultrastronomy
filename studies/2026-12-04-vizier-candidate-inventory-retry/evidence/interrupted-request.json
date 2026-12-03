@@ -1,0 +1,10 @@
+{
+  "observed_at": "2026-12-03T17:12:58Z",
+  "object": "ZTFDR-702215100032110",
+  "gaia_dr3_source_id": "204790912623927296",
+  "stage": "compact catalogue metadata inventory",
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-meta&-meta.max=unlimited&-c=71.04854426%20%2B43.64537486&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited",
+  "outcome": "Interrupted while reading response after the 30-minute work budget was reached; no complete response was obtained.",
+  "process_exit_code": 130,
+  "log": ".git/vizier-candidate-inventory-retry.log"
+}

@@ -1,0 +1,292 @@
+{
+  "plan": "studies/2026-12-04-vizier-candidate-inventory-retry/plan.md",
+  "mirror": "vizier.cfa.harvard.edu",
+  "started_at": "2026-12-03T16:43:53Z",
+  "objects": [
+    {
+      "object": {
+        "ztf_id": "ZTFDR-702214200019481",
+        "gaia_id": "204616262074387840",
+        "ra": 71.81675619,
+        "dec": 43.72944265,
+        "period_days": 11.194365,
+        "source": "studies/2026-12-03-hats-n5-363-p052/evidence/discovery-summary.json"
+      },
+      "position_note": "Gaia DR3 epoch-2016 position propagated to epoch 2000.0; J2000 equinox, 5 arcsec cone",
+      "metadata": {
+        "completed": false,
+        "attempts": [
+          {
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-meta&-meta.max=unlimited&-c=71.81675619%20%2B43.72944265&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited",
+            "attempt": 3,
+            "requested_at": "2026-12-03T16:48:33Z",
+            "http_status": null,
+            "error": "TimeoutError: The read operation timed out",
+            "attempt_history": [
+              {
+                "attempt": 1,
+                "requested_at": "2026-12-03T16:43:53Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              },
+              {
+                "attempt": 2,
+                "requested_at": "2026-12-03T16:46:18Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              },
+              {
+                "attempt": 3,
+                "requested_at": "2026-12-03T16:48:33Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              }
+            ]
+          }
+        ],
+        "failure": {
+          "attempt": 3,
+          "requested_at": "2026-12-03T16:48:33Z",
+          "http_status": null,
+          "error": "TimeoutError: The read operation timed out",
+          "attempt_history": [
+            {
+              "attempt": 1,
+              "requested_at": "2026-12-03T16:43:53Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "attempt": 2,
+              "requested_at": "2026-12-03T16:46:18Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "attempt": 3,
+              "requested_at": "2026-12-03T16:48:33Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            }
+          ]
+        }
+      },
+      "catalogues": [],
+      "completed": false
+    },
+    {
+      "object": {
+        "ztf_id": "ZTFDR-702214200014820",
+        "gaia_id": "204621111089336704",
+        "ra": 71.78515928,
+        "dec": 43.85428498,
+        "period_days": 0.773554,
+        "source": "studies/2026-12-03-hats-n5-363-p052/evidence/discovery-summary.json"
+      },
+      "position_note": "Gaia DR3 epoch-2016 position propagated to epoch 2000.0; J2000 equinox, 5 arcsec cone",
+      "metadata": {
+        "completed": false,
+        "attempts": [
+          {
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-meta&-meta.max=unlimited&-c=71.78515928%20%2B43.85428498&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited",
+            "attempt": 3,
+            "requested_at": "2026-12-03T16:55:37Z",
+            "http_status": null,
+            "error": "TimeoutError: The read operation timed out",
+            "attempt_history": [
+              {
+                "attempt": 1,
+                "requested_at": "2026-12-03T16:50:40Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              },
+              {
+                "attempt": 2,
+                "requested_at": "2026-12-03T16:53:01Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              },
+              {
+                "attempt": 3,
+                "requested_at": "2026-12-03T16:55:37Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              }
+            ]
+          }
+        ],
+        "failure": {
+          "attempt": 3,
+          "requested_at": "2026-12-03T16:55:37Z",
+          "http_status": null,
+          "error": "TimeoutError: The read operation timed out",
+          "attempt_history": [
+            {
+              "attempt": 1,
+              "requested_at": "2026-12-03T16:50:40Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "attempt": 2,
+              "requested_at": "2026-12-03T16:53:01Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "attempt": 3,
+              "requested_at": "2026-12-03T16:55:37Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            }
+          ]
+        }
+      },
+      "catalogues": [],
+      "completed": false
+    },
+    {
+      "object": {
+        "ztf_id": "ZTFDR-702215100020399",
+        "gaia_id": "204697213614757376",
+        "ra": 70.90312531,
+        "dec": 43.58093664,
+        "period_days": 0.132115,
+        "source": "studies/2026-12-03-hats-n5-363-p053/evidence/discovery-summary.json"
+      },
+      "position_note": "Gaia DR3 epoch-2016 position propagated to epoch 2000.0; J2000 equinox, 5 arcsec cone",
+      "metadata": {
+        "completed": false,
+        "attempts": [
+          {
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-meta&-meta.max=unlimited&-c=70.90312531%20%2B43.58093664&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited",
+            "attempt": 3,
+            "requested_at": "2026-12-03T17:02:27Z",
+            "http_status": null,
+            "error": "TimeoutError: The read operation timed out",
+            "attempt_history": [
+              {
+                "attempt": 1,
+                "requested_at": "2026-12-03T16:57:42Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              },
+              {
+                "attempt": 2,
+                "requested_at": "2026-12-03T16:59:54Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              },
+              {
+                "attempt": 3,
+                "requested_at": "2026-12-03T17:02:27Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              }
+            ]
+          }
+        ],
+        "failure": {
+          "attempt": 3,
+          "requested_at": "2026-12-03T17:02:27Z",
+          "http_status": null,
+          "error": "TimeoutError: The read operation timed out",
+          "attempt_history": [
+            {
+              "attempt": 1,
+              "requested_at": "2026-12-03T16:57:42Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "attempt": 2,
+              "requested_at": "2026-12-03T16:59:54Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "attempt": 3,
+              "requested_at": "2026-12-03T17:02:27Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            }
+          ]
+        }
+      },
+      "catalogues": [],
+      "completed": false
+    },
+    {
+      "object": {
+        "ztf_id": "ZTFDR-702215100019016",
+        "gaia_id": "204697080473927168",
+        "ra": 71.0322971,
+        "dec": 43.62390124,
+        "period_days": 0.4753,
+        "source": "studies/2026-12-03-hats-n5-363-p053/evidence/discovery-summary.json"
+      },
+      "position_note": "Gaia DR3 epoch-2016 position propagated to epoch 2000.0; J2000 equinox, 5 arcsec cone",
+      "metadata": {
+        "completed": false,
+        "attempts": [
+          {
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-meta&-meta.max=unlimited&-c=71.03229710%20%2B43.62390124&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited",
+            "attempt": 3,
+            "requested_at": "2026-12-03T17:09:10Z",
+            "http_status": null,
+            "error": "TimeoutError: The read operation timed out",
+            "attempt_history": [
+              {
+                "attempt": 1,
+                "requested_at": "2026-12-03T17:04:42Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              },
+              {
+                "attempt": 2,
+                "requested_at": "2026-12-03T17:06:56Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              },
+              {
+                "attempt": 3,
+                "requested_at": "2026-12-03T17:09:10Z",
+                "http_status": null,
+                "error": "TimeoutError: The read operation timed out"
+              }
+            ]
+          }
+        ],
+        "failure": {
+          "attempt": 3,
+          "requested_at": "2026-12-03T17:09:10Z",
+          "http_status": null,
+          "error": "TimeoutError: The read operation timed out",
+          "attempt_history": [
+            {
+              "attempt": 1,
+              "requested_at": "2026-12-03T17:04:42Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "attempt": 2,
+              "requested_at": "2026-12-03T17:06:56Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            },
+            {
+              "attempt": 3,
+              "requested_at": "2026-12-03T17:09:10Z",
+              "http_status": null,
+              "error": "TimeoutError: The read operation timed out"
+            }
+          ]
+        }
+      },
+      "catalogues": [],
+      "completed": false
+    }
+  ],
+  "updated_at": "2026-12-03T17:11:25Z"
+}
