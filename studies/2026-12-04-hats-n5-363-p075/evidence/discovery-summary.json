@@ -1,0 +1,54 @@
+{
+  "patch_id": "hats-n5-363-p075",
+  "completed_at": "2026-12-03T22:02:57Z",
+  "elapsed_sec": 462.07,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 71.2,
+  "dec_center": 43.55,
+  "radius_deg": 0.06,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 955,
+  "n_g_in_cone": 273,
+  "n_eligible_searched": 182,
+  "patch_log10_fap_threshold": -11.015946243657567,
+  "cumulative_n_searched": 32561,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 1,
+  "n_surviving_unresolved": 0,
+  "n_rejected": 1,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702215100022228",
+      "objectid": 702215100022228,
+      "ra": 71.2121811,
+      "dec": 43.5236893,
+      "n_points_r": 897,
+      "r_med": 17.2338,
+      "period_r": 0.11097,
+      "log10_fap_r": -16.931,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115100011993",
+        "n_points": 489,
+        "med_mag": 18.5743,
+        "period": 0.621717,
+        "log10_fap": -1.184,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    }
+  ]
+}
