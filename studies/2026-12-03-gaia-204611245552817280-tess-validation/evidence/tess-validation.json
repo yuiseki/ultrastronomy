@@ -1,0 +1,70 @@
+{
+  "target": {
+    "gaia_dr3": "204611245552817280",
+    "tic": "367542434",
+    "ra_j2000_deg": 72.1984253,
+    "dec_j2000_deg": 43.8194542,
+    "ztf_r_period_days": 0.768371
+  },
+  "data_product": "TESS SPOC FFIs via MAST TESSCut Astrocut TPF",
+  "sector_query_url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=72.1984253&dec=43.8194542",
+  "available_sectors": [
+    "19",
+    "59",
+    "73",
+    "86"
+  ],
+  "minimum_cadences_per_sector": 100,
+  "sectors_tested_m": 3,
+  "log10_fap_cutoff_per_sector": -2.4771212547196626,
+  "rule": "blind periods2 period matches P or P/2 or 2P within 1%, FAP<0.01/m in at least two sectors",
+  "results": [
+    {
+      "sector": "19",
+      "n_valid": 1124,
+      "time_span_days": 25.0413818359375,
+      "period": 15.811477,
+      "log10_fap": -131.85,
+      "matches_ztf_period_within_1pct": false,
+      "harmonic": null,
+      "relative_period_delta": 9.288960020615042,
+      "fits_sha256": "c1cbc5202a457fd4e5495cd1fababb8531bbce3e9a7272fe5f211d9ac3656e53",
+      "zip_sha256": "8128df445accee0821851aed37572e06ea3ca798df8a147cc364177bf1ffb90e"
+    },
+    {
+      "sector": "59",
+      "n_valid": 132,
+      "time_span_days": 26.339946201377188,
+      "period": 0.633222,
+      "log10_fap": -0.331,
+      "matches_ztf_period_within_1pct": false,
+      "harmonic": null,
+      "relative_period_delta": 0.17589029258001676,
+      "fits_sha256": "af40f090d7f20fef56dbad9e378dd926ace20786198166bb8e8fa3a6c7cb3af7",
+      "zip_sha256": "7f75ec669cc842383ea8a85af9d82ee1a9c15ddb2ec59b4ded5c65b269b76f83"
+    },
+    {
+      "sector": "73",
+      "n_valid": 5546,
+      "time_span_days": 26.846881132160433,
+      "period": 21.164794,
+      "log10_fap": -127.835,
+      "matches_ztf_period_within_1pct": false,
+      "harmonic": null,
+      "relative_period_delta": 12.772509634017942,
+      "fits_sha256": "5f885dba89e03561b876b60420a437e30507acdd103e89444ac068b0787b14d5",
+      "zip_sha256": "6a398439c254e195b77af515bfde7fed75e7b2d0dc95ffee1521555743333414"
+    },
+    {
+      "sector": "86",
+      "n_valid": 0,
+      "searched": false,
+      "reason": "fewer_than_100_valid_cadences",
+      "fits_sha256": "914cd591831a49c29ebfad872e93b3b83cccf0fa89a58ba60a237eb709c2761f",
+      "zip_sha256": "7939ce3acfd18373e36084b13ac3538aab589c6e714e7894f0bbdaa5b53ade16"
+    }
+  ],
+  "matching_sectors": [],
+  "outcome": "unresolved",
+  "completed_at": "2026-12-03T11:15:06.171585+00:00"
+}
