@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Autonomous Exploratory Discovery pipeline for Patch hats-n5-363-p022.
+"""Autonomous Exploratory Discovery pipeline for Patch hats-n5-363-p023.
 
 Implements P2-P4 efficiencies:
   - Reuses local ZTF DR24 HATS Parquet (zero download) with strict catflags == 0
@@ -59,11 +59,11 @@ EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
 CHECKPOINT_PATH = EVIDENCE_DIR / "checkpoint.json"
 CACHE_PATH = EVIDENCE_DIR / "external-cache.json"
 
-PATCH_ID = "hats-n5-363-p022"
+PATCH_ID = "hats-n5-363-p023"
 PARTITION = [5, 0, 363]
-RA_CENTER = 71.900
-DEC_CENTER = 44.700
-RADIUS_DEG = 0.10
+RA_CENTER = 71.000
+DEC_CENTER = 44.000
+RADIUS_DEG = 0.08
 UNTIL_HMJD = 61041.0
 MIN_POINTS = 100
 MAG_MIN = 15.5
