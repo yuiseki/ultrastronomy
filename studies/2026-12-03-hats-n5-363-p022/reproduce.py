@@ -343,7 +343,15 @@ def check_ps1_dr2_anonymous(cache: dict[str, Any], ra: float, dec: float, oid: i
         return {"ok": False, "error": r["error"], "n_detections": None}
     try:
         d = json.loads(r["body"])
-        rows = d.get("data", [])
+        if isinstance(d, list):
+            rows = d
+        else:
+            raw_rows = d.get("data", [])
+            columns = [c.get("name") for c in d.get("info", []) if isinstance(c, dict)]
+            rows = [
+                row if isinstance(row, dict) else dict(zip(columns, row))
+                for row in raw_rows
+            ]
         if not rows:
             return {"ok": True, "n_detections": 0, "objID": None}
         return {"ok": True, "objID": str(rows[0].get("objID")), "n_detections": rows[0].get("nDetections"), "row": rows[0]}

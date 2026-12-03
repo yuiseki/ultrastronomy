@@ -1,7 +1,7 @@
 {
   "patch_id": "hats-n5-363-p022",
-  "completed_at": "2026-12-03T02:29:18Z",
-  "elapsed_sec": 2144.48,
+  "completed_at": "2026-12-03T02:52:28Z",
+  "elapsed_sec": 37.28,
   "partition": [
     5,
     0,
@@ -81,9 +81,16 @@
         }
       },
       "ps1": {
-        "ok": false,
-        "error": "'list' object has no attribute 'get'",
-        "n_detections": null
+        "ok": true,
+        "objID": "161620718400188415",
+        "n_detections": 59,
+        "row": {
+          "objID": "161620718400188415",
+          "nDetections": 59,
+          "gMeanPSFMag": 16.973899841308594,
+          "rMeanPSFMag": 16.264799118041992,
+          "iMeanPSFMag": 15.998700141906738
+        }
       },
       "final_state": "rejected",
       "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
@@ -222,9 +229,16 @@
         }
       },
       "ps1": {
-        "ok": false,
-        "error": "'list' object has no attribute 'get'",
-        "n_detections": null
+        "ok": true,
+        "objID": "161710718425427661",
+        "n_detections": 1,
+        "row": {
+          "objID": "161710718425427661",
+          "nDetections": 1,
+          "gMeanPSFMag": 20.632600784301758,
+          "rMeanPSFMag": -999.0,
+          "iMeanPSFMag": -999.0
+        }
       },
       "final_state": "unresolved",
       "prior_literature_status": "insufficiently_checked",
@@ -386,9 +400,16 @@
         }
       },
       "ps1": {
-        "ok": false,
-        "error": "'list' object has no attribute 'get'",
-        "n_detections": null
+        "ok": true,
+        "objID": "161640718247334030",
+        "n_detections": 63,
+        "row": {
+          "objID": "161640718247334030",
+          "nDetections": 63,
+          "gMeanPSFMag": 17.61720085144043,
+          "rMeanPSFMag": 16.86050033569336,
+          "iMeanPSFMag": 16.43630027770996
+        }
       },
       "final_state": "rejected",
       "prior_literature_status": "prior_period_or_catalogue:B/gcvs/gcvs_cat,ASAS-SN_v2.1,GaiaDR3_vrmod",
@@ -621,9 +642,16 @@
         }
       },
       "ps1": {
-        "ok": false,
-        "error": "'list' object has no attribute 'get'",
-        "n_detections": null
+        "ok": true,
+        "objID": "161570719033782092",
+        "n_detections": 64,
+        "row": {
+          "objID": "161570719033782092",
+          "nDetections": 64,
+          "gMeanPSFMag": 17.512399673461914,
+          "rMeanPSFMag": 16.645700454711914,
+          "iMeanPSFMag": 16.221599578857422
+        }
       },
       "final_state": "rejected",
       "prior_literature_status": "prior_period_or_catalogue:B/vsx/vsx,B/gcvs/gcvs_cat,Chen+2020_ZTF,Heinze+2018_ATLAS,ASAS-SN_v2.1,GaiaDR3_varisum,GaiaDR3_vrmod,Lu+2022_ZTF",
@@ -820,9 +848,16 @@
         }
       },
       "ps1": {
-        "ok": false,
-        "error": "'list' object has no attribute 'get'",
-        "n_detections": null
+        "ok": true,
+        "objID": "161750718782243629",
+        "n_detections": 73,
+        "row": {
+          "objID": "161750718782243629",
+          "nDetections": 73,
+          "gMeanPSFMag": 18.307100296020508,
+          "rMeanPSFMag": 17.49799919128418,
+          "iMeanPSFMag": 17.058799743652344
+        }
       },
       "final_state": "rejected",
       "prior_literature_status": "prior_period_or_catalogue:B/vsx/vsx,Heinze+2018_ATLAS,GaiaDR3_varisum,GaiaDR3_vrmod,Lu+2022_ZTF",
@@ -1001,9 +1036,16 @@
         }
       },
       "ps1": {
-        "ok": false,
-        "error": "'list' object has no attribute 'get'",
-        "n_detections": null
+        "ok": true,
+        "objID": "161660718076549969",
+        "n_detections": 74,
+        "row": {
+          "objID": "161660718076549969",
+          "nDetections": 74,
+          "gMeanPSFMag": 16.7268009185791,
+          "rMeanPSFMag": 16.224700927734375,
+          "iMeanPSFMag": 15.989899635314941
+        }
       },
       "final_state": "rejected",
       "prior_literature_status": "prior_period_or_catalogue:B/vsx/vsx,B/gcvs/gcvs_cat,GaiaDR3_varisum,GaiaDR3_vrmod,Lu+2022_ZTF",
@@ -1069,9 +1111,16 @@
         }
       },
       "ps1": {
-        "ok": false,
-        "error": "'list' object has no attribute 'get'",
-        "n_detections": null
+        "ok": true,
+        "objID": "161620718392568158",
+        "n_detections": 1,
+        "row": {
+          "objID": "161620718392568158",
+          "nDetections": 1,
+          "gMeanPSFMag": -999.0,
+          "rMeanPSFMag": -999.0,
+          "iMeanPSFMag": 20.561500549316406
+        }
       },
       "final_state": "rejected",
       "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",

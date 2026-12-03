@@ -1,7 +1,7 @@
 # ZTF DR24 HATS Exploration Ledger (Novelty-First Breadth-First)
 
 - **Exploration strategy**: Priority-based breadth-first search prioritizing candidates with no prior variability/period/classification reports for the scarce first AAVSO VSX submission slot.
-- **Last updated**: `2026-12-03T02:47:06Z`
+- **Last updated**: `2026-12-03T02:52:28Z`
 - **Total patches recorded**: `22`
 - **Cumulative stars searched**: `13881`
 - **Cumulative Bonferroni threshold**: `log10_fap < -10.0`
