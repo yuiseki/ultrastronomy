@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-03T16:20:08Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -110,18 +110,20 @@
       "mjd_min": 57200.0,
       "use_reduced": true,
       "plan_path": "studies/2026-12-01-ztfdr-430212200004571-atlas-validation/plan.md",
-      "status": "submitted",
+      "status": "validated",
       "task_id": 5425362,
       "task_url": "https://fallingstar-data.com/forcedphot/queue/5425362/",
-      "result_url": null,
-      "local_file": null,
-      "sha256": null,
-      "validation_study": null,
-      "verdict": null,
+      "result_url": "https://fallingstar-data.com/forcedphot/static/results/job5425362.txt",
+      "local_file": "job5425362.txt",
+      "sha256": "aea5b08682429da772c4ed7fc10bae487e66db567fd219c97a42612777907a9c",
+      "validation_study": "studies/2026-12-01-ztfdr-430212200004571-atlas-validation",
+      "verdict": "unresolved",
       "submitted_at": "2026-12-01T14:37:47Z",
-      "completed_at": null,
+      "completed_at": "2026-12-01T15:39:44Z",
       "notes": "Zero-prior nearby M3-M4 dwarf candidate #4 from hats-n5-7832-p011 (P=43.620 d, r=17.25, d=149 pc, 15.96\" isolated, Arevalo+2026=nonvar-star).",
-      "updated_at": "2026-12-01T14:37:47Z"
+      "updated_at": "2026-12-03T16:19:36Z",
+      "sha256_source": "recomputed from downloaded result",
+      "sha256_evidence": "studies/2026-12-01-ztfdr-430212200004571-atlas-validation/evidence/atlas-validation.json"
     },
     {
       "job_key": "gaia-4409202744493607168-reduced",
@@ -132,18 +134,20 @@
       "mjd_min": 57200.0,
       "use_reduced": true,
       "plan_path": "studies/2026-12-01-ztfdr-430211200007048-atlas-validation/plan.md",
-      "status": "submitted",
+      "status": "validated",
       "task_id": 5425389,
       "task_url": "https://fallingstar-data.com/forcedphot/queue/5425389/",
-      "result_url": null,
-      "local_file": null,
-      "sha256": null,
-      "validation_study": null,
-      "verdict": null,
+      "result_url": "https://fallingstar-data.com/forcedphot/static/results/job5425389.txt",
+      "local_file": "job5425389.txt",
+      "sha256": "3f2c1197d795cfdc5aecc63576a0687ae7157c023877819a5e4b5b6c279c01ad",
+      "validation_study": "studies/2026-12-01-ztfdr-430211200007048-atlas-validation",
+      "verdict": "unresolved",
       "submitted_at": "2026-12-01T14:51:37Z",
-      "completed_at": null,
+      "completed_at": "2026-12-01T15:42:11Z",
       "notes": "Zero-prior nearby M1-M2 dwarf candidate #5 from hats-n5-7832-p013 (P=2.679 d, r=16.72, d=234 pc, absent from Arevalo+2026; 6.26\" neighbour confirmed non-variable).",
-      "updated_at": "2026-12-01T14:51:37Z"
+      "updated_at": "2026-12-03T16:20:08Z",
+      "sha256_source": "recomputed from downloaded result",
+      "sha256_evidence": "studies/2026-12-01-ztfdr-430211200007048-atlas-validation/evidence/atlas-validation.json"
     }
   ]
 }
