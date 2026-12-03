@@ -59,7 +59,7 @@ EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
 CHECKPOINT_PATH = EVIDENCE_DIR / "checkpoint.json"
 CACHE_PATH = EVIDENCE_DIR / "external-cache.json"
 
-PATCH_ID = "hats-n5-7832-p015"
+PATCH_ID = "hats-n5-363-p018"
 PARTITION = [5, 0, 363]
 RA_CENTER = 70.500
 DEC_CENTER = 42.300
@@ -577,7 +577,16 @@ def main() -> None:
         ]
         if e["final_state"] == "rejected":
             raw_r = e["local_triage_reasons"][0] if e["local_triage_reasons"] else "other_explained"
-            std_reason = "catalogued" if raw_r.startswith("catalogued") else raw_r
+            if raw_r.startswith("catalogued"):
+                std_reason = "catalogued"
+            elif raw_r == "alias_or_schedule":
+                std_reason = "alias_or_schedule"
+            elif raw_r == "neighbour_or_blend":
+                std_reason = "neighbour_or_blend"
+            elif raw_r == "g_band_missing_or_period_mismatch":
+                std_reason = "insufficient_data"
+            else:
+                std_reason = "other_explained"
             hist.append(
                 {
                     "state": "rejected",
