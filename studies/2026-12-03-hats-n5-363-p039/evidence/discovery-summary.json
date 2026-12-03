@@ -1,0 +1,102 @@
+{
+  "patch_id": "hats-n5-363-p039",
+  "completed_at": "2026-12-03T08:02:56Z",
+  "elapsed_sec": 932.74,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 70.5,
+  "dec_center": 43.8,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 2014,
+  "n_g_in_cone": 607,
+  "n_eligible_searched": 387,
+  "patch_log10_fap_threshold": -10.780835563373373,
+  "cumulative_n_searched": 19876,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 1,
+  "n_surviving_unresolved": 0,
+  "n_rejected": 1,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702215100014572",
+      "objectid": 702215100014572,
+      "ra": 70.4467545,
+      "dec": 43.7608223,
+      "n_points_r": 899,
+      "r_med": 16.9603,
+      "period_r": 1.928402,
+      "log10_fap_r": -15.632,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115100007932",
+        "n_points": 496,
+        "med_mag": 17.8059,
+        "period": 1.928117,
+        "log10_fap": -2.609,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 204758756204084608",
+              "RA2000": "70.44675",
+              "Declination2000": "43.76079",
+              "ProperMotionRA": "-0.0690",
+              "ProperMotionDec": "0.2460",
+              "VariabilityType": "E",
+              "Period": "28.774",
+              "MaxMag": "16.98 G",
+              "MinMag": "17.32 G",
+              "SpectralType": "A",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "3027430",
+              "Constellation": "Per",
+              "sep_arcsec": 0.117
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": true,
+        "objID": "160510704467323602",
+        "n_detections": 55,
+        "row": {
+          "objID": "160510704467323602",
+          "nDetections": 55,
+          "gMeanPSFMag": 17.75320053100586,
+          "rMeanPSFMag": 17.03030014038086,
+          "iMeanPSFMag": 16.63290023803711
+        }
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    }
+  ]
+}
