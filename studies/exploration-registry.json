@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T17:42:02Z",
-  "cumulative_n_searched": 28289,
+  "updated_at": "2026-12-03T18:17:40Z",
+  "cumulative_n_searched": 28733,
   "cumulative_log10_fap_threshold": -10.0,
   "known_candidate_ids": [
     "ZTFDR-430211200007048",
@@ -15,6 +15,8 @@
     "ZTFDR-482203300018724",
     "ZTFDR-482204300002267",
     "ZTFDR-702214200006107",
+    "ZTFDR-702214200010210",
+    "ZTFDR-702214200010408",
     "ZTFDR-702214200014820",
     "ZTFDR-702214200016072",
     "ZTFDR-702214200019481",
@@ -1998,6 +2000,39 @@
         "elapsed_sec": 1193.55
       },
       "recorded_at": "2026-12-03T17:42:02Z"
+    },
+    {
+      "patch_id": "hats-n5-363-p063",
+      "study_dir": "studies/2026-12-04-hats-n5-363-p063",
+      "partition": [
+        5,
+        0,
+        363
+      ],
+      "ra_deg": 72.2,
+      "dec_deg": 44.0,
+      "radius_deg": 0.08,
+      "algorithm": "periods2",
+      "quality_filter": "catflags == 0, r=[15.5,18.2]",
+      "n_searched": 444,
+      "patch_log10_fap_threshold": -11.25290349355209,
+      "cumulative_n_searched": 28733,
+      "cumulative_log10_fap_threshold": -10.0,
+      "n_flagged": 4,
+      "n_candidates": 2,
+      "n_rejected": 2,
+      "surviving_ids": [
+        "ZTFDR-702214200010210",
+        "ZTFDR-702214200010408"
+      ],
+      "novelty_candidate_ids": [],
+      "prior_reported_ids": [],
+      "status": "completed",
+      "checkpoint": {
+        "n_done": 444,
+        "elapsed_sec": 363.49
+      },
+      "recorded_at": "2026-12-03T18:17:40Z"
     }
   ],
   "novelty_candidate_ids": [
