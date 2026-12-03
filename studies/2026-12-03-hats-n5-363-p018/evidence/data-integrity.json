@@ -1,0 +1,9 @@
+{
+  "partition": "dataset/Norder=5/Dir=0/Npix=363/part0.snappy.parquet",
+  "bytes": 1923479883,
+  "expected_md5": "81c541a516695cc91ff1504ea0b2ee95",
+  "actual_md5": "81c541a516695cc91ff1504ea0b2ee95",
+  "matches": true,
+  "source": "s3://ipac-irsa-ztf/ztf/enhanced/dr24/lc/hats/ztf_dr24_lc-hats/",
+  "checked_at": "2026-12-03T00:02:52.926603+00:00"
+}
