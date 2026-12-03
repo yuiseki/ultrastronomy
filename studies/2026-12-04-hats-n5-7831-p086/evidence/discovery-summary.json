@@ -1,0 +1,180 @@
+{
+  "patch_id": "hats-n5-7831-p086",
+  "completed_at": "2026-12-03T23:42:14Z",
+  "elapsed_sec": 335.54,
+  "partition": [
+    5,
+    0,
+    7831
+  ],
+  "ra_center": 244.4,
+  "dec_center": 0.4,
+  "radius_deg": 0.1,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 876,
+  "n_g_in_cone": 155,
+  "n_eligible_searched": 78,
+  "patch_log10_fap_threshold": -10.766112306552667,
+  "cumulative_n_searched": 34023,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 2,
+  "n_surviving_unresolved": 0,
+  "n_rejected": 2,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-430213200008424",
+      "objectid": 430213200008424,
+      "ra": 244.4607849,
+      "dec": 0.4508678,
+      "n_points_r": 560,
+      "r_med": 16.3264,
+      "period_r": 0.280084,
+      "log10_fap_r": -46.449,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-430113200005554",
+        "n_points": 334,
+        "med_mag": 16.4366,
+        "period": 0.280081,
+        "log10_fap": -33.587,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 4408534516302735616",
+              "RA2000": "244.46080",
+              "Declination2000": "0.45085",
+              "ProperMotionRA": "-2.6790",
+              "ProperMotionDec": "-4.1570",
+              "VariabilityType": "E",
+              "Period": "0.56018",
+              "MaxMag": "16.27 G",
+              "MinMag": "16.33 G",
+              "SpectralType": "F",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "5834596",
+              "Constellation": "Ser",
+              "sep_arcsec": 0.084
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": true,
+        "objID": "108542444607751441",
+        "n_detections": 84,
+        "row": {
+          "objID": "108542444607751441",
+          "nDetections": 84,
+          "gMeanPSFMag": 16.420900344848633,
+          "rMeanPSFMag": 16.332300186157227,
+          "iMeanPSFMag": 16.334699630737305
+        }
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-430213200023901",
+      "objectid": 430213200023901,
+      "ra": 244.3596649,
+      "dec": 0.4534824,
+      "n_points_r": 560,
+      "r_med": 16.9581,
+      "period_r": 1.306954,
+      "log10_fap_r": -14.534,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-430113200020473",
+        "n_points": 333,
+        "med_mag": 17.5285,
+        "period": 2.613923,
+        "log10_fap": -8.519,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 4408535134778049408",
+              "RA2000": "244.35967",
+              "Declination2000": "0.45347",
+              "ProperMotionRA": "0.5620",
+              "ProperMotionDec": "-4.7000",
+              "VariabilityType": "E",
+              "Period": "6.3522",
+              "EclipseDuration": "5.0",
+              "MaxMag": "17.01 G",
+              "MinMag": "17.36 G",
+              "SpectralType": "F",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "5832053",
+              "Constellation": "Ser",
+              "sep_arcsec": 0.048
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": true,
+        "objID": "108542443594764877",
+        "n_detections": 2,
+        "row": {
+          "objID": "108542443594764877",
+          "nDetections": 2,
+          "gMeanPSFMag": -999.0,
+          "rMeanPSFMag": -999.0,
+          "iMeanPSFMag": -999.0
+        }
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    }
+  ]
+}
