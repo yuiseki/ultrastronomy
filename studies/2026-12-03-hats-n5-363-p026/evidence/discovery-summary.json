@@ -1,0 +1,188 @@
+{
+  "patch_id": "hats-n5-363-p026",
+  "completed_at": "2026-12-03T04:11:18Z",
+  "elapsed_sec": 1012.45,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 70.9,
+  "dec_center": 43.2,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 1753,
+  "n_g_in_cone": 509,
+  "n_eligible_searched": 307,
+  "patch_log10_fap_threshold": -10.333475487606991,
+  "cumulative_n_searched": 15148,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 2,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 1,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702215400006957",
+      "objectid": 702215400006957,
+      "ra": 70.8278275,
+      "dec": 43.1767845,
+      "n_points_r": 900,
+      "r_med": 15.9899,
+      "period_r": 0.112001,
+      "log10_fap_r": -48.735,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115400003772",
+        "n_points": 496,
+        "med_mag": 16.983,
+        "period": 0.100693,
+        "log10_fap": -14.024,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-702215400008413",
+      "objectid": 702215400008413,
+      "ra": 70.9197006,
+      "dec": 43.1329422,
+      "n_points_r": 900,
+      "r_med": 17.3717,
+      "period_r": 4.507936,
+      "log10_fap_r": -45.175,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115400004613",
+        "n_points": 495,
+        "med_mag": 18.6666,
+        "period": 4.507943,
+        "log10_fap": -10.964,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/358/vrmod@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR reported a query/database error"
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/355/gaiadr3@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/352/gedr3dis@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "IV/39/tic82@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "complete": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": true,
+        "objID": "159760709197050151",
+        "n_detections": 58,
+        "row": {
+          "objID": "159760709197050151",
+          "nDetections": 58,
+          "gMeanPSFMag": 18.687700271606445,
+          "rMeanPSFMag": 17.52039909362793,
+          "iMeanPSFMag": 16.90880012512207
+        }
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_registered_in_vsx_simbad"
+    }
+  ]
+}
