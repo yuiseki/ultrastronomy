@@ -1,0 +1,33 @@
+{
+  "candidate_id": "ZTFDR-743203400026085",
+  "catalogue": "Gaia DR3 source catalogue, GAVO gaia.dr3lite",
+  "catalogue_url": "https://dc.g-vo.org/tableinfo/gaia.dr3lite",
+  "query_evidence": "studies/2026-12-03-hats-n5-363-p022/evidence/gaia-dr3-crossmatch.csv",
+  "ztf_position_icrs_deg": [71.8418961, 44.76408],
+  "matches_within_5_arcsec": [
+    {
+      "source_id": "204907014178949248",
+      "ra_deg": 71.84193681665178,
+      "dec_deg": 44.76402735738993,
+      "separation_arcsec": 0.2162,
+      "phot_g_mean_mag": 16.97474,
+      "pmra_mas_per_year": 0.12180731,
+      "pmdec_mas_per_year": -0.17138769,
+      "ruwe": 1.0148252,
+      "association": "nearest positional match"
+    },
+    {
+      "source_id": "204907018474779008",
+      "ra_deg": 71.841336551011,
+      "dec_deg": 44.76433465285122,
+      "separation_arcsec": 1.6988,
+      "phot_g_mean_mag": 20.543972,
+      "pmra_mas_per_year": 4.7775674,
+      "pmdec_mas_per_year": 1.5773215,
+      "ruwe": 1.0589492,
+      "association": "nearby Gaia source; blending needs assessment"
+    }
+  ],
+  "scope_note": "This is a positional crossmatch only; gaia.dr3lite does not provide a variability classification. It does not resolve novelty or independently validate the period.",
+  "recorded_at": "2026-12-03T02:43:36Z"
+}

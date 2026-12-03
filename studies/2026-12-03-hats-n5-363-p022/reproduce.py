@@ -649,7 +649,7 @@ def main() -> None:
     prior_ids = [
         e["id"]
         for e in surviving
-        if e["prior_literature_status"] != "not_found_in_searched_catalogues"
+        if e["prior_literature_status"].startswith("prior_")
     ]
     reg.add_or_update_patch(
         PatchRecord(

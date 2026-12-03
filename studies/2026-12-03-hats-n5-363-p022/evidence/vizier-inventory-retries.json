@@ -1,0 +1,30 @@
+{
+  "candidate_id": "ZTFDR-743203400026085",
+  "query": "Unrestricted VizieR all-catalogue cone inventory within 5 arcsec",
+  "original_result": {
+    "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/votable",
+    "status": "incomplete",
+    "error": "TimeoutError: The read operation timed out",
+    "complete": false
+  },
+  "mirror_retries": [
+    {
+      "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/votable",
+      "result": "incomplete response",
+      "detail": "HTTP response began, but chunked transfer ended early after 56 seconds with 3,729 bytes; no complete VOTable was received"
+    },
+    {
+      "endpoint": "https://vizier.idia.ac.za/viz-bin/votable",
+      "result": "timeout",
+      "detail": "read timed out after approximately 118 seconds"
+    },
+    {
+      "endpoint": "http://vizier.nao.ac.jp/viz-bin/votable",
+      "result": "timeout",
+      "detail": "request timed out after approximately 114 seconds"
+    }
+  ],
+  "completion": false,
+  "novelty_status": "insufficiently_checked",
+  "recorded_at": "2026-12-03T02:43:36Z"
+}
