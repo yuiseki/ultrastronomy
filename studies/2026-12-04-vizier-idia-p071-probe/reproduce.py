@@ -28,7 +28,7 @@ def probe(name: str, params: list[tuple[str, str]]) -> dict:
         CACHE.mkdir(parents=True, exist_ok=True)
         raw = CACHE / f"{record['sha256']}.vot"
         raw.write_bytes(body)
-        record["raw_cache"] = str(raw)
+        record["raw_cache_id"] = raw.name
         record["closed_votable"] = body.rstrip().endswith(b"</VOTABLE>")
         root = ET.fromstring(body)
         record["xml_parses"] = True

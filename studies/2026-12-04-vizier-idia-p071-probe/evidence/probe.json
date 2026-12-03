@@ -1,0 +1,22 @@
+{
+  "plan": "studies/2026-12-04-vizier-idia-p071-probe/plan.md",
+  "mirror": "vizier.idia.ac.za",
+  "queries": {
+    "cone_outmax1_r_only": {
+      "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=71.434761%20%2B44.1631851&-c.rs=5&-c.eq=J2000&-out.max=1&-out=_r&-out.add=_r",
+      "checked_at": "2026-12-03T21:30:57.734014+00:00",
+      "http_status": null,
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    "metadata_all_unlimited": {
+      "url": "https://vizier.idia.ac.za/viz-bin/votable?-meta=all&-meta.max=unlimited&-c=71.434761%20%2B44.1631851&-c.rs=5&-c.eq=J2000",
+      "checked_at": "2026-12-03T21:31:59.953956+00:00",
+      "http_status": 200,
+      "bytes": 425853,
+      "sha256": "59b311096adeaa67fbc8ac3db4a98e3f4305a088cafe4d29e8651a33d3e6d9fb",
+      "closed_votable": false,
+      "error": "ParseError: unclosed token: line 6130, column 2",
+      "raw_cache_id": "59b311096adeaa67fbc8ac3db4a98e3f4305a088cafe4d29e8651a33d3e6d9fb.vot"
+    }
+  }
+}
