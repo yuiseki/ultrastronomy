@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ZTFDR-702215100042570",
+    "origin": "studies/2026-12-04-hats-n5-363-p077",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.182391 d, log10_fap=-136.643"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "reason": "catalogued",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: rejected (catalogued:VSX_live_15)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-702215100031221",
+    "origin": "studies/2026-12-04-hats-n5-363-p077",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=1.964185 d, log10_fap=-105.908"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "reason": "catalogued",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: rejected (catalogued:VSX_live_15)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-702215100032146",
+    "origin": "studies/2026-12-04-hats-n5-363-p077",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.312992 d, log10_fap=-58.632"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "reason": "catalogued",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: rejected (catalogued:VSX_live_15)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-702215100015912",
+    "origin": "studies/2026-12-04-hats-n5-363-p077",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.782764 d, log10_fap=-24.121"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "reason": "catalogued",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: rejected (catalogued:VSX_live_15)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-1742207100045590",
+    "origin": "studies/2026-12-04-hats-n5-363-p077",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.182391 d, log10_fap=-16.832"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-03T22:16:51Z",
+        "recorded_by": "agent",
+        "reason": "catalogued",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-363-p077/evidence/discovery-summary.json: rejected (catalogued:VSX_live_15)"
+          }
+        ]
+      }
+    ]
+  }
+]
