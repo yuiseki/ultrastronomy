@@ -1,0 +1,1109 @@
+{
+  "patch_id": "hats-n5-363-p018",
+  "completed_at": "2026-12-03T01:01:40Z",
+  "elapsed_sec": 2310.54,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 70.5,
+  "dec_center": 42.3,
+  "radius_deg": 0.15,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 3500,
+  "n_g_in_cone": 1114,
+  "n_eligible_searched": 663,
+  "patch_log10_fap_threshold": -10.355539634460909,
+  "cumulative_n_searched": 12692,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 8,
+  "n_surviving_unresolved": 0,
+  "n_rejected": 8,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702211100042885",
+      "objectid": 702211100042885,
+      "ra": 70.6766129,
+      "dec": 42.2861443,
+      "n_points_r": 896,
+      "r_med": 17.3773,
+      "period_r": 0.286631,
+      "log10_fap_r": -140.705,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100001253",
+        "n_points": 495,
+        "med_mag": 18.407,
+        "period": 0.286632,
+        "log10_fap": -61.139,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "ZTF J044242.38+421710.1",
+              "RA2000": "70.67662",
+              "Declination2000": "42.28615",
+              "VariabilityType": "EW",
+              "Period": "0.5732468",
+              "Epoch": "2458426.9144",
+              "MaxMag": "17.389 r",
+              "MinMag": "(0.263) r",
+              "Discoverer": "Zwicky Transient Facility (ZTF)",
+              "Category": "Variable",
+              "OID": "1626377",
+              "Constellation": "Per",
+              "sep_arcsec": 0.028
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-702211100028750",
+      "objectid": 702211100028750,
+      "ra": 70.4391632,
+      "dec": 42.3354073,
+      "n_points_r": 861,
+      "r_med": 15.6169,
+      "period_r": 0.937442,
+      "log10_fap_r": -34.295,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100000248",
+        "n_points": 481,
+        "med_mag": 16.4654,
+        "period": 0.937434,
+        "log10_fap": -22.218,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 2,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 204376057438746624",
+              "RA2000": "70.43916",
+              "Declination2000": "42.33540",
+              "ProperMotionRA": "-0.1110",
+              "ProperMotionDec": "-3.5480",
+              "VariabilityType": "VAR",
+              "Period": "0.93735",
+              "MaxMag": "15.63 G",
+              "MinMag": "15.70 G",
+              "SpectralType": "F",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "3027371",
+              "Constellation": "Per",
+              "sep_arcsec": 0.027
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-702211100000272",
+      "objectid": 702211100000272,
+      "ra": 70.662796,
+      "dec": 42.3392525,
+      "n_points_r": 852,
+      "r_med": 16.582,
+      "period_r": 0.129948,
+      "log10_fap_r": -25.812,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:GaiaDR3_vrmod"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100000222",
+        "n_points": 480,
+        "med_mag": 17.8121,
+        "period": 0.129948,
+        "log10_fap": -7.931,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/358/vrmod@10": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1326026"
+              }
+            ],
+            "error": null
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/355/gaiadr3@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/352/gedr3dis@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "IV/39/tic82@5": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1338539"
+              }
+            ],
+            "error": null
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "complete": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:GaiaDR3_vrmod",
+      "external_registration_status": "in_variability_catalogue"
+    },
+    {
+      "id": "ZTFDR-702211100005652",
+      "objectid": 702211100005652,
+      "ra": 70.5704117,
+      "dec": 42.1763382,
+      "n_points_r": 896,
+      "r_med": 17.0183,
+      "period_r": 0.102958,
+      "log10_fap_r": -23.517,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:B/vsx/vsx,B/gcvs/gcvs_cat,ASAS-SN_v2.1"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100003504",
+        "n_points": 499,
+        "med_mag": 18.0241,
+        "period": 0.102958,
+        "log10_fap": -14.41,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1339433"
+              }
+            ],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1339533"
+              }
+            ],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1339805"
+              }
+            ],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/358/vrmod@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/355/gaiadr3@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/352/gedr3dis@5": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1351452"
+              }
+            ],
+            "error": null
+          },
+          "IV/39/tic82@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": false,
+          "complete": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:B/vsx/vsx,B/gcvs/gcvs_cat,ASAS-SN_v2.1",
+      "external_registration_status": "in_variability_catalogue"
+    },
+    {
+      "id": "ZTFDR-702211100030389",
+      "objectid": 702211100030389,
+      "ra": 70.5700073,
+      "dec": 42.1781502,
+      "n_points_r": 896,
+      "r_med": 17.431,
+      "period_r": 8.019479,
+      "log10_fap_r": -14.837,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100026178",
+        "n_points": 481,
+        "med_mag": 19.0115,
+        "period": 0.159233,
+        "log10_fap": -0.131,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-702211100043226",
+      "objectid": 702211100043226,
+      "ra": 70.5794754,
+      "dec": 42.1929703,
+      "n_points_r": 896,
+      "r_med": 16.692,
+      "period_r": 2.672408,
+      "log10_fap_r": -11.53,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:B/vsx/vsx,Heinze+2018_ATLAS"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100033907",
+        "n_points": 498,
+        "med_mag": 17.8843,
+        "period": 2.679322,
+        "log10_fap": -8.86,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 204365264184752128",
+              "RA2000": "70.56418",
+              "Declination2000": "42.19432",
+              "ProperMotionRA": "2.0760",
+              "ProperMotionDec": "-4.6760",
+              "VariabilityType": "ROT",
+              "MaxMag": "12.28 G",
+              "MinMag": "12.31 G",
+              "SpectralType": "F",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "3028459",
+              "Constellation": "Per",
+              "sep_arcsec": 41.084
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1365235"
+              }
+            ],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.07",
+                "recno": "3689354",
+                "ATOID": "J070.5794+42.1929",
+                "RAJ2000": "070.57948",
+                "DEJ2000": "+42.19295",
+                "fp-c-pts": "119",
+                "fp-o-pts": "148",
+                "fp-LSper": "2.678622",
+                "fp-origLogFAP": "9.66571e+00",
+                "fp-origRMS": "0.061725",
+                "fp-magrms-c": "0.066069",
+                "fp-magrms-o": "0.057616",
+                "fp-lngfitper": "10.831661",
+                "fp-lngfitrms": "0.057579",
+                "fp-lngfitchi": "1.297832",
+                "fp-Nfourl": "2",
+                "fp-lngmin-c": "17.286791",
+                "fp-lngmax-c": "17.208700",
+                "fp-lngmin-o": "16.493521",
+                "fp-lngmax-o": "16.425388",
+                "fp-lngfitrms-c": "6.10180e-02",
+                "fp-lngfitrms-o": "5.48290e-02",
+                "fp-lngfitchi-c": "1.37220e+00",
+                "fp-lngfitchi-o": "1.23804e+00",
+                "fp-lngconst-c": "17.236378",
+                "fp-lngconst-o": "16.461044",
+                "fp-sin1-c": "2.56330e-02",
+                "fp-cos1-c": "-1.94330e-02",
+                "fp-sin1-o": "-6.91500e-03",
+                "fp-cos1-o": "6.68100e-03",
+                "fp-PPFAPlong1": "4.97736e+00",
+                "fp-sin2-c": "-1.87940e-02",
+                "fp-cos2-c": "-1.28700e-03",
+                "fp-sin2-o": "1.39300e-02",
+                "fp-cos2-o": "-2.34560e-02",
+                "fp-PPFAPlong2": "3.80220e+00",
+                "fp-sin3-c": "",
+                "fp-cos3-c": "",
+                "fp-sin3-o": "",
+                "fp-cos3-o": "",
+                "fp-PPFAPlong3": "",
+                "fp-sin4-c": "",
+                "fp-cos4-c": "",
+                "fp-sin4-o": "",
+                "fp-cos4-o": "",
+                "fp-PPFAPlong4": "",
+                "fp-hifreq-c": "0.585633",
+                "fp-hifreq-o": "2.837244",
+                "fp-timerev-c": "7.019177",
+                "fp-timerev-o": "1.624863",
+                "fp-phase180-c": "0.579432",
+                "fp-phase180-o": "1.504162",
+                "fp-power-c": "1",
+                "fp-power-o": "2",
+                "fp-domper-c": "10.831661",
+                "fp-domper-o": "5.415831",
+                "f_fp-domper-o": "",
+                "fp-fit": "0",
+                "fp-period": "",
+                "fp-fitrms": "",
+                "fp-fitchi": "",
+                "fp-Nfours": "",
+                "fp-alias": "",
+                "fp-mult": "",
+                "fp-phaseoff": "",
+                "fp-min-c": "",
+                "fp-max-c": "",
+                "fp-min-o": "",
+                "fp-max-o": "",
+                "fp-fitrms-c": "",
+                "fp-fitrms-o": "",
+                "fp-fitchi-c": "",
+                "fp-fitchi-o": "",
+                "fp-const-c": "",
+                "fp-const-o": "",
+                "fp-sin1": "",
+                "fp-cos1": "",
+                "fp-PPFAPshort1": "",
+                "fp-sin2": "",
+                "fp-cos2": "",
+                "fp-PPFAPshort2": "",
+                "fp-sin3": "",
+                "fp-cos3": "",
+                "fp-PPFAPshort3": "",
+                "fp-sin4": "",
+                "fp-cos4": "",
+                "fp-PPFAPshort4": "",
+                "fp-sin5": "",
+                "fp-cos5": "",
+                "fp-PPFAPshort5": "",
+                "fp-sin6": "",
+                "fp-cos6": "",
+                "fp-PPFAPshort6": "",
+                "fp-hifreq": "",
+                "fp-timerev": "",
+                "fp-phase180": "",
+                "fp-power": "",
+                "fp-domperiod": "",
+                "vf-Nc": "121",
+                "vf-No": "149",
+                "vf-c-med": "17.228",
+                "vf-o-med": "16.465",
+                "vf-per5": "-0.076",
+                "vf-per10": "-0.059",
+                "vf-per25": "-0.038",
+                "vf-per75": "0.041",
+                "vf-per90": "0.072",
+                "vf-per95": "0.094",
+                "vf-Hday": "0.960",
+                "vf-Hlong": "1.40",
+                "vf-wsd": "0.055",
+                "vf-iqr": "0.082",
+                "vf-chin": "1.554",
+                "vf-roms": "1.019",
+                "vf-nxs": "1.3200e-03",
+                "vf-nppa": "0.007",
+                "vf-inu": "0.556",
+                "vf-WS-I": "0.539",
+                "vf-S-J": "0.426",
+                "vf-S-K": "0.816",
+                "df-Ndet": "0",
+                "df-medmag": "0.00",
+                "df-meanmag": "0.00",
+                "df-medsig": "0.00",
+                "df-meansig": "0.00",
+                "df-r2sig": "0.00",
+                "df-r1sig": "0.00",
+                "df-medchin": "0.00",
+                "df-Nbright": "0",
+                "df-medPvar": "0.0",
+                "df-meanPvar": "0.0",
+                "df-r2Pvar": "0",
+                "df-r1Pvar": "0",
+                "df-medPscar": "0.0",
+                "df-meanPscar": "0.0",
+                "ps-dist": "14.1",
+                "ps-dist0": "22.1",
+                "ps-dist2": "22.1",
+                "ps-dist4": "41.1",
+                "ls-Npt": "270",
+                "ls-Nuse": "269",
+                "ls-c-med": "17.241",
+                "ls-o-med": "16.469",
+                "ls-Pday": "5.358006",
+                "ls-PPFAP": "12.138",
+                "ls-Chin": "0.474",
+                "ls-Cchin": "1.095",
+                "ls-Pchin": "1.085",
+                "ls-Xchin": "1.575",
+                "ls-Fraclo": "0.0000",
+                "ls-Frachi": "0.0000",
+                "ls-txclo": "-0.012",
+                "ls-txchi": "-0.012",
+                "ls-Chin-minus-1": "0.647",
+                "ls-Chin-minus-h": "0.609",
+                "ls-Chin-plus-h": "0.503",
+                "ls-Chin-plus-1": "0.639",
+                "ls-Ply1": "-0.006",
+                "ls-Ply2": "-0.015",
+                "ls-Phgap": "0.033",
+                "ls-D": "1",
+                "ls-RMS": "0.047",
+                "ls-F0": "0.078",
+                "ls-F1cos": "-0.177",
+                "ls-F1sin": "0.086",
+                "ls-F2cos": "-0.208",
+                "ls-F2sin": "0.898",
+                "ls-F3cos": "-0.203",
+                "ls-F3sin": "-0.070",
+                "ls-F4cos": "0.206",
+                "ls-F4sin": "-0.130",
+                "Class": "dubious",
+                "ddc": "0",
+                "prox": "1",
+                "P(CBF)": "0.00000000000000000",
+                "P(CBH)": "0.00000000000000000",
+                "P(DBF)": "0.00000000000000000",
+                "P(DBH)": "0.00000000000000000",
+                "P(HARD)": "1.00000000000000000",
+                "P(MIRA)": "0.00000000000000000",
+                "P(MPULSE)": "0.00000000000000000",
+                "P(MSINE)": "0.00000000000000000",
+                "P(NSINE)": "0.00000000000000000",
+                "P(PULSE)": "0.00000000000000000",
+                "P(SINE)": "0.00000000000000000",
+                "P(IRR)": "0.00000000000000000",
+                "P(LPV)": "0.00000000000000000",
+                "P(dubious)": "1.00000000000000000",
+                "gmag": "18.000",
+                "e_gmag": "0.025",
+                "rmag": "16.923",
+                "e_rmag": "0.006",
+                "imag": "16.387",
+                "e_imag": "0.019",
+                "zmag": "16.142",
+                "e_zmag": "0.001",
+                "ymag": "15.874",
+                "e_ymag": "0.024",
+                "starID": "070+42.2504",
+                "objID": "158630705794802174",
+                "SimbadName": ""
+              }
+            ],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/358/vrmod@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/355/gaiadr3@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/352/gedr3dis@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "IV/39/tic82@5": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1384998"
+              }
+            ],
+            "error": null
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "complete": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:B/vsx/vsx,Heinze+2018_ATLAS",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-1742207300026216",
+      "objectid": 1742207300026216,
+      "ra": 70.6380539,
+      "dec": 42.3661041,
+      "n_points_r": 123,
+      "r_med": 18.1732,
+      "period_r": 0.238796,
+      "log10_fap_r": -11.318,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:VSX_live_15"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100017793",
+        "n_points": 316,
+        "med_mag": 19.5794,
+        "period": 0.2388,
+        "log10_fap": -9.537,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 1,
+          "n_close_15": 1,
+          "matches": [
+            {
+              "Name": "Gaia DR3 204380519908361984",
+              "RA2000": "70.63805",
+              "Declination2000": "42.36611",
+              "ProperMotionRA": "0.7780",
+              "ProperMotionDec": "-2.1250",
+              "VariabilityType": "E",
+              "Period": "0.238802",
+              "MaxMag": "18.12 G",
+              "MinMag": "18.32 G",
+              "Discoverer": "Gaia collaboration",
+              "Category": "Variable",
+              "OID": "3029113",
+              "Constellation": "Per",
+              "sep_arcsec": 0.024
+            }
+          ]
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": [],
+          "skipped": "short_circuit_vsx_hit"
+        },
+        "vizier": {},
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "n_tables": 0,
+          "tables": [],
+          "skipped": "short_circuit_vsx_hit"
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:VSX_live_15",
+      "external_registration_status": "registered_in_vsx"
+    },
+    {
+      "id": "ZTFDR-702211100002185",
+      "objectid": 702211100002185,
+      "ra": 70.5418854,
+      "dec": 42.2773247,
+      "n_points_r": 896,
+      "r_med": 15.5182,
+      "period_r": 0.261048,
+      "log10_fap_r": -11.053,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "catalogued:B/vsx/vsx,Chen+2020_ZTF,GaiaDR3_varisum,GaiaDR3_vrmod,Lu+2022_ZTF"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100001397",
+        "n_points": 500,
+        "med_mag": 16.4419,
+        "period": 0.261052,
+        "log10_fap": -3.762,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1387019"
+              }
+            ],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1387202"
+              }
+            ],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1387599"
+              }
+            ],
+            "error": null
+          },
+          "I/358/vrmod@10": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1387705"
+              }
+            ],
+            "error": null
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1387874"
+              }
+            ],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1388111"
+              }
+            ],
+            "error": null
+          },
+          "I/355/gaiadr3@30": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1388225"
+              }
+            ],
+            "error": null
+          },
+          "I/352/gedr3dis@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "IV/39/tic82@5": {
+            "ok": true,
+            "n": 2,
+            "rows": [
+              {
+                "Content-Type: application/x-votable+xml": "Content-Disposition: attachment; filename=vizier_votable.vot"
+              },
+              {
+                "Content-Type: application/x-votable+xml": "DocumentRef: VOTx1391824"
+              }
+            ],
+            "error": null
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "complete": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "'list' object has no attribute 'get'",
+        "n_detections": null
+      },
+      "final_state": "rejected",
+      "prior_literature_status": "prior_period_or_catalogue:B/vsx/vsx,Chen+2020_ZTF,GaiaDR3_varisum,GaiaDR3_vrmod,Lu+2022_ZTF",
+      "external_registration_status": "in_variability_catalogue"
+    }
+  ]
+}
