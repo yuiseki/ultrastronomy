@@ -201,6 +201,15 @@ def http_get_cached(cache: dict[str, Any], key: str, url: str, timeout: int = 30
     return res
 
 
+def vizier_tsv_error(text: str) -> str | None:
+    lines = text.splitlines()
+    if any(line.strip().lower().startswith("content-type: application/x-votable+xml") for line in lines[:5]):
+        return "VizieR returned a VOTable error response instead of TSV"
+    if any("#INFO" in line and "Error=" in line for line in lines):
+        return "VizieR reported a query/database error"
+    return None
+
+
 def parse_vizier_tsv(text: str) -> list[dict[str, str]]:
     lines = [ln for ln in text.splitlines() if ln.strip() and not ln.startswith("#")]
     if len(lines) < 3:
@@ -295,8 +304,14 @@ def check_external_catalogues(cache: dict[str, Any], ra: float, dec: float, oid:
         )
         url = f"https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?{params}"
         r = http_get_cached(cache, f"viz:{k}:{oid}", url)
-        rows = parse_vizier_tsv(r["body"]) if r["ok"] else []
-        viz_res[k] = {"ok": r["ok"], "n": len(rows), "rows": rows[:5], "error": r["error"]}
+        parse_error = vizier_tsv_error(r["body"]) if r["ok"] else None
+        rows = parse_vizier_tsv(r["body"]) if r["ok"] and parse_error is None else []
+        viz_res[k] = {
+            "ok": bool(r["ok"] and parse_error is None),
+            "n": len(rows),
+            "rows": rows[:5],
+            "error": parse_error or r["error"],
+        }
 
     # 4. Unrestricted VizieR 5" all-catalogue inventory
     inv_params = urllib.parse.urlencode({"-c": coord, "-c.rs": "5.0", "-out.max": "3", "-out.add": "_r"})
