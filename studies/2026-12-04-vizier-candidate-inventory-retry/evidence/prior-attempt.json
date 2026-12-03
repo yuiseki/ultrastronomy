@@ -1,0 +1,39 @@
+{
+  "plan": "studies/2026-12-04-vizier-candidate-inventory/plan.md",
+  "mirror": "vizier.cfa.harvard.edu",
+  "started_at": "2026-12-03T16:31:50Z",
+  "objects": [
+    {
+      "object": {
+        "ztf_id": "ZTFDR-702214200019481",
+        "gaia_id": "204616262074387840",
+        "ra": 71.81675619,
+        "dec": 43.72944265,
+        "period_days": 11.194365,
+        "source": "studies/2026-12-03-hats-n5-363-p052/evidence/discovery-summary.json"
+      },
+      "position_note": "Gaia DR3 epoch-2016 position propagated to epoch 2000.0; J2000 equinox, 5 arcsec cone",
+      "metadata": {
+        "completed": false,
+        "attempts": [
+          {
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-meta=all&-meta.max=unlimited&-c=71.81675619%20%2B43.72944265&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited",
+            "attempt": 3,
+            "requested_at": "2026-12-03T16:36:24Z",
+            "http_status": null,
+            "error": "IncompleteRead: IncompleteRead(429716 bytes read)"
+          }
+        ],
+        "failure": {
+          "attempt": 3,
+          "requested_at": "2026-12-03T16:36:24Z",
+          "http_status": null,
+          "error": "IncompleteRead: IncompleteRead(429716 bytes read)"
+        }
+      },
+      "catalogues": [],
+      "completed": false
+    }
+  ],
+  "updated_at": "2026-12-03T16:38:29Z"
+}
