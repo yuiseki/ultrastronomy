@@ -1,0 +1,274 @@
+{
+  "patch_id": "hats-n5-363-p027",
+  "completed_at": "2026-12-03T04:32:19Z",
+  "elapsed_sec": 1165.3,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 71.3,
+  "dec_center": 43.2,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 1855,
+  "n_g_in_cone": 584,
+  "n_eligible_searched": 323,
+  "patch_log10_fap_threshold": -10.387724317832308,
+  "cumulative_n_searched": 15471,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 5,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 4,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702215400007770",
+      "objectid": 702215400007770,
+      "ra": 71.3713226,
+      "dec": 43.1551895,
+      "n_points_r": 898,
+      "r_med": 15.5526,
+      "period_r": 0.249304,
+      "log10_fap_r": -25.457,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115400004259",
+        "n_points": 498,
+        "med_mag": 16.4463,
+        "period": 0.146089,
+        "log10_fap": -0.976,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-702215400007831",
+      "objectid": 702215400007831,
+      "ra": 71.3674393,
+      "dec": 43.1534996,
+      "n_points_r": 898,
+      "r_med": 15.6155,
+      "period_r": 0.331502,
+      "log10_fap_r": -19.784,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115400004286",
+        "n_points": 497,
+        "med_mag": 16.5211,
+        "period": 0.101834,
+        "log10_fap": -1.257,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-702215400007597",
+      "objectid": 702215400007597,
+      "ra": 71.3744354,
+      "dec": 43.1604881,
+      "n_points_r": 899,
+      "r_med": 16.7786,
+      "period_r": 0.142626,
+      "log10_fap_r": -19.221,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115400004159",
+        "n_points": 498,
+        "med_mag": 17.8624,
+        "period": 0.113792,
+        "log10_fap": -0.638,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-702215400007066",
+      "objectid": 702215400007066,
+      "ra": 71.3601913,
+      "dec": 43.1776695,
+      "n_points_r": 897,
+      "r_med": 16.6016,
+      "period_r": 87.310425,
+      "log10_fap_r": -12.977,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115400003843",
+        "n_points": 497,
+        "med_mag": 17.7443,
+        "period": 0.16621,
+        "log10_fap": -0.322,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-702215400029553",
+      "objectid": 702215400029553,
+      "ra": 71.3106232,
+      "dec": 43.1821289,
+      "n_points_r": 900,
+      "r_med": 17.0719,
+      "period_r": 0.108406,
+      "log10_fap_r": -11.942,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115400003744",
+        "n_points": 496,
+        "med_mag": 18.2269,
+        "period": 0.108406,
+        "log10_fap": -3.736,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR returned a VOTable error response instead of TSV"
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR returned a VOTable error response instead of TSV"
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR returned a VOTable error response instead of TSV"
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/358/vrmod@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR reported a query/database error"
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/355/gaiadr3@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "I/352/gedr3dis@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          },
+          "IV/39/tic82@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "TimeoutError: The read operation timed out"
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": false,
+          "complete": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": true,
+        "objID": "159810713096678965",
+        "n_detections": 39,
+        "row": {
+          "objID": "159810713096678965",
+          "nDetections": 39,
+          "gMeanPSFMag": 20.31719970703125,
+          "rMeanPSFMag": 19.109899520874023,
+          "iMeanPSFMag": 18.434799194335938
+        }
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_registered_in_vsx_simbad"
+    }
+  ]
+}
