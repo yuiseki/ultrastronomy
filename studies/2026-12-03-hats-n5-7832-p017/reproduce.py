@@ -59,7 +59,7 @@ EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
 CHECKPOINT_PATH = EVIDENCE_DIR / "checkpoint.json"
 CACHE_PATH = EVIDENCE_DIR / "external-cache.json"
 
-PATCH_ID = "hats-n5-7832-p015"
+PATCH_ID = "hats-n5-7832-p017"
 PARTITION = [5, 0, 7832]
 RA_CENTER = 239.500
 DEC_CENTER = -2.000
