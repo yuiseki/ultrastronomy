@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ZTFDR-430212400002625",
+    "origin": "studies/2026-12-03-hats-n5-7832-p017",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-03T00:21:39Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-7832-p017/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=4.804392 d, log10_fap=-20.078"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-03T00:21:39Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-03-hats-n5-7832-p017/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  }
+]
