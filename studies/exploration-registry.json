@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T02:26:35Z",
-  "cumulative_n_searched": 34924,
+  "updated_at": "2026-12-04T02:36:08Z",
+  "cumulative_n_searched": 34954,
   "cumulative_log10_fap_threshold": -10.0,
   "known_candidate_ids": [
     "ZTFDR-430211200007048",
@@ -2873,6 +2873,36 @@
         "elapsed_sec": 1152.67
       },
       "recorded_at": "2026-12-04T02:26:35Z"
+    },
+    {
+      "patch_id": "hats-n5-7605-p091",
+      "study_dir": "studies/2026-12-04-hats-n5-7605-p091",
+      "partition": [
+        5,
+        0,
+        7605
+      ],
+      "ra_deg": 285.2,
+      "dec_deg": 4.4,
+      "radius_deg": 0.08,
+      "algorithm": "periods2",
+      "quality_filter": "catflags == 0, r=[15.5,18.2]",
+      "n_searched": 30,
+      "patch_log10_fap_threshold": -10.399950474386312,
+      "cumulative_n_searched": 34954,
+      "cumulative_log10_fap_threshold": -10.0,
+      "n_flagged": 26,
+      "n_candidates": 0,
+      "n_rejected": 26,
+      "surviving_ids": [],
+      "novelty_candidate_ids": [],
+      "prior_reported_ids": [],
+      "status": "completed",
+      "checkpoint": {
+        "n_done": 30,
+        "elapsed_sec": 198.96
+      },
+      "recorded_at": "2026-12-04T02:36:08Z"
     }
   ],
   "novelty_candidate_ids": [
