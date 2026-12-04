@@ -1,0 +1,50 @@
+{
+  "target": "ZTFDR-488212400007436",
+  "gaia_dr3_source_id": "4281506529206418944",
+  "ra_deg": 286.0047607,
+  "dec_deg": 5.1626534,
+  "radius_arcsec": 5.0,
+  "checked_at": "2026-12-04T06:31:29.259416+00:00",
+  "complete": false,
+  "attempts": [
+    {
+      "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=286.0047607%2B5.1626534&-c.rs=5.0&-out.max=3&-out.add=_r",
+      "started_at": "2026-12-04T06:29:25.333944+00:00",
+      "http_status": 404,
+      "bytes_received": 4245,
+      "sha256": "10b6025426e910d150fa54bee993054e3198ce86a769bc77f7b692d68ce002a1",
+      "response_file": "evidence/vizier-inventory-vizier.cds.unistra.fr.vot",
+      "error": "curl exit 22: curl: (22) The requested URL returned error: 404",
+      "complete_votable": false,
+      "query_status": null,
+      "n_tables_with_rows": 0,
+      "tables": []
+    },
+    {
+      "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=286.0047607%2B5.1626534&-c.rs=5.0&-out.max=3&-out.add=_r",
+      "started_at": "2026-12-04T06:29:27.219911+00:00",
+      "http_status": 200,
+      "bytes_received": 463082,
+      "sha256": "50483d8138fc594c20c352c510a980d29aa9ae4274a9f6adcbe4e88a2900baa0",
+      "response_file": "evidence/vizier-inventory-vizier.idia.ac.za.vot",
+      "error": "curl exit 28: curl: (28) Operation timed out after 60000 milliseconds with 48586 bytes received",
+      "complete_votable": false,
+      "query_status": null,
+      "n_tables_with_rows": 0,
+      "tables": []
+    },
+    {
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=286.0047607%2B5.1626534&-c.rs=5.0&-out.max=3&-out.add=_r",
+      "started_at": "2026-12-04T06:30:28.239821+00:00",
+      "http_status": 0,
+      "bytes_received": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "response_file": "evidence/vizier-inventory-vizier.cfa.harvard.edu.vot",
+      "error": "curl exit 28: curl: (28) Operation timed out after 60005 milliseconds with 0 bytes received",
+      "complete_votable": false,
+      "query_status": null,
+      "n_tables_with_rows": 0,
+      "tables": []
+    }
+  ]
+}
