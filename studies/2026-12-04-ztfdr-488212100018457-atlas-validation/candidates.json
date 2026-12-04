@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ZTFDR-488212100018457",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=1.723534 d, log10_fap=-41.71"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: passed local triage; novelty check status is not_found_in_searched_catalogues"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
+          }
+        ]
+      }
+    ]
+  }
+]
