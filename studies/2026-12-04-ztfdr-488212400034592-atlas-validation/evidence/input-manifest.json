@@ -1,0 +1,25 @@
+{
+  "computed_at": "2026-12-04T12:14:57Z",
+  "task_id": 5440520,
+  "task_url": "https://fallingstar-data.com/forcedphot/queue/5440520/",
+  "result_url": "https://fallingstar-data.com/forcedphot/static/results/job5440520.txt",
+  "target": {
+    "gaia_dr3": "4281707018268524928",
+    "ztf_r": "ZTFDR-488212400034592",
+    "ra_j2000": 285.88184373,
+    "dec_j2000": 5.43010525
+  },
+  "parameters": {
+    "mjd_min": 57200.0,
+    "use_reduced": true
+  },
+  "local_file": "job5440520.txt",
+  "file_bytes": 617657,
+  "file_sha256": "359c99c8f4cf8e2cab1f842588d13072ef939317d687e39f95355b9fae9ba6f7",
+  "n_parsed_rows_returned": 4439,
+  "n_parsed_rows_in_analysis_window": 4439,
+  "analysis_cutoff_mjd": 61378.0,
+  "actual_mjd_min": 57230.377914,
+  "actual_mjd_max": 61371.199772,
+  "time_scale": "ATLAS MJD (UTC, geocentric exposure start; 30s exposures)"
+}

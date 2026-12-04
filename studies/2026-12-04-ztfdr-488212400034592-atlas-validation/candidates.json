@@ -36,6 +36,18 @@
             "source": "studies/2026-12-04-hats-n5-7605-p146/evidence/discovery-summary.json: independent non-ZTF period recovery has not yet been tested"
           }
         ]
+      },
+      {
+        "state": "independently_supported",
+        "at": "2026-12-04T12:11:08Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "external",
+            "source": "ATLAS Forced Photometry Task 5440520 (sha256=359c99c8f4cf8e2cab1f842588d13072ef939317d687e39f95355b9fae9ba6f7): o-band n=3151 blind={'period': 0.312284, 'log10_fap': -27.155, 'n_points': 3151} match=exact; c-band n=796 blind={'period': 0.108517, 'log10_fap': -3.37, 'n_points': 796} match=none.",
+            "url": "https://fallingstar-data.com/forcedphot/queue/5440520/"
+          }
+        ]
       }
     ]
   }
