@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T11:10:40Z",
+  "updated_at": "2026-12-04T11:54:30Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -187,7 +187,7 @@
       "status": "submitted",
       "task_id": 5440520,
       "task_url": "https://fallingstar-data.com/forcedphot/queue/5440520/",
-      "result_url": null,
+      "result_url": "https://fallingstar-data.com/forcedphot/static/results/job5440520.txt",
       "local_file": null,
       "sha256": null,
       "sha256_recorded_truncated": null,
@@ -198,8 +198,8 @@
       "submitting_at": "2026-12-04T11:10:39Z",
       "submitted_at": "2026-12-04T11:10:40Z",
       "completed_at": null,
-      "notes": "Validation plan committed in f66b2ef before ATLAS output. p146 novelty checks complete; Gaia source 4.618 arcsec away at G=19.905 documented for blending review. Service returns through latest available epoch; analysis cap MJD 61378.0 (2026-12-04).",
-      "updated_at": "2026-12-04T11:10:40Z"
+      "notes": "Validation plan committed in f66b2ef before ATLAS output. p146 novelty checks complete; Gaia source 4.618 arcsec away at G=19.905 documented for blending review. Service returns through latest available epoch; analysis cap MJD 61378.0 (2026-12-04). | ATLAS status check: completed 2026-12-04T11:54:30Z; result URL recorded before retrieval.",
+      "updated_at": "2026-12-04T11:54:30Z"
     }
   ]
 }
