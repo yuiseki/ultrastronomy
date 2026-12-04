@@ -1,0 +1,641 @@
+{
+  "patch_id": "hats-n5-7605-p178",
+  "completed_at": "2026-12-04T19:00:32Z",
+  "elapsed_sec": 557.17,
+  "partition": [
+    5,
+    0,
+    7605
+  ],
+  "ra_center": 285.888854,
+  "dec_center": 4.727709,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 2186,
+  "n_g_in_cone": 156,
+  "n_eligible_searched": 102,
+  "patch_log10_fap_threshold": -11.511873205050705,
+  "cumulative_n_searched": 45663,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 24,
+  "n_surviving_unresolved": 0,
+  "n_rejected": 24,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-488212400016466",
+      "objectid": 488212400016466,
+      "ra": 285.9491577,
+      "dec": 4.7360191,
+      "n_points_r": 1042,
+      "r_med": 16.9734,
+      "period_r": 0.249356,
+      "log10_fap_r": -34.183,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400015138",
+      "objectid": 488212400015138,
+      "ra": 285.838562,
+      "dec": 4.78896,
+      "n_points_r": 1042,
+      "r_med": 16.6947,
+      "period_r": 0.199563,
+      "log10_fap_r": -21.088,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400017771",
+      "objectid": 488212400017771,
+      "ra": 285.928772,
+      "dec": 4.6858749,
+      "n_points_r": 897,
+      "r_med": 16.3041,
+      "period_r": 0.199563,
+      "log10_fap_r": -20.539,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400022080",
+        "n_points": 469,
+        "med_mag": 19.7807,
+        "period": 0.249313,
+        "log10_fap": -0.431,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400017332",
+      "objectid": 488212400017332,
+      "ra": 285.9213257,
+      "dec": 4.7038603,
+      "n_points_r": 1036,
+      "r_med": 17.0567,
+      "period_r": 0.199563,
+      "log10_fap_r": -19.938,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400044784",
+      "objectid": 488212400044784,
+      "ra": 285.9442749,
+      "dec": 4.7078495,
+      "n_points_r": 1013,
+      "r_med": 18.1934,
+      "period_r": 0.199563,
+      "log10_fap_r": -19.365,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400015817",
+      "objectid": 488212400015817,
+      "ra": 285.8410645,
+      "dec": 4.7623572,
+      "n_points_r": 1042,
+      "r_med": 16.8947,
+      "period_r": 0.199563,
+      "log10_fap_r": -19.121,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400017189",
+      "objectid": 488212400017189,
+      "ra": 285.8775635,
+      "dec": 4.708787,
+      "n_points_r": 1038,
+      "r_med": 15.6152,
+      "period_r": 0.199563,
+      "log10_fap_r": -18.379,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400010809",
+        "n_points": 543,
+        "med_mag": 18.1543,
+        "period": 0.249315,
+        "log10_fap": -8.599,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400016421",
+      "objectid": 488212400016421,
+      "ra": 285.8463135,
+      "dec": 4.7374883,
+      "n_points_r": 1042,
+      "r_med": 16.7425,
+      "period_r": 0.199563,
+      "log10_fap_r": -17.622,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400005908",
+        "n_points": 511,
+        "med_mag": 19.6036,
+        "period": 0.242454,
+        "log10_fap": -0.394,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400017186",
+      "objectid": 488212400017186,
+      "ra": 285.8716736,
+      "dec": 4.7088766,
+      "n_points_r": 1038,
+      "r_med": 17.2465,
+      "period_r": 0.199563,
+      "log10_fap_r": -17.573,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400016050",
+      "objectid": 488212400016050,
+      "ra": 285.9234924,
+      "dec": 4.7537541,
+      "n_points_r": 1042,
+      "r_med": 16.7761,
+      "period_r": 0.199563,
+      "log10_fap_r": -17.38,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400017612",
+      "objectid": 488212400017612,
+      "ra": 285.8624573,
+      "dec": 4.6926947,
+      "n_points_r": 1029,
+      "r_med": 17.6059,
+      "period_r": 0.199563,
+      "log10_fap_r": -16.349,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400017458",
+      "objectid": 488212400017458,
+      "ra": 285.8753967,
+      "dec": 4.699173,
+      "n_points_r": 1033,
+      "r_med": 15.58,
+      "period_r": 0.199563,
+      "log10_fap_r": -16.333,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400006268",
+        "n_points": 539,
+        "med_mag": 18.1696,
+        "period": 0.249315,
+        "log10_fap": -7.757,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400015489",
+      "objectid": 488212400015489,
+      "ra": 285.8792419,
+      "dec": 4.7754111,
+      "n_points_r": 1041,
+      "r_med": 15.9841,
+      "period_r": 0.199563,
+      "log10_fap_r": -15.53,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400010418",
+        "n_points": 543,
+        "med_mag": 18.7129,
+        "period": 0.332113,
+        "log10_fap": -1.202,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400044659",
+      "objectid": 488212400044659,
+      "ra": 285.8814087,
+      "dec": 4.7325563,
+      "n_points_r": 1042,
+      "r_med": 16.1303,
+      "period_r": 0.199563,
+      "log10_fap_r": -15.385,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400005940",
+        "n_points": 544,
+        "med_mag": 17.9518,
+        "period": 0.249315,
+        "log10_fap": -6.42,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400017581",
+      "objectid": 488212400017581,
+      "ra": 285.8569336,
+      "dec": 4.693769,
+      "n_points_r": 1029,
+      "r_med": 17.4851,
+      "period_r": 65.370172,
+      "log10_fap_r": -14.908,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400016551",
+      "objectid": 488212400016551,
+      "ra": 285.9510193,
+      "dec": 4.7326088,
+      "n_points_r": 1042,
+      "r_med": 16.7901,
+      "period_r": 0.199563,
+      "log10_fap_r": -14.526,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400016364",
+      "objectid": 488212400016364,
+      "ra": 285.8544006,
+      "dec": 4.7400713,
+      "n_points_r": 1042,
+      "r_med": 17.2335,
+      "period_r": 0.199563,
+      "log10_fap_r": -13.955,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400005887",
+        "n_points": 528,
+        "med_mag": 19.4148,
+        "period": 0.249315,
+        "log10_fap": -3.072,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400026331",
+      "objectid": 488212400026331,
+      "ra": 285.8403015,
+      "dec": 4.7529531,
+      "n_points_r": 1042,
+      "r_med": 17.33,
+      "period_r": 0.199563,
+      "log10_fap_r": -13.158,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400017614",
+        "n_points": 506,
+        "med_mag": 19.6724,
+        "period": 0.130377,
+        "log10_fap": -0.359,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400015200",
+      "objectid": 488212400015200,
+      "ra": 285.9147034,
+      "dec": 4.7860947,
+      "n_points_r": 1042,
+      "r_med": 16.5432,
+      "period_r": 0.480214,
+      "log10_fap_r": -13.092,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400005482",
+        "n_points": 545,
+        "med_mag": 18.1883,
+        "period": 0.249307,
+        "log10_fap": -3.748,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400026243",
+      "objectid": 488212400026243,
+      "ra": 285.9537048,
+      "dec": 4.7609792,
+      "n_points_r": 1042,
+      "r_med": 17.3709,
+      "period_r": 0.950533,
+      "log10_fap_r": -12.843,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400016051",
+      "objectid": 488212400016051,
+      "ra": 285.9057617,
+      "dec": 4.7535806,
+      "n_points_r": 1042,
+      "r_med": 16.2483,
+      "period_r": 0.199563,
+      "log10_fap_r": -12.819,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400005783",
+        "n_points": 545,
+        "med_mag": 17.92,
+        "period": 0.249315,
+        "log10_fap": -4.09,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400015462",
+      "objectid": 488212400015462,
+      "ra": 285.8767395,
+      "dec": 4.7764287,
+      "n_points_r": 1040,
+      "r_med": 16.8112,
+      "period_r": 0.497442,
+      "log10_fap_r": -12.437,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400017631",
+      "objectid": 488212400017631,
+      "ra": 285.9549255,
+      "dec": 4.6922951,
+      "n_points_r": 1027,
+      "r_med": 17.248,
+      "period_r": 0.199563,
+      "log10_fap_r": -11.995,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-488212400015915",
+      "objectid": 488212400015915,
+      "ra": 285.8739319,
+      "dec": 4.7585545,
+      "n_points_r": 1041,
+      "r_med": 17.845,
+      "period_r": 0.199563,
+      "log10_fap_r": -11.572,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-488112400005739",
+        "n_points": 490,
+        "med_mag": 19.7592,
+        "period": 0.146047,
+        "log10_fap": -1.93,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    }
+  ]
+}
