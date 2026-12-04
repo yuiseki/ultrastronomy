@@ -263,6 +263,7 @@ def cmd_prepare(args: argparse.Namespace) -> int:
 This plan and reproduction script are committed before reading light curves in this cone.
 """
     dest.mkdir(parents=True)
+    args.created_study = str(rel)
     (dest / "plan.md").write_text(plan, encoding="utf-8")
     (dest / "reproduce.py").write_text(script, encoding="utf-8")
     git("add", str(rel / "plan.md"), str(rel / "reproduce.py"), capture=False)
@@ -272,6 +273,19 @@ This plan and reproduction script are committed before reading light curves in t
     _keep_activity(f"ultrastronomy: prepared {patch_id} with a non-overlapping cone and pushed its frozen plan before reading light curves.")
     print(f"Prepared and pushed {rel}; partition={part}, RA={ra:.6f}, Dec={dec:.6f}, radius={RADIUS_DEG}°")
     return 0
+
+
+def cmd_next(args: argparse.Namespace) -> int:
+    """Prepare and publish a frozen plan, then execute and record that patch."""
+    if cmd_prepare(args) != 0:
+        return 1
+    run_args = argparse.Namespace(
+        study=args.created_study,
+        data_dir=args.data_dir,
+        awaken_pane=args.awaken_pane,
+        awaken_pid=args.awaken_pid,
+    )
+    return cmd_run(run_args)
 
 
 def _validate_and_record(study: Path, patch_id: str) -> None:
@@ -385,6 +399,14 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--ra", type=float)
     p.add_argument("--dec", type=float)
     p.set_defaults(fn=cmd_prepare)
+    p = sub.add_parser("next", help="prepare, push, run, validate, report, commit, and push one patch")
+    p.add_argument("--data-dir", default=default_data_dir())
+    p.add_argument("--partition", help="optional NORDER,DIR,NPIX; pair with --ra and --dec")
+    p.add_argument("--ra", type=float)
+    p.add_argument("--dec", type=float)
+    p.add_argument("--awaken-pane", help="tmux Codex pane to notify when the workflow ends")
+    p.add_argument("--awaken-pid", help="expected pane PID; stale pane IDs are ignored")
+    p.set_defaults(fn=cmd_next)
     p = sub.add_parser("run", help="run/resume a committed patch, validate, report, commit, push, and amem")
     p.add_argument("study")
     p.add_argument("--data-dir", default=default_data_dir())

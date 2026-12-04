@@ -1,6 +1,8 @@
 # HATS discovery automation
 
-`python3 tools/hats_discovery.py` is the procedural entry point for future ZTF DR24 HATS patches.
+`uv run python tools/hats_discovery.py` is the procedural entry point for future ZTF DR24 HATS patches.
+
+Use `next` to run the normal workflow from cone selection through a pushed result in one command. It still commits and pushes the frozen plan before it reads light curves.
 
 ## One-patch workflow
 
@@ -14,6 +16,7 @@ The command refuses to prepare another patch while a planned patch remains absen
 ## Examples
 
 ```sh
+uv run python tools/hats_discovery.py next
 uv run python tools/hats_discovery.py prepare
 uv run python tools/hats_discovery.py run studies/2026-12-04-hats-n5-363-p116
 uv run python tools/hats_discovery.py status studies/2026-12-04-hats-n5-363-p116
