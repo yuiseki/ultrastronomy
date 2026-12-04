@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:43:37Z",
+  "updated_at": "2026-12-04T11:10:40Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -174,6 +174,32 @@
       "completed_at": null,
       "notes": "Plan committed before ATLAS output; p135 novelty checks complete. Gaia neighbour at 5.700 arcsec (G=20.651) is documented for contamination review. | 2026-12-04T08:30:44Z resolved from 'submitting': Submission attempt stopped in _get_token because FORCEDPHOT_API_TOKEN was absent; _atlas_request never created or sent an HTTP request (Codex log .git/atlas-p135-submit.log, 2026-12-04).",
       "updated_at": "2026-12-04T10:43:37Z"
+    },
+    {
+      "job_key": "gaia-4281707018268524928-reduced",
+      "gaia_dr3_id": "4281707018268524928",
+      "ztf_id": "ZTFDR-488212400034592",
+      "ra_j2000": 285.88184373,
+      "dec_j2000": 5.43010525,
+      "mjd_min": 57200.0,
+      "use_reduced": true,
+      "plan_path": "studies/2026-12-04-ztfdr-488212400034592-atlas-validation/plan.md",
+      "status": "submitted",
+      "task_id": 5440520,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5440520/",
+      "result_url": null,
+      "local_file": null,
+      "sha256": null,
+      "sha256_recorded_truncated": null,
+      "sha256_source": null,
+      "sha256_evidence": null,
+      "validation_study": null,
+      "verdict": null,
+      "submitting_at": "2026-12-04T11:10:39Z",
+      "submitted_at": "2026-12-04T11:10:40Z",
+      "completed_at": null,
+      "notes": "Validation plan committed in f66b2ef before ATLAS output. p146 novelty checks complete; Gaia source 4.618 arcsec away at G=19.905 documented for blending review. Service returns through latest available epoch; analysis cap MJD 61378.0 (2026-12-04).",
+      "updated_at": "2026-12-04T11:10:40Z"
     }
   ]
 }
