@@ -1,9 +1,9 @@
 # ZTF DR24 HATS Exploration Ledger (Novelty-First Breadth-First)
 
 - **Exploration strategy**: Priority-based breadth-first search prioritizing candidates with no prior variability/period/classification reports for the scarce first AAVSO VSX submission slot.
-- **Last updated**: `2026-12-04T06:21:35Z`
-- **Total patches recorded**: `122`
-- **Cumulative stars searched**: `36944`
+- **Last updated**: `2026-12-04T06:54:32Z`
+- **Total patches recorded**: `123`
+- **Cumulative stars searched**: `36993`
 - **Cumulative Bonferroni threshold**: `log10_fap < -10.0`
 - **Unique surviving candidate IDs (all)**: `55`
 - **High-novelty candidates (no prior report in searched catalogues)**: `6`
@@ -133,3 +133,4 @@
 | `hats-n5-7605-p120` | `(5,0,7605)` | `(286.1307, +4.7353)` | `0.08°` | `periods2` | `catflags == 0, r=[15.5,18.2]` | 139 | `-11.3` | 36817 | 17 | 0 | 0 | `completed` |
 | `hats-n5-7605-p121` | `(5,0,7605)` | `(284.9208, +5.3515)` | `0.08°` | `periods2` | `catflags == 0, r=[15.5,18.2]` | 33 | `-10.7` | 36850 | 21 | 0 | 0 | `completed` |
 | `hats-n5-7605-p122` | `(5,0,7605)` | `(286.0391, +5.1024)` | `0.08°` | `periods2` | `catflags == 0, r=[15.5,18.2]` | 94 | `-11.1` | 36944 | 13 | 0 | 0 | `completed` |
+| `hats-n5-7605-p123` | `(5,0,7605)` | `(285.2608, +5.4255)` | `0.08°` | `periods2` | `catflags == 0, r=[15.5,18.2]` | 49 | `-10.9` | 36993 | 30 | 0 | 0 | `completed` |
