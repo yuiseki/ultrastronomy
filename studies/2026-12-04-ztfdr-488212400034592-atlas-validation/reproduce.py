@@ -227,10 +227,14 @@ def render_atlas_phase_svg(o_rows: list[dict], c_rows: list[dict], out_path: Pat
 
         phases = ((ts - p["t0"]) / p["period"]) % 1.0
         for cyc in (0.0, 1.0):
-            for pv, mv, ev in zip(phases, ms, es):
+        for pv, mv, ev in zip(phases, ms, es):
                 if not (y_bright - 0.05 <= mv <= y_faint + 0.05):
                     continue
                 px, py = sx(pv + cyc), sy(mv)
+            ey = abs(sy(mv + ev) - sy(mv))
+            svg.append(f'<line x1="{px:.1f}" y1="{py-ey:.1f}" x2="{px:.1f}" y2="{py+ey:.1f}" stroke="{p["color"]}" stroke-opacity="0.45" stroke-width="0.7"/>')
+            svg.append(f'<line x1="{px-1.5:.1f}" y1="{py-ey:.1f}" x2="{px+1.5:.1f}" y2="{py-ey:.1f}" stroke="{p["color"]}" stroke-opacity="0.45" stroke-width="0.7"/>')
+            svg.append(f'<line x1="{px-1.5:.1f}" y1="{py+ey:.1f}" x2="{px+1.5:.1f}" y2="{py+ey:.1f}" stroke="{p["color"]}" stroke-opacity="0.45" stroke-width="0.7"/>')
                 svg.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="1.4" fill="{p["color"]}" fill-opacity="0.35"/>')
 
         bins = phase_bins(ts, ms, p["period"], p["t0"], n_bins=20)
@@ -376,7 +380,12 @@ def main() -> int:
     final_state = "independently_supported" if supported else "unresolved"
 
     cand = json.loads((STUDY_DIR / "candidates.json").read_text(encoding="utf-8"))
-    if supported:
+    already_supported = any(
+        item.get("state") == "independently_supported"
+        and any(f"Task {TASK_ID}" in str(ev.get("source", "")) for ev in item.get("evidence", []))
+        for item in cand[0].get("history", [])
+    )
+    if supported and not already_supported:
         cand[0]["history"].append({
             "state": "independently_supported",
             "at": now_iso,
