@@ -166,10 +166,14 @@ def _select_region(registry: dict[str, Any], data_dir: Path, *, seed: int) -> tu
 
     explored: dict[tuple[int, int, int], int] = {}
     searched_by_partition: dict[tuple[int, int, int], int] = {}
+    anchors_by_partition: dict[tuple[int, int, int], list[tuple[float, float]]] = {}
     for patch in registry.get("patches", []):
         key = tuple(int(x) for x in patch["partition"])
         explored[key] = explored.get(key, 0) + 1
         searched_by_partition[key] = searched_by_partition.get(key, 0) + int(patch.get("n_searched", 0))
+        anchors_by_partition.setdefault(key, []).append(
+            (float(patch["ra_deg"]), float(patch["dec_deg"]))
+        )
 
     choices: list[tuple[float, int, tuple[int, int, int]]] = []
     for path in files:
@@ -193,10 +197,18 @@ def _select_region(registry: dict[str, Any], data_dir: Path, *, seed: int) -> tu
     rng = random.Random(seed)
     for _, _, part in choices:
         order, _dir_num, npix = part
-        # Uniform-on-sphere samples are deterministic from the patch index.
+        anchors = anchors_by_partition.get(part, [])
+        # Existing cone centers are known to lie inside the local HATS pixel.
+        # Jitter around them to sample its remaining area efficiently; a global
+        # uniform sky draw would hit an order-5 pixel only a few times in 50k.
         for _ in range(50_000):
-            ra = rng.random() * 360.0
-            dec = math.degrees(math.asin(rng.uniform(-1.0, 1.0)))
+            if anchors:
+                anchor_ra, anchor_dec = rng.choice(anchors)
+                dec = max(-89.5, min(89.5, anchor_dec + rng.uniform(-1.4, 1.4)))
+                ra = (anchor_ra + rng.uniform(-1.4, 1.4) / max(math.cos(math.radians(dec)), 1e-9)) % 360.0
+            else:
+                ra = rng.random() * 360.0
+                dec = math.degrees(math.asin(rng.uniform(-1.0, 1.0)))
             if any(ang2pix_nest(order, x, y) != npix for x, y in _cone_points(ra, dec, RADIUS_DEG)):
                 continue
             if reg.check_overlap(ra, dec, RADIUS_DEG):

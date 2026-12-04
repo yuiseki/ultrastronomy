@@ -6,7 +6,7 @@ Use `next` to run the normal workflow from cone selection through a pushed resul
 
 ## One-patch workflow
 
-1. `prepare` chooses a cone from locally available partitions using only file metadata, the registry, and a seeded random sequence. It skips a partition whose recorded searches all returned zero eligible stars, rejects overlap and any cone whose center or perimeter leaves the selected HEALPix pixel, and writes a plan plus frozen per-patch reproduction script. It commits and pushes both before any light curves are read.
+1. `prepare` chooses a cone from locally available partitions using file metadata, prior cone centers, the registry, and a seeded random sequence. It skips partitions whose recorded searches all returned zero eligible stars, samples around known in-pixel centers to find open space efficiently, rejects overlap and any cone whose center or perimeter leaves the selected HEALPix pixel, and writes a plan plus frozen per-patch reproduction script. It commits and pushes both before any light curves are read.
 2. `run studies/<patch>` runs the committed script under the repository's memory and CPU limits. The study script retains its checkpoint, so rerunning the command resumes an interrupted search. A nonzero result stops before finalization.
 3. On success, the command makes a report from the recorded summary, runs `ultra candidates`, commits only the study result, registry, and ledger, pushes, and writes an activity entry with `amem`.
 4. `status studies/<patch>` shows the exit code and last log lines.
