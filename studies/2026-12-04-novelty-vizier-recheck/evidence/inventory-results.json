@@ -1,0 +1,66 @@
+{
+  "study": "2026-12-04-novelty-vizier-recheck",
+  "completed_at": "2026-12-04T03:15:46.913209+00:00",
+  "results": [
+    {
+      "gaia_dr3": "4409202744493607168",
+      "ztf_id": "ZTFDR-430211200007048",
+      "ra": 240.25375483,
+      "dec": -1.36211883,
+      "checked_at": "2026-12-04T03:07:57.702448+00:00",
+      "attempts": [
+        {
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=240.25375483-1.36211883&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "complete": false,
+          "error": "IncompleteRead: IncompleteRead(908945 bytes read)"
+        },
+        {
+          "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=240.25375483-1.36211883&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "complete": false,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    },
+    {
+      "gaia_dr3": "4409339564973024000",
+      "ztf_id": "ZTFDR-430212200004571",
+      "ra": 238.4014065,
+      "dec": -1.2445846,
+      "checked_at": "2026-12-04T03:10:18.674493+00:00",
+      "attempts": [
+        {
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=238.40140650-1.24458460&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "complete": false,
+          "error": "IncompleteRead: IncompleteRead(1134225 bytes read)"
+        },
+        {
+          "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=238.40140650-1.24458460&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "complete": false,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    },
+    {
+      "gaia_dr3": "4408522284236062592",
+      "ztf_id": "ZTFDR-430213100004619",
+      "ra": 244.89825842,
+      "dec": 0.71305731,
+      "checked_at": "2026-12-04T03:13:07.002913+00:00",
+      "attempts": [
+        {
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=244.89825842%2B0.71305731&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "complete": false,
+          "error": "IncompleteRead: IncompleteRead(990865 bytes read)"
+        },
+        {
+          "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=244.89825842%2B0.71305731&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "complete": false,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    }
+  ]
+}
