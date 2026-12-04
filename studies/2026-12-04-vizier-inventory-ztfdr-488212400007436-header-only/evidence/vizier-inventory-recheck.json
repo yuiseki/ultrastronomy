@@ -1,0 +1,37 @@
+{
+  "target": "ZTFDR-488212400007436",
+  "gaia_dr3_source_id": "4281506529206418944",
+  "ra_deg": 286.0047607,
+  "dec_deg": 5.1626534,
+  "radius_arcsec": 5.0,
+  "checked_at": "2026-12-04T06:47:05.086642+00:00",
+  "complete": false,
+  "attempts": [
+    {
+      "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=286.0047607%2B5.1626534&-c.rs=5.0&-out.max=3&-out.add=_r&-out.meta=h",
+      "started_at": "2026-12-04T06:43:22.442775+00:00",
+      "http_status": 200,
+      "bytes_received": 583640,
+      "sha256": "ad27b10fd88e12cc6296087277270fd6170410e5267b1f2769f9c7da55206181",
+      "response_file": "evidence/vizier-inventory-vizier.idia.ac.za.vot",
+      "error": "XMLParseError: unclosed token: line 11796, column 2",
+      "complete_votable": false,
+      "query_status": null,
+      "n_tables_with_rows": 0,
+      "tables": []
+    },
+    {
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=286.0047607%2B5.1626534&-c.rs=5.0&-out.max=3&-out.add=_r&-out.meta=h",
+      "started_at": "2026-12-04T06:46:01.033674+00:00",
+      "http_status": 504,
+      "bytes_received": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "response_file": null,
+      "error": "curl exit 22: curl: (22) The requested URL returned error: 504",
+      "complete_votable": false,
+      "query_status": null,
+      "n_tables_with_rows": 0,
+      "tables": []
+    }
+  ]
+}
