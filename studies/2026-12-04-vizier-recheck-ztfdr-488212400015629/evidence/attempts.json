@@ -1,0 +1,59 @@
+{
+  "target": "ZTFDR-488212400015629",
+  "radius_arcsec": 5,
+  "cfA_original": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=285.7524109%2B4.7695036&-c.rs=5.0&-out.max=3&-out.add=_r",
+    "checked_at": "2026-12-04T07:46:58Z",
+    "bytes": 1263887,
+    "sha256": "83c52dedc0adf365f6589b0ffa6819deb141b6490cfa8cde7c8b1977d9cedb3b",
+    "query_status": "ERROR",
+    "query_error": "ERROR: service adql_query is not available yet\nERROR : service adql_query is not available yet"
+  },
+  "naoj_retry": {
+    "target": "ZTFDR-488212400015629",
+    "position_deg": {
+      "ra": 285.7524109,
+      "dec": 4.7695036
+    },
+    "radius_arcsec": 5.0,
+    "query_url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=285.7524109%2B4.7695036&-c.rs=5.0&-out.max=3&-out.add=_r",
+    "mirror": "NAOJ VizieR",
+    "started_at": "2026-12-04T08:09:19.813293+00:00",
+    "completed_at": "2026-12-04T08:09:34.838669+00:00",
+    "http_status": 0,
+    "curl_exit": 28,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "query_status": null,
+    "complete": false,
+    "n_tables_with_rows": 0,
+    "tables": [],
+    "error": "XML parse error: no element found: line 1, column 0"
+  },
+  "idia_final_retry": {
+    "target": "ZTFDR-488212400015629",
+    "position_deg": {
+      "ra": 285.7524109,
+      "dec": 4.7695036
+    },
+    "radius_arcsec": 5.0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-c=285.7524109%2B4.7695036&-c.rs=5.0&-out.max=3&-out.add=_r",
+    "mirror": "IDIA VizieR",
+    "started_at": "2026-12-04T08:10:34.777260+00:00",
+    "completed_at": "2026-12-04T08:11:34.800794+00:00",
+    "http_status": 200,
+    "curl_exit": 28,
+    "bytes": 463943,
+    "sha256": "b86c83a46b21350c8c93d422b34bb4bddfaf750e761d7ce64019e54e7f6086a8",
+    "query_status": null,
+    "complete": false,
+    "n_tables_with_rows": 0,
+    "tables": [],
+    "errors": [
+      "curl: (28) Operation timed out after 60002 milliseconds with 48586 bytes received",
+      "XML parse error: unclosed token: line 7340, column 2"
+    ]
+  }
+}

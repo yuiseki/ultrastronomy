@@ -1,0 +1,24 @@
+{
+  "target": "ZTFDR-488212400015629",
+  "position_deg": {
+    "ra": 285.7524109,
+    "dec": 4.7695036
+  },
+  "radius_arcsec": 5.0,
+  "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-c=285.7524109%2B4.7695036&-c.rs=5.0&-out.max=3&-out.add=_r",
+  "mirror": "IDIA VizieR",
+  "started_at": "2026-12-04T08:10:34.777260+00:00",
+  "completed_at": "2026-12-04T08:11:34.800794+00:00",
+  "http_status": 200,
+  "curl_exit": 28,
+  "bytes": 463943,
+  "sha256": "b86c83a46b21350c8c93d422b34bb4bddfaf750e761d7ce64019e54e7f6086a8",
+  "query_status": null,
+  "complete": false,
+  "n_tables_with_rows": 0,
+  "tables": [],
+  "errors": [
+    "curl: (28) Operation timed out after 60002 milliseconds with 48586 bytes received",
+    "XML parse error: unclosed token: line 7340, column 2"
+  ]
+}
