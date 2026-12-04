@@ -5,13 +5,11 @@ from __future__ import annotations
 
 import hashlib
 import json
+import subprocess
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
-from http.client import IncompleteRead
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -41,36 +39,34 @@ def main() -> int:
     for base in MIRRORS:
         url = f"{base}?{PARAMS}"
         started = datetime.now(timezone.utc).isoformat()
-        body = b""
+        host = urllib.parse.urlsplit(base).hostname or "mirror"
+        result_path = evidence / f"vizier-inventory-{host}.vot"
         status: int | None = None
         error: str | None = None
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "ultrastronomy-research/1.0"})
-            with urllib.request.urlopen(req, timeout=90) as response:
-                status = response.status
-                body = response.read()
-        except IncompleteRead as exc:
-            body = exc.partial or b""
-            error = f"IncompleteRead: received {len(body)} bytes"
-        except urllib.error.HTTPError as exc:
-            status = exc.code
-            error = f"HTTPError: {exc.code}"
+            result = subprocess.run(
+                ["curl", "--location", "--compressed", "--silent", "--show-error", "--fail",
+                 "--connect-timeout", "15", "--max-time", "60", "--user-agent",
+                 "ultrastronomy-research/1.0", "--output", str(result_path),
+                 "--write-out", "%{http_code}", url],
+                check=False, capture_output=True, text=True, timeout=65,
+            )
             try:
-                body = exc.read()
-            except Exception:
-                body = b""
+                status = int(result.stdout.strip())
+            except ValueError:
+                status = None
+            if result.returncode:
+                error = f"curl exit {result.returncode}: {result.stderr.strip()}"
         except Exception as exc:
             error = f"{type(exc).__name__}: {exc}"
 
-        host = urllib.parse.urlsplit(base).hostname or "mirror"
-        result_path = evidence / f"vizier-inventory-{host}.vot"
-        result_path.write_bytes(body)
+        body = result_path.read_bytes() if result_path.exists() else b""
         complete = False
         query_status: str | None = None
         tables: list[dict[str, str]] = []
         try:
             root = ET.fromstring(body)
-            complete = local(root.tag) == "VOTABLE"
+            complete = status == 200 and local(root.tag) == "VOTABLE"
             for element in root.iter():
                 if local(element.tag) == "INFO" and element.attrib.get("name") == "QUERY_STATUS":
                     query_status = element.attrib.get("value")
