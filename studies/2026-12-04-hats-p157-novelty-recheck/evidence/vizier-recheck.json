@@ -1,0 +1,180 @@
+{
+  "study": "2026-12-04-hats-p157-novelty-recheck",
+  "retrieved_at": "2026-12-04T14:00:35.992267+00:00",
+  "results": [
+    {
+      "ztf_id": "ZTFDR-702214200021219",
+      "gaia_dr3": "204601453027026944",
+      "ra": 72.0820465,
+      "dec": 43.6828423,
+      "attempts": [
+        {
+          "host": "vizier.cfa.harvard.edu",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=72.0820465%2B43.6828423&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:47:47.905493+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "TimeoutError: The read operation timed out"
+        },
+        {
+          "host": "vizier.u-strasbg.fr",
+          "url": "https://vizier.u-strasbg.fr/viz-bin/votable?-c=72.0820465%2B43.6828423&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:50:23.234699+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    },
+    {
+      "ztf_id": "ZTFDR-702214200020124",
+      "gaia_dr3": "204607397261868288",
+      "ra": 72.1367874,
+      "dec": 43.71175,
+      "attempts": [
+        {
+          "host": "vizier.cfa.harvard.edu",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=72.1367874%2B43.7117500&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:50:24.879008+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "TimeoutError: The read operation timed out"
+        },
+        {
+          "host": "vizier.u-strasbg.fr",
+          "url": "https://vizier.u-strasbg.fr/viz-bin/votable?-c=72.1367874%2B43.7117500&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:52:38.622985+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    },
+    {
+      "ztf_id": "ZTFDR-702214200045702",
+      "gaia_dr3": "204604030007302784",
+      "ra": 71.9790192,
+      "dec": 43.6504211,
+      "attempts": [
+        {
+          "host": "vizier.cfa.harvard.edu",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=71.9790192%2B43.6504211&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:52:39.972031+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": "24af81a955660031738b8ca2cab3929e06948fb523cfd90cb013f28489ef07dc",
+          "response_bytes": 1318546,
+          "error": "IncompleteRead: response ended early (1318546 partial bytes)"
+        },
+        {
+          "host": "vizier.u-strasbg.fr",
+          "url": "https://vizier.u-strasbg.fr/viz-bin/votable?-c=71.9790192%2B43.6504211&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:54:44.709404+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    },
+    {
+      "ztf_id": "ZTFDR-702214200024944",
+      "gaia_dr3": "204599773696610560",
+      "ra": 72.0556564,
+      "dec": 43.5829086,
+      "attempts": [
+        {
+          "host": "vizier.cfa.harvard.edu",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=72.0556564%2B43.5829086&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:54:46.048140+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "TimeoutError: The read operation timed out"
+        },
+        {
+          "host": "vizier.u-strasbg.fr",
+          "url": "https://vizier.u-strasbg.fr/viz-bin/votable?-c=72.0556564%2B43.5829086&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:56:39.304449+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    },
+    {
+      "ztf_id": "ZTFDR-702214200019983",
+      "gaia_dr3": "204604511043834368",
+      "ra": 72.0890427,
+      "dec": 43.7157822,
+      "attempts": [
+        {
+          "host": "vizier.cfa.harvard.edu",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=72.0890427%2B43.7157822&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:56:40.762768+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": "82291fcd20cb5ae438d5ab4cceddc5cb6e6222f73054df850e0254544e8e60a0",
+          "response_bytes": 900754,
+          "error": "IncompleteRead: response ended early (900754 partial bytes)"
+        },
+        {
+          "host": "vizier.u-strasbg.fr",
+          "url": "https://vizier.u-strasbg.fr/viz-bin/votable?-c=72.0890427%2B43.7157822&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:58:37.503424+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    },
+    {
+      "ztf_id": "ZTFDR-702214200023186",
+      "gaia_dr3": "204600357812133376",
+      "ra": 72.1016846,
+      "dec": 43.6295471,
+      "attempts": [
+        {
+          "host": "vizier.cfa.harvard.edu",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=72.1016846%2B43.6295471&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T13:58:38.863901+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": "7c2d074824bb0bc2322b3228533084c2cca0da5364a7690b35666350b50de3f9",
+          "response_bytes": 1068689,
+          "error": "IncompleteRead: response ended early (1068689 partial bytes)"
+        },
+        {
+          "host": "vizier.u-strasbg.fr",
+          "url": "https://vizier.u-strasbg.fr/viz-bin/votable?-c=72.1016846%2B43.6295471&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T14:00:34.662846+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    }
+  ]
+}
