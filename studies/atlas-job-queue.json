@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T16:20:08Z",
+  "updated_at": "2026-12-04T08:30:44Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -148,6 +148,32 @@
       "updated_at": "2026-12-03T16:20:08Z",
       "sha256_source": "recomputed from downloaded result",
       "sha256_evidence": "studies/2026-12-01-ztfdr-430211200007048-atlas-validation/evidence/atlas-validation.json"
+    },
+    {
+      "job_key": "gaia-4281770583784770560-reduced",
+      "gaia_dr3_id": "4281770583784770560",
+      "ztf_id": "ZTFDR-488212100018457",
+      "ra_j2000": 285.49873437,
+      "dec_j2000": 5.6413742,
+      "mjd_min": 57200.0,
+      "use_reduced": true,
+      "plan_path": "studies/2026-12-04-ztfdr-488212100018457-atlas-validation/plan.md",
+      "status": "queued",
+      "task_id": null,
+      "task_url": null,
+      "result_url": null,
+      "local_file": null,
+      "sha256": null,
+      "sha256_recorded_truncated": null,
+      "sha256_source": null,
+      "sha256_evidence": null,
+      "validation_study": null,
+      "verdict": null,
+      "submitting_at": "2026-12-04T08:29:58Z",
+      "submitted_at": null,
+      "completed_at": null,
+      "notes": "Plan committed before ATLAS output; p135 novelty checks complete. Gaia neighbour at 5.700 arcsec (G=20.651) is documented for contamination review. | 2026-12-04T08:30:44Z resolved from 'submitting': Submission attempt stopped in _get_token because FORCEDPHOT_API_TOKEN was absent; _atlas_request never created or sent an HTTP request (Codex log .git/atlas-p135-submit.log, 2026-12-04).",
+      "updated_at": "2026-12-04T08:30:44Z"
     }
   ]
 }
