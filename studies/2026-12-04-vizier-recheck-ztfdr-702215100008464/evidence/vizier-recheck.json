@@ -1,0 +1,21 @@
+{
+  "target": "ZTFDR-702215100008464",
+  "position_deg": {
+    "ra": 70.6657181,
+    "dec": 43.9654579
+  },
+  "radius_arcsec": 5.0,
+  "query_url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=70.6657181%2B43.9654579&-c.rs=5.0&-out.max=3&-out.add=_r",
+  "mirror": "NAOJ VizieR",
+  "started_at": "2026-12-04T10:37:46.297927+00:00",
+  "completed_at": "2026-12-04T10:38:01.314376+00:00",
+  "http_status": 0,
+  "curl_exit": 28,
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "query_status": null,
+  "complete": false,
+  "n_tables_with_rows": 0,
+  "tables": [],
+  "error": "XML parse error: no element found: line 1, column 0"
+}
