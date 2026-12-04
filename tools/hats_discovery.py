@@ -165,9 +165,11 @@ def _select_region(registry: dict[str, Any], data_dir: Path, *, seed: int) -> tu
         raise FileNotFoundError(f"no local ZTF DR24 light-curve partitions found under {lc_root}")
 
     explored: dict[tuple[int, int, int], int] = {}
+    searched_by_partition: dict[tuple[int, int, int], int] = {}
     for patch in registry.get("patches", []):
         key = tuple(int(x) for x in patch["partition"])
         explored[key] = explored.get(key, 0) + 1
+        searched_by_partition[key] = searched_by_partition.get(key, 0) + int(patch.get("n_searched", 0))
 
     choices: list[tuple[float, int, tuple[int, int, int]]] = []
     for path in files:
@@ -175,6 +177,11 @@ def _select_region(registry: dict[str, Any], data_dir: Path, *, seed: int) -> tu
         dir_num = int(path.parents[1].name.split("=", 1)[1])
         npix = int(path.parent.name.split("=", 1)[1])
         part = (order, dir_num, npix)
+        # A partition whose recorded patches all returned zero eligible stars
+        # has no demonstrated footprint here. Do not spend another sequential
+        # patch index sampling it while other local partitions remain available.
+        if explored.get(part, 0) and searched_by_partition.get(part, 0) == 0:
+            continue
         # Prefer larger local partitions and fewer patches per byte; this uses only
         # file metadata, never light-curve values or candidate outcomes.
         size = max(path.stat().st_size, 1)
