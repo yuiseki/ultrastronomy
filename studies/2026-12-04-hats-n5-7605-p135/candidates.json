@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "ZTFDR-488212100018563",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.148549 d, log10_fap=-180.053"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "catalogued",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (catalogued:VSX_live_15)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018457",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=1.723534 d, log10_fap=-41.71"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: passed local triage; novelty check status is not_found_in_searched_catalogues"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018634",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=3.34634 d, log10_fap=-27.82"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100016565",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.199563 d, log10_fap=-26.652"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (alias_or_schedule; g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017109",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=72.820868 d, log10_fap=-25.208"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018248",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-24.87"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018020",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-23.688"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017419",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-23.533"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100031266",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=72.820868 d, log10_fap=-23.314"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100016471",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-22.782"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017446",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-22.378"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017735",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-22.255"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100016757",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-21.067"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018672",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-20.926"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100016583",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-19.002"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017281",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=72.820868 d, log10_fap=-18.992"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017534",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=72.820868 d, log10_fap=-18.824"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018507",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=72.820868 d, log10_fap=-18.711"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018156",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=72.820868 d, log10_fap=-18.489"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100016646",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-18.314"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017627",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-18.187"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018704",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-17.449"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017292",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-16.475"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018320",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=72.820868 d, log10_fap=-16.063"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100016381",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.199563 d, log10_fap=-16.042"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (alias_or_schedule; g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017715",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.166346 d, log10_fap=-15.564"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (alias_or_schedule; g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100030588",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-14.227"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100016788",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=72.820868 d, log10_fap=-13.663"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100016910",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.199563 d, log10_fap=-13.525"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (alias_or_schedule; g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100030575",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-13.416"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100031550",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.199563 d, log10_fap=-13.38"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (alias_or_schedule; g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100017695",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=73.464969 d, log10_fap=-13.306"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-488212100018902",
+    "origin": "studies/2026-12-04-hats-n5-7605-p135",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.199563 d, log10_fap=-13.008"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-04T08:21:06Z",
+        "recorded_by": "agent",
+        "reason": "alias_or_schedule",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-04-hats-n5-7605-p135/evidence/discovery-summary.json: rejected (alias_or_schedule; g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  }
+]
