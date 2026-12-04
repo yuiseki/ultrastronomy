@@ -1,0 +1,151 @@
+{
+ "plan": "studies/2026-12-04-ztfdr-488208100004459-vizier-compact/plan.md",
+ "started_utc": "2026-12-04T01:48:28Z",
+ "finished_utc": "2026-12-04T02:02:04Z",
+ "mirrors_in_order": [
+  "vizier.cds.unistra.fr",
+  "vizier.cfa.harvard.edu",
+  "vizier.iucaa.in",
+  "vizier.china-vo.org",
+  "vizier.idia.ac.za",
+  "vizier.nao.ac.jp"
+ ],
+ "attempt_limit_s": 180,
+ "rounds": 1,
+ "objects": [
+  {
+   "object": {
+    "label": null,
+    "gaia_dr3": "4281299541833974016",
+    "ztf_r_oid": "488208100004459",
+    "ra": 285.8438339,
+    "dec": 4.3296794,
+    "source_record": "studies/2026-12-04-hats-n5-7605-p089/evidence/discovery-summary.json"
+   },
+   "position_note": "Gaia DR3 epoch-2016.0 position propagated with recorded proper motion to epoch 2000.0; equinox J2000",
+   "query": {
+    "endpoint": "https://<mirror>/viz-bin/votable",
+    "params": [
+     [
+      "-c",
+      "285.84383390 +4.32967940"
+     ],
+     [
+      "-c.eq",
+      "J2000"
+     ],
+     [
+      "-c.r",
+      "5"
+     ],
+     [
+      "-c.u",
+      "arcsec"
+     ],
+     [
+      "-out.add",
+      "_r"
+     ],
+     [
+      "-out.max",
+      "unlimited"
+     ],
+     [
+      "-out.meta",
+      "hu"
+     ],
+     [
+      "-sort",
+      "_r"
+     ],
+     [
+      "-oc.form",
+      "d"
+     ]
+    ]
+   },
+   "completed": false,
+   "attempts": [
+    {
+     "round": 1,
+     "mirror": "vizier.cds.unistra.fr",
+     "url": "https://vizier.cds.unistra.fr/viz-bin/votable?-c=285.84383390%20%2B4.32967940&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-out.meta=hu&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-04T01:48:28Z",
+     "elapsed_s": 2.1,
+     "http_status": 404,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "HTTPError 404 Not Found"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.cfa.harvard.edu",
+     "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=285.84383390%20%2B4.32967940&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-out.meta=hu&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-04T01:48:45Z",
+     "elapsed_s": 134.1,
+     "http_status": 200,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "IncompleteRead: IncompleteRead(28307 bytes read)"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.iucaa.in",
+     "url": "https://vizier.iucaa.in/viz-bin/votable?-c=285.84383390%20%2B4.32967940&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-out.meta=hu&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-04T01:51:14Z",
+     "elapsed_s": 134.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.china-vo.org",
+     "url": "https://vizier.china-vo.org/viz-bin/votable?-c=285.84383390%20%2B4.32967940&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-out.meta=hu&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-04T01:53:44Z",
+     "elapsed_s": 138.7,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 111] Connection refused>"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.idia.ac.za",
+     "url": "https://vizier.idia.ac.za/viz-bin/votable?-c=285.84383390%20%2B4.32967940&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-out.meta=hu&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-04T01:56:17Z",
+     "elapsed_s": 180.0,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "wall-clock limit 180 s exceeded"
+     ]
+    },
+    {
+     "round": 1,
+     "mirror": "vizier.nao.ac.jp",
+     "url": "https://vizier.nao.ac.jp/viz-bin/votable?-c=285.84383390%20%2B4.32967940&-c.eq=J2000&-c.r=5&-c.u=arcsec&-out.add=_r&-out.max=unlimited&-out.meta=hu&-sort=_r&-oc.form=d",
+     "started_utc": "2026-12-04T01:59:32Z",
+     "elapsed_s": 136.0,
+     "http_status": null,
+     "bytes": null,
+     "completed": false,
+     "failure_reasons": [
+      "URLError: <urlopen error [Errno 110] Connection timed out>"
+     ]
+    }
+   ],
+   "partial_responses_not_counted": []
+  }
+ ]
+}
