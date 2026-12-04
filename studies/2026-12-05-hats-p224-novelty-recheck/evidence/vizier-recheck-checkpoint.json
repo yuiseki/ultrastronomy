@@ -1,0 +1,35 @@
+{
+  "study": "2026-12-05-hats-p224-novelty-recheck",
+  "updated_at": "2026-12-04T23:36:35.360057+00:00",
+  "results": [
+    {
+      "ztf_id": "ZTFDR-450206100005618",
+      "gaia_dr3": "2512942763109603712",
+      "ra": 27.7103577,
+      "dec": 3.9827957,
+      "attempts": [
+        {
+          "host": "vizier.cfa.harvard.edu",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-c=27.7103577%2B3.9827957&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T23:34:18.166561+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "TimeoutError: The read operation timed out"
+        },
+        {
+          "host": "vizier.u-strasbg.fr",
+          "url": "https://vizier.u-strasbg.fr/viz-bin/votable?-c=27.7103577%2B3.9827957&-c.rs=5.0&-out.max=3&-out.add=_r",
+          "retrieved_at": "2026-12-04T23:36:30.279645+00:00",
+          "complete": false,
+          "tables": [],
+          "response_sha256": null,
+          "response_bytes": 0,
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "complete": false
+    }
+  ]
+}
