@@ -91,7 +91,7 @@ def main() -> int:
             "http_status": status,
             "bytes_received": len(body),
             "sha256": hashlib.sha256(body).hexdigest(),
-            "response_file": str(result_path.relative_to(HERE)),
+            "response_file": str(result_path.relative_to(HERE)) if result_path.exists() else None,
             "error": error,
             "complete_votable": complete,
             "query_status": query_status,
