@@ -202,7 +202,7 @@ def stage2_params(obj: dict, table: str) -> list[tuple[str, str]]:
 def run_object(obj: dict) -> dict:
     gid = obj["gaia_dr3"]
     rec: dict = {"object": {k: obj[k] for k in ("label", "gaia_dr3", "ztf_r_oid", "ra", "dec", "source_record")},
-                 "position_note": "epoch-2000 position from the novelty study (Gaia DR3 2016.0 propagated with PM), equinox J2000",
+                 "position_note": "Gaia DR3 epoch-2016.0 position propagated with recorded proper motion to epoch 2000.0; equinox J2000",
                  "stage1": {"params": stage1_params(obj), "attempts": [], "completed": False}}
     vt = None
     used_mirror = None
