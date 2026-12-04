@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import hashlib
+import http.client
 import json
+import os
 import time
 import urllib.error
 import urllib.parse
@@ -13,6 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 OUT = Path(__file__).parent / "evidence" / "vizier-recheck.json"
+CHECKPOINT = Path(__file__).parent / "evidence" / "vizier-recheck-checkpoint.json"
 TARGETS = [
     {"ztf_id": "ZTFDR-702214200021219", "gaia_dr3": "204601453027026944", "ra": 72.0820465, "dec": 43.6828423},
     {"ztf_id": "ZTFDR-702214200020124", "gaia_dr3": "204607397261868288", "ra": 72.1367874, "dec": 43.7117500},
@@ -66,14 +69,27 @@ def request(host: str, target: dict[str, object]) -> dict[str, object]:
             "response_sha256": hashlib.sha256(body).hexdigest(),
             "response_bytes": len(body), "error": error,
         })
-    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+    except http.client.IncompleteRead as exc:
+        partial = bytes(exc.partial)
+        result.update({
+            "complete": False, "tables": [],
+            "response_sha256": hashlib.sha256(partial).hexdigest(),
+            "response_bytes": len(partial),
+            "error": f"IncompleteRead: response ended early ({len(partial)} partial bytes)",
+        })
+    except Exception as exc:
         result.update({"complete": False, "tables": [], "response_sha256": None, "response_bytes": 0, "error": f"{type(exc).__name__}: {exc}"})
     return result
 
 
 def main() -> None:
-    results = []
+    CHECKPOINT.parent.mkdir(parents=True, exist_ok=True)
+    prior = json.loads(CHECKPOINT.read_text(encoding="utf-8")) if CHECKPOINT.exists() else {"results": []}
+    results = list(prior.get("results", []))
+    processed = {item["ztf_id"] for item in results}
     for target in TARGETS:
+        if target["ztf_id"] in processed:
+            continue
         attempts = []
         for host in HOSTS:
             result = request(host, target)
@@ -82,8 +98,15 @@ def main() -> None:
                 break
             time.sleep(0.5)
         results.append({**target, "attempts": attempts, "complete": bool(attempts and attempts[-1]["complete"])})
+        checkpoint = {
+            "study": OUT.parent.parent.name,
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+            "results": results,
+        }
+        tmp = CHECKPOINT.with_suffix(".tmp")
+        tmp.write_text(json.dumps(checkpoint, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        os.replace(tmp, CHECKPOINT)
         print(f"{target['ztf_id']}: complete={results[-1]['complete']} attempts={len(attempts)} tables={len(attempts[-1]['tables'])}", flush=True)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"study": OUT.parent.parent.name, "retrieved_at": datetime.now(timezone.utc).isoformat(), "results": results}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {OUT}", flush=True)
 
