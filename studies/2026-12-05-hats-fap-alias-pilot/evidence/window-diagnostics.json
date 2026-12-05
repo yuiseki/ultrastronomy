@@ -1,0 +1,110 @@
+{
+  "plan": "studies/2026-12-05-hats-fap-alias-pilot/window-diagnostics-plan.md",
+  "sources": [
+    {
+      "role": "p020_alias_primary",
+      "objectid": 488208100012315,
+      "partition_npix": 7605,
+      "n_clean_epochs": 800,
+      "frequencies_per_day": {
+        "daily": 1.0,
+        "lunar": 0.033863191824585685,
+        "alias_0.19956d": 5.011024,
+        "twice_daily": 2.0
+      },
+      "normalized_window_power": {
+        "daily": 0.33252357547922745,
+        "lunar": 0.004382364208821341,
+        "alias_0.19956d": 0.009965187964569936,
+        "twice_daily": 0.012089295026632642
+      },
+      "alias_local_max_frequency_per_day": 5.008203519999773,
+      "alias_local_max_power": 0.38037314781915105
+    },
+    {
+      "role": "p016_random_control",
+      "objectid": 482204300023833,
+      "partition_npix": 7831,
+      "n_clean_epochs": 624,
+      "frequencies_per_day": {
+        "daily": 1.0,
+        "lunar": 0.033863191824585685,
+        "alias_0.19956d": 5.011024,
+        "twice_daily": 2.0
+      },
+      "normalized_window_power": {
+        "daily": 0.292917758799082,
+        "lunar": 0.011509686363796654,
+        "alias_0.19956d": 0.038610633639172685,
+        "twice_daily": 0.02446135250688108
+      },
+      "alias_local_max_frequency_per_day": 5.008203519999773,
+      "alias_local_max_power": 0.4078368931847234
+    },
+    {
+      "role": "p016_random_control",
+      "objectid": 482204300006289,
+      "partition_npix": 7831,
+      "n_clean_epochs": 625,
+      "frequencies_per_day": {
+        "daily": 1.0,
+        "lunar": 0.033863191824585685,
+        "alias_0.19956d": 5.011024,
+        "twice_daily": 2.0
+      },
+      "normalized_window_power": {
+        "daily": 0.2925634231704239,
+        "lunar": 0.011550609376271167,
+        "alias_0.19956d": 0.03990227233695758,
+        "twice_daily": 0.024237305386371363
+      },
+      "alias_local_max_frequency_per_day": 5.008203519999773,
+      "alias_local_max_power": 0.4096260042086013
+    },
+    {
+      "role": "p016_random_control",
+      "objectid": 430213200012240,
+      "partition_npix": 7831,
+      "n_clean_epochs": 560,
+      "frequencies_per_day": {
+        "daily": 1.0,
+        "lunar": 0.033863191824585685,
+        "alias_0.19956d": 5.011024,
+        "twice_daily": 2.0
+      },
+      "normalized_window_power": {
+        "daily": 0.2926982109569816,
+        "lunar": 0.0003894776304878364,
+        "alias_0.19956d": 0.05084700425600682,
+        "twice_daily": 0.031654973858600326
+      },
+      "alias_local_max_frequency_per_day": 5.008153519999773,
+      "alias_local_max_power": 0.4021435303573946
+    },
+    {
+      "role": "p016_random_control",
+      "objectid": 430213200001668,
+      "partition_npix": 7831,
+      "n_clean_epochs": 559,
+      "frequencies_per_day": {
+        "daily": 1.0,
+        "lunar": 0.033863191824585685,
+        "alias_0.19956d": 5.011024,
+        "twice_daily": 2.0
+      },
+      "normalized_window_power": {
+        "daily": 0.2932805004136618,
+        "lunar": 0.00037202529990898713,
+        "alias_0.19956d": 0.050320484818739596,
+        "twice_daily": 0.03116626589748945
+      },
+      "alias_local_max_frequency_per_day": 5.008153519999773,
+      "alias_local_max_power": 0.40142493543020696
+    }
+  ],
+  "partition_hashes": {
+    "7605": "eeabbc86eafe99b833907251403ac59590deda3a92315a308287fb5289bcb8e7",
+    "7831": "550f6607b04c0eb6cfa451d0cc063c813d8abca962e91eca1ec1fb7c16a3d889"
+  },
+  "interpretation_limit": "Retrospective fixed-cadence window diagnostics only; no inference about actual source variability or historical false negatives."
+}

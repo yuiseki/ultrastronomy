@@ -1,0 +1,17 @@
+{
+  "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+  "requested_at": "2026-12-05T13:41:10.017373+00:00",
+  "request_sha256": "0402650193be0d47e943e38b481620ef146217fffadb4edb1d0162c5cde8e547",
+  "request_count": 1,
+  "target": "ZTFDR-702215400013147",
+  "radius_arcsec": 1,
+  "http_status": 200,
+  "response_bytes": 15317,
+  "response_sha256": "1072229045b2b18da8d5a49eea1df0063cfb0fa4a5dbdc8087972e96a719468d",
+  "service_status": "COMPLETE",
+  "service_message": "",
+  "returned_rows_page_1": 14,
+  "error": "KeyError: 0",
+  "completed_at": "2026-12-05T13:41:39.368349+00:00",
+  "elapsed_seconds": 29.351
+}

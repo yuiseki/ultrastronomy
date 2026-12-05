@@ -1,0 +1,17 @@
+{
+  "plan_commit": "1d1072e",
+  "runner_fix_commit": "2d18608",
+  "window_diagnostic_plan_commit": "a86bbfd",
+  "window_diagnostic_fix_commit": "0b46754",
+  "runner_sha256": "124a868ce03d7f780e5814bfbdb372c724e7db833e7ee14a2446c75d1d711550",
+  "periods2_sha256": "0f3de986051706c13ec9a0bcaff6be9538df9a8397710488d69a8a167203745d",
+  "window_diagnostic_sha256": "aacf2e12763f10a9724e67d942015ee506b92ea630e6cb374bcfcf0fef288bc0",
+  "python": "3.12.2 (conda-forge, GCC 12.3.0)",
+  "numpy": "2.5.5",
+  "duckdb": "1.5.6",
+  "astropy": "8.0.3",
+  "resource_scope": "systemd-run --user --scope -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=400%",
+  "null_series": 1000,
+  "injected_series": 600,
+  "fixed_seed": 20261205
+}

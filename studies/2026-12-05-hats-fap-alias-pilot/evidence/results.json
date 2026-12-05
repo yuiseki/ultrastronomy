@@ -1,0 +1,659 @@
+{
+  "plan": "studies/2026-12-05-hats-fap-alias-pilot/plan.md",
+  "completed_at_utc": "2026-12-05T13:37:55.955616+00:00",
+  "periods2": {
+    "F_MIN": 0.01,
+    "F_MAX": 10.0,
+    "OVERSAMPLE": 3,
+    "DAY_HALF_WIDTH": 0.01,
+    "F_MOON": 0.033863191824585685,
+    "MOON_HALF_WIDTH": 0.005
+  },
+  "seed": 20261205,
+  "null_realizations_per_source": 200,
+  "injection_realizations_per_cell": 20,
+  "injected_periods_days": [
+    0.4,
+    0.75,
+    2.0
+  ],
+  "amplitude_factors": [
+    2.0,
+    4.0
+  ],
+  "partition_provenance": {
+    "7605": {
+      "relative_partition": "hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7605/part0.snappy.parquet",
+      "bytes": 1361669108,
+      "sha256": "eeabbc86eafe99b833907251403ac59590deda3a92315a308287fb5289bcb8e7"
+    },
+    "7831": {
+      "relative_partition": "hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7831/part0.snappy.parquet",
+      "bytes": 560183840,
+      "sha256": "550f6607b04c0eb6cfa451d0cc063c813d8abca962e91eca1ec1fb7c16a3d889"
+    }
+  },
+  "sources": [
+    {
+      "role": "p020_alias_primary",
+      "objectid": 488208100012315,
+      "n_points": 800,
+      "median_magnitude": 18.104293823242188,
+      "median_magerr": 0.04725758358836174,
+      "time_span_days": 2749.670229999996,
+      "observed_periods2": {
+        "period": 0.199562,
+        "log10_fap": -25.946,
+        "n_points": 800
+      },
+      "window": {
+        "window_peak_frequency_per_day": 2.002723808677726,
+        "window_peak_power": 0.7498581246683661,
+        "window_power_near_5_011024_per_day": 0.3821571741447337,
+        "window_alias_rank_descending": 9
+      },
+      "white_noise_null": {
+        "n": 200,
+        "nominal_fap_thresholds": {
+          "0.05": {
+            "exceedances": 21,
+            "empirical_rate": 0.105,
+            "wilson_95_interval": [
+              0.06970748792681017,
+              0.1551803199112304
+            ]
+          },
+          "0.01": {
+            "exceedances": 6,
+            "empirical_rate": 0.03,
+            "wilson_95_interval": [
+              0.013820314340111346,
+              0.06389429245451925
+            ]
+          },
+          "0.001": {
+            "exceedances": 1,
+            "empirical_rate": 0.005,
+            "wilson_95_interval": [
+              0.0008831687156009814,
+              0.02777370439789293
+            ]
+          }
+        },
+        "minimum_log10_fap": -3.862,
+        "maximum_log10_fap": -0.0
+      },
+      "injections": [
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        }
+      ]
+    },
+    {
+      "role": "p016_random_control",
+      "objectid": 482204300023833,
+      "n_points": 624,
+      "median_magnitude": 18.104143142700195,
+      "median_magerr": 0.035497790202498436,
+      "time_span_days": 2749.703889999997,
+      "observed_periods2": {
+        "period": 0.340443,
+        "log10_fap": -0.517,
+        "n_points": 624
+      },
+      "window": {
+        "window_peak_frequency_per_day": 2.0026994151117012,
+        "window_peak_power": 0.7371611746615243,
+        "window_power_near_5_011024_per_day": 0.38935334547830497,
+        "window_alias_rank_descending": 9
+      },
+      "white_noise_null": {
+        "n": 200,
+        "nominal_fap_thresholds": {
+          "0.05": {
+            "exceedances": 12,
+            "empirical_rate": 0.06,
+            "wilson_95_interval": [
+              0.03465219425433187,
+              0.1019316929576627
+            ]
+          },
+          "0.01": {
+            "exceedances": 3,
+            "empirical_rate": 0.015,
+            "wilson_95_interval": [
+              0.00511423779325831,
+              0.04316572879269026
+            ]
+          },
+          "0.001": {
+            "exceedances": 0,
+            "empirical_rate": 0.0,
+            "wilson_95_interval": [
+              1.734723475976807e-18,
+              0.018845326377266575
+            ]
+          }
+        },
+        "minimum_log10_fap": -2.225,
+        "maximum_log10_fap": -0.001
+      },
+      "injections": [
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        }
+      ]
+    },
+    {
+      "role": "p016_random_control",
+      "objectid": 482204300006289,
+      "n_points": 625,
+      "median_magnitude": 17.28662109375,
+      "median_magerr": 0.023309707641601562,
+      "time_span_days": 2749.703889999997,
+      "observed_periods2": {
+        "period": 0.166358,
+        "log10_fap": -1.333,
+        "n_points": 625
+      },
+      "window": {
+        "window_peak_frequency_per_day": 2.0026994151117012,
+        "window_peak_power": 0.7369628051161335,
+        "window_power_near_5_011024_per_day": 0.3921490980965706,
+        "window_alias_rank_descending": 9
+      },
+      "white_noise_null": {
+        "n": 200,
+        "nominal_fap_thresholds": {
+          "0.05": {
+            "exceedances": 14,
+            "empirical_rate": 0.07,
+            "wilson_95_interval": [
+              0.042152171828342806,
+              0.11405480885610647
+            ]
+          },
+          "0.01": {
+            "exceedances": 1,
+            "empirical_rate": 0.005,
+            "wilson_95_interval": [
+              0.0008831687156009814,
+              0.02777370439789293
+            ]
+          },
+          "0.001": {
+            "exceedances": 0,
+            "empirical_rate": 0.0,
+            "wilson_95_interval": [
+              1.734723475976807e-18,
+              0.018845326377266575
+            ]
+          }
+        },
+        "minimum_log10_fap": -2.121,
+        "maximum_log10_fap": -0.0
+      },
+      "injections": [
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 19,
+          "recovery_rate_wilson_95_interval": [
+            0.763868806553258,
+            0.9911185511992047
+          ],
+          "period_or_half_or_double_recovered": 19,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        }
+      ]
+    },
+    {
+      "role": "p016_random_control",
+      "objectid": 430213200012240,
+      "n_points": 560,
+      "median_magnitude": 16.285825729370117,
+      "median_magerr": 0.016688019037246704,
+      "time_span_days": 2733.7181000000055,
+      "observed_periods2": {
+        "period": 0.249328,
+        "log10_fap": -3.567,
+        "n_points": 560
+      },
+      "window": {
+        "window_peak_frequency_per_day": 2.002768261901865,
+        "window_peak_power": 0.7112057299689445,
+        "window_power_near_5_011024_per_day": 0.3965195969245163,
+        "window_alias_rank_descending": 9
+      },
+      "white_noise_null": {
+        "n": 200,
+        "nominal_fap_thresholds": {
+          "0.05": {
+            "exceedances": 13,
+            "empirical_rate": 0.065,
+            "wilson_95_interval": [
+              0.03837635464915299,
+              0.10801907929906895
+            ]
+          },
+          "0.01": {
+            "exceedances": 1,
+            "empirical_rate": 0.005,
+            "wilson_95_interval": [
+              0.0008831687156009814,
+              0.02777370439789293
+            ]
+          },
+          "0.001": {
+            "exceedances": 0,
+            "empirical_rate": 0.0,
+            "wilson_95_interval": [
+              1.734723475976807e-18,
+              0.018845326377266575
+            ]
+          }
+        },
+        "minimum_log10_fap": -2.04,
+        "maximum_log10_fap": -0.0
+      },
+      "injections": [
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 15,
+          "recovery_rate_wilson_95_interval": [
+            0.531299122381256,
+            0.8881382985923343
+          ],
+          "period_or_half_or_double_recovered": 15,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 14,
+          "recovery_rate_wilson_95_interval": [
+            0.4810271816464765,
+            0.8545227551323956
+          ],
+          "period_or_half_or_double_recovered": 14,
+          "best_period_within_2pct_of_0_19956d": 0
+        }
+      ]
+    },
+    {
+      "role": "p016_random_control",
+      "objectid": 430213200001668,
+      "n_points": 559,
+      "median_magnitude": 17.409334182739258,
+      "median_magerr": 0.024219583719968796,
+      "time_span_days": 2733.7181000000055,
+      "observed_periods2": {
+        "period": 0.110765,
+        "log10_fap": -0.002,
+        "n_points": 559
+      },
+      "window": {
+        "window_peak_frequency_per_day": 2.002768261901865,
+        "window_peak_power": 0.7113306234784016,
+        "window_power_near_5_011024_per_day": 0.3958303041217123,
+        "window_alias_rank_descending": 9
+      },
+      "white_noise_null": {
+        "n": 200,
+        "nominal_fap_thresholds": {
+          "0.05": {
+            "exceedances": 8,
+            "empirical_rate": 0.04,
+            "wilson_95_interval": [
+              0.020405632066152306,
+              0.07693206820093293
+            ]
+          },
+          "0.01": {
+            "exceedances": 1,
+            "empirical_rate": 0.005,
+            "wilson_95_interval": [
+              0.0008831687156009814,
+              0.02777370439789293
+            ]
+          },
+          "0.001": {
+            "exceedances": 0,
+            "empirical_rate": 0.0,
+            "wilson_95_interval": [
+              1.734723475976807e-18,
+              0.018845326377266575
+            ]
+          }
+        },
+        "minimum_log10_fap": -2.071,
+        "maximum_log10_fap": -0.0
+      },
+      "injections": [
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.4,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 0.75,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 2.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 20,
+          "recovery_rate_wilson_95_interval": [
+            0.8388748419471806,
+            1.0
+          ],
+          "period_or_half_or_double_recovered": 20,
+          "best_period_within_2pct_of_0_19956d": 0
+        },
+        {
+          "period_days": 2.0,
+          "peak_to_peak_amplitude_over_median_magerr": 4.0,
+          "n": 20,
+          "injected_period_recovered_within_1pct": 17,
+          "recovery_rate_wilson_95_interval": [
+            0.6395811352592431,
+            0.9476312541037835
+          ],
+          "period_or_half_or_double_recovered": 17,
+          "best_period_within_2pct_of_0_19956d": 0
+        }
+      ]
+    }
+  ],
+  "interpretation_limit": "Exploratory selected-source pilot under independent Gaussian errors; finite replicates cannot validate the historical extreme FAP tail or establish real-source variability."
+}

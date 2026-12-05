@@ -44,7 +44,10 @@ def main() -> None:
                 record["service_message"] = result.get("msg")
                 rows = result.get("data", [])
                 record["returned_rows_page_1"] = len(rows)
-                record["paging_total_rows"] = (result.get("paging") or [{}])[0].get("totalRows") if result.get("paging") else None
+                paging = result.get("paging")
+                if isinstance(paging, list):
+                    paging = paging[0] if paging else {}
+                record["paging_total_rows"] = paging.get("totalRows") if isinstance(paging, dict) else None
                 tess = [r for r in rows if str(r.get("obs_collection", "")).upper() == "TESS"]
                 record["tess_rows_page_1"] = len(tess)
                 record["tess_observations"] = [{k: r.get(k) for k in (
