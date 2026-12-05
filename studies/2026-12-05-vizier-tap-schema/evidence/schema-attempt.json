@@ -1,0 +1,18 @@
+{
+  "endpoint": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync",
+  "request_method": "POST",
+  "request_sha256": "f3d4e6e2082eedf6ac4c2083bd2e69d3791de857a2eaf54a28c8d00b8bcf0e75",
+  "requested_at": "2026-12-05T13:20:16.194067Z",
+  "completed_at": "2026-12-05T13:21:16.551174Z",
+  "elapsed_seconds": 60.357,
+  "request_count": 1,
+  "http_status": null,
+  "response_bytes": 0,
+  "response_sha256": null,
+  "error": "URLError: <urlopen error timed out>",
+  "tap_status": null,
+  "votable_complete": false,
+  "row_count": null,
+  "coordinate_like_table_count": null,
+  "row_limit": 20000
+}

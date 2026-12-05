@@ -1,0 +1,27 @@
+{
+  "endpoint_path": "/TAPVizieR/tap/async",
+  "request_utc": "2026-12-05T18:49:11.362783Z",
+  "adql_sha256": "73b70425a534e9b3a9450bd0246d64aa7e5035aa38d44c22998d4d02b3a3c003",
+  "request_budget": {
+    "max_job_creates": 1,
+    "max_phase_polls": 15,
+    "max_result_bytes": 65536,
+    "total_seconds": 75.0
+  },
+  "create_status": null,
+  "job_reference_sha256": null,
+  "phase": null,
+  "poll_count": 0,
+  "result_status": null,
+  "result_bytes": 0,
+  "result_sha256": null,
+  "result_eof_under_cap": false,
+  "query_status": null,
+  "parsed_row_count": null,
+  "cleanup_status": null,
+  "cleanup_success": false,
+  "error_class": "URLError",
+  "elapsed_seconds": 10.29,
+  "completed_at_utc": "2026-12-05T18:49:21.652864Z",
+  "pilot_success": false
+}

@@ -1,0 +1,25 @@
+{
+  "target_gaia_dr3_id": "4408609661049194368",
+  "endpoint_path": "/viz-bin/VizieR",
+  "request_utc": "2026-12-05T18:38:26.377380+00:00",
+  "query_sha256": "ede876f2b0c6c8ec610252328a88de64048e6d5ca39a5373d72d38f2dbc5f4ba",
+  "request_policy": {
+    "global_position_search": true,
+    "radius_arcsec": 5,
+    "per_table_row_limit": 9999,
+    "response_cap_mib": 32,
+    "timeout_seconds": 75
+  },
+  "http_status": null,
+  "content_type": "",
+  "elapsed_seconds": 0.636,
+  "captured_bytes": 0,
+  "captured_body_sha256": null,
+  "ended_at_eof": false,
+  "hit_cap": false,
+  "html_document_terminated": false,
+  "service_error_marker_present": false,
+  "truncation_marker_present": false,
+  "transport_error_class": "URLError",
+  "intact_html_route_response": false
+}
