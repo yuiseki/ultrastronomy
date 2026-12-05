@@ -1,0 +1,10 @@
+# Current VizieR metadata-only inventory check for Gaia DR3 2512639538418479616
+
+- **Date:** 2026-12-05. **Mode:** exploratory novelty follow-up; the candidate and prior query failures are already known.
+- **Target:** Gaia DR3 `2512639538418479616`, ZTF DR24 `ZTFDR-450205300001140`; fixed p403 position `(28.9827328°, +3.4770718°)`, radius 5 arcsec.
+- **Why this is a new method:** the previous `viz-bin/votable` URL returned a CDS 404 page. Post-attempt review of the official ASU help also found that the attempted `-meta=all` parameter was not the documented syntax: `-meta` is a valueless flag, while `-meta.all` is a separate option. The 404 prevented a catalogue query, so the malformed option did not produce a scientific result. The current VizieR UI is served at `/cgi-bin/VizieR`; this plan uses that route and documented metadata-only syntax.
+- **Single request:** `https://vizier.cds.unistra.fr/cgi-bin/VizieR` with the fixed `-c`, `-c.rs=5.0`, valueless `-meta`, `-meta.max=10000`, `-out.max=0`, and `-mime=votable`. Timeout 60 seconds, response cap 25 MB, no retry or mirror fallback. Save the response outside Git; record requested/final URLs, HTTP status, times, byte count, SHA-256, VOTable status and parsed table count. Save any table names only outside Git.
+- **Completion rule:** a complete, well-formed VOTable with a non-empty table inventory and no query error/overflow completes only the metadata-list stage. It does not complete the catalogue search; each listed table requires separate committed batches before the candidate novelty can change. HTTP errors, malformed/empty results, overflow, timeout or size cap remain a failed stage and not a non-detection.
+- **Limits:** exactly one request. If it fails, stop VizieR requests for this candidate for now and retain `insufficiently_checked`. No ATLAS request, independent photometry, light-curve reanalysis, VSX action or state promotion.
+
+Official parameter syntax is documented in the [VizieR ASU summary](https://vizier.cds.unistra.fr/doc/asu-summary.htx); the current service page is indexed at [VizieR](https://vizier.cds.unistra.fr/cgi-bin/VizieR).
