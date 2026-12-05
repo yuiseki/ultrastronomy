@@ -9,12 +9,11 @@ from pathlib import Path
 
 import duckdb
 import numpy as np
-from ultrastronomy import periods2
+from ultrastronomy import data_paths, periods2
 
-ROOT = Path("/home/yuiseki/Workspaces/tmp/_datasets/ultrastronomy")
 PARTITIONS = {
-    7605: ROOT / "hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7605/part0.snappy.parquet",
-    7831: ROOT / "hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7831/part0.snappy.parquet",
+    7605: data_paths.hats_partition("lc", 5, 0, 7605),
+    7831: data_paths.hats_partition("lc", 5, 0, 7831),
 }
 SOURCES = [
     ("p020_alias_primary", 7605, 488208100012315),
