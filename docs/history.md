@@ -124,3 +124,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Post-hoc audit found incomplete unrestricted VizieR responses for all 11 recorded novelty-priority IDs; original candidate histories are preserved and all-catalogue novelty is not established | `031c64a` (plan), `053e650` (result) | `studies/2026-12-06-vizier-novelty-cache-audit/` |
 
 | 2026-12-06 | One planned global-position ASU-TSV request for HQ-002 to `/viz-bin/asu-tsv` returned HTTP 404; no novelty status changed; current VizieR form uses `/cgi-bin/VizieR`, which motivates a separately planned endpoint test | `ee0a998` (plan), result in this study | `studies/2026-12-06-hq002-vizier-asu-tsv-feasibility/` |
+
+| 2026-12-06 | One planned HQ-002 request to the current `/cgi-bin/VizieR` form returned HTTP 404; no query ran and novelty stayed unchecked | `36c294a` (plan), result in this study | `studies/2026-12-06-hq002-vizier-cgi-form-check/` |
