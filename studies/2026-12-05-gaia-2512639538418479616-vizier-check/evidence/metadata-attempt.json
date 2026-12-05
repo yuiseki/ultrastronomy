@@ -1,0 +1,27 @@
+{
+  "target_gaia_dr3": "2512639538418479616",
+  "coordinates_deg": {
+    "ra": 28.9827328,
+    "dec": 3.4770718
+  },
+  "radius_arcsec": 5.0,
+  "endpoint": "https://vizier.cds.unistra.fr/viz-bin/votable",
+  "parameters": {
+    "-c": "28.9827328+3.4770718",
+    "-c.rs": "5.0",
+    "-out.max": "0",
+    "-meta": "all"
+  },
+  "started_at": "2026-12-05T08:26:06Z",
+  "finished_at": "2026-12-05T08:26:10Z",
+  "http_status": 404,
+  "error": "HTTPError 404",
+  "response_body_captured": false,
+  "captured_body_bytes": 0,
+  "response_body_sha256": null,
+  "raw_response_saved_to_git": false,
+  "votable_query_status": [],
+  "table_count": 0,
+  "inventory_stage_complete": false,
+  "novelty_state_unchanged": "insufficiently_checked"
+}
