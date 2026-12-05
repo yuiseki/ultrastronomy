@@ -1,0 +1,24 @@
+{
+  "dataset": "ZTF DR24 HATS light curves",
+  "catalog": "ztf_dr24_lc-hats",
+  "object_uri": "s3://ipac-irsa-ztf/ztf/enhanced/dr24/lc/hats/ztf_dr24_lc-hats/dataset/Norder=5/Dir=0/Npix=1902/part0.snappy.parquet",
+  "retrieved_on": "2026-12-05",
+  "request": {
+    "method": "anonymous S3 HEAD",
+    "status": 200,
+    "content_length_bytes": 198409658,
+    "etag": "176afeedeb11ecb71223f7b0450bfcd4-24",
+    "last_modified": "2026-05-20T01:58:16Z",
+    "etag_is_content_checksum": false
+  },
+  "download": {
+    "local_relative_path_from_hats_store": "lc/dataset/Norder=5/Dir=0/Npix=1902/part0.snappy.parquet",
+    "size_bytes": 198409658,
+    "sha256": "74efbf04baf0eb8dbfb28dfe89df97ac033c500a495630ae1263fc90ae1dfa3a"
+  },
+  "provenance": "One exact-key anonymous HEAD and one download of this object followed the committed p502 plan. No neighboring HATS object was fetched. The SHA-256 was computed under the repository memory and CPU limits.",
+  "references": [
+    "https://irsa.ipac.caltech.edu/cloud_access/index.html",
+    "https://caltech-ipac.github.io/irsa-tutorials/ztf-lightcurves/"
+  ]
+}
