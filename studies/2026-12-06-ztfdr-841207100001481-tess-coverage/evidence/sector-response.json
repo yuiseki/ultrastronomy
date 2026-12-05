@@ -1,0 +1,57 @@
+{
+  "query_utc": "2026-12-05T19:42:53.659568+00:00",
+  "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=144.2073364&dec=69.1180801",
+  "http_status": 200,
+  "response_bytes": 581,
+  "sha256": "f518c1f04bc65f253814dfaa47975794e653faa8969a50999623614450f98e47",
+  "results": [
+    {
+      "sectorName": "tess-s0014-4-3",
+      "sector": "0014",
+      "camera": "4",
+      "ccd": "3"
+    },
+    {
+      "sectorName": "tess-s0020-2-1",
+      "sector": "0020",
+      "camera": "2",
+      "ccd": "1"
+    },
+    {
+      "sectorName": "tess-s0021-2-2",
+      "sector": "0021",
+      "camera": "2",
+      "ccd": "2"
+    },
+    {
+      "sectorName": "tess-s0040-4-4",
+      "sector": "0040",
+      "camera": "4",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0041-4-3",
+      "sector": "0041",
+      "camera": "4",
+      "ccd": "3"
+    },
+    {
+      "sectorName": "tess-s0047-2-1",
+      "sector": "0047",
+      "camera": "2",
+      "ccd": "1"
+    },
+    {
+      "sectorName": "tess-s0060-2-1",
+      "sector": "0060",
+      "camera": "2",
+      "ccd": "1"
+    },
+    {
+      "sectorName": "tess-s0074-1-1",
+      "sector": "0074",
+      "camera": "1",
+      "ccd": "1"
+    }
+  ]
+}
