@@ -115,4 +115,6 @@ What happened, in order, with the commit and the study or record that carry it. 
 
 | 2026-12-06 | Exploratory p535 searched 26 eligible curves in Npix 1902; no threshold flags, cumulative total 57,379 searches and 535 completed patches | `fcb984b` (plan), `6f19913` (result) | `studies/2026-12-05-hats-n5-1902-p535/` |
 
+| 2026-12-06 | Exploratory p536 searched 17 eligible curves in Npix 1902; no threshold flags, cumulative total 57,396 searches and 536 completed patches | `bd89713` (plan), `fc1d4d1` (result) | `studies/2026-12-05-hats-n5-1902-p536/` |
+
 Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.
