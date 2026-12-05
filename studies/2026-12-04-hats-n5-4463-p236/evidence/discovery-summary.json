@@ -1,0 +1,24 @@
+{
+  "patch_id": "hats-n5-4463-p236",
+  "completed_at": "2026-12-05T00:00:47Z",
+  "elapsed_sec": 45.08,
+  "partition": [
+    5,
+    0,
+    4463
+  ],
+  "ra_center": 27.382914,
+  "dec_center": 3.836618,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 262,
+  "n_g_in_cone": 42,
+  "n_eligible_searched": 11,
+  "patch_log10_fap_threshold": -10.789053034138437,
+  "cumulative_n_searched": 48998,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 0,
+  "n_surviving_unresolved": 0,
+  "n_rejected": 0,
+  "flagged_objects": []
+}
