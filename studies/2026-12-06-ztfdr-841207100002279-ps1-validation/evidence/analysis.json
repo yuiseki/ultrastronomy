@@ -1,0 +1,406 @@
+{
+  "api_rows": 78,
+  "best_period_days": 0.731628,
+  "combined_delta_chi2_by_period": [
+    222.4989376285887,
+    263.4059756376595,
+    172.65425097836976,
+    139.00257741191817,
+    270.1040341582501,
+    167.2510090323396,
+    325.5184695384639,
+    203.51818242033397,
+    185.20784757938623
+  ],
+  "empirical_tail_probability": 0.04559544045595441,
+  "exchangeability_limit": "Within-filter shuffled standardized residuals keep observation times and errors fixed but do not preserve time-correlated calibration errors.",
+  "excluded_rows": {
+    "invalid_or_low_snr": 0,
+    "position_gt_1arcsec": 1
+  },
+  "filters": {
+    "g": {
+      "median_error_mag": 0.01422254689160616,
+      "median_mag": 18.250812233202794,
+      "n": 11,
+      "period_fits": [
+        {
+          "amplitude_range_mag": 0.18581338316069917,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 9.365136744799392,
+          "delta_chi2": 19.965631878402498,
+          "period_days": 0.365814
+        },
+        {
+          "amplitude_range_mag": 0.32739186688006683,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 9.205815488695329,
+          "delta_chi2": 20.12495313450656,
+          "period_days": 0.36215586
+        },
+        {
+          "amplitude_range_mag": 0.8884567502562284,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 4.789764983318844,
+          "delta_chi2": 24.541003639883044,
+          "period_days": 0.36947213999999995
+        },
+        {
+          "amplitude_range_mag": 0.07395483405477776,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 17.556152265890287,
+          "delta_chi2": 11.7746163573116,
+          "period_days": 0.182907
+        },
+        {
+          "amplitude_range_mag": 0.08317744597355059,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 8.622028100688574,
+          "delta_chi2": 20.708740522513313,
+          "period_days": 0.18107793
+        },
+        {
+          "amplitude_range_mag": 0.07908847145899855,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 11.535753796646286,
+          "delta_chi2": 17.7950148265556,
+          "period_days": 0.18473606999999997
+        },
+        {
+          "amplitude_range_mag": 0.1361864451817496,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 10.328765356204627,
+          "delta_chi2": 19.00200326699726,
+          "period_days": 0.731628
+        },
+        {
+          "amplitude_range_mag": 0.12041296867345608,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 11.585791343644818,
+          "delta_chi2": 17.74497727955707,
+          "period_days": 0.72431172
+        },
+        {
+          "amplitude_range_mag": 2.1964684055400276,
+          "chi2_constant": 29.330768623201887,
+          "chi2_model": 4.752108233017943,
+          "delta_chi2": 24.578660390183945,
+          "period_days": 0.7389442799999999
+        }
+      ],
+      "time_span_days": 1471.0180570000011
+    },
+    "i": {
+      "median_error_mag": 0.006642038317741966,
+      "median_mag": 17.05105470522437,
+      "n": 28,
+      "period_fits": [
+        {
+          "amplitude_range_mag": 0.039625733176929856,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 343.26566391249435,
+          "delta_chi2": 109.96962381958588,
+          "period_days": 0.365814
+        },
+        {
+          "amplitude_range_mag": 0.03878051182128317,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 353.34759788248635,
+          "delta_chi2": 99.88768984959387,
+          "period_days": 0.36215586
+        },
+        {
+          "amplitude_range_mag": 0.04342784982770098,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 402.8868969973345,
+          "delta_chi2": 50.34839073474575,
+          "period_days": 0.36947213999999995
+        },
+        {
+          "amplitude_range_mag": 0.032999978417937115,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 412.74829827746936,
+          "delta_chi2": 40.486989454610864,
+          "period_days": 0.182907
+        },
+        {
+          "amplitude_range_mag": 0.0568525760450207,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 348.8870678480667,
+          "delta_chi2": 104.34821988401353,
+          "period_days": 0.18107793
+        },
+        {
+          "amplitude_range_mag": 0.036689644522294174,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 397.8848670282885,
+          "delta_chi2": 55.35042070379171,
+          "period_days": 0.18473606999999997
+        },
+        {
+          "amplitude_range_mag": 0.04531833475794045,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 331.93842735039976,
+          "delta_chi2": 121.29686038168046,
+          "period_days": 0.731628
+        },
+        {
+          "amplitude_range_mag": 0.04939311477117059,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 365.961084736411,
+          "delta_chi2": 87.27420299566921,
+          "period_days": 0.72431172
+        },
+        {
+          "amplitude_range_mag": 0.04141092578137062,
+          "chi2_constant": 453.2352877320802,
+          "chi2_model": 397.04055882984176,
+          "delta_chi2": 56.19472890223847,
+          "period_days": 0.7389442799999999
+        }
+      ],
+      "time_span_days": 1775.1408770000053
+    },
+    "r": {
+      "median_error_mag": 0.009324931477342086,
+      "median_mag": 17.56790271159898,
+      "n": 13,
+      "period_fits": [
+        {
+          "amplitude_range_mag": 0.08559855216343593,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 121.94030577385422,
+          "delta_chi2": 53.72566435237158,
+          "period_days": 0.365814
+        },
+        {
+          "amplitude_range_mag": 0.20836712573343164,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 69.03328375023162,
+          "delta_chi2": 106.63268637599418,
+          "period_days": 0.36215586
+        },
+        {
+          "amplitude_range_mag": 1.2696232624512085,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 116.17888273656442,
+          "delta_chi2": 59.48708738966138,
+          "period_days": 0.36947213999999995
+        },
+        {
+          "amplitude_range_mag": 0.08017490375108238,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 123.30998537865071,
+          "delta_chi2": 52.35598474757509,
+          "period_days": 0.182907
+        },
+        {
+          "amplitude_range_mag": 0.11559188712464064,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 56.41552760689572,
+          "delta_chi2": 119.25044251933008,
+          "period_days": 0.18107793
+        },
+        {
+          "amplitude_range_mag": 0.17382181686889453,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 106.22113355583005,
+          "delta_chi2": 69.44483657039575,
+          "period_days": 0.18473606999999997
+        },
+        {
+          "amplitude_range_mag": 0.15290794356512194,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 24.96100119619666,
+          "delta_chi2": 150.70496893002914,
+          "period_days": 0.731628
+        },
+        {
+          "amplitude_range_mag": 0.4338979651598365,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 113.45875811070182,
+          "delta_chi2": 62.20721201552398,
+          "period_days": 0.72431172
+        },
+        {
+          "amplitude_range_mag": 0.31799011618373285,
+          "chi2_constant": 175.6659701262258,
+          "chi2_model": 104.13380017731946,
+          "delta_chi2": 71.53216994890634,
+          "period_days": 0.7389442799999999
+        }
+      ],
+      "time_span_days": 1457.1854553000012
+    },
+    "y": {
+      "median_error_mag": 0.017503971759455342,
+      "median_mag": 16.58575556082825,
+      "n": 13,
+      "period_fits": [
+        {
+          "amplitude_range_mag": 0.4231014257754424,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 31.083684226331357,
+          "delta_chi2": 14.752527828513273,
+          "period_days": 0.365814
+        },
+        {
+          "amplitude_range_mag": 0.044992907593325526,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 36.29641172784649,
+          "delta_chi2": 9.53980032699814,
+          "period_days": 0.36215586
+        },
+        {
+          "amplitude_range_mag": 0.05563546505508654,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 35.63182224009002,
+          "delta_chi2": 10.204389814754613,
+          "period_days": 0.36947213999999995
+        },
+        {
+          "amplitude_range_mag": 0.07375124726199189,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 33.35027498289157,
+          "delta_chi2": 12.48593707195306,
+          "period_days": 0.182907
+        },
+        {
+          "amplitude_range_mag": 0.07735530967715576,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 34.32958811667513,
+          "delta_chi2": 11.506623938169497,
+          "period_days": 0.18107793
+        },
+        {
+          "amplitude_range_mag": 0.030196229462312374,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 42.04142810642847,
+          "delta_chi2": 3.7947839484161605,
+          "period_days": 0.18473606999999997
+        },
+        {
+          "amplitude_range_mag": 0.09400832830637995,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 35.41510367430334,
+          "delta_chi2": 10.421108380541291,
+          "period_days": 0.731628
+        },
+        {
+          "amplitude_range_mag": 0.09622983995933154,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 36.688687903348395,
+          "delta_chi2": 9.147524151496235,
+          "period_days": 0.72431172
+        },
+        {
+          "amplitude_range_mag": 0.07544427958061917,
+          "chi2_constant": 45.83621205484463,
+          "chi2_model": 32.9896082044149,
+          "delta_chi2": 12.84660385042973,
+          "period_days": 0.7389442799999999
+        }
+      ],
+      "time_span_days": 1200.6828680000035
+    },
+    "z": {
+      "median_error_mag": 0.00840173754688291,
+      "median_mag": 16.752944676458817,
+      "n": 12,
+      "period_fits": [
+        {
+          "amplitude_range_mag": 0.04883321362339643,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 25.242169534322745,
+          "delta_chi2": 24.085489749715475,
+          "period_days": 0.365814
+        },
+        {
+          "amplitude_range_mag": 0.053165901971190976,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 22.106813333471482,
+          "delta_chi2": 27.220845950566737,
+          "period_days": 0.36215586
+        },
+        {
+          "amplitude_range_mag": 0.05573649227495281,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 21.25427988471326,
+          "delta_chi2": 28.07337939932496,
+          "period_days": 0.36947213999999995
+        },
+        {
+          "amplitude_range_mag": 0.0630328004604479,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 27.428609503570666,
+          "delta_chi2": 21.899049780467553,
+          "period_days": 0.182907
+        },
+        {
+          "amplitude_range_mag": 0.034171781317041905,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 35.03765198981457,
+          "delta_chi2": 14.29000729422365,
+          "period_days": 0.18107793
+        },
+        {
+          "amplitude_range_mag": 0.03794599437949486,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 28.461706300857813,
+          "delta_chi2": 20.865952983180406,
+          "period_days": 0.18473606999999997
+        },
+        {
+          "amplitude_range_mag": 0.05487414398907475,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 25.2341307048225,
+          "delta_chi2": 24.093528579215718,
+          "period_days": 0.731628
+        },
+        {
+          "amplitude_range_mag": 0.04292817279230832,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 22.18339330595074,
+          "delta_chi2": 27.14426597808748,
+          "period_days": 0.72431172
+        },
+        {
+          "amplitude_range_mag": 0.0632028715468742,
+          "chi2_constant": 49.32765928403822,
+          "chi2_model": 29.271974796410504,
+          "delta_chi2": 20.055684487627715,
+          "period_days": 0.7389442799999999
+        }
+      ],
+      "time_span_days": 1553.8263964999933
+    }
+  },
+  "fixed_periods_days": [
+    0.365814,
+    0.182907,
+    0.731628
+  ],
+  "interpretation": "A pass is exploratory recurring PS1 flux at the matched counterpart and still requires a separately frozen confirmatory test; a failure does not reject without sensitivity evidence.",
+  "max_locked_family_delta_chi2": 325.5184695384639,
+  "max_neighbor_control_delta_chi2": 270.1040341582501,
+  "periods_and_controls_days": [
+    0.365814,
+    0.36215586,
+    0.36947213999999995,
+    0.182907,
+    0.18107793,
+    0.18473606999999997,
+    0.731628,
+    0.72431172,
+    0.7389442799999999
+  ],
+  "permutation_exceedances": 455,
+  "permutation_replicates": 10000,
+  "permutation_seed": 555,
+  "positional_selection": "PS1 detection rows within 1 arcsec of fixed Gaia/ZTF coordinate",
+  "predeclared_period_test_passed": false,
+  "raw_sha256": "81c45be9529aad753831f9ae1156674e621d4b723347da4abafe04bf4008513b",
+  "retained_rows": 77,
+  "target": "Gaia DR3 1070847187841357696",
+  "ztf_object": "ZTFDR-841207100002279"
+}
