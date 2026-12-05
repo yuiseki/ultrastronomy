@@ -62,7 +62,9 @@ Evidence: four verified records of `ztf-known-periods` (142 stars) and one of `z
 | Leakage | Catalogue labels never reach the search; periods compared afterwards | Holds |
 | Independent data | ZTF g band (same telescope, other filter); ASAS-SN, ATLAS, Gaia DR3 variability, TESS | Exists. Access terms and depth not yet checked per survey |
 
-Verdict on 2026-12-01: version 1 is not suited to discovery; its flags are dominated by the observing schedule. Version 2 is plausible but tested on one pair. The criteria below decide when a confirmatory claim about version 2's performance can be made; they do not decide whether exploratory search may run (next section).
+Verdict on 2026-12-01 (the evidence then available): version 1 is not suited to discovery; its flags are dominated by the observing schedule. Version 2 was plausible but had been tested on one pair. This is a dated assessment, not a statement of the current validation sample. The criteria below decide when a confirmatory claim about version 2's performance can be made; they do not decide whether exploratory search may run (next section).
+
+As of 2026-12-05, the exploration registry contains 386 completed patches and 53,274 eligible r-band light-curve searches. Those counts do not enumerate unique celestial sources. The calibration of `periods2` under actual correlated ZTF noise remains open; see the dated [reliability follow-up](../studies/2026-12-05-reliability-followup/report.md) for the anomalous-patch audit and its limitations.
 
 ## Three distinct modes of research
 

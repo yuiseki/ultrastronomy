@@ -1,0 +1,18 @@
+{
+  "target_gaia_dr3": "4408522284236062592",
+  "retrieved_at": "2026-12-05T04:40:01Z",
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/votable",
+  "parameters": {
+    "-source": "*",
+    "-c": "244.89825842 +0.71305731",
+    "-c.rs": "5",
+    "-meta": "all",
+    "-out.max": "0"
+  },
+  "http_status": 500,
+  "response_bytes": 586,
+  "response_sha256": "8cf875ddb685e16bb876c9001fc5db72ff77ddd0eaf61dbc3905cbe71092d93d",
+  "response_kind": "HTML server error, not a VOTable",
+  "raw_response_storage": "local cache only; not in Git",
+  "catalogue_search_complete": false
+}

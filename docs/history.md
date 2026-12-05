@@ -20,5 +20,6 @@ What happened, in order, with the commit and the study or record that carry it. 
 | 2026-12-01 | Further `independently_supported` objects: Gaia DR3 4408609661049194368 (task 5424960), 4408522284236062592 (task 5425086), 4409349323138564352 (task 5425223) | 92fe847, 553de16, 9d4f9e4 | the three `*-atlas-validation` studies |
 | 2026-12-02 | VSX dossier for Gaia DR3 4408522284236062592 (HQ-003) | c7da38e | `studies/2026-12-02-ztfdr-430213100004619-vsx-dossier` |
 | 2026-12-01 23:08 | First VSX submission, HQ-003, by the maintainer (a person). Revision id 853640, awaiting moderation. Not `externally_confirmed` | 36f5115 (record) | `HUMAN_QUEUE.md` |
+| 2026-12-05 | Exploration registry reached 386 completed patches and 53,274 eligible light-curve searches; unique-source count is not stored | 0a1064d | `studies/exploration-registry.json`, p386 |
 
-By 2026-12-02: 13 HATS patches, 10,859 stars searched cumulatively, four objects `independently_supported`, ATLAS tasks 5425362 and 5425389 submitted and not yet validated. Open problems with the ledgers are in `studies/LEDGER_ISSUES.md`.
+Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.

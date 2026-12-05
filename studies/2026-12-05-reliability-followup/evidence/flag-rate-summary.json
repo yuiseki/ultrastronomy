@@ -1,0 +1,527 @@
+{
+  "analysis_type": "exploratory_retrospective_summary_audit",
+  "control_pooled": {
+    "eligible": 2191,
+    "flag_rate": 0.006846188954815153,
+    "flagged": 15,
+    "wilson_95": [
+      0.004153293660147813,
+      0.011265341104878639
+    ]
+  },
+  "control_rule": "distinct nearest completed periods2 patch with 0-10% flagged and eligible count within factor two; ties by patch id",
+  "controls": [
+    {
+      "control": "hats-n5-7831-p009",
+      "eligible_ratio": 1.8155339805825244,
+      "separation_deg": 39.63945020042311,
+      "target": "hats-n5-7605-p020"
+    },
+    {
+      "control": "hats-n5-7831-p006",
+      "eligible_ratio": 1.5301027900146842,
+      "separation_deg": 40.56498503238694,
+      "target": "hats-n5-7605-p089"
+    },
+    {
+      "control": "hats-n5-7831-p182",
+      "eligible_ratio": 0.6208791208791209,
+      "separation_deg": 40.51723168912776,
+      "target": "hats-n5-7605-p090"
+    },
+    {
+      "control": "hats-n5-7831-p016",
+      "eligible_ratio": 1.7605177993527508,
+      "separation_deg": 42.4099600856989,
+      "target": "hats-n5-7605-p137"
+    },
+    {
+      "control": "hats-n5-7831-p164",
+      "eligible_ratio": 0.7712418300653595,
+      "separation_deg": 40.99513612769275,
+      "target": "hats-n5-7605-p166"
+    }
+  ],
+  "data_resolution_limit": "committed discovery-summary rows only; no raw light curve or unflagged per-object rows",
+  "data_revision": "86e5bc06df2fdb0166538a5e9e8864734555c80d",
+  "flagged_rows_across_target_and_control_patches": 1276,
+  "patches": {
+    "hats-n5-7605-p020": {
+      "elapsed_sec": 1218.36,
+      "eligible": 206,
+      "final_states": {
+        "rejected": 202
+      },
+      "flag_rate": 0.9805825242718447,
+      "flagged": 202,
+      "g_found": 90,
+      "g_harmonic_match": 2,
+      "median_log10_fap_flagged": -29.827,
+      "median_r_epochs_flagged": 802,
+      "median_r_mag_flagged": 17.3558,
+      "patch_id": "hats-n5-7605-p020",
+      "reason_counts": {
+        "alias_or_schedule": 197,
+        "catalogued:VSX_live_15": 1,
+        "g_band_missing_or_period_mismatch": 200,
+        "neighbour_or_blend": 1
+      },
+      "sha256": "4dc32cacf54f3a417fcd801dc051c57b1d10660647fd70740ec7513334712ec1",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.19956",
+          193
+        ],
+        [
+          "73.33099",
+          2
+        ],
+        [
+          "0.50693",
+          2
+        ],
+        [
+          "0.66058",
+          1
+        ],
+        [
+          "72.68484",
+          1
+        ],
+        [
+          "0.49593",
+          1
+        ],
+        [
+          "0.53483",
+          1
+        ],
+        [
+          "0.33615",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.9511458473408435,
+        0.992423650854399
+      ]
+    },
+    "hats-n5-7605-p089": {
+      "elapsed_sec": 1580.76,
+      "eligible": 681,
+      "final_states": {
+        "rejected": 582,
+        "unresolved": 1
+      },
+      "flag_rate": 0.856093979441997,
+      "flagged": 583,
+      "g_found": 309,
+      "g_harmonic_match": 22,
+      "median_log10_fap_flagged": -20.794,
+      "median_r_epochs_flagged": 801,
+      "median_r_mag_flagged": 17.4434,
+      "patch_id": "hats-n5-7605-p089",
+      "reason_counts": {
+        "alias_or_schedule": 571,
+        "catalogued:GaiaDR3_varisum": 1,
+        "catalogued:VSX_live_15": 1,
+        "g_band_missing_or_period_mismatch": 561,
+        "neighbour_or_blend": 15
+      },
+      "sha256": "a37c3d32c0ea9e7ad60c706784699c28a3a6ccb859aee1e600a64e0a3bdf558b",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.19956",
+          564
+        ],
+        [
+          "73.33099",
+          3
+        ],
+        [
+          "0.19957",
+          3
+        ],
+        [
+          "0.31681",
+          1
+        ],
+        [
+          "0.49027",
+          1
+        ],
+        [
+          "0.87826",
+          1
+        ],
+        [
+          "0.19959",
+          1
+        ],
+        [
+          "3.47109",
+          1
+        ],
+        [
+          "3.62516",
+          1
+        ],
+        [
+          "2.30775",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.8277330356066176,
+        0.8804600706273075
+      ]
+    },
+    "hats-n5-7605-p090": {
+      "elapsed_sec": 1152.66,
+      "eligible": 182,
+      "final_states": {
+        "rejected": 176
+      },
+      "flag_rate": 0.967032967032967,
+      "flagged": 176,
+      "g_found": 75,
+      "g_harmonic_match": 7,
+      "median_log10_fap_flagged": -24.64,
+      "median_r_epochs_flagged": 802,
+      "median_r_mag_flagged": 17.6583,
+      "patch_id": "hats-n5-7605-p090",
+      "reason_counts": {
+        "alias_or_schedule": 175,
+        "g_band_missing_or_period_mismatch": 169,
+        "neighbour_or_blend": 3
+      },
+      "sha256": "32510174df269c02c61d0caed6967698405876b617899b89f19e2c7a2f6e3d9d",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.19956",
+          172
+        ],
+        [
+          "0.33204",
+          1
+        ],
+        [
+          "9.98077",
+          1
+        ],
+        [
+          "0.49721",
+          1
+        ],
+        [
+          "0.24923",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.9299531890695482,
+        0.9848050197756671
+      ]
+    },
+    "hats-n5-7605-p137": {
+      "elapsed_sec": 2098.97,
+      "eligible": 309,
+      "final_states": {
+        "rejected": 154
+      },
+      "flag_rate": 0.49838187702265374,
+      "flagged": 154,
+      "g_found": 124,
+      "g_harmonic_match": 7,
+      "median_log10_fap_flagged": -17.904,
+      "median_r_epochs_flagged": 942,
+      "median_r_mag_flagged": 17.0173,
+      "patch_id": "hats-n5-7605-p137",
+      "reason_counts": {
+        "alias_or_schedule": 148,
+        "catalogued:VSX_live_15": 1,
+        "g_band_missing_or_period_mismatch": 147,
+        "neighbour_or_blend": 8
+      },
+      "sha256": "6442725f81de4da81f8b9023f4aab6db7e5712270110406835a3b7c8ec4d489b",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.19956",
+          144
+        ],
+        [
+          "0.17987",
+          1
+        ],
+        [
+          "2.11772",
+          1
+        ],
+        [
+          "0.98316",
+          1
+        ],
+        [
+          "0.49676",
+          1
+        ],
+        [
+          "1.50739",
+          1
+        ],
+        [
+          "2.60039",
+          1
+        ],
+        [
+          "0.24932",
+          1
+        ],
+        [
+          "0.71986",
+          1
+        ],
+        [
+          "1.20060",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.4429961418300268,
+        0.553807350891911
+      ]
+    },
+    "hats-n5-7605-p166": {
+      "elapsed_sec": 1080.57,
+      "eligible": 153,
+      "final_states": {
+        "rejected": 146
+      },
+      "flag_rate": 0.954248366013072,
+      "flagged": 146,
+      "g_found": 87,
+      "g_harmonic_match": 4,
+      "median_log10_fap_flagged": -24.558,
+      "median_r_epochs_flagged": 802,
+      "median_r_mag_flagged": 17.4489,
+      "patch_id": "hats-n5-7605-p166",
+      "reason_counts": {
+        "alias_or_schedule": 145,
+        "g_band_missing_or_period_mismatch": 142,
+        "neighbour_or_blend": 5
+      },
+      "sha256": "28d43916feb00a1b52e6325177345214d336d6b67c7db0a27280506c4da1d7fb",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.19956",
+          143
+        ],
+        [
+          "73.33099",
+          1
+        ],
+        [
+          "0.33628",
+          1
+        ],
+        [
+          "0.16631",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.9085814786028894,
+        0.9776637848953864
+      ]
+    },
+    "hats-n5-7831-p006": {
+      "elapsed_sec": 8.81,
+      "eligible": 1042,
+      "final_states": {
+        "rejected": 1,
+        "unresolved": 2
+      },
+      "flag_rate": 0.0028790786948176585,
+      "flagged": 3,
+      "g_found": 3,
+      "g_harmonic_match": 3,
+      "median_log10_fap_flagged": -9.636,
+      "median_r_epochs_flagged": 564,
+      "median_r_mag_flagged": 16.4174,
+      "patch_id": "hats-n5-7831-p006",
+      "reason_counts": {
+        "catalogued:VSX_live_15": 1
+      },
+      "sha256": "2b6a675d24af4262721940b1ae683b646ce11aa86d4099581d8439f3034d0c88",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.66374",
+          1
+        ],
+        [
+          "0.74982",
+          1
+        ],
+        [
+          "7.43494",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.0009796191709718883,
+        0.008430467546943748
+      ]
+    },
+    "hats-n5-7831-p009": {
+      "elapsed_sec": 277.7,
+      "eligible": 374,
+      "final_states": {
+        "rejected": 2
+      },
+      "flag_rate": 0.0053475935828877,
+      "flagged": 2,
+      "g_found": 2,
+      "g_harmonic_match": 2,
+      "median_log10_fap_flagged": -122.06,
+      "median_r_epochs_flagged": 672,
+      "median_r_mag_flagged": 15.8971,
+      "patch_id": "hats-n5-7831-p009",
+      "reason_counts": {
+        "catalogued:VSX_live_15": 2
+      },
+      "sha256": "715287c3a9cb51bed5abf0d7da76708f5cfc971ab1a9794bca7109eff686be99",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.29236",
+          1
+        ],
+        [
+          "0.14909",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.0014677301081194877,
+        0.019285574320591484
+      ]
+    },
+    "hats-n5-7831-p016": {
+      "elapsed_sec": 2405.12,
+      "eligible": 544,
+      "final_states": {
+        "rejected": 9
+      },
+      "flag_rate": 0.016544117647058824,
+      "flagged": 9,
+      "g_found": 9,
+      "g_harmonic_match": 5,
+      "median_log10_fap_flagged": -15.971,
+      "median_r_epochs_flagged": 661,
+      "median_r_mag_flagged": 16.9491,
+      "patch_id": "hats-n5-7831-p016",
+      "reason_counts": {
+        "alias_or_schedule": 4,
+        "catalogued:B/vsx/vsx,B/gcvs/gcvs_cat,GaiaDR3_varisum": 1,
+        "catalogued:Lu+2022_ZTF": 1,
+        "catalogued:VSX_live_15": 3,
+        "g_band_missing_or_period_mismatch": 4
+      },
+      "sha256": "4171bdd7a2d7fec762151df4a74340d5f3df6945fd8abc0ffd1d80ba7f865999",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.13335",
+          2
+        ],
+        [
+          "0.19956",
+          2
+        ],
+        [
+          "0.58857",
+          1
+        ],
+        [
+          "0.12127",
+          1
+        ],
+        [
+          "7.89018",
+          1
+        ],
+        [
+          "0.14262",
+          1
+        ],
+        [
+          "0.24933",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.008727858623543762,
+        0.03114035227767379
+      ]
+    },
+    "hats-n5-7831-p164": {
+      "elapsed_sec": 504.29,
+      "eligible": 118,
+      "final_states": {},
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "g_found": 0,
+      "g_harmonic_match": 0,
+      "median_log10_fap_flagged": null,
+      "median_r_epochs_flagged": null,
+      "median_r_mag_flagged": null,
+      "patch_id": "hats-n5-7831-p164",
+      "reason_counts": {},
+      "sha256": "989f59306e8ad9b417442e4bcc1d174cba21391acf42d45298894bf0659be835",
+      "top_periods_days_rounded_5dp": [],
+      "wilson_95": [
+        -3.469446951953614e-18,
+        0.03152833902249433
+      ]
+    },
+    "hats-n5-7831-p182": {
+      "elapsed_sec": 388.74,
+      "eligible": 113,
+      "final_states": {
+        "rejected": 1
+      },
+      "flag_rate": 0.008849557522123894,
+      "flagged": 1,
+      "g_found": 1,
+      "g_harmonic_match": 0,
+      "median_log10_fap_flagged": -16.622,
+      "median_r_epochs_flagged": 670,
+      "median_r_mag_flagged": 15.5269,
+      "patch_id": "hats-n5-7831-p182",
+      "reason_counts": {
+        "g_band_missing_or_period_mismatch": 1
+      },
+      "sha256": "704ca2a39f5ad24521cdce34f00e986fe2dec6e7313e9e00944ae0d9170c30c1",
+      "top_periods_days_rounded_5dp": [
+        [
+          "0.52597",
+          1
+        ]
+      ],
+      "wilson_95": [
+        0.0015638760684392287,
+        0.0484308679175844
+      ]
+    }
+  },
+  "rate_ratio_target_over_control": 120.30703244067058,
+  "registry_sha256": "708129ecd60804a85e9c80779831a86741874003904e48e6a8a7ec06f9186944",
+  "target_pooled": {
+    "eligible": 1531,
+    "flag_rate": 0.8236446766819072,
+    "flagged": 1261,
+    "wilson_95": [
+      0.8037505270288761,
+      0.8419187662422618
+    ]
+  },
+  "unique_flagged_lightcurve_ids_across_target_and_control_patches": 1276
+}
