@@ -72,4 +72,6 @@ What happened, in order, with the commit and the study or record that carry it. 
 
 | 2026-12-06 | Exploratory p512 searched 12 eligible curves in Npix 4341; no threshold flags, cumulative total 57,146 searches; registry has 512 completed patches | `09b1bec` (plan), `28f9013` (result) | `studies/2026-12-05-hats-n5-4341-p512/` |
 
+| 2026-12-06 | Exploratory p513 searched 5 eligible curves in Npix 1902; one raw flag (`ZTFDR-841206200007091`, 7.268575 d) was rejected for missing/mismatched clean g-band periodicity; cumulative total 57,151 searches and 513 completed patches | `4872a52` (plan), `7dc709f` (result) | `studies/2026-12-05-hats-n5-1902-p513/` |
+
 Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.
