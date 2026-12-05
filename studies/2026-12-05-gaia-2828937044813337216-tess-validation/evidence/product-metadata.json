@@ -1,0 +1,36 @@
+{
+  "source": "MAST TESSCut SPOC FFI 11x11 cutouts",
+  "header_only_review": true,
+  "flux_values_inspected": false,
+  "sectors": [
+    {
+      "sector": 56,
+      "camera": 1,
+      "ccd": 2,
+      "btjd_start": 2825.257427726077,
+      "btjd_stop": 2853.143606537244,
+      "timestep_days": 0.002314814814815,
+      "timestep_seconds": 200.0,
+      "cadence_rows_in_header": 11775,
+      "target_pixel_zero_based": [5.1595, 5.9516],
+      "nearest_pixel_offset_pixels": 0.174,
+      "target_inside_planned_central_3x3": true
+    },
+    {
+      "sector": 83,
+      "camera": 1,
+      "ccd": 2,
+      "btjd_start": 3559.427023253668,
+      "btjd_stop": 3584.380385302537,
+      "timestep_days": 0.0023148148148148,
+      "timestep_seconds": 200.0,
+      "cadence_rows_in_header": 10505,
+      "target_pixel_zero_based": [5.871, 5.7888],
+      "nearest_pixel_offset_pixels": 0.247,
+      "target_inside_planned_central_3x3": true
+    }
+  ],
+  "per_sector_baseline_days": {"56": 27.886178811167, "83": 24.953362048869},
+  "period_cycles_per_sector": {"56": 17.171, "83": 15.367},
+  "header_note": "The cutout primary headers carry TICID=null and TESSMAG=0 placeholder values; target TIC photometry comes from the separate TIC cone response."
+}

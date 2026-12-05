@@ -1,0 +1,28 @@
+{
+  "queries": [
+    {
+      "source": "MAST TIC",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "service": "Mast.Catalogs.Filtered.Tic.Position.Rows",
+      "parameters": {"ra": 344.4611745505937, "dec": 16.55432276507111, "radius_deg": 0.001388888888888889, "columns": "*", "filters": []},
+      "retrieved_at": "2026-12-05T05:24:47.501185+00:00",
+      "http_status": 200,
+      "api_status": "COMPLETE",
+      "response_sha256": "f8145b7090dc784f41f9c6967b9619c39ec1952cae0f9e4f8ae284233e14c6fc",
+      "match": {"tic_id": 217380286, "gaia_dr3_id": "2828937044813337216", "ra_deg": 344.461176070927, "dec_deg": 16.5543228325887, "tmag": 14.5834, "contamination_ratio": 0.000309274823, "separation_arcsec_approx": 0.0052}
+    },
+    {
+      "source": "MAST TESSCut sector metadata",
+      "endpoint": "https://mast.stsci.edu/tesscut/api/v0.1/sector",
+      "parameters": {"ra": 344.4611745505937, "dec": 16.55432276507111},
+      "retrieved_at": "2026-12-05T05:22:17.482991+00:00",
+      "http_status": 200,
+      "response_sha256": "929ea85534768ca115f0eec6e7d22d44dfd6ae481f2dfeedd4de2d4992f17c0c",
+      "sectors": [
+        {"sector": 56, "camera": 1, "ccd": 2},
+        {"sector": 83, "camera": 1, "ccd": 2}
+      ]
+    }
+  ],
+  "interpretation": "Position, TIC identity, and two sector footprints are supported by successful metadata responses. No light curve or flux data is included in this file."
+}
