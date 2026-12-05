@@ -1,0 +1,9 @@
+# TESS target-list membership check: Gaia DR3 `2829307099195717504`
+
+- **Date:** 2026-12-05.
+- **Status:** Exploratory metadata-only alternate to the failed MAST TIC cone request in `studies/2026-12-05-gaia-2829307099195717504-tic-feasibility/`. That MAST request returned HTTP 500 and will not be retried.
+- **Question:** Was the target selected for 2-minute or 20-second TESS cadence in the only two sectors that TESSCut found at its position (56 and 83)? If present, what TIC identifier, coordinates, and TESS magnitude does the official target list report?
+- **Source and scope:** Use only the official TESS Science Office target-list CSV files linked from `https://tess.mit.edu/observations/target-lists/` for sectors 56 and 83: all-target 2-minute and 20-second lists (four files total). Search by angular separation from the fixed position `(344.67254593°, +17.70355166°)`; report the nearest row within 15 arcsec, if any. Do not query other sectors or retrieve flux/pixel products.
+- **Decision rule:** A positional match can establish whether a cadence-specific target product may exist and provide its catalogued TESS magnitude. No match means only that the target was not on these cadence target lists; it does not mean the TESS FFI does not cover it. Any decision to obtain FFI/TESSCut time-series data requires a separate pre-analysis plan.
+- **Limits:** No variability conclusion, independent support, novelty conclusion, candidate-state change, or registration change follows from this list check. Preserve the MAST API failure and the prior TESSCut sector response as separate evidence.
+- **Reproducibility and resources:** Record each official file URL, retrieval time, HTTP status, byte count and SHA-256; save only matching rows and provenance. Use bounded memory/CPU during retrieval and parsing. Do not save complete target lists in the repository.
