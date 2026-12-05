@@ -1,0 +1,3 @@
+# Supplemental diagnostic implementation deviation
+
+The first supplemental execution read the predeclared Parquet partition and fixed object IDs, then stopped while filtering epochs. The nested `lightcurve.hmjd` and `lightcurve.catflags` values are arrays within each Parquet row; the runner initially treated them as scalars. No timestamp-window statistic was written. The runner now zips the two nested arrays and applies the already committed epoch mask. The fixed IDs, partitions, fields, frequencies, and statistic in `window-diagnostics-plan.md` are unchanged. Since these sources and pilot outcomes were previously inspected, this remains retrospective exploratory work.

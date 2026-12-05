@@ -43,8 +43,12 @@ def clean_times(path: Path, objectid: int) -> np.ndarray:
         f"WHERE filterid=2 AND objectid={objectid}"
     ).fetchall()
     con.close()
-    times = [float(t) for t, flag in rows if t is not None and flag is not None
-             and int(flag) == 0 and math.isfinite(float(t)) and float(t) < 61041.0]
+    times = []
+    for time_values, flag_values in rows:
+        for t, flag in zip(time_values, flag_values):
+            if (t is not None and flag is not None and int(flag) == 0
+                    and math.isfinite(float(t)) and float(t) < 61041.0):
+                times.append(float(t))
     return np.asarray(times, dtype=float)
 
 
