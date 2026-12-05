@@ -1,0 +1,68 @@
+{
+  "cutout_fits_member": "tess-s0019-1-2_71.270584_43.640091_11x11_astrocut.fits",
+  "detrending": {
+    "gap_split_days": 0.5,
+    "median_cadence_days": 0.02081298828125,
+    "method": "second-order Savitzky-Golay per time segment",
+    "nominal_window_days": 5.0,
+    "window_samples_odd": 239
+  },
+  "fixed_aperture": {
+    "background": "median per-pixel flux on outer one-pixel border; subtract 9x",
+    "quality_rule": "QUALITY == 0 and finite time, aperture flux, aperture error",
+    "shape": "3x3 square",
+    "target_pixel_xy_zero_based_float": [
+      5.039579483754945,
+      5.3510071694966745
+    ],
+    "target_pixel_xy_zero_based_nearest": [
+      5,
+      5
+    ],
+    "wcs_system": "ICRS"
+  },
+  "interpretation_limit": "A period recovery is survey-level recurrence; TESS pixels do not prove Gaia-source attribution.",
+  "observation": {
+    "analysis_cadences": 1124,
+    "baseline_days": 25.0413818359375,
+    "cadence_days_header": 0.02083333395421505,
+    "excluded_short_segment_cadences": 0,
+    "quality_zero_finite_cadences": 1124,
+    "raw_cadences": 1155,
+    "segment_good_cadences": [
+      569,
+      555
+    ],
+    "tstart_btjd": 1816.088915026444,
+    "tstop_btjd": 1841.151107246809
+  },
+  "period_search": {
+    "fap_interpreted": false,
+    "method": "Astropy generalized Lomb-Scargle, standard normalization",
+    "period_range_days": [
+      0.1,
+      10.0
+    ],
+    "reference_period_days": 0.740463,
+    "samples_per_peak": 5,
+    "strongest_full_range_peak": {
+      "period_days": 0.46455397822423744,
+      "power": 0.00805729893418286,
+      "sinusoid_peak_to_peak_fraction": 0.894815778701973
+    },
+    "strongest_peak_in_target_interval": {
+      "period_days": 0.7474116092381602,
+      "power": 0.0077449612355726255,
+      "sinusoid_peak_to_peak_fraction": 0.878812512415901
+    },
+    "target_interval_days": [
+      0.7256537399999999,
+      0.75527226
+    ]
+  },
+  "pre_registered_independent_recurrence": false,
+  "raw_zip_sha256": "1345f208b4ab20edfe3cf5ff728a505dcbe8e937ea462e608b30bab2c9bc52bb",
+  "sector": 19,
+  "target": "Gaia DR3 204779784365334528",
+  "ztf_object_id": "ZTFDR-702215100018559"
+}

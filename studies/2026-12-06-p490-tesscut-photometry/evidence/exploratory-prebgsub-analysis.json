@@ -1,0 +1,53 @@
+{
+  "analysis_cadences": 1124,
+  "aperture": {
+    "aperture_flux_p05_p95": [
+      1776.2247406005858,
+      2118.8121055603024
+    ],
+    "background_operation": "none; FLUX is already background-subtracted",
+    "median_aperture_flux": 1791.370994567871,
+    "shape": "3x3 square",
+    "target_xy_zero_based_float": [
+      5.039579483754945,
+      5.3510071694966745
+    ],
+    "target_xy_zero_based_nearest": [
+      5,
+      5
+    ]
+  },
+  "backapp": 0.0,
+  "baseline_days": 25.0413818359375,
+  "candidate_state_changed": false,
+  "false_alarm_probability_interpreted": false,
+  "flux_bkg_zero_fraction": 1.0,
+  "interpretation": "Exploratory sector-only result; does not validate source attribution, novelty or registration.",
+  "median_cadence_days": 0.02081298828125,
+  "period_range_days": [
+    0.1,
+    10.0
+  ],
+  "quality_zero_finite_cadences": 1124,
+  "raw_zip_sha256": "1345f208b4ab20edfe3cf5ff728a505dcbe8e937ea462e608b30bab2c9bc52bb",
+  "savgol_window_samples": 239,
+  "sector": 19,
+  "segment_good_cadences": [
+    569,
+    555
+  ],
+  "status": "exploratory_post_data_reanalysis",
+  "strongest_full_range_peak": {
+    "period_days": 3.250380670645817,
+    "power": 0.09823900421051067
+  },
+  "strongest_peak_in_target_interval": {
+    "period_days": 0.7385936696085981,
+    "power": 0.01889701581559023
+  },
+  "target": "Gaia DR3 204779784365334528",
+  "target_period_interval_days": [
+    0.7256537399999999,
+    0.75527226
+  ]
+}
