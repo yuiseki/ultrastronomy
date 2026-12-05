@@ -1,0 +1,9 @@
+# Exploratory parser correction for TESS target-list lookup
+
+- **Date:** 2026-12-05.
+- **Status:** Exploratory. The first lookup already retrieved and read the four sector target-list responses, but the parser treated a leading `#` line as the CSV header and produced no matches. The response bodies were not retained. This follow-up cannot be treated as a preregistered or independent test.
+- **Question:** Can the already-selected four official TESS target-list files (sectors 56 and 83, all-target 2-minute and 20-second CSVs) be parsed while skipping leading comments and identifying the declared RA/Dec columns, so a 15-arcsec positional match can be tested?
+- **Request scope:** One final retrieval of those same four exact URLs listed in the first plan. Record their new response hashes and statuses alongside the first-attempt hashes. If a file still fails to parse, record that file as unresolved and make no further request. Do not query any additional sectors or services.
+- **Parsing rule:** Treat blank and leading `#` lines as comments. Detect a single header row containing a right-ascension and declination field, then parse the remaining comma-delimited rows. If no such header is found, stop for that file. Use the same fixed target coordinate and 15-arcsec match radius from the first plan; do not change either after looking at the target-list data.
+- **Limits:** This is only cadence-target metadata. It cannot establish a variable signal, independent support, or novelty and cannot change any candidate state. No light curve, pixel cutout, or other TESS data may be requested in this study.
+- **Resource and handling:** Use the existing 20 MB per-file limit and resource-constrained execution. Keep the complete target-list responses out of Git; save only matched rows, provenance, hashes, and parse status.
