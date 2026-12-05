@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import signal
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -22,6 +24,10 @@ PARAMS = {
 }
 MAX_BYTES = 128 * 1024 * 1024
 TIMEOUT_SECONDS = 120
+
+
+def _raise_timeout(_signum: int, _frame: object) -> None:
+    raise TimeoutError("wall-clock request budget exceeded")
 
 
 def main() -> int:
@@ -44,6 +50,9 @@ def main() -> int:
         "error_kind": None,
     }
     request = urllib.request.Request(url, headers={"User-Agent": "ultrastronomy/1"})
+    started = time.monotonic()
+    previous_handler = signal.signal(signal.SIGALRM, _raise_timeout)
+    signal.setitimer(signal.ITIMER_REAL, TIMEOUT_SECONDS)
     try:
         with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
             record["http_status"] = response.status
@@ -75,6 +84,10 @@ def main() -> int:
         record["error_kind"] = "timeout"
     except Exception as error:  # noqa: BLE001
         record["error_kind"] = type(error).__name__
+    finally:
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        signal.signal(signal.SIGALRM, previous_handler)
+        record["elapsed_seconds"] = round(time.monotonic() - started, 3)
 
     EVIDENCE.parent.mkdir(parents=True, exist_ok=True)
     EVIDENCE.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")

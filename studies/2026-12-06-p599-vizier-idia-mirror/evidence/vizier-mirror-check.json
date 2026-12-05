@@ -1,0 +1,23 @@
+{
+  "study": "2026-12-06-p599-vizier-idia-mirror",
+  "target": "ZTFDR-841207100005896",
+  "endpoint": "https://vizier.idia.ac.za/viz-bin/votable",
+  "query_parameters": {
+    "-c": "145.1585388+68.5988312",
+    "-c.rs": "5.0",
+    "-out.max": "3",
+    "-out.add": "_r"
+  },
+  "attempts": 1,
+  "planned_wall_timeout_seconds": 120,
+  "observed_process_elapsed_seconds_before_interrupt": 263,
+  "outcome": "locally_interrupted_after_budget_exceeded",
+  "http_status": null,
+  "response_bytes": null,
+  "response_sha256": null,
+  "votable_valid": false,
+  "query_status_values": [],
+  "complete": false,
+  "reason": "The client was still blocked while reading the chunked response after more than the planned 120-second wall budget. It was interrupted locally. The response body was not retained, and its status, size, hash, and query completion could not be measured.",
+  "retry_performed": false
+}
