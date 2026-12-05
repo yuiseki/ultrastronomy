@@ -1,0 +1,10 @@
+# VizieR TAP schema inventory feasibility check
+
+- Date: 2026-12-05 UTC.
+- Mode: exploratory service-method feasibility check; this is not a novelty search and cannot change any candidate status.
+- Question: can the documented TAPVizieR interface return a complete, bounded inventory of tables with coordinate-like columns after the ASU metadata route returned HTTP 500 and the current UI metadata routes returned HTTP 404?
+- Service: the documented public TAPVizieR synchronous endpoint, one POST query to `TAP_SCHEMA.columns`; no target coordinates, object identifiers, source rows, or candidate-specific data are sent.
+- Request budget and stop rule: one metadata request, 60-second timeout, no retry or mirror fallback. Stop on HTTP error, TAP error, malformed/incomplete VOTable, overflow/truncation, or timeout. Do not use this metadata result as a completed catalogue search.
+- Query: return only table and column identifiers whose column names look like right-ascension or declination coordinates, with a fixed row cap. Parse locally to count distinct tables that expose both coordinate-like columns. Do not store response bodies, table/column identifiers, or derived catalogue inventory in Git; store only endpoint, query hash, retrieval time, HTTP/TAP completion indicators, byte count, response SHA-256, and aggregate counts. Any raw response, if needed for parsing, stays under the user's cache outside the repository and is deleted after the aggregate is recorded.
+- Interpretation: success establishes only that TAPVizieR can provide schema metadata and an approximate bound on a future per-table query workload. It does not establish that every catalogue/table is represented, that a source query can be completed, or that a candidate is absent. A later candidate-specific TAP query requires its own committed plan, an explicit completeness rule, and a separate bounded request budget.
+- Data conditions: no astrophysical data are requested. The VizieR metadata reuse restriction recorded in `docs/data-terms.md` is respected by retaining aggregates and a response hash only.
