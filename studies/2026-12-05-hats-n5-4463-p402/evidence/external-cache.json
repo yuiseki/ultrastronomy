@@ -1,0 +1,18 @@
+{
+  "vsx60:450205200005124": {
+    "ok": true,
+    "status": 200,
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=28.718346&dec=4.013468&radius=0.016667&format=json",
+    "checked_at": "2026-12-05T07:20:15Z",
+    "body": "{\"VSXObjects\":{\"VSXObject\":[{\"Name\":\"Gaia DR3 2512723956000535040\",\"RA2000\":\"28.71835\",\"Declination2000\":\"4.01346\",\"ProperMotionRA\":\"-0.8150\",\"ProperMotionDec\":\"-3.4270\",\"VariabilityType\":\"RS\",\"MaxMag\":\"15.83 G\",\"MinMag\":\"15.91 G\",\"SpectralType\":\"K\",\"Discoverer\":\"Gaia collaboration\",\"Category\":\"Variable\",\"OID\":\"2759497\",\"Constellation\":\"Psc\"}]}}",
+    "error": null
+  },
+  "ps1mean:450205200005124": {
+    "ok": true,
+    "status": 200,
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.json?ra=28.718346&dec=4.013468&radius=0.001&columns=[objID,nDetections,gMeanPSFMag,rMeanPSFMag,iMeanPSFMag]",
+    "checked_at": "2026-12-05T07:20:16Z",
+    "body": "{ \"info\" :[{\"name\": \"objID\", \"type\": \"INTEGER\"}, {\"name\": \"nDetections\", \"type\": \"INTEGER\"}, {\"name\": \"gMeanPSFMag\", \"type\": \"DOUBLE\"}, {\"name\": \"rMeanPSFMag\", \"type\": \"DOUBLE\"}, {\"name\": \"iMeanPSFMag\", \"type\": \"DOUBLE\"}], \"data\":[[112810287183086626, 69, 16.86870002746582, 15.928000450134277, 15.390199661254883]]}",
+    "error": null
+  }
+}
