@@ -1,0 +1,46 @@
+{
+  "coordinates_deg_j2000": {
+    "dec": 43.6400909,
+    "ra": 71.2705841
+  },
+  "endpoint": "https://mast.stsci.edu/tesscut/api/v0.1/sector",
+  "http_status": 200,
+  "parse_status": "ok",
+  "queried_at_utc": "2026-12-05T16:36:52.183361+00:00",
+  "query_parameters": {
+    "dec": "43.6400909",
+    "ra": "71.2705841"
+  },
+  "response_bytes": 297,
+  "response_sha256": "0d5bc5b51c5d74593783c7e376a17ad9d59344175e2c4bcc4cac7cd5c5aa85fc",
+  "retry_count": 0,
+  "sectors": [
+    {
+      "camera": "1",
+      "ccd": "2",
+      "sector": "0019",
+      "sectorName": "tess-s0019-1-2"
+    },
+    {
+      "camera": "1",
+      "ccd": "2",
+      "sector": "0059",
+      "sectorName": "tess-s0059-1-2"
+    },
+    {
+      "camera": "1",
+      "ccd": "2",
+      "sector": "0073",
+      "sectorName": "tess-s0073-1-2"
+    },
+    {
+      "camera": "1",
+      "ccd": "1",
+      "sector": "0086",
+      "sectorName": "tess-s0086-1-1"
+    }
+  ],
+  "target": "Gaia DR3 204779784365334528",
+  "tic_id": 391490272,
+  "timeout_seconds": 30
+}
