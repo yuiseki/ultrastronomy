@@ -1,0 +1,64 @@
+{
+  "plan": "studies/2026-12-06-yield-followup-p613-p621/plan.md",
+  "registry_sha256": "1e1801aad097a1098ebe82303e2e074953e1d5a793a0f00d1b413e11fac250e3",
+  "registry_patch_count": 621,
+  "registry_cumulative_n_searched": 58331,
+  "fixed_registry_indices": [
+    613,
+    621
+  ],
+  "aggregate": {
+    "patches": 9,
+    "eligible_searches": 90,
+    "raw_threshold_flags": 0,
+    "recorded_rejections": 0,
+    "post_triage_candidate_records": 0,
+    "recorded_surviving_ids": 0,
+    "runtime_recorded_patches": 9,
+    "runtime_coverage": 1.0,
+    "recorded_compute_seconds": 309.67,
+    "eligible_searches_per_recorded_compute_hour": 1046.2750670068137,
+    "candidate_records_per_recorded_compute_hour": 0.0
+  },
+  "partitions": [
+    {
+      "partition": [
+        5,
+        0,
+        1902
+      ],
+      "patches": 6,
+      "eligible_searches": 64,
+      "raw_threshold_flags": 0,
+      "recorded_rejections": 0,
+      "post_triage_candidate_records": 0,
+      "recorded_surviving_ids": 0,
+      "runtime_recorded_patches": 6,
+      "runtime_coverage": 1.0,
+      "recorded_compute_seconds": 301.94,
+      "eligible_searches_per_recorded_compute_hour": 763.0655097039147,
+      "candidate_records_per_recorded_compute_hour": 0.0
+    },
+    {
+      "partition": [
+        5,
+        0,
+        4341
+      ],
+      "patches": 3,
+      "eligible_searches": 26,
+      "raw_threshold_flags": 0,
+      "recorded_rejections": 0,
+      "post_triage_candidate_records": 0,
+      "recorded_surviving_ids": 0,
+      "runtime_recorded_patches": 3,
+      "runtime_coverage": 1.0,
+      "recorded_compute_seconds": 7.73,
+      "eligible_searches_per_recorded_compute_hour": 12108.667529107373,
+      "candidate_records_per_recorded_compute_hour": 0.0
+    }
+  ],
+  "unique_source_count": "not recorded; not inferred from light-curve search counts",
+  "external_api_requests_and_wait_time": "not available from the registry; not zero",
+  "selection_note": "retrospective slice selected after its zero-flag outcome was visible"
+}
