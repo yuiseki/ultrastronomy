@@ -95,7 +95,12 @@ def _keep_activity(note: str) -> None:
 
 def _template_text() -> str:
     # Read the frozen template from Git, never from a possibly modified worktree copy.
-    return git("show", f"HEAD:{TEMPLATE}")
+    text = git("show", f"HEAD:{TEMPLATE}")
+    from ultrastronomy.vizier_response import patch_discovery_template
+    try:
+        return patch_discovery_template(text)
+    except ValueError as exc:
+        raise RuntimeError(str(exc)) from exc
 
 
 def _write_state(patch_id: str, **values: Any) -> None:

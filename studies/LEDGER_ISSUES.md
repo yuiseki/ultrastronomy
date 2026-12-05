@@ -17,6 +17,7 @@ Found in the audit of 2026-12-02. Each issue stays here until a commit closes it
 9. HATS studies import `duckdb`, which is not a declared dependency in `pyproject.toml`. A fresh checkout cannot rerun them without installing it.
 10. HQ-002 and HQ-004 have only summary rows in `HUMAN_QUEUE.md`, no item sections with the values a person would need.
 11. Some studies commit cached responses of external services (`evidence/external-cache.json`, up to about 4 MB, from VizieR, SIMBAD and others) and archival image cutouts (`plots/finding-chart-archival.png`, about 2 MB). `CONTRIBUTING.md` says no raw survey data in the repository. Whether these are within that rule, and within each service's terms for redistribution, has not been checked. Not removed: they are part of the records as committed.
+12. p520 recorded `not_found_in_searched_catalogues` although its cached unrestricted VizieR response had HTTP 200 plus `QUERY_STATUS=OVERFLOW` and a nested `QUERY_STATUS=ERROR`. The old parser checked only the first status for `ERROR`, so the novelty gate was falsely passed. The committed p520 history is preserved; its novelty status is unsupported and remains unresolved. New patch templates now require every query status to be `OK`, but no targeted novelty recheck has yet been completed. See `studies/2026-12-06-p520-vizier-audit/`.
 
 ## Repaired on 2026-12-02 (alignment with recorded evidence)
 
