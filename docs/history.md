@@ -136,3 +136,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | One planned metadata-only asynchronous TAPVizieR job-creation request ended with `URLError` before receiving an HTTP response; no query ran and novelty stayed unchanged | `76f7ab2` (plan), result in this study | `studies/2026-12-06-vizier-tap-async-schema-pilot/` |
 
 | 2026-12-06 | Retrospective registry audit summarized 540 patches / 57,453 searches and descriptive post-triage yield by partition; Npix 7832 ranked highest in candidate records per recorded compute hour, with strong selection-bias limits | `fd62ccd` (plan), result in this study | `studies/2026-12-06-exploration-yield-audit/` |
+
+| 2026-12-06 | p541 searched 1 eligible curve in Npix 1902 and produced no threshold flags; cumulative total 57,454 searches and 541 patches | `f8120d1` (plan), `9598da2` (result) | `studies/2026-12-05-hats-n5-1902-p541/` |
