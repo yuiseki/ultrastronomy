@@ -1,0 +1,21 @@
+{
+  "target_gaia_dr3": "2512639538418479616",
+  "coordinates_deg": {
+    "ra": 28.9827328,
+    "dec": 3.4770718
+  },
+  "radius_arcsec": 5.0,
+  "requested_url": "https://vizier.cds.unistra.fr/cgi-bin/VizieR?-c=28.9827328%2B3.4770718&-c.rs=5.0&-meta.max=10000&-out.max=0&-mime=votable&-meta",
+  "final_url": "https://vizier.cds.unistra.fr/cgi-bin/VizieR?-c=28.9827328%2B3.4770718&-c.rs=5.0&-meta.max=10000&-out.max=0&-mime=votable&-meta",
+  "started_at": "2026-12-05T08:37:57Z",
+  "finished_at": "2026-12-05T08:37:58Z",
+  "http_status": 404,
+  "captured_body_bytes": 4245,
+  "response_body_sha256": "10b6025426e910d150fa54bee993054e3198ce86a769bc77f7b692d68ce002a1",
+  "response_body_saved_outside_git": true,
+  "response_summary": "Generic HTML service page: '404 — This page is currently unavailable.'",
+  "votable_query_status": [],
+  "table_count": 0,
+  "inventory_stage_complete": false,
+  "novelty_state_unchanged": "insufficiently_checked"
+}
