@@ -1,0 +1,12 @@
+{
+  "operation": "anonymous S3 HeadObject metadata request",
+  "bucket": "ipac-irsa-ztf",
+  "region_requested": "us-west-2",
+  "key": "ztf/enhanced/dr24/lc/dataset/Norder=5/Dir=0/Npix=4341/part0.snappy.parquet",
+  "request_count": 1,
+  "http_result": "404 Not Found",
+  "data_bytes_transferred": 0,
+  "interpretation": "The requested key was not present; no conclusion about the catalog data or sky coverage. The region's Norder=5 Npix=4341 appears in the already-local partition_info.csv metadata with 266765 rows.",
+  "corrective_evidence": "IRSA cloud access documentation identifies ztf/enhanced/dr24/lc/hats as the DR24 Lightcurves HATS prefix; the failed key omitted the HATS collection path.",
+  "official_reference": "https://irsa.ipac.caltech.edu/cloud_access/index.html"
+}
