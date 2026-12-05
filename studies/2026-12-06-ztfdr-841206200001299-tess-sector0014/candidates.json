@@ -36,6 +36,17 @@
             "source": "studies/2026-12-05-hats-n5-1902-p574/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
           }
         ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-05T20:51:46Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-ztfdr-841206200001299-tess-sector0014/report.md: Sector 14 full-range period and pixel-localization criteria failed; sensitivity and source attribution remain unresolved"
+          }
+        ]
       }
     ]
   }
