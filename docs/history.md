@@ -87,6 +87,7 @@ What happened, in order, with the commit and the study or record that carry it. 
 | 2026-12-06 | Exploratory p519 searched 18 eligible curves in Npix 1902; no threshold flags, cumulative total 57,220 searches; registry has 519 completed patches | `93fa785` (plan), `8a2ced3` (result) | `studies/2026-12-05-hats-n5-1902-p519/` |
 
 | 2026-12-06 | Exploratory p520 searched 15 eligible curves in Npix 1902; one unresolved ZTF two-band signal, cumulative total 57,235 searches and 520 completed patches | `1c54d6d` (plan), `ae2576b` (result) | `studies/2026-12-05-hats-n5-1902-p520/` |
+| 2026-12-06 | Exploratory p521 searched 4 eligible curves in Npix 4341; no threshold flags, cumulative total 57,239 searches and 521 completed patches | `a210bc8` (plan), `f35a708` (result) | `studies/2026-12-05-hats-n5-4341-p521/` |
 | 2026-12-06 | Post-hoc p520 VizieR audit found OVERFLOW and nested ERROR despite HTTP 200; the old novelty-completion check was unsound, and future generated patch scripts now reject those statuses | `9c10d31` | `studies/2026-12-06-p520-vizier-audit/`, `src/ultrastronomy/vizier_response.py` |
 
 Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.
