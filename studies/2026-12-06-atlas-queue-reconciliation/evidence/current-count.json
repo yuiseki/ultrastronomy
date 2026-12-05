@@ -1,0 +1,38 @@
+{
+  "formerly_queued_now_validated": [
+    {
+      "current_verdict": "independently_supported",
+      "gaia_dr3_id": "2828937044813337216",
+      "ztf_id": "ZTFDR-598204100004979"
+    },
+    {
+      "current_verdict": "unresolved",
+      "gaia_dr3_id": "2829307099195717504",
+      "ztf_id": "ZTFDR-598208400012345"
+    }
+  ],
+  "historical_prevalidation_snapshot": "studies/2026-12-05-reliability-followup/evidence/atlas-queue-count.json",
+  "priority_crosswalk_counts": {
+    "independently_supported": 5,
+    "no_atlas_task": 2,
+    "unresolved": 4
+  },
+  "priority_ids_without_atlas_task": [
+    "ZTFDR-482203300018724",
+    "ZTFDR-841207100003497"
+  ],
+  "queue_status_counts": {
+    "validated": 10
+  },
+  "queue_total": 10,
+  "recorded_at": "2026-12-05T16:24:47.019961+00:00",
+  "registry_novelty_priority_id_count": 11,
+  "registry_source": "studies/exploration-registry.json",
+  "registry_source_sha256": "1b2a0c1364722a649cb8d72dfef3b2108219a5529d7310a082352ac8629b4242",
+  "source": "studies/atlas-job-queue.json",
+  "source_sha256": "78335a18a7a00404676c43915c64a2a5ab3b90b86fafe04435c781b9eb5eca6e",
+  "validated_verdict_counts": {
+    "independently_supported": 6,
+    "unresolved": 4
+  }
+}
