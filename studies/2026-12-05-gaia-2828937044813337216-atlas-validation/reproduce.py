@@ -259,8 +259,8 @@ def main() -> int:
     raw_bytes = ATLAS_FILE.read_bytes()
     file_sha = hashlib.sha256(raw_bytes).hexdigest()
     raw_rows = parse_atlas(ATLAS_FILE)
-    analysis_cutoff_mjd = float("inf")
-    all_rows = [r for r in raw_rows if r["mjd"] <= analysis_cutoff_mjd]
+    analysis_cutoff_mjd = None  # analyse every row returned by this completed task
+    all_rows = raw_rows if analysis_cutoff_mjd is None else [r for r in raw_rows if r["mjd"] <= analysis_cutoff_mjd]
 
     # 1. Input manifest
     manifest = {

@@ -1,0 +1,20 @@
+{
+  "reproduction_script": "studies/2026-12-05-reliability-followup/reproduce_ztf_atlas_amplitudes.py",
+  "dataset": "ZTF DR24 HATS",
+  "partition_relative_path": "lc/dataset/Norder=5/Dir=0/Npix=5025/part0.snappy.parquet",
+  "selection": "filterid=2, catflags=0, hmjd<61041, same object IDs as pre-registered ATLAS plans",
+  "targets": {
+    "598208400012345": {
+      "gaia_dr3": "2829307099195717504",
+      "ztf_objectid": 598208400012345,
+      "period_d": 48.764953,
+      "n_clean_r": 703,
+      "median_mag": 16.515544891357422,
+      "p05_mag": 16.479037475585937,
+      "p95_mag": 16.54750461578369,
+      "p95_minus_p05_mag": 0.0684671401977539,
+      "max_minus_min_mag": 0.1850719451904297,
+      "weighted_two_harmonic_amplitude_at_period_mag": 0.02291851598618777
+    }
+  }
+}

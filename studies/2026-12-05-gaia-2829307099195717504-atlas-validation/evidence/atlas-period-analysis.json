@@ -1,0 +1,260 @@
+{
+  "computed_at": "2026-12-05T06:30:01Z",
+  "target_periods": {
+    "P": 48.764953,
+    "2P": 97.529906
+  },
+  "bands": {
+    "o": {
+      "n_clean": 2386,
+      "blind_periods2": {
+        "period": 1.328665,
+        "log10_fap": -14.016,
+        "n_points": 2386
+      },
+      "blind_match": "none",
+      "blind_periods2_5mad_clip": {
+        "period": 1.328834,
+        "log10_fap": -17.749,
+        "n_points": 2344
+      },
+      "blind_match_5mad_clip": "none",
+      "bootstrap_uncertainty": null,
+      "targeted_P_F1": {
+        "n_harmonics": 1,
+        "wrms_mag": 0.04267,
+        "chi2_const": 14470.48,
+        "chi2_model": 14427.8,
+        "delta_chi2": 42.68,
+        "dof": 2383,
+        "reduced_chi2": 6.054,
+        "model_amplitude_mag": 0.0066
+      },
+      "targeted_P_F2": {
+        "n_harmonics": 2,
+        "wrms_mag": 0.04266,
+        "chi2_const": 14470.48,
+        "chi2_model": 14419.63,
+        "delta_chi2": 50.84,
+        "dof": 2381,
+        "reduced_chi2": 6.056,
+        "model_amplitude_mag": 0.0075
+      },
+      "targeted_2P_F2": {
+        "n_harmonics": 2,
+        "wrms_mag": 0.04253,
+        "chi2_const": 14470.48,
+        "chi2_model": 14327.28,
+        "delta_chi2": 143.2,
+        "dof": 2381,
+        "reduced_chi2": 6.017,
+        "model_amplitude_mag": 0.0145
+      },
+      "binned_amplitude_at_P_mag": 0.018,
+      "seasonal": [
+        {
+          "year": 2017,
+          "n": 258,
+          "f1_amp_mag": 0.0272,
+          "f1_delta_chi2": 106.94,
+          "blind_p": 0.569488,
+          "blind_fap": -3.484
+        },
+        {
+          "year": 2018,
+          "n": 255,
+          "f1_amp_mag": 0.0127,
+          "f1_delta_chi2": 15.68,
+          "blind_p": 3.95124,
+          "blind_fap": -3.955
+        },
+        {
+          "year": 2019,
+          "n": 183,
+          "f1_amp_mag": 0.0129,
+          "f1_delta_chi2": 11.93,
+          "blind_p": 0.103286,
+          "blind_fap": -1.553
+        },
+        {
+          "year": 2020,
+          "n": 137,
+          "f1_amp_mag": 0.0391,
+          "f1_delta_chi2": 75.3,
+          "blind_p": 0.367828,
+          "blind_fap": -0.108
+        },
+        {
+          "year": 2021,
+          "n": 130,
+          "f1_amp_mag": 0.0203,
+          "f1_delta_chi2": 24.73,
+          "blind_p": 0.800098,
+          "blind_fap": -1.203
+        },
+        {
+          "year": 2022,
+          "n": 355,
+          "f1_amp_mag": 0.0226,
+          "f1_delta_chi2": 82.01,
+          "blind_p": 0.177439,
+          "blind_fap": -0.964
+        },
+        {
+          "year": 2023,
+          "n": 217,
+          "f1_amp_mag": 0.0188,
+          "f1_delta_chi2": 21.67,
+          "blind_p": 0.307347,
+          "blind_fap": -1.106
+        },
+        {
+          "year": 2024,
+          "n": 391,
+          "f1_amp_mag": 0.0119,
+          "f1_delta_chi2": 20.73,
+          "blind_p": 0.239901,
+          "blind_fap": -2.393
+        },
+        {
+          "year": 2025,
+          "n": 295,
+          "f1_amp_mag": 0.0172,
+          "f1_delta_chi2": 34.51,
+          "blind_p": 0.411825,
+          "blind_fap": -0.9
+        }
+      ]
+    },
+    "c": {
+      "n_clean": 986,
+      "blind_periods2": {
+        "period": 0.244632,
+        "log10_fap": -2.929,
+        "n_points": 986
+      },
+      "blind_match": "none",
+      "blind_periods2_5mad_clip": {
+        "period": 19.469551,
+        "log10_fap": -1.305,
+        "n_points": 961
+      },
+      "blind_match_5mad_clip": "none",
+      "bootstrap_uncertainty": null,
+      "targeted_P_F1": {
+        "n_harmonics": 1,
+        "wrms_mag": 0.06957,
+        "chi2_const": 5132.45,
+        "chi2_model": 5106.14,
+        "delta_chi2": 26.31,
+        "dof": 983,
+        "reduced_chi2": 5.194,
+        "model_amplitude_mag": 0.0143
+      },
+      "targeted_P_F2": {
+        "n_harmonics": 2,
+        "wrms_mag": 0.06948,
+        "chi2_const": 5132.45,
+        "chi2_model": 5092.02,
+        "delta_chi2": 40.44,
+        "dof": 981,
+        "reduced_chi2": 5.191,
+        "model_amplitude_mag": 0.0206
+      },
+      "targeted_2P_F2": {
+        "n_harmonics": 2,
+        "wrms_mag": 0.06949,
+        "chi2_const": 5132.45,
+        "chi2_model": 5094.59,
+        "delta_chi2": 37.86,
+        "dof": 981,
+        "reduced_chi2": 5.193,
+        "model_amplitude_mag": 0.0214
+      },
+      "binned_amplitude_at_P_mag": 0.0495,
+      "seasonal": [
+        {
+          "year": 2017,
+          "n": 30,
+          "f1_amp_mag": 0.0646,
+          "f1_delta_chi2": 3.06,
+          "blind_p": null,
+          "blind_fap": null
+        },
+        {
+          "year": 2018,
+          "n": 56,
+          "f1_amp_mag": 0.054,
+          "f1_delta_chi2": 12.91,
+          "blind_p": 0.129035,
+          "blind_fap": -0.001
+        },
+        {
+          "year": 2019,
+          "n": 71,
+          "f1_amp_mag": 0.0451,
+          "f1_delta_chi2": 23.66,
+          "blind_p": 2.295008,
+          "blind_fap": -0.275
+        },
+        {
+          "year": 2020,
+          "n": 86,
+          "f1_amp_mag": 0.0493,
+          "f1_delta_chi2": 28.77,
+          "blind_p": 0.832826,
+          "blind_fap": -0.0
+        },
+        {
+          "year": 2021,
+          "n": 55,
+          "f1_amp_mag": 0.0076,
+          "f1_delta_chi2": 0.48,
+          "blind_p": 1.290192,
+          "blind_fap": -0.575
+        },
+        {
+          "year": 2022,
+          "n": 147,
+          "f1_amp_mag": 0.0616,
+          "f1_delta_chi2": 73.05,
+          "blind_p": 1.466173,
+          "blind_fap": -1.548
+        },
+        {
+          "year": 2023,
+          "n": 185,
+          "f1_amp_mag": 0.0041,
+          "f1_delta_chi2": 0.43,
+          "blind_p": 0.226594,
+          "blind_fap": -0.101
+        },
+        {
+          "year": 2024,
+          "n": 84,
+          "f1_amp_mag": 0.0395,
+          "f1_delta_chi2": 11.77,
+          "blind_p": 0.108765,
+          "blind_fap": -0.457
+        },
+        {
+          "year": 2025,
+          "n": 107,
+          "f1_amp_mag": 0.0214,
+          "f1_delta_chi2": 6.83,
+          "blind_p": 0.151962,
+          "blind_fap": -0.784
+        }
+      ]
+    }
+  },
+  "combined_demeaned_co": {
+    "n_points": 3372,
+    "blind_periods2": {
+      "period": 0.57061,
+      "log10_fap": -9.117,
+      "n_points": 3372
+    },
+    "blind_match": "none"
+  }
+}

@@ -36,6 +36,18 @@
             "source": "studies/2026-12-05-hats-n5-5025-p251/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
           }
         ]
+      },
+      {
+        "state": "independently_supported",
+        "at": "2026-12-05T06:26:01Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "external",
+            "source": "ATLAS Forced Photometry Task 5445522 (sha256=9c30391f42701bf71aa2bc81ec36610035bcca8a6e2ae734ab5b9197a3daf784): o-band n=2187 blind={'period': 1.624109, 'log10_fap': -4.4, 'n_points': 2187} match=exact; c-band n=985 blind={'period': 0.146932, 'log10_fap': -3.036, 'n_points': 985} match=none.",
+            "url": "https://fallingstar-data.com/forcedphot/queue/5445522/"
+          }
+        ]
       }
     ]
   }

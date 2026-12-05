@@ -23,6 +23,7 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 | `HQ-003` | `Gaia DR3 4408522284236062592` (`ZTFDR-430213100004619`) | **`independently_supported`** | `insufficiently_checked`: the unrestricted VizieR all-catalogue search has not completed (`studies/2026-12-02-vizier-allcatalogue-recheck/`); no variability entry in VSX, SIMBAD, a 20-keyword sweep or 21 targeted tables; Arévalo+ 2026=`nonvar-star` | **Submitted to VSX by a person, awaiting moderation** (revid `853640`) — M2–M3 dwarf, `27.1"` isolated; 4-band blind recovery $P = 6.18186 \pm 0.00033\text{ d}$ (`0.22σ` ZTF *r* vs ATLAS *o*), synchronized 2018–2025 spot evolution (`ROT` / `BY:`) | **First slot (in use)** | `waiting_external` |
 | `HQ-002` | `Gaia DR3 4408609661049194368` (`ZTFDR-430213100003325`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 36 tables; Arévalo+ 2026=`nonvar-star`) | **VSX Submission Review (Runner-Up #2)** — Late-K dwarf, `17.4"` isolated; ZTF `r`/`g` + ATLAS Task `5424960` `o`/`c` all blindly recovered $P = 0.6637\text{ d}$ | **High (#2 Runner-Up)** | `pending_human` |
 | `HQ-004` | `Gaia DR3 4409349323138564352` (`ZTFDR-430212200004362`) | **`independently_supported`** | **Zero prior reports** (Not in VSX/SIMBAD/VizieR 38 tables; Arévalo+ 2026=`nonvar-star`) | **VSX Submission Review** — A/F star `Teff=7628 K`, `23.3"` isolated; ZTF `r`/`g` + ATLAS Task `5425223` `o` blindly recovered $P = 0.421182\text{ d}$, 5-MAD `log10FAP = -35.4` | **High (#3 Candidate)** | `pending_human` |
+| `HQ-005` | `Gaia DR3 2828937044813337216` (`ZTFDR-598204100004979`) | **`independently_supported`** | `not_found_in_searched_catalogues` in the p251 completed searches; `not_submitted` | **Scientific review before any VSX dossier** — ZTF $P=1.623919\text{ d}$ and ATLAS task `5445522` o-band blind $P=1.624109\text{ d}$; c-band ATLAS did not independently pass | **After current first-slot queue** | `pending_human` |
 | `HQ-001` | `Gaia DR3 4408556953212027520` (`ZTFDR-430213200005392`) | `independently_supported` | Not in VSX/SIMBAD; prior ML class in Arévalo+ 2026 (no period) | VSX submission review (first-slot selection **on hold** while prioritizing higher-novelty unreported candidates) | **Medium (On Hold)** | `on_hold` |
 
 ---
@@ -93,6 +94,16 @@ This file centralizes all tasks in `ultrastronomy` that **require human judgemen
 - **Required human action**: none until the slot is free. Then as HQ-002.
 - **Position (J2000)**: `238.693186, -1.225279`.
 - **Status**: `pending_human` (blocked by the slot).
+
+---
+
+### `HQ-005`: Scientific review for `Gaia DR3 2828937044813337216` (`ZTFDR-598204100004979`)
+
+- **Scientific state**: `independently_supported` under the frozen ATLAS plan. ZTF DR24 r has `P=1.623919 d`; ATLAS task `5445522` blindly recovered `1.624109 d` in o (`log10(FAP)=-4.400`, 2,187 clean points). ATLAS c did not pass the planned blind criterion. Full analysis: `studies/2026-12-05-gaia-2828937044813337216-atlas-validation/report.md`.
+- **Novelty**: p251 recorded no variability entry in its completed VSX, SIMBAD, targeted VizieR, and all-catalogue inventory checks (26 tables); this is scoped to those searches. External registration is `not_submitted`.
+- **Required human action**: review the ZTF and ATLAS light curves, the one-band ATLAS result, and source attribution/crowding before deciding whether to prepare a VSX dossier. The first-contributor submission slot remains in use by HQ-003; agents must not submit.
+- **Position (J2000)**: `344.461175, +16.554323`.
+- **Status**: `pending_human` (after the existing first-slot queue).
 
 ---
 

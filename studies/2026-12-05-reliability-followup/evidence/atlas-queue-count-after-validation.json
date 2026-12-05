@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-12-05T06:36:15.454834+00:00",
+  "source": "studies/atlas-job-queue.json",
+  "source_sha256": "78335a18a7a00404676c43915c64a2a5ab3b90b86fafe04435c781b9eb5eca6e",
+  "total_jobs": 10,
+  "queue_status_counts": {
+    "validated": 10
+  },
+  "validated_verdict_counts": {
+    "independently_supported": 6,
+    "unresolved": 4
+  }
+}
