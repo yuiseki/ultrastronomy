@@ -55,7 +55,10 @@ def gaia_rows(cache_path: Path) -> tuple[dict[str, float], dict[str, float], str
     g_col = names.get("gmag") or names.get("phot_g_mean_mag")
     sources = []
     for row in data:
-        source_id = int(row[source_col])
+        source_value = str(row[source_col]).strip()
+        if not source_value.isdecimal():
+            continue
+        source_id = int(source_value)
         gmag = float(row[g_col]) if g_col and row[g_col] is not np.ma.masked else None
         sources.append({"source_id": source_id, "distance_arcsec": float(row[distance_col]), "g_mag": gmag})
     target = next((s for s in sources if s["source_id"] == TARGET_GAIA), None)

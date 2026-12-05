@@ -1,0 +1,75 @@
+{
+  "study": "studies/2026-12-06-gaia-4281707018268524928-ztf-neighbor-attribution",
+  "completed_at_utc": "2026-12-05T19:12:18.487339+00:00",
+  "target_gaia": {
+    "source_id": 4281707018268524928,
+    "distance_arcsec": 0.094,
+    "g_mag": 15.771872,
+    "ra_deg": 285.8818665,
+    "dec_deg": 5.43013
+  },
+  "nearest_gaia_neighbour_within_10arcsec": {
+    "source_id": 4281707018265731072,
+    "distance_arcsec": 4.618,
+    "g_mag": 19.905422
+  },
+  "reported_previous_separation_arcsec": 4.618,
+  "cached_gaia_body_sha256": "0593b047711ced73a37dd1aa3fb3fe457d7ad8ce5450df586adfc7ee8983d08b",
+  "ztf_partition": "hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=7605/part0.snappy.parquet",
+  "search_radius_arcsec": 15.0,
+  "minimum_clean_epochs_per_band": 100,
+  "fixed_target_period_days": 0.312283,
+  "period_search": "frozen periods2.best_period; nominal white-noise FAP is descriptive, not calibrated here",
+  "eligible_local_ztf_sources": 4,
+  "sources": [
+    {
+      "ztf_objectid": 488212400034592,
+      "band": "r",
+      "ra_deg": 285.8818664550781,
+      "dec_deg": 5.4301300048828125,
+      "separation_from_gaia_target_arcsec": 0.0002,
+      "n_clean_epochs": 1042,
+      "period_days": 0.312283,
+      "log10_fap_nominal": -45.55,
+      "matches_target_period_within_1pct": true,
+      "within_2arcsec_of_gaia_target": true
+    },
+    {
+      "ztf_objectid": 488112400000642,
+      "band": "g",
+      "ra_deg": 285.8818664550781,
+      "dec_deg": 5.430133819580078,
+      "separation_from_gaia_target_arcsec": 0.0138,
+      "n_clean_epochs": 545,
+      "period_days": 0.312285,
+      "log10_fap_nominal": -7.638,
+      "matches_target_period_within_1pct": true,
+      "within_2arcsec_of_gaia_target": true
+    },
+    {
+      "ztf_objectid": 488212400046505,
+      "band": "r",
+      "ra_deg": 285.88116455078125,
+      "dec_deg": 5.4312663078308105,
+      "separation_from_gaia_target_arcsec": 4.8023,
+      "n_clean_epochs": 476,
+      "period_days": 0.101913,
+      "log10_fap_nominal": -0.058,
+      "matches_target_period_within_1pct": false,
+      "within_2arcsec_of_gaia_target": false
+    },
+    {
+      "ztf_objectid": 488212400034609,
+      "band": "r",
+      "ra_deg": 285.88092041015625,
+      "dec_deg": 5.42668342590332,
+      "separation_from_gaia_target_arcsec": 12.8626,
+      "n_clean_epochs": 271,
+      "period_days": 8.472897,
+      "log10_fap_nominal": -1.549,
+      "matches_target_period_within_1pct": false,
+      "within_2arcsec_of_gaia_target": false
+    }
+  ],
+  "interpretation_limit": "The cached Gaia response has no neighbour coordinates, so this is target-centered ZTF matching only and cannot attribute flux to the neighbour or provide ATLAS pixel-level attribution; no source is not evidence of absence below ZTF sensitivity; exploratory and no candidate state transition."
+}
