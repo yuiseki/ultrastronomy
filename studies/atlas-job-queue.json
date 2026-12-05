@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T12:20:10Z",
+  "updated_at": "2026-12-05T01:09:12Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -200,6 +200,58 @@
       "completed_at": "2026-12-04T12:17:56Z",
       "notes": "Validation plan committed in f66b2ef before ATLAS output. p146 novelty checks complete; Gaia source 4.618 arcsec away at G=19.905 documented for blending review. Service returns through latest available epoch; analysis cap MJD 61378.0 (2026-12-04). | ATLAS status check: completed 2026-12-04T11:54:30Z; result URL recorded before retrieval.",
       "updated_at": "2026-12-04T12:17:56Z"
+    },
+    {
+      "job_key": "gaia-2829307099195717504-reduced",
+      "gaia_dr3_id": "2829307099195717504",
+      "ztf_id": "ZTFDR-598208400012345",
+      "ra_j2000": 344.6725459257297,
+      "dec_j2000": 17.70355165521222,
+      "mjd_min": 57800.0,
+      "use_reduced": true,
+      "plan_path": "studies/2026-12-05-gaia-2829307099195717504-atlas-validation/plan.md",
+      "status": "queued",
+      "task_id": null,
+      "task_url": null,
+      "result_url": null,
+      "local_file": null,
+      "sha256": null,
+      "sha256_recorded_truncated": null,
+      "sha256_source": null,
+      "sha256_evidence": null,
+      "validation_study": null,
+      "verdict": null,
+      "submitting_at": null,
+      "submitted_at": null,
+      "completed_at": null,
+      "notes": "Novelty checks complete; queued locally for independent validation. External submission pending FORCEDPHOT_API_TOKEN in process environment.",
+      "updated_at": "2026-12-05T01:09:12Z"
+    },
+    {
+      "job_key": "gaia-2828937044813337216-reduced",
+      "gaia_dr3_id": "2828937044813337216",
+      "ztf_id": "ZTFDR-598204100004979",
+      "ra_j2000": 344.4611745505937,
+      "dec_j2000": 16.55432276507111,
+      "mjd_min": 57800.0,
+      "use_reduced": true,
+      "plan_path": "studies/2026-12-05-gaia-2828937044813337216-atlas-validation/plan.md",
+      "status": "queued",
+      "task_id": null,
+      "task_url": null,
+      "result_url": null,
+      "local_file": null,
+      "sha256": null,
+      "sha256_recorded_truncated": null,
+      "sha256_source": null,
+      "sha256_evidence": null,
+      "validation_study": null,
+      "verdict": null,
+      "submitting_at": null,
+      "submitted_at": null,
+      "completed_at": null,
+      "notes": "Novelty checks complete; queued locally for independent validation. External submission pending FORCEDPHOT_API_TOKEN in process environment.",
+      "updated_at": "2026-12-05T01:09:12Z"
     }
   ]
 }
