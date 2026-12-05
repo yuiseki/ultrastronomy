@@ -1,0 +1,24 @@
+{
+  "requested_at": "2026-12-05T21:11:18.726580+00:00",
+  "elapsed_seconds": 2.605,
+  "endpoint": "https://vizier.cds.unistra.fr/viz-bin/votable",
+  "parameters": {
+    "-c": "344.4611511+16.5542278",
+    "-c.rs": "5.0",
+    "-out.max": "10000",
+    "-out.add": "_r"
+  },
+  "timeout_seconds": 60,
+  "max_response_bytes": 20971520,
+  "http_status": null,
+  "response_bytes": 0,
+  "response_sha256": null,
+  "response_limit_exceeded": false,
+  "votable_parsed": false,
+  "query_statuses": [],
+  "catalogues_examined": null,
+  "variable_catalogue_match_present": false,
+  "error_or_overflow_marker": false,
+  "complete_under_preregistered_rule": false,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+}
