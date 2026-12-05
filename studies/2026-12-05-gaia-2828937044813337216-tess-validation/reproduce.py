@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import argparse
 from pathlib import Path
 
 import numpy as np
@@ -12,7 +13,6 @@ from ultrastronomy import periods, periods2
 TARGET_RA_DEG = 344.4611745505937
 TARGET_DEC_DEG = 16.55432276507111
 PERIOD_DAYS = 1.623919
-DATA_ROOT = Path("/home/yuiseki/Workspaces/data/ultrastronomy/tess/gaia-dr3-2828937044813337216")
 
 
 def extract_aperture_flux(time, flux_cube, error_cube, quality, *, col: int, row: int):
@@ -110,11 +110,11 @@ def analyse_sector(path: Path, sector: int):
     return metadata, t, rel_mag
 
 
-def main():
+def main(data_root: Path):
     results = []
     combined_t, combined_mag = [], []
     for sector in (56, 83):
-        path = next(DATA_ROOT.glob(f"tess-s{sector:04d}-*.fits"))
+        path = next(data_root.glob(f"tess-s{sector:04d}-*.fits"))
         metadata, t, mag = analyse_sector(path, sector)
         results.append(metadata)
         combined_t.extend(t.tolist())
@@ -159,4 +159,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--data-dir", type=Path, required=True, help="directory holding the two planned FITS cutouts")
+    main(parser.parse_args().data_dir)

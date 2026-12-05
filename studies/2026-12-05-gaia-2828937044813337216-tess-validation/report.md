@@ -11,7 +11,7 @@ For each cadence, the fixed extraction sums the central 3×3 pixels and subtract
 Reproduce under the repository's resource cap with study dependencies installed:
 
 ```bash
-systemd-run --user --scope -q -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=400% -- uv run --extra studies python studies/2026-12-05-gaia-2828937044813337216-tess-validation/reproduce.py
+systemd-run --user --scope -q -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=400% -- uv run --extra studies python studies/2026-12-05-gaia-2828937044813337216-tess-validation/reproduce.py --data-dir /home/yuiseki/Workspaces/data/ultrastronomy/tess/gaia-dr3-2828937044813337216
 ```
 
 The script writes `evidence/tess-period-results.json` and `evidence/sector-phase-folded.png`. The FITS pixel products are not committed. The result JSON plus retrieval record identifies exactly which products and extraction summaries were used.
