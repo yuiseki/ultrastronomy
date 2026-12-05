@@ -118,3 +118,7 @@ What happened, in order, with the commit and the study or record that carry it. 
 | 2026-12-06 | Exploratory p536 searched 17 eligible curves in Npix 1902; no threshold flags, cumulative total 57,396 searches and 536 completed patches | `bd89713` (plan), `fc1d4d1` (result) | `studies/2026-12-05-hats-n5-1902-p536/` |
 
 Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.
+
+| 2026-12-06 | p537 searched 5 eligible curves in Npix 4341 and p538 searched 16 in Npix 1902; neither produced threshold flags; cumulative total 57,417 searches and 538 patches | `e5bd98d`/`1c81c09` (p537), `a3331c6`/`d5fada8` (p538) | `studies/2026-12-05-hats-n5-4341-p537/`, `studies/2026-12-05-hats-n5-1902-p538/` |
+
+| 2026-12-06 | Post-hoc audit found incomplete unrestricted VizieR responses for all 11 recorded novelty-priority IDs; original candidate histories are preserved and all-catalogue novelty is not established | plan `031c64a`; see audit report | `studies/2026-12-06-vizier-novelty-cache-audit/` |

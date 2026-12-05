@@ -6,7 +6,7 @@
 - **Cumulative stars searched**: `57417`
 - **Cumulative Bonferroni threshold**: `log10_fap < -10.0`
 - **Unique surviving candidate IDs (all)**: `94`
-- **High-novelty candidates (no prior report in searched catalogues)**: `11`
+- **Recorded novelty-priority IDs**: `11` (historical labels preserved; unrestricted VizieR completion is unverified for all 11; see `studies/2026-12-06-vizier-novelty-cache-audit/`)
 - **Prior-reported candidates (scientific state preserved, deprioritized for first VSX slot)**: `6`
 
 | Patch ID | Partition | Center (RA, Dec) | Radius | Algorithm | Filter | Searched | Patch Thr. | Cum. N | Flagged | Novelty | Prior-Rep. | Status |

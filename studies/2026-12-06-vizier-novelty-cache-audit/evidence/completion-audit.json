@@ -1,0 +1,295 @@
+{
+  "mode": "post-hoc local cache audit",
+  "study_count": 10,
+  "cache_present_count": 10,
+  "studies_with_inventory_response": 10,
+  "responses": 16,
+  "complete_responses": 0,
+  "complete_studies": 0,
+  "studies": [
+    {
+      "study": "2026-12-01-hats-n5-7831-p004",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": 200,
+          "body_bytes": 1740832,
+          "body_sha256": "e2ce903e2826f99f14530338f92bcfc048fd787ff4f7a97b97e55ce0873a4ee0",
+          "xml_parsed": true,
+          "query_statuses": [
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": false,
+          "complete": false
+        },
+        {
+          "ordinal": 2,
+          "http_status": 200,
+          "body_bytes": 1594586,
+          "body_sha256": "6bcdc96347848c425becadbd35f4d534d10f61e9b3b834e220e3cd9e86915879",
+          "xml_parsed": true,
+          "query_statuses": [
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": false,
+          "complete": false
+        },
+        {
+          "ordinal": 3,
+          "http_status": null,
+          "body_bytes": 0,
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "xml_parsed": false,
+          "query_statuses": [],
+          "error_info_present": false,
+          "truncation_marker_present": false,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-01-hats-n5-7831-p006",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": 200,
+          "body_bytes": 1150892,
+          "body_sha256": "ebd006a80e1935b93126102ced9ce0a51f1e238554c62af7e40072b286d91008",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        },
+        {
+          "ordinal": 2,
+          "http_status": 200,
+          "body_bytes": 1209793,
+          "body_sha256": "21c566cb3497693dd88e4ee53f5ffddb6669700b231a42d6ead1c97294e3de39",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "OVERFLOW",
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-01-hats-n5-7831-p007",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": null,
+          "body_bytes": 0,
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "xml_parsed": false,
+          "query_statuses": [],
+          "error_info_present": false,
+          "truncation_marker_present": false,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-01-hats-n5-7832-p010",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": 200,
+          "body_bytes": 1281807,
+          "body_sha256": "7ed00f055037d4c650d9942f5687bfee6bfed84a69256e641dd709b8eb3d7b68",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        },
+        {
+          "ordinal": 2,
+          "http_status": null,
+          "body_bytes": 0,
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "xml_parsed": false,
+          "query_statuses": [],
+          "error_info_present": false,
+          "truncation_marker_present": false,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-01-hats-n5-7832-p011",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": null,
+          "body_bytes": 0,
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "xml_parsed": false,
+          "query_statuses": [],
+          "error_info_present": false,
+          "truncation_marker_present": false,
+          "complete": false
+        },
+        {
+          "ordinal": 2,
+          "http_status": 200,
+          "body_bytes": 2271622,
+          "body_sha256": "5bff7ac76157400631d423077db3927ef006c7067850859b6f502ed122a2bd4d",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-01-hats-n5-7832-p013",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": 200,
+          "body_bytes": 1512008,
+          "body_sha256": "827d5f0c9b5dffeba1243e96ff88c3031fafd53e06425c8e18b88946c922a57e",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        },
+        {
+          "ordinal": 2,
+          "http_status": null,
+          "body_bytes": 0,
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "xml_parsed": false,
+          "query_statuses": [],
+          "error_info_present": false,
+          "truncation_marker_present": false,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-04-hats-n5-7605-p135",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": 200,
+          "body_bytes": 990752,
+          "body_sha256": "4bb6964ceaf08ac069048bdd5f84fd0c936b4f43a23d7076b1468c09471ce439",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-04-hats-n5-7605-p146",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": 200,
+          "body_bytes": 2017507,
+          "body_sha256": "7d15e9e3b54b7ccdcbce236f28d9e94baa89bc050960f8393be91792de5e40cc",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "OVERFLOW",
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-05-hats-n5-5025-p238",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": 200,
+          "body_bytes": 1419582,
+          "body_sha256": "91655eaac39d50e0d68daf11708b657f1eefc351adb24e0f47fe6d2d30da0377",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        }
+      ],
+      "complete": false
+    },
+    {
+      "study": "2026-12-05-hats-n5-5025-p251",
+      "cache_present": true,
+      "responses": [
+        {
+          "ordinal": 1,
+          "http_status": 200,
+          "body_bytes": 1418364,
+          "body_sha256": "7b22efd7acefdbabbcdc123ba95d26c41e95d1118697d9e1f022203dbe752533",
+          "xml_parsed": true,
+          "query_statuses": [
+            "OVERFLOW",
+            "ERROR"
+          ],
+          "error_info_present": true,
+          "truncation_marker_present": true,
+          "complete": false
+        }
+      ],
+      "complete": false
+    }
+  ]
+}
