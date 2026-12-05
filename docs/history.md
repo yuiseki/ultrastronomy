@@ -107,4 +107,6 @@ What happened, in order, with the commit and the study or record that carry it. 
 | 2026-12-05 | A preplanned p489 Sector 19 TESSCut follow-up also failed the full-range recurrence and localization rules; same-sector p489/p492 full-range maxima coincide at 2.634787 d, a possible shared feature but not a confirmed cause. Candidate and novelty states unchanged. | `38e8377` (plan), `126faee` (scripts), `3454d9e` (result) | `studies/2026-12-06-p489-tesscut-followup/` |
 | 2026-12-06 | Tested the distinct official CDS `cats.all` static-index route once; the exact HTTPS path returned 404. No index was obtained, no candidate query was made, and novelty states remain incomplete. | `534d2e3` (plan), `9dca3bc` (result) | `studies/2026-12-06-vizier-cats-all-index/` |
 
+| 2026-12-06 | Exploratory p532 searched 14 eligible curves in Npix 4341; no threshold flags, cumulative total 57,332 searches and 532 completed patches | `d3a3249` (plan), `77d908b` (result) | `studies/2026-12-05-hats-n5-4341-p532/` |
+
 Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.
