@@ -1,0 +1,11 @@
+# VizieR TAP asynchronous metadata-path pilot
+
+- Date: 2026-12-06 (Asia/Tokyo).
+- Mode: one bounded capability test, exploratory and metadata-only. The earlier `TAP_SCHEMA.columns` synchronous request to `tapvizier.cds.unistra.fr` timed out after 60.357 s. CDS currently reports degraded access to its Strasbourg services during incident response. The official TAPVizieR page says its web interface uses asynchronous mode; this tests that distinct protocol path once.
+- Question: can this runtime create, monitor, retrieve, and delete one small asynchronous TAP job against TAPVizieR?
+- Query: `SELECT COUNT(*) FROM TAP_SCHEMA.tables` at `https://tapvizier.cds.unistra.fr/TAPVizieR/tap/async`. Request VOTable and `MAXREC=10`. The query returns one integer, not catalogue names or source rows.
+- Protocol: create one UWS job, poll its phase every 3 s for no more than 45 s, retrieve at most 64 KiB if completed, then delete the job. At most 1 create + 15 phase polls + 1 result + 1 cleanup request. Per-request connect/read timeouts are bounded; no query retry, no second job, and no mirror fallback. If job creation succeeds but observation times out, request cancellation/deletion once.
+- Completion rule: only HTTP success, `COMPLETED` phase, well-formed VOTable, `QUERY_STATUS=OK`, one parseable nonnegative count, EOF below the cap, and successful deletion count as a successful protocol pilot. Anything else is recorded as incomplete. This does not establish that VizieR position searches work or that all tables can be searched.
+- Retention: store no response bodies, table names, descriptions, or astronomical rows. Save only the ADQL hash, request counts/statuses, total timing, response byte count/hash, parsed row count, generic error class, and job cleanup outcome.
+- Candidate state: no novelty, science, registration, or queue state can change from this metadata-only pilot.
+- Sources: [CDS TAPVizieR page](https://tapvizier.cds.unistra.fr/TAPVizieR/), which describes API access and an async interface; [TAPVizieR query-mode documentation](https://tapvizier1.cds.unistra.fr/adql/about.html), which describes async mode as the mode used by the VizieR web interface; [IVOA TAP 1.1 §2.2](https://www.ivoa.net/documents/TAP/20190927/REC-TAP-1.1.html), which defines asynchronous jobs and result resources.
