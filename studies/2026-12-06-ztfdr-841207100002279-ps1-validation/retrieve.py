@@ -25,7 +25,7 @@ def main() -> int:
     RAW.parent.mkdir(parents=True, exist_ok=True)
     result: dict[str, object] = {
         "target": "Gaia DR3 1070847187841357696",
-        "ps1_objid": "position-selected within 1 arcsec",
+        "position_selection": "rows within 1 arcsec of fixed target coordinate",
         "endpoint": BASE,
         "parameters": PARAMS,
         "requested_at_utc": datetime.now(timezone.utc).isoformat(),
