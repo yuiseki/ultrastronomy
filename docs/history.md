@@ -122,3 +122,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p537 searched 5 eligible curves in Npix 4341 and p538 searched 16 in Npix 1902; neither produced threshold flags; cumulative total 57,417 searches and 538 patches | `e5bd98d`/`1c81c09` (p537), `a3331c6`/`d5fada8` (p538) | `studies/2026-12-05-hats-n5-4341-p537/`, `studies/2026-12-05-hats-n5-1902-p538/` |
 
 | 2026-12-06 | Post-hoc audit found incomplete unrestricted VizieR responses for all 11 recorded novelty-priority IDs; original candidate histories are preserved and all-catalogue novelty is not established | `031c64a` (plan), `053e650` (result) | `studies/2026-12-06-vizier-novelty-cache-audit/` |
+
+| 2026-12-06 | One planned global-position ASU-TSV request for HQ-002 to `/viz-bin/asu-tsv` returned HTTP 404; no novelty status changed; current VizieR form uses `/cgi-bin/VizieR`, which motivates a separately planned endpoint test | `ee0a998` (plan), result in this study | `studies/2026-12-06-hq002-vizier-asu-tsv-feasibility/` |
