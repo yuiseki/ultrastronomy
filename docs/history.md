@@ -126,3 +126,7 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | One planned global-position ASU-TSV request for HQ-002 to `/viz-bin/asu-tsv` returned HTTP 404; no novelty status changed; current VizieR form uses `/cgi-bin/VizieR`, which motivates a separately planned endpoint test | `ee0a998` (plan), result in this study | `studies/2026-12-06-hq002-vizier-asu-tsv-feasibility/` |
 
 | 2026-12-06 | One planned HQ-002 request to the current `/cgi-bin/VizieR` form returned HTTP 404; no query ran and novelty stayed unchecked | `36c294a` (plan), result in this study | `studies/2026-12-06-hq002-vizier-cgi-form-check/` |
+
+| 2026-12-06 | VizieR mirror feasibility request for HQ-002 ended with `URLError` before receiving an HTTP response; novelty stayed unchecked | `8c511bb` (plan), result in this study | `studies/2026-12-06-hq002-vizier-astro-mirror-check/` |
+
+| 2026-12-06 | p539 searched 18 eligible curves in Npix 1902 and produced no threshold flags; cumulative total 57,435 searches and 539 patches | `93c9632` (plan), `b84467c` (result) | `studies/2026-12-05-hats-n5-1902-p539/` |
