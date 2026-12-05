@@ -1,0 +1,10 @@
+# Documented-scheme VizieR catalogue-list check for Gaia DR3 2512639538418479616
+
+- **Date:** 2026-12-05. **Mode:** exploratory novelty follow-up; target and prior p403/VizieR outcomes have already been examined.
+- **Target:** Gaia DR3 `2512639538418479616`, ZTF DR24 `ZTFDR-450205300001140`, fixed p403 position `(28.9827328°, +3.4770718°)`, radius 5 arcsec.
+- **Motivation:** the previous metadata-only request to the HTTPS VOTable route returned HTTP 404. CDS's ASU summary documents the VOTable root with the HTTP scheme. Test that documented transport form once; this is a new plan after the prior attempt, not a retry under it.
+- **Single request:** `http://vizier.cds.unistra.fr/viz-bin/votable` with `-c=28.9827328+3.4770718`, `-c.rs=5.0`, `-meta=all`, `-out.max=0`. Timeout 60 seconds, response cap 25 MB, no retry or mirror fallback. Follow standard HTTP redirects and record both requested and final URL. Save any returned body, including an HTTP error body, only under the configured `ULTRA_DATA_DIR`, outside Git. In the repository record status, times, byte count, SHA-256, VOTable status and table count; keep any parsed table names outside Git.
+- **Completion rule:** a well-formed VOTable with a parsed non-empty table inventory and no `QUERY_STATUS` error/overflow completes only the inventory stage. HTTP error, timeout, size cap, malformed XML, overflow, or empty/unparseable table list is a failed stage, not a non-detection. Even a complete list does not complete the all-catalogue search; do not query any listed table until a second plan is committed.
+- **Limits:** exactly one request. No light-curve analysis, independent photometry, ATLAS request, VSX action, candidate-state change or claim about novelty. If this request fails, retain `insufficiently_checked` and stop VizieR requests in this study.
+
+The documented URL form is in the official [VizieR ASU summary](https://vizier.cds.unistra.fr/doc/asu-summary.htx). Previous attempts remain unchanged in `studies/2026-12-02-vizier-allcatalogue-recheck/`, `studies/2026-12-05-vizier-hq003-batched/`, and `studies/2026-12-05-gaia-2512639538418479616-vizier-check/`.
