@@ -58,4 +58,6 @@ What happened, in order, with the commit and the study or record that carry it. 
 | 2026-12-06 | A bounded Gaia DR4 query linked the p502 candidate and its comparison source to probable counterparts with epoch-photometry flags; DataLink disconnected before returning series, so no independent period test was possible | `62710f5` (plan); outcome follows | `studies/2026-12-06-p502-gaia-dr4-epoch-followup/` |
 | 2026-12-06 | Exploratory p505 searched 9 eligible curves in Npix 1902; no threshold flags, cumulative total 57,042 searches; cumulative registry remains 505 completed patches | `e4e173e` (plan), `ee91193` (selection rationale), `889da54` (result) | `studies/2026-12-05-hats-n5-1902-p505/` |
 
+| 2026-12-06 | Exploratory p506 searched 16 eligible curves in Npix 1902; no threshold flags, cumulative total 57,058 searches; registry has 506 completed patches | `93c6ffa` (plan), `f1dbb5e` (result) | `studies/2026-12-05-hats-n5-1902-p506/` |
+
 Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.
