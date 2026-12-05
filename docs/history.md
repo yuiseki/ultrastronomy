@@ -36,6 +36,7 @@ What happened, in order, with the commit and the study or record that carry it. 
 | 2026-12-05 | Exploratory p398 searched 7 eligible light curves in Npix 4319; no flags or candidates, cumulative searches 53,449 | aeb1f86 | `studies/2026-12-05-hats-n5-4319-p398/` |
 | 2026-12-05 | Exploratory p399 searched 12 eligible light curves in Npix 4319; no flags or candidates, cumulative searches 53,461 | 8c6184f | `studies/2026-12-05-hats-n5-4319-p399/` |
 | 2026-12-05 | Exploratory p400 used a 0.16° cone, searched 34 eligible light curves in Npix 4319; no flags or candidates, cumulative searches 53,495 | 7f61247 | `studies/2026-12-05-hats-n5-4319-p400/` |
+| 2026-12-05 | Exploratory p401 used a 0.16° cone, searched 45 eligible light curves in Npix 4319; no flags or candidates, cumulative searches 53,540 | 9abe956 | `studies/2026-12-05-hats-n5-4319-p401/` |
 | 2026-12-05 | ATLAS tasks 5445522 and 5445523 completed: Gaia DR3 2828937044813337216 met the pre-registered independent-support criterion; Gaia DR3 2829307099195717504 remained unresolved | fddc152 | `studies/2026-12-05-gaia-2828937044813337216-atlas-validation/`, `studies/2026-12-05-gaia-2829307099195717504-atlas-validation/` |
 
 Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.
