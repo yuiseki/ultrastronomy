@@ -22,5 +22,6 @@ What happened, in order, with the commit and the study or record that carry it. 
 | 2026-12-01 23:08 | First VSX submission, HQ-003, by the maintainer (a person). Revision id 853640, awaiting moderation. Not `externally_confirmed` | 36f5115 (record) | `HUMAN_QUEUE.md` |
 | 2026-12-05 | Exploration registry reached 386 completed patches and 53,274 eligible light-curve searches; unique-source count is not stored | 0a1064d | `studies/exploration-registry.json`, p386 |
 | 2026-12-05 | Follow-up audit found a shared fifth-daily-harmonic alias signature in five high-flag patches; FAP calibration and HQ-003 novelty remain unresolved | 5e87dd0 | `studies/2026-12-05-reliability-followup/`, `studies/2026-12-05-vizier-hq003-batched/` |
+| 2026-12-05 | Exploratory p387 searched an empty cone in the existing Npix 10943 partition; no sources or candidates, cumulative searches unchanged at 53,274 | pending | `studies/2026-12-05-hats-n5-10943-p387/` |
 
 Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searches; four objects were then recorded `independently_supported`, and two ATLAS tasks were pending. This is a dated snapshot, not the current registry status. The 2026-12-05 reliability audit and its current counts are in `studies/2026-12-05-reliability-followup/report.md`.
