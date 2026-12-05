@@ -1,0 +1,26 @@
+{
+  "requested_at": "2026-12-05T21:13:38.989906+00:00",
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/votable",
+  "parameters": {
+    "-c": "344.4611511+16.5542278",
+    "-c.rs": "5.0",
+    "-out.max": "10000",
+    "-out.add": "_r"
+  },
+  "timeout_seconds": 60,
+  "max_response_bytes": 20971520,
+  "elapsed_seconds": 85.736,
+  "http_status": 200,
+  "response_bytes": 1418640,
+  "response_sha256": "6217721c183ae04168464b67638a96e5e8b74f6d91faef22c167ec7c4ace39b3",
+  "response_limit_exceeded": false,
+  "votable_parsed": true,
+  "query_statuses": [
+    "ERROR"
+  ],
+  "catalogues_examined": 136,
+  "variable_catalogue_match_present": false,
+  "error_or_overflow_marker": true,
+  "complete_under_preregistered_rule": false,
+  "error": null
+}
