@@ -675,7 +675,7 @@ def main() -> None:
                     "evidence": [
                         {
                             "kind": "computed",
-                            "source": f"{STUDY_REL}/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)",
+                        "source": f"{STUDY_REL}/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery; no ATLAS request while novelty is insufficiently checked",
                         }
                     ],
                 }
