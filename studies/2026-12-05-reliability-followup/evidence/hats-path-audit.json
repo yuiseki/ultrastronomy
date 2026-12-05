@@ -1,0 +1,17 @@
+{
+  "checked_date": "2026-12-05",
+  "scope": "current process environment and documented default paths only; no broad filesystem scan",
+  "environment_variables": {
+    "ULTRA_DATA_DIR_set": false,
+    "ULTRA_HATS_DIR_set": false,
+    "ULTRA_ZTF_PARQUET_set": false
+  },
+  "effective_default_hats_dir": "/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24",
+  "effective_default_hats_dir_exists": false,
+  "partition_metadata_path": "/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24/lc/partition_info.csv",
+  "partition_metadata_exists": false,
+  "p386_partition_path": "/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24/lc/dataset/Norder=5/Dir=0/Npix=4463/part0.snappy.parquet",
+  "p386_partition_exists": false,
+  "historical_run_record": "The committed p386 log records that local Parquet loaded in 0.5 seconds, but records neither effective path nor environment-variable values.",
+  "conclusion": "The documented default and exact partition are absent in the current runtime. This does not establish absence from the host or any other mount/configuration."
+}

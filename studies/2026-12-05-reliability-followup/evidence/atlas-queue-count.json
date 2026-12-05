@@ -1,0 +1,17 @@
+{
+  "job_status_counts": {
+    "queued": 2,
+    "validated": 8
+  },
+  "queued_gaia_dr3_ids": [
+    "2828937044813337216",
+    "2829307099195717504"
+  ],
+  "source": "studies/atlas-job-queue.json",
+  "source_sha256": "b54c9a5b401fcd37999d7028255f3d9291958f2ca5272895a7ab902f69edd9b9",
+  "total_jobs": 10,
+  "validated_verdict_counts": {
+    "independently_supported": 5,
+    "unresolved": 3
+  }
+}

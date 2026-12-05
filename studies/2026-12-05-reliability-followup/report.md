@@ -87,3 +87,41 @@ The studies do not consistently record external API request counts or per-reques
 ## Not completed
 
 P2 raw-data calibration, same-field systematics tests, new ATLAS submissions, completion of the HQ-003 catalogue search, and a full request-rate/selection-strata study remain open. The present environment lacks the HATS local store and ATLAS token; the VizieR metadata request failed. These are limitations, not negative scientific findings. No VSX work or discovery announcement was made.
+
+## Dated correction and follow-up — 2026-12-05
+
+### ATLAS queue and high-novelty subset
+
+Recounting the canonical `studies/atlas-job-queue.json` gives **10 jobs total: 8 validated, of which 5 are `independently_supported` and 3 are `unresolved`, plus 2 `queued`**. This supersedes the prior paragraph's four/four split; it was a counting error. These are scientific-support/queue states only. The exact machine tally and source-file SHA-256 are preserved in [`evidence/atlas-queue-count.json`](evidence/atlas-queue-count.json).
+
+The ten `novelty_candidate_ids` are a different cohort. Four map to `independently_supported` queue records, four to unresolved records (three validated jobs plus ZTFDR-482203300018724, which has no ATLAS job and fails the current sequential threshold), and two to queued jobs. Three of the ten still have incomplete catalogue checks: ZTFDR-430211200007048, ZTFDR-430212200004571, and HQ-003 / ZTFDR-430213100004619. The last of these is one of the four high-priority `independently_supported` records, illustrating why signal support does not establish novelty. Among the seven with completed novelty checks, three are independently supported, two unresolved, and two queued; one of the two unresolved records (ZTFDR-482203300018724) is not eligible for advancement under the current sequential threshold. Thus the currently threshold-eligible, novelty-complete subset is 3 independently supported, 1 unresolved, and 2 queued. The fifth independently supported queue record, Gaia DR3 4408556953212027520, is outside the registry's ten novelty-priority IDs. None of these counts is an external-registration count.
+
+### Control-selection implementation discrepancy and sensitivity reanalysis
+
+The committed plan says to select nearest completed `periods2` patches with the same `catflags == 0` selection and eligible counts within a factor of two. The original script added an unplanned `n_flagged / n_searched <= 0.10` eligibility condition. The registry does record the exact `quality_filter` string, but the original selector did not test it; all five controls it happened to select do show the planned `catflags == 0, r=[15.5,18.2]` string. Two original controls, p006 and p009, predate the sequential alpha-spending rule introduced at p014. Those differences make the original 0.68% control rate a result of an outcome-conditioned, mixed-threshold-era control selection, not the plan as written.
+
+A separate retrospective plan was committed as `bed7332` before this sensitivity analysis. Its executable selector enforces the exact quality-filter string and p014-or-later, does not impose a flag-rate cap, excludes all five target patches from the control pool, and chooses five distinct nearest patches. It selects p120 (12.23% flags), p016 (1.65%), p178 (23.53%), p149 (31.16%), and p126 (23.58%). On the committed summaries pinned to `f6983f5c9ecd6cd0f6ef0aa766c00a2df3af69cf`, the original targets remain 1,261/1,531 = **82.36%**; the reselected controls are 165/1,184 = **13.94%** (95% Wilson interval 12.08–16.03%). These controls include four nearby p7605 patches, so the contrast is smaller than the original 82.36% versus 0.68% but still elevated. This is exploratory and post hoc, not a causal or confirmatory test; nearby patches may share observing conditions. The original evidence remains intact. Reproduction: `systemd-run --user --scope -q -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=400% -- uv run python studies/2026-12-05-control-reselection/reproduce.py`.
+
+### HATS data location: scope of the absence finding
+
+The current process has none of `ULTRA_DATA_DIR`, `ULTRA_HATS_DIR`, or `ULTRA_ZTF_PARQUET` set. Under the documented default, `/home/yuiseki/Workspaces/data/ultrastronomy/hats/ztf_dr24` does not exist in this runtime; neither does the specific p386 Parquet path or its `partition_info.csv`. This establishes only that the documented default and exact partition are unavailable in this runtime. It does **not** establish that HATS data is absent from the host/mother ship or from every separately configured or mounted location. The committed p386 run log says a local partition loaded successfully in 0.5 s, but neither the log nor the committed execution settings retain the effective path or the environment-variable values at that run. No filesystem-wide scan or bulk download was performed. A future rerun should first record the effective non-secret data path and partition hash in its evidence.
+
+### Alias-suppression hypothesis
+
+The recurring 0.19956 d (5.011024 cycles/day) peak could suppress the recovery of a real period if it becomes the strongest periodogram peak. This is plausible given the observing-window relation and the one-best-period pipeline, but current patch summaries cannot show a hidden astrophysical period. No algorithm was changed. A prospective fixed analysis plan was committed at `d0bdb97` in [the alias-suppression study](../2026-12-05-alias-suppression/plan.md). It calls for actual-cadence window spectra and frozen-code injection/recovery, and explicitly limits the conclusion to a cadence mechanism rather than source variability. The listed HATS partitions must be available before that analysis can begin.
+
+### ATLAS credential handoff and resume command
+
+The current shell has no `FORCEDPHOT_API_TOKEN`; the user-designated `/home/yuiseki/Workspaces/.env` was not read. The two queued jobs remain Gaia DR3 2829307099195717504 (`gaia-2829307099195717504-reduced`) and 2828937044813337216 (`gaia-2828937044813337216-reduced`); both have committed validation plans and completed novelty checks. To resume, the maintainer can enter the token interactively into the process environment and submit only these existing queue keys from the repository root. The token is not echoed, placed in shell history, or written to a file:
+
+```bash
+IFS= read -r -s -p 'ATLAS token: ' FORCEDPHOT_API_TOKEN
+printf '\n'
+export FORCEDPHOT_API_TOKEN
+uv run python -c 'from pathlib import Path; from ultrastronomy.atlas_queue import AtlasJobQueue; q=AtlasJobQueue(Path("studies/atlas-job-queue.json")); [print(key, q.submit_job(key).get("task_id")) for key in ("gaia-2829307099195717504-reduced", "gaia-2828937044813337216-reduced")]'
+rc=$?
+unset FORCEDPHOT_API_TOKEN
+exit "$rc"
+```
+
+If the command fails after a job is recorded as `submitting`, do not resubmit it: first inspect the ATLAS task list and resolve that queue state using the documented `resolve_submitting` procedure. Only task IDs are printed. No external request was sent during this correction.
