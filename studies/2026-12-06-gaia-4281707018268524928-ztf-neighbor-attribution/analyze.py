@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import hashlib
-import io
 import json
 import math
 import os
@@ -11,13 +10,15 @@ from pathlib import Path
 
 import duckdb
 import numpy as np
-from astropy.io.votable import parse_single_table
+from astropy.io import ascii
 
 from ultrastronomy.periods2 import best_period
 
 ROOT = Path(__file__).resolve().parents[2]
 TARGET_GAIA = 4281707018268524928
 TARGET_ZTF = 488212400034592
+TARGET_RA_DEG = 285.8818665
+TARGET_DEC_DEG = 5.4301300
 TARGET_PERIOD = 0.312283
 PARTITION = (5, 0, 7605)
 RADIUS_ARCSEC = 15.0
@@ -41,8 +42,8 @@ def gaia_rows(cache_path: Path) -> tuple[dict[str, float], dict[str, float], str
     body = entry.get("body")
     if not isinstance(body, str) or not body:
         raise RuntimeError("cached targeted Gaia response has no parseable body")
-    table = parse_single_table(io.BytesIO(body.encode("utf-8")), pedantic=False)
-    data = table.array
+    table = ascii.read(body, format="tab")
+    data = table.as_array()
     names = {name.lower(): name for name in (data.dtype.names or ())}
     def field(*choices: str) -> str:
         for choice in choices:
@@ -50,22 +51,18 @@ def gaia_rows(cache_path: Path) -> tuple[dict[str, float], dict[str, float], str
                 return names[choice.lower()]
         raise RuntimeError(f"cached Gaia response is missing a required column: {choices[0]}")
     source_col = field("Source", "source_id")
-    ra_col = field("RA_ICRS", "RAJ2000", "ra")
-    dec_col = field("DE_ICRS", "DEJ2000", "dec")
+    distance_col = field("_r")
     g_col = names.get("gmag") or names.get("phot_g_mean_mag")
     sources = []
     for row in data:
         source_id = int(row[source_col])
-        ra, dec = float(row[ra_col]), float(row[dec_col])
         gmag = float(row[g_col]) if g_col and row[g_col] is not np.ma.masked else None
-        sources.append({"source_id": source_id, "ra_deg": ra, "dec_deg": dec, "g_mag": gmag})
+        sources.append({"source_id": source_id, "distance_arcsec": float(row[distance_col]), "g_mag": gmag})
     target = next((s for s in sources if s["source_id"] == TARGET_GAIA), None)
     if target is None:
         raise RuntimeError("target Gaia DR3 source is absent from cached query")
-    others = [s for s in sources if s["source_id"] != TARGET_GAIA]
-    for source in others:
-        source["separation_arcsec"] = angular_sep_arcsec(target["ra_deg"], target["dec_deg"], source["ra_deg"], source["dec_deg"])
-    neighbours = sorted((s for s in others if s["separation_arcsec"] <= 10.0), key=lambda s: s["separation_arcsec"])
+    others = [s for s in sources if s["source_id"] != TARGET_GAIA and s["distance_arcsec"] <= 10.0]
+    neighbours = sorted(others, key=lambda s: s["distance_arcsec"])
     if not neighbours:
         raise RuntimeError("no distinct Gaia neighbour within the predeclared 10-arcsec search radius")
     return target, neighbours[0], hashlib.sha256(body.encode("utf-8")).hexdigest()
@@ -78,7 +75,7 @@ def main() -> None:
         raise FileNotFoundError(f"pre-existing HATS partition unavailable: {partition.parent}")
     cache_path = ROOT / "studies/2026-12-04-hats-n5-7605-p146/evidence/external-cache.json"
     target, neighbour, cache_hash = gaia_rows(cache_path)
-    ra0, dec0 = target["ra_deg"], target["dec_deg"]
+    ra0, dec0 = TARGET_RA_DEG, TARGET_DEC_DEG
     dra = (RADIUS_ARCSEC / 3600) / max(math.cos(math.radians(dec0)), 0.1)
     ddec = RADIUS_ARCSEC / 3600
     con = duckdb.connect(":memory:")
@@ -111,23 +108,20 @@ def main() -> None:
         period_result = best_period(ts, ms)
         if period_result is None:
             continue
-        sep_target = angular_sep_arcsec(float(ra), float(dec), target["ra_deg"], target["dec_deg"])
-        sep_neighbor = angular_sep_arcsec(float(ra), float(dec), neighbour["ra_deg"], neighbour["dec_deg"])
+        sep_target = angular_sep_arcsec(float(ra), float(dec), ra0, dec0)
         sources.append({
             "ztf_objectid": int(objectid), "band": "g" if int(filterid)==1 else "r",
             "ra_deg": float(ra), "dec_deg": float(dec), "separation_from_gaia_target_arcsec": round(sep_target, 4),
-            "separation_from_nearest_gaia_neighbour_arcsec": round(sep_neighbor, 4),
             "n_clean_epochs": len(points), "period_days": period_result["period"],
             "log10_fap_nominal": period_result["log10_fap"],
             "matches_target_period_within_1pct": abs(float(period_result["period"])/TARGET_PERIOD-1) <= PERIOD_TOLERANCE,
             "within_2arcsec_of_gaia_target": sep_target <= MATCH_ARCSEC,
-            "within_2arcsec_of_nearest_gaia_neighbour": sep_neighbor <= MATCH_ARCSEC,
         })
     sources.sort(key=lambda s: (s["separation_from_gaia_target_arcsec"], s["band"], s["ztf_objectid"]))
     result = {
         "study": "studies/2026-12-06-gaia-4281707018268524928-ztf-neighbor-attribution",
         "completed_at_utc": datetime.now(timezone.utc).isoformat(),
-        "target_gaia": target,
+        "target_gaia": {**target, "ra_deg": ra0, "dec_deg": dec0},
         "nearest_gaia_neighbour_within_10arcsec": neighbour,
         "reported_previous_separation_arcsec": 4.618,
         "cached_gaia_body_sha256": cache_hash,
@@ -138,7 +132,7 @@ def main() -> None:
         "period_search": "frozen periods2.best_period; nominal white-noise FAP is descriptive, not calibrated here",
         "eligible_local_ztf_sources": len(sources),
         "sources": sources,
-        "interpretation_limit": "A ZTF source match does not provide ATLAS pixel-level attribution; no source is not evidence of absence below ZTF sensitivity; exploratory and no candidate state transition.",
+        "interpretation_limit": "The cached Gaia response has no neighbour coordinates, so this is target-centered ZTF matching only and cannot attribute flux to the neighbour or provide ATLAS pixel-level attribution; no source is not evidence of absence below ZTF sensitivity; exploratory and no candidate state transition.",
     }
     out = ROOT / "studies/2026-12-06-gaia-4281707018268524928-ztf-neighbor-attribution/evidence/local-ztf-neighbours.json"
     out.parent.mkdir(parents=True, exist_ok=True)
