@@ -2,6 +2,8 @@
 
 **Status:** exploratory retrospective audit, 2026-12-05. The plan was committed first (`67e5177`). This report distinguishes completed analyses from checks blocked by missing data or credentials. It does not claim a new variable star.
 
+> **Audit correction (2026-12-05):** The canonical queue is 10 jobs: 5 `independently_supported`, 3 `unresolved`, and 2 `queued`. The first-pass counts below (4/4/2) were incorrect and are retained here as a dated record of the initial audit, not as current totals. The control result based on an added ≤10% flag-rate filter is also superseded for comparison purposes by a separately planned reselection described below; the original 0.68% result remains preserved as the output of that first implementation. For precise implementation deltas, reproduction and corrected counts, see [the correction and sensitivity analysis](../2026-12-05-control-reselection/report.md) and the added audit record below.
+
 ## P0 — repository and research state
 
 At the audit commit, `studies/exploration-registry.json` records **386 completed patches and 53,274 eligible r-band light-curve searches** (cumulative; the p386 notification is reflected). This is a count of searches, not an independently enumerated count of unique celestial sources: the registry stores patch-level denominators, and the studies do not preserve every searched source identifier. For the flagged rows in the five anomaly patches plus five selected controls, the reproducible audit found 1,276 flagged rows and 1,276 distinct ZTF r light-curve IDs. This smaller count must not be confused with the full search denominator or with a Gaia-source census.
@@ -33,7 +35,7 @@ Gaia DR3 4281707018268524928 remains `independently_supported` by ATLAS task 544
 
 ## P1 — high flag-rate patches
 
-The reproducible script reads only committed discovery summaries and the committed registry. It selects five distinct controls using the plan's rule: nearest completed `periods2` patches with 0–10% flagged and eligible counts within a factor of two. The selected controls are 39.6–42.4 degrees from their target patches, so these are broad pipeline controls, not same-field controls. The 95% intervals below are Wilson intervals and are descriptive; they do not remove sky-region selection effects.
+The original first-pass script read committed summaries and selected controls with an added 0–10% flagged restriction. That restriction was absent from the committed plan, so the initial control result below is preserved as a historical sensitivity result and is superseded for plan-faithful comparison by the separately committed reselection. See [the corrected control report](../2026-12-05-control-reselection/report.md) for the implementation delta and revised estimates.
 
 | Patch | Eligible | Flagged | Rate (95% Wilson interval) | Dominant period among flags | Alias triage | g-band harmonic match |
 |---|---:|---:|---:|---:|---:|---:|

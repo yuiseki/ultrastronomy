@@ -1,0 +1,90 @@
+{
+  "candidate_id": "ZTFDR-598204100004979",
+  "combined": {
+    "log10_fap": -71.982,
+    "n_points": 13954,
+    "period": 88.360034
+  },
+  "fixed_ztf_period_days": 1.623919,
+  "gaia_dr3_id": "2828937044813337216",
+  "independent_support_criterion_met": false,
+  "interpretation": "TESS independent periodicity check only; not a novelty or classification claim.",
+  "sectors": [
+    {
+      "baseline_days": 27.872290047487695,
+      "btjd_start": 2825.257427726077,
+      "btjd_stop": 2853.143606537244,
+      "cadence_days": 0.002314814814815,
+      "cycles_at_ztf_period": 17.16359624309322,
+      "filename": "tess-s0056-1-2_344.461175_16.554323_11x11_astrocut.fits",
+      "median_relative_flux_error": 5.613124280080155,
+      "meets_baseline": true,
+      "meets_fixed_signal": false,
+      "meets_minimum_points": true,
+      "nearest_pixel_xy_zero_based": [
+        5,
+        6
+      ],
+      "period_match": "none",
+      "period_search": {
+        "log10_fap": -6.25,
+        "n_points": 3492,
+        "period": 17.289899
+      },
+      "pixel_offset": 0.1666516692411935,
+      "pixel_xy_zero_based": [
+        5.159464620512555,
+        5.9515870506407325
+      ],
+      "quality_bitmask": 6,
+      "rejections": {
+        "nonfinite_rejected": 0,
+        "nonpositive_rejected": 7212,
+        "quality_rejected": 1071
+      },
+      "relative_magnitude_rms": 1.2840519027758184,
+      "retained_points": 3492,
+      "sector": 56,
+      "time_start_btjd": 2825.2701591986242,
+      "time_stop_btjd": 2853.142449246112
+    },
+    {
+      "baseline_days": 24.934843650259154,
+      "btjd_start": 3559.427023253668,
+      "btjd_stop": 3584.380385302537,
+      "cadence_days": 0.0023148148148148,
+      "cycles_at_ztf_period": 15.35473361064139,
+      "filename": "tess-s0083-1-2_344.461175_16.554323_11x11_astrocut.fits",
+      "median_relative_flux_error": 0.07311687051401941,
+      "meets_baseline": true,
+      "meets_fixed_signal": true,
+      "meets_minimum_points": true,
+      "nearest_pixel_xy_zero_based": [
+        6,
+        6
+      ],
+      "period_match": "exact",
+      "period_search": {
+        "log10_fap": -187.69,
+        "n_points": 10462,
+        "period": 1.635142
+      },
+      "pixel_offset": 0.24746593816999218,
+      "pixel_xy_zero_based": [
+        5.870987856322759,
+        5.788824108056442
+      ],
+      "quality_bitmask": 384,
+      "rejections": {
+        "nonfinite_rejected": 0,
+        "nonpositive_rejected": 0,
+        "quality_rejected": 43
+      },
+      "relative_magnitude_rms": 0.048231770159876744,
+      "retained_points": 10462,
+      "sector": 83,
+      "time_start_btjd": 3559.444384361162,
+      "time_stop_btjd": 3584.379228011421
+    }
+  ]
+}

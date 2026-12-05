@@ -1,0 +1,66 @@
+{
+  "gaia_dr3_id": "2828937044813337216",
+  "retrieval_records": [
+    {
+      "fits_members": [
+        {
+          "bytes": 29315520,
+          "filename": "tess-s0056-1-2_344.461175_16.554323_11x11_astrocut.fits",
+          "sha256": "8249fc931bdf81dd9c6dbf1e78d30389ab60cddcade3c8b9210ea9d2c269ca61"
+        }
+      ],
+      "http_status": 200,
+      "query": {
+        "dec": 16.55432276507111,
+        "ra": 344.4611745505937,
+        "sector": 56,
+        "units": "px",
+        "x": 11,
+        "y": 11
+      },
+      "response_headers": {
+        "Content-Disposition": "attachment; filename=astrocut_344.4611745505937_16.55432276507111_11.0x11.0px.zip",
+        "Content-Length": "29315780",
+        "Content-Type": "application/zip",
+        "Last-Modified": "Sat, 05 Dec 2026 05:27:55 GMT"
+      },
+      "retrieved_at": "2026-12-05T05:27:52.343995+00:00",
+      "sector": 56,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=344.4611745505937&dec=16.55432276507111&x=11&y=11&units=px&sector=56",
+      "zip_bytes": 29315780,
+      "zip_filename": "tesscut-sector-56.zip",
+      "zip_sha256": "cc594bdee89445431c33be133b80bc46131cc50828ddeb020ae4e507b5c58b8d"
+    },
+    {
+      "fits_members": [
+        {
+          "bytes": 26156160,
+          "filename": "tess-s0083-1-2_344.461175_16.554323_11x11_astrocut.fits",
+          "sha256": "3b39d9ad43e5e05296de43d48b8120b81ebc619402100b971d10fb37405dcc7c"
+        }
+      ],
+      "http_status": 200,
+      "query": {
+        "dec": 16.55432276507111,
+        "ra": 344.4611745505937,
+        "sector": 83,
+        "units": "px",
+        "x": 11,
+        "y": 11
+      },
+      "response_headers": {
+        "Content-Disposition": "attachment; filename=astrocut_344.4611745505937_16.55432276507111_11.0x11.0px.zip",
+        "Content-Length": "26156420",
+        "Content-Type": "application/zip",
+        "Last-Modified": "Sat, 05 Dec 2026 05:28:55 GMT"
+      },
+      "retrieved_at": "2026-12-05T05:28:52.272469+00:00",
+      "sector": 83,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=344.4611745505937&dec=16.55432276507111&x=11&y=11&units=px&sector=83",
+      "zip_bytes": 26156420,
+      "zip_filename": "tesscut-sector-83.zip",
+      "zip_sha256": "13a0d52744b6d0ba9f87abf344c1aef88c2bd0fa9a23e4c95ff4e3af92251701"
+    }
+  ],
+  "source": "MAST TESSCut SPOC FFI"
+}
