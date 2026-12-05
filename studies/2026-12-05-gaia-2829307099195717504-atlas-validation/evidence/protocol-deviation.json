@@ -1,0 +1,7 @@
+{
+  "recorded_at": "2026-12-05T06:24:00Z",
+  "deviation": "The committed pre-request plan specified that the reproducible analysis script and initial candidate history be committed with it, but the plan commit contained only plan.md.",
+  "scope": "Both Gaia DR3 2829307099195717504 and Gaia DR3 2828937044813337216 ATLAS validation records.",
+  "mitigation": "Before parsing the downloaded result files for scientific analysis, seed candidates.json from the source patch's existing state history and commit it with the target-specific reproducible script. The frozen plans themselves predate the requests and results.",
+  "limitation": "This records the procedural gap; it cannot retroactively make the missing script and candidate history predate the ATLAS requests."
+}
