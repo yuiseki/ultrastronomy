@@ -65,6 +65,8 @@ Exploratory discovery. As of 2026-12-06, the canonical registry records **529 co
 
 p490's independent-data follow-up retrieved one 25-day Sector 0019 TESSCut pixel cube. A period-specific pixel map showed highly coherent phase across the field and only modest central contrast; it does not independently validate or exclude the ZTF signal. The initial background handling was invalid and is preserved with a correction note; the candidate remains unresolved and novelty-unchecked. See the [TESSCut follow-up report](studies/2026-12-06-p490-tesscut-photometry/report.md).
 
+VizieR catalogue-inventory work also tested the distinct CDS static `cats.all` path once; that exact HTTPS path returned 404, and no inventory was obtained. This does not establish VizieR-wide unavailability or catalogue absence. Candidate novelty remains incomplete; see the [index-route report](studies/2026-12-06-vizier-cats-all-index/report.md).
+
 ## Contribute
 
 When the gates pass, `uv run ultra export runs/<name>` copies the record (no raw data) into `contributions/`. Sharing it as a pull request is your decision, not the agent's. Reports of a skill that confused an agent, or of a gate that let something through, are as useful as runs. See [CONTRIBUTING.md](CONTRIBUTING.md).
