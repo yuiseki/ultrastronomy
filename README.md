@@ -94,4 +94,4 @@ Third-party data in `studies/` is not covered by the code licence: see [DATA_NOT
 Apache-2.0. The list of known objects is from Quintin et al. (2026), arXiv:2511.19016, CC BY 4.0.
 
 
-The latest bounded VizieR route checks for HQ-002 did not complete an all-catalogue search: the two tested CDS URLs returned HTTP 404 and one distinct mirror request ended before an HTTP response. HQ-002 novelty therefore remains `insufficiently_checked`; see the [mirror route study](studies/2026-12-06-hq002-vizier-astro-mirror-check/report.md).
+The bounded HQ-002 VizieR route checks did not complete an all-catalogue search: two CDS URLs returned HTTP 404, and the distinct mirror and asynchronous TAP job-creation requests ended before an HTTP response. The official CDS status page currently reports degraded access during incident response. HQ-002 novelty therefore remains `insufficiently_checked`; see the [mirror route study](studies/2026-12-06-hq002-vizier-astro-mirror-check/report.md) and [TAP pilot](studies/2026-12-06-vizier-tap-async-schema-pilot/report.md).

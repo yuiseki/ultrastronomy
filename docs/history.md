@@ -132,3 +132,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p539 searched 18 eligible curves in Npix 1902 and produced no threshold flags; cumulative total 57,435 searches and 539 patches | `93c9632` (plan), `b84467c` (result) | `studies/2026-12-05-hats-n5-1902-p539/` |
 
 | 2026-12-06 | p540 searched 18 eligible curves in Npix 4341 and produced no threshold flags; cumulative total 57,453 searches and 540 patches | `9c48dac` (plan), `c5063cd` (result) | `studies/2026-12-05-hats-n5-4341-p540/` |
+
+| 2026-12-06 | One planned metadata-only asynchronous TAPVizieR job-creation request ended with `URLError` before receiving an HTTP response; no query ran and novelty stayed unchanged | `76f7ab2` (plan), result in this study | `studies/2026-12-06-vizier-tap-async-schema-pilot/` |
