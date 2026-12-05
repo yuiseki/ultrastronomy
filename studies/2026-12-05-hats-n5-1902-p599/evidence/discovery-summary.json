@@ -1,0 +1,355 @@
+{
+  "patch_id": "hats-n5-1902-p599",
+  "completed_at": "2026-12-05T22:20:11Z",
+  "elapsed_sec": 175.74,
+  "partition": [
+    5,
+    0,
+    1902
+  ],
+  "ra_center": 145.057464,
+  "dec_center": 68.575874,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 306,
+  "n_g_in_cone": 45,
+  "n_eligible_searched": 16,
+  "patch_log10_fap_threshold": -11.759698055428881,
+  "cumulative_n_searched": 58114,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 1,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 0,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-841207100005896",
+      "objectid": 841207100005896,
+      "ra": 145.1585388,
+      "dec": 68.5988312,
+      "n_points_r": 846,
+      "r_med": 15.5664,
+      "period_r": 20.036863,
+      "log10_fap_r": -21.108,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-841107100003059",
+        "n_points": 809,
+        "med_mag": 17.0252,
+        "period": 20.095151,
+        "log10_fap": -6.935,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/vrmod@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR reported a query/database error"
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.125",
+                "Source": "1070773559218027264",
+                "RA_ICRS": "145.15855252875",
+                "DE_ICRS": "+68.59879692177",
+                "Plx": "4.8245",
+                "e_Plx": "0.0258",
+                "pmRA": "-6.184",
+                "pmDE": "11.527",
+                "Gmag": "15.416491",
+                "BP-RP": "2.189080",
+                "RUWE": "0.964",
+                "VarFlag": "NOT_AVAILABLE",
+                "Teff": "3738.0"
+              }
+            ],
+            "error": null
+          },
+          "I/355/gaiadr3@30": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.125",
+                "Source": "1070773559218027264",
+                "Gmag": "15.416491",
+                "BP-RP": "2.189080"
+              }
+            ],
+            "error": null
+          },
+          "I/352/gedr3dis@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.125",
+                "Source": "1070773559218027264",
+                "rgeo": "205.98674000",
+                "rpgeo": "205.41429100"
+              }
+            ],
+            "error": null
+          },
+          "IV/39/tic82@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.329",
+                "TIC": "159504711",
+                "2MASS": "09403806+6835554",
+                "WISEA": "J094038.06+683555.6",
+                "GAIA": "1070773559218027264",
+                "Tmag": "14.348"
+              }
+            ],
+            "error": null
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "complete": false,
+          "n_tables": 39,
+          "tables": [
+            {
+              "table": "I/243/out",
+              "description": "The PMM USNO-A1.0 Catalogue (Monet 1997)"
+            },
+            {
+              "table": "I/252/out",
+              "description": "The USNO-A2.0 Catalogue (Monet+ 1998)"
+            },
+            {
+              "table": "I/267/out",
+              "description": "The APM-North Catalogue (McMahon+, 2000)"
+            },
+            {
+              "table": "I/284/out",
+              "description": "The USNO-B1.0 Catalog (Monet+ 2003)"
+            },
+            {
+              "table": "I/297/out",
+              "description": "NOMAD Catalog (Zacharias+ 2005)"
+            },
+            {
+              "table": "I/305/out",
+              "description": "The Guide Star Catalog, Version 2.3.2 (GSC2.3) (STScI, 2006)"
+            },
+            {
+              "table": "I/317/sample",
+              "description": "The PPMXL Catalog (Roeser+ 2010)"
+            },
+            {
+              "table": "I/319/xpm",
+              "description": "XPM Catalog of positions and proper motions (Fedorov+ 2011)"
+            },
+            {
+              "table": "I/322A/out",
+              "description": "UCAC4 Catalogue (Zacharias+, 2012)"
+            },
+            {
+              "table": "I/331/apop",
+              "description": "Absolute Proper motions Outside the Plane (APOP) (Qi+, 2015)"
+            },
+            {
+              "table": "I/340/ucac5",
+              "description": "UCAC5 Catalogue (Zacharias+ 2017)"
+            },
+            {
+              "table": "I/347/gaia2dis",
+              "description": "Distances to 1.33 billion stars in Gaia DR2 (Bailer-Jones+, 2018)"
+            },
+            {
+              "table": "I/352/gedr3dis",
+              "description": "Distances to 1.47 billion stars in Gaia EDR3 (Bailer-Jones+, 2021)"
+            },
+            {
+              "table": "I/355/gaiadr3",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "I/355/paramsup",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "I/355/xpsummary",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "I/355/xpcont",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "I/363/gaia_rv_dr3",
+              "description": "Cartesian catalog of 30 million Gaia sources (Zhang+, 2025)"
+            },
+            {
+              "table": "II/246/out",
+              "description": "2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)"
+            },
+            {
+              "table": "II/313/table3",
+              "description": "Palomar Transient Factory (PTF) photometric catalog 1.0 (Ofek+, 2012)"
+            },
+            {
+              "table": "II/328/allwise",
+              "description": "AllWISE Data Release (Cutri+ 2013)"
+            },
+            {
+              "table": "II/336/apass9",
+              "description": "AAVSO Photometric All Sky Survey (APASS) DR9 (Henden+, 2016)"
+            },
+            {
+              "table": "II/374/table2",
+              "description": "RGB photometric calibration of 213 million Gaia stars (Carrasco+, 2023)"
+            },
+            {
+              "table": "II/381/hlsp_ps1_tm",
+              "description": "PS1-PSC, Point Source Catalog (Miller+, 2021)"
+            },
+            {
+              "table": "II/389/ps1_dr2",
+              "description": "The Pan-STARRS release 1 (PS1) Survey - DR2 (Magnier+, 2025)"
+            },
+            {
+              "table": "IV/39/tic82",
+              "description": "TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)"
+            },
+            {
+              "table": "V/139/sdss9",
+              "description": "The SDSS Photometric Catalog, Release 9 (Adelman-McCarthy+, 2012)"
+            },
+            {
+              "table": "V/154/sdss16",
+              "description": "Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)"
+            },
+            {
+              "table": "V/160/shboost",
+              "description": "SHBoost 2024 (Khalatyan+, 2024)"
+            },
+            {
+              "table": "VI/42/out",
+              "description": "Identification of a Constellation From Position (Roman 1987)"
+            },
+            {
+              "table": "VII/292/north",
+              "description": "DESI Legacy Imaging Surveys DR8 photometric redshifts (Duncan, 2022)"
+            },
+            {
+              "table": "J/ApJ/984/58/table1",
+              "description": "Stellar parameters from XP and RVS spectra (Huson+, 2025)"
+            },
+            {
+              "table": "J/A+A/684/A29/extend",
+              "description": "Radial velocities from Gaia BP/RP spectra (Verberne+, 2024)"
+            },
+            {
+              "table": "J/A+A/691/A221/catalog",
+              "description": "J-PLUS Bayesian object classification (del Pino+, 2024)"
+            },
+            {
+              "table": "J/A+A/692/A115/pristine_ca",
+              "description": "Pristine survey DR1 (Martin+, 2024)"
+            },
+            {
+              "table": "J/A+A/700/A195/catalog",
+              "description": "Stellar parameters for 23 millions of stars (Turchi+, 2025)"
+            },
+            {
+              "table": "J/AJ/158/93/table2",
+              "description": "Regression of stellar effective temperatures in GaiaDR2 (Bai+, 2019)"
+            },
+            {
+              "table": "J/AJ/159/84/table2",
+              "description": "Machine-learning regression of extinction in Gaia DR2 (Bai+, 2020)"
+            },
+            {
+              "table": "J/AJ/167/159/table2",
+              "description": "Gyrochronology ages for ~100000 stars & host stars (Lu+, 2024)"
+            }
+          ]
+        }
+      },
+      "ps1": {
+        "ok": true,
+        "objID": "190321451577360495",
+        "n_detections": 1,
+        "row": {
+          "objID": "190321451577360495",
+          "nDetections": 1,
+          "gMeanPSFMag": -999.0,
+          "rMeanPSFMag": -999.0,
+          "iMeanPSFMag": 21.341999053955078
+        }
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_registered_in_vsx_simbad"
+    }
+  ]
+}
