@@ -92,7 +92,8 @@ def main() -> int:
             times, cube = times[order], cube[order]
             if len(times) < 20:
                 raise RuntimeError("fewer than 20 quality-zero finite cadences")
-            wcs = WCS(header)
+            # Astrocut places the image WCS in the APERTURE extension, not PIXELS.
+            wcs = WCS(hdus["APERTURE"].header)
             target_x, target_y = wcs.world_to_pixel_values(RA, DEC)
             ix, iy = int(np.rint(target_x)), int(np.rint(target_y))
             ny, nx = cube.shape[1:]

@@ -1,0 +1,3 @@
+# Implementation note: FITS WCS extension
+
+The first analysis attempt stopped before reading the cadence flux series because it looked for WCS keywords in the `PIXELS` binary-table header. The cutout has no WCS there; the WCS is stored in the `APERTURE` extension. A bounded, header-only inspection located the documented image WCS and mapped the fixed target inside the 11×11 cutout. No periodogram, amplitude, or candidate-state result was produced by the failed attempt. The analyzer now reads the WCS from `APERTURE`; all apertures, cadence filters, period ranges, and decision rules in the committed plan remain unchanged.
