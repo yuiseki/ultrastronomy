@@ -1,0 +1,12 @@
+{
+  "operation": "anonymous S3 HeadObject metadata request",
+  "bucket": "ipac-irsa-ztf",
+  "region": "us-east-1",
+  "key": "ztf/enhanced/dr24/lc/hats/dataset/Norder=5/Dir=0/Npix=4341/part0.snappy.parquet",
+  "request_count": 1,
+  "http_result": "404 Not Found",
+  "data_bytes_transferred": 0,
+  "interpretation": "This exact key was not found. No target tile data were transferred or read.",
+  "new_path_evidence": "The official IRSA tutorial shows a catalog-name subdirectory between the HATS collection prefix and dataset/; this request omitted that subdirectory.",
+  "official_reference": "https://caltech-ipac.github.io/irsa-tutorials/ztf-lightcurves/"
+}
