@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T01:09:12Z",
+  "updated_at": "2026-12-05T05:54:46Z",
   "jobs": [
     {
       "job_key": "gaia-4408556953212027520-reduced",
@@ -210,9 +210,9 @@
       "mjd_min": 57800.0,
       "use_reduced": true,
       "plan_path": "studies/2026-12-05-gaia-2829307099195717504-atlas-validation/plan.md",
-      "status": "queued",
-      "task_id": null,
-      "task_url": null,
+      "status": "submitted",
+      "task_id": 5445523,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5445523/",
       "result_url": null,
       "local_file": null,
       "sha256": null,
@@ -221,11 +221,11 @@
       "sha256_evidence": null,
       "validation_study": null,
       "verdict": null,
-      "submitting_at": null,
-      "submitted_at": null,
+      "submitting_at": "2026-12-05T05:54:45Z",
+      "submitted_at": "2026-12-05T05:54:46Z",
       "completed_at": null,
-      "notes": "Novelty checks complete; queued locally for independent validation. External submission pending FORCEDPHOT_API_TOKEN in process environment.",
-      "updated_at": "2026-12-05T01:09:12Z"
+      "notes": "Novelty checks complete; submitted to ATLAS task 5445523 and awaiting forced-photometry results.",
+      "updated_at": "2026-12-05T05:54:46Z"
     },
     {
       "job_key": "gaia-2828937044813337216-reduced",
@@ -236,9 +236,9 @@
       "mjd_min": 57800.0,
       "use_reduced": true,
       "plan_path": "studies/2026-12-05-gaia-2828937044813337216-atlas-validation/plan.md",
-      "status": "queued",
-      "task_id": null,
-      "task_url": null,
+      "status": "submitted",
+      "task_id": 5445522,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5445522/",
       "result_url": null,
       "local_file": null,
       "sha256": null,
@@ -247,11 +247,11 @@
       "sha256_evidence": null,
       "validation_study": null,
       "verdict": null,
-      "submitting_at": null,
-      "submitted_at": null,
+      "submitting_at": "2026-12-05T05:54:31Z",
+      "submitted_at": "2026-12-05T05:54:32Z",
       "completed_at": null,
-      "notes": "Novelty checks complete; queued locally for independent validation. External submission pending FORCEDPHOT_API_TOKEN in process environment.",
-      "updated_at": "2026-12-05T01:09:12Z"
+      "notes": "Novelty checks complete; submitted to ATLAS task 5445522 and awaiting forced-photometry results.",
+      "updated_at": "2026-12-05T05:54:32Z"
     }
   ]
 }

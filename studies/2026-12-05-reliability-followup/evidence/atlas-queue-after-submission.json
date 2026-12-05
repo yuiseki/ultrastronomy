@@ -1,0 +1,38 @@
+{
+  "recorded_at": "2026-12-05T06:00:57Z",
+  "source": "studies/atlas-job-queue.json",
+  "source_sha256": "d27be63a05e59f36039f9206d5a1a3b10afafa5e41a2e85ae9c95145028c2ee5",
+  "total_jobs": 10,
+  "status_counts": {
+    "validated": 8,
+    "submitted": 2
+  },
+  "task_checks": [
+    {
+      "gaia_dr3_id": "2828937044813337216",
+      "job_key": "gaia-2828937044813337216-reduced",
+      "task_id": 5445522,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5445522/",
+      "submitted_at": "2026-12-05T05:54:32Z",
+      "status": "submitted",
+      "last_checked_at": "2026-12-05T06:00:57Z",
+      "starttimestamp": "2026-12-05T05:54:51Z",
+      "finishtimestamp": null,
+      "result_url_available": false,
+      "service_error": false
+    },
+    {
+      "gaia_dr3_id": "2829307099195717504",
+      "job_key": "gaia-2829307099195717504-reduced",
+      "task_id": 5445523,
+      "task_url": "https://fallingstar-data.com/forcedphot/queue/5445523/",
+      "submitted_at": "2026-12-05T05:54:46Z",
+      "status": "submitted",
+      "last_checked_at": "2026-12-05T06:00:57Z",
+      "starttimestamp": "2026-12-05T05:55:15Z",
+      "finishtimestamp": null,
+      "result_url_available": false,
+      "service_error": false
+    }
+  ]
+}
