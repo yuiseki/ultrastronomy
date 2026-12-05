@@ -1,0 +1,26 @@
+{
+  "archive_members": [
+    "tess-s0019-1-2_70.801620_44.051353_11x11_astrocut.fits"
+  ],
+  "archive_uncompressed_bytes": 2911680,
+  "content_type": "application/zip",
+  "endpoint": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut",
+  "http_status": 200,
+  "max_response_bytes": 134217728,
+  "parameters": {
+    "dec": "44.0513535",
+    "ra": "70.8016205",
+    "sector": "19",
+    "units": "px",
+    "x": "11",
+    "y": "11"
+  },
+  "requested_at_utc": "2026-12-05T17:43:10.700998+00:00",
+  "response_bytes": 2911938,
+  "response_sha256": "3acdd7cb5e30970611eea9e661d051693bd3933a8ffdd199ec6bab3dd2df7c2a",
+  "result": "saved_outside_git",
+  "retry_count": 0,
+  "target": "Gaia DR3 204768441352883968",
+  "tic_id": 391255162,
+  "timeout_seconds": 120
+}

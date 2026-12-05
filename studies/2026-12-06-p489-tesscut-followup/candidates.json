@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ZTFDR-702215100005362",
+    "origin": "studies/2026-12-05-hats-n5-363-p489",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-05T12:09:17Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-05-hats-n5-363-p489/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=2.072661 d, log10_fap=-42.983"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-05T12:09:17Z",
+        "recorded_by": "agent",
+        "reason": "neighbour_or_blend",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-05-hats-n5-363-p489/evidence/discovery-summary.json: rejected (neighbour_or_blend; g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-743203300033352",
+    "origin": "studies/2026-12-05-hats-n5-363-p489",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-05T12:09:17Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-05-hats-n5-363-p489/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=2.072202 d, log10_fap=-42.853"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-05T12:09:17Z",
+        "recorded_by": "agent",
+        "reason": "neighbour_or_blend",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-05-hats-n5-363-p489/evidence/discovery-summary.json: rejected (neighbour_or_blend; g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-702215100044066",
+    "origin": "studies/2026-12-05-hats-n5-363-p489",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-05T12:09:17Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-05-hats-n5-363-p489/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.102647 d, log10_fap=-12.858"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-05T12:09:17Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-05-hats-n5-363-p489/evidence/discovery-summary.json: passed local triage; novelty check status is insufficiently_checked"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-05T12:09:17Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-05-hats-n5-363-p489/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
+          }
+        ]
+      }
+    ]
+  }
+]
