@@ -1,0 +1,407 @@
+{
+  "patch_id": "hats-n5-1902-p520",
+  "completed_at": "2026-12-05T16:01:12Z",
+  "elapsed_sec": 397.9,
+  "partition": [
+    5,
+    0,
+    1902
+  ],
+  "ra_center": 144.134987,
+  "dec_center": 68.839301,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 244,
+  "n_g_in_cone": 36,
+  "n_eligible_searched": 15,
+  "patch_log10_fap_threshold": -11.608932325990004,
+  "cumulative_n_searched": 57235,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 1,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 0,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-841207100003497",
+      "objectid": 841207100003497,
+      "ra": 143.9992981,
+      "dec": 68.8670883,
+      "n_points_r": 844,
+      "r_med": 16.9631,
+      "period_r": 1.343928,
+      "log10_fap_r": -20.752,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-841107100001838",
+        "n_points": 810,
+        "med_mag": 16.5031,
+        "period": 1.343905,
+        "log10_fap": -14.397,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": true,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": true,
+          "n": 1,
+          "matches": [
+            {
+              "main_id": "PG 0931+691",
+              "ra": 143.99930513305,
+              "dec": 68.86709812148,
+              "otype": "WD*",
+              "sep_arcsec": 0.03651666483535974
+            }
+          ]
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "II/366/catv2021@20": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/varisum@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/358/vrmod@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "VizieR reported a query/database error"
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": true,
+            "n": 0,
+            "rows": [],
+            "error": null
+          },
+          "I/355/gaiadr3@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.094",
+                "Source": "1070853961005794048",
+                "RA_ICRS": "143.99929071587",
+                "DE_ICRS": "+68.86706222381",
+                "Plx": "1.7239",
+                "e_Plx": "0.0557",
+                "pmRA": "-1.170",
+                "pmDE": "-8.077",
+                "Gmag": "16.664670",
+                "BP-RP": "-0.477070",
+                "RUWE": "1.032",
+                "VarFlag": "NOT_AVAILABLE",
+                "Teff": ""
+              }
+            ],
+            "error": null
+          },
+          "I/355/gaiadr3@30": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.094",
+                "Source": "1070853961005794048",
+                "Gmag": "16.664670",
+                "BP-RP": "-0.477070"
+              }
+            ],
+            "error": null
+          },
+          "I/352/gedr3dis@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.094",
+                "Source": "1070853961005794048",
+                "rgeo": "589.50933800",
+                "rpgeo": ""
+              }
+            ],
+            "error": null
+          },
+          "IV/39/tic82@5": {
+            "ok": true,
+            "n": 1,
+            "rows": [
+              {
+                "_r": "0.036",
+                "TIC": "841258872",
+                "2MASS": "",
+                "WISEA": "",
+                "GAIA": "1070853961005794048",
+                "Tmag": "17.110"
+              }
+            ],
+            "error": null
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": true,
+          "complete": true,
+          "n_tables": 50,
+          "tables": [
+            {
+              "table": "I/243/out",
+              "description": "The PMM USNO-A1.0 Catalogue (Monet 1997)"
+            },
+            {
+              "table": "I/252/out",
+              "description": "The USNO-A2.0 Catalogue (Monet+ 1998)"
+            },
+            {
+              "table": "I/267/out",
+              "description": "The APM-North Catalogue (McMahon+, 2000)"
+            },
+            {
+              "table": "I/284/out",
+              "description": "The USNO-B1.0 Catalog (Monet+ 2003)"
+            },
+            {
+              "table": "I/297/out",
+              "description": "NOMAD Catalog (Zacharias+ 2005)"
+            },
+            {
+              "table": "I/305/out",
+              "description": "The Guide Star Catalog, Version 2.3.2 (GSC2.3) (STScI, 2006)"
+            },
+            {
+              "table": "I/317/sample",
+              "description": "The PPMXL Catalog (Roeser+ 2010)"
+            },
+            {
+              "table": "I/331/apop",
+              "description": "Absolute Proper motions Outside the Plane (APOP) (Qi+, 2015)"
+            },
+            {
+              "table": "I/342/f3",
+              "description": "FON Astrographic Catalogue, Version 3.0 (Andruk+, 2016)"
+            },
+            {
+              "table": "I/347/gaia2dis",
+              "description": "Distances to 1.33 billion stars in Gaia DR2 (Bailer-Jones+, 2018)"
+            },
+            {
+              "table": "I/352/gedr3dis",
+              "description": "Distances to 1.47 billion stars in Gaia EDR3 (Bailer-Jones+, 2021)"
+            },
+            {
+              "table": "I/355/gaiadr3",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "I/355/xpsummary",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "I/355/xpcont",
+              "description": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)"
+            },
+            {
+              "table": "I/370/spdist",
+              "description": "SPDist: stellar distance catalog from DESI DR1 (DESI+, 2026)"
+            },
+            {
+              "table": "II/207A/catalog",
+              "description": "Palomar-Green catalog UV-excess stellar objects (Green+ 1986)"
+            },
+            {
+              "table": "II/336/apass9",
+              "description": "AAVSO Photometric All Sky Survey (APASS) DR9 (Henden+, 2016)"
+            },
+            {
+              "table": "II/374/table2",
+              "description": "RGB photometric calibration of 213 million Gaia stars (Carrasco+, 2023)"
+            },
+            {
+              "table": "II/381/hlsp_ps1_tm",
+              "description": "PS1-PSC, Point Source Catalog (Miller+, 2021)"
+            },
+            {
+              "table": "II/389/ps1_dr2",
+              "description": "The Pan-STARRS release 1 (PS1) Survey - DR2 (Magnier+, 2025)"
+            },
+            {
+              "table": "III/137/catalog",
+              "description": "Spectroscopically Identified Hot Subdwarf Stars (Kilkenny+ 1988)"
+            },
+            {
+              "table": "III/258/fbs",
+              "description": "Revised and updated First Byurakan Survey (FBS) (Mickaelian, 2008)"
+            },
+            {
+              "table": "V/139/sdss9",
+              "description": "The SDSS Photometric Catalog, Release 9 (Adelman-McCarthy+, 2012)"
+            },
+            {
+              "table": "V/154/sdss16",
+              "description": "Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)"
+            },
+            {
+              "table": "V/160/shboost",
+              "description": "SHBoost 2024 (Khalatyan+, 2024)"
+            },
+            {
+              "table": "V/161/zcatdr1",
+              "description": "DESI DR1 redshift catalog (DESI Col.+ 2025)"
+            },
+            {
+              "table": "VI/42/out",
+              "description": "Identification of a Constellation From Position (Roman 1987)"
+            },
+            {
+              "table": "B/mk/mktypes",
+              "description": "Catalogue of Stellar Spectral Classifications (Skiff, 2009- )"
+            },
+            {
+              "table": "J/ApJ/845/171/sdb",
+              "description": "Rapidly pulsating sdB stars search with GALEX (Boudreaux+, 2017)"
+            },
+            {
+              "table": "J/ApJ/970/181/catalog",
+              "description": "Categorizing WDs with Gaia XP spectra and UMAP (Kao+, 2024)"
+            },
+            {
+              "table": "J/ApJ/984/58/table1",
+              "description": "Stellar parameters from XP and RVS spectra (Huson+, 2025)"
+            },
+            {
+              "table": "J/ApJS/273/19/catalog",
+              "description": "Elemental abundances from DESI EDR spectra (Zhang+, 2024)"
+            },
+            {
+              "table": "J/ApJS/281/52/table1",
+              "description": "Flare events in TESS 2min cadence light curves (Wang+, 2025)"
+            },
+            {
+              "table": "J/A+A/426/367/table1",
+              "description": "FBS blue stellar objects DSS1/DSS2 astrometry (Mickaelian, 2004)"
+            },
+            {
+              "table": "J/A+A/600/A50/sdcat",
+              "description": "Catalog of hot subdwarf stars (Geier+, 2017)"
+            },
+            {
+              "table": "J/A+A/635/A193/mcdr2",
+              "description": "Catalogue of hot subdwarf stars DR2 (Geier, 2020)"
+            },
+            {
+              "table": "J/A+A/669/A15/table2",
+              "description": "TESS flare events and physical parameters (Yang+, 2023)"
+            },
+            {
+              "table": "J/A+A/674/A22/catalog",
+              "description": "Gaia DR3. Cross-match with known variable objects (Gavras+, 2023)"
+            },
+            {
+              "table": "J/A+A/674/A33/gspc-wd",
+              "description": "Gaia synthetic phot. cat. of white dwarfs (Gaia Coll., 2023)"
+            },
+            {
+              "table": "J/A+A/682/A5/catalog",
+              "description": "Gaia white dwarfs Classification (Vincent+, 2024)"
+            },
+            {
+              "table": "J/A+A/689/A103/tablea1",
+              "description": "TESS 20 second cadence flare (Zhang+, 2024)"
+            },
+            {
+              "table": "J/A+A/692/A115/pristine_ca",
+              "description": "Pristine survey DR1 (Martin+, 2024)"
+            },
+            {
+              "table": "J/A+A/692/A115/pristine_gaia",
+              "description": "Pristine survey DR1 (Martin+, 2024)"
+            },
+            {
+              "table": "J/MNRAS/407/681/table2",
+              "description": "Proper motions of FBS blue stellar objects (Mickaelian+, 2010)"
+            },
+            {
+              "table": "J/MNRAS/411/2770/gr5-ais",
+              "description": "Hot white dwarfs in GALEX-DR5 (Bianchi+, 2011)"
+            },
+            {
+              "table": "J/MNRAS/415/1061/table8",
+              "description": "Variability of FBS blue stellar objects (Mickaelian+ 2011)"
+            },
+            {
+              "table": "J/MNRAS/417/1210/phot",
+              "description": "DA-white dwarfs from SDSS and UKIDSS (Girven+, 2011)"
+            },
+            {
+              "table": "J/MNRAS/448/2260/catalog",
+              "description": "White dwarf candidates in SDSS DR10 (Gentile Fusillo+, 2015)"
+            },
+            {
+              "table": "J/MNRAS/482/4570/gaia2wd",
+              "description": "Gaia DR2 white dwarf candidates (Gentile Fusillo+, 2019)"
+            },
+            {
+              "table": "J/MNRAS/508/3877/maincat",
+              "description": "Catalogue of white dwarfs in Gaia EDR3 (Gentile+, 2021)"
+            }
+          ]
+        }
+      },
+      "ps1": {
+        "ok": true,
+        "objID": "190641440008221459",
+        "n_detections": 1,
+        "row": {
+          "objID": "190641440008221459",
+          "nDetections": 1,
+          "gMeanPSFMag": -999.0,
+          "rMeanPSFMag": -999.0,
+          "iMeanPSFMag": -999.0
+        }
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "not_found_in_searched_catalogues",
+      "external_registration_status": "registered_in_simbad_not_vsx"
+    }
+  ]
+}
