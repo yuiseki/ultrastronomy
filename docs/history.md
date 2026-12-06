@@ -298,3 +298,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 2026-12-06: Exploratory p682 searched 27 eligible curves in Npix 10239; no threshold flags. Registry total 61,405 eligible searches over 681 records, including interrupted p679. `cb153c5`.
 
 2026-12-06: Exploratory p683 searched 11 eligible curves in Npix 6896; no threshold flags. Registry total 61,416 eligible searches over 682 records, including interrupted p679. `16b1be6`.
+
+2026-12-06: Exploratory p684 searched 39 eligible curves in Npix 10239; no threshold flags. Registry total 61,455 eligible searches over 683 records, including interrupted p679. `1a2f14c`.

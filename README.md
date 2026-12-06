@@ -153,3 +153,5 @@ p681 searched 19 eligible curves in a geometry-selected cone in Npix 6896; none 
 p682 searched 27 eligible curves in a separate geometry-selected cone in Npix 10239; none crossed its locked threshold (−12.1). The registry totals 61,405 eligible searches over 681 records, including interrupted p679. See the [p682 result](studies/2026-12-06-hats-n5-10239-p682/report.md).
 
 p683 searched 11 eligible curves in a separate cone in Npix 6896; no threshold flags. The registry now totals 61,416 eligible searches over 682 records, including interrupted p679. See the [p683 result](studies/2026-12-06-hats-n5-6896-p683/report.md).
+
+p684 searched 39 eligible curves in another non-overlapping cone in Npix 10239; no threshold flags. The registry totals 61,455 eligible searches over 683 records, including interrupted p679. See the [p684 result](studies/2026-12-06-hats-n5-10239-p684/report.md).
