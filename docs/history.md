@@ -198,3 +198,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | A single bounded MAST Gaia DR3 Cone Search returned HTTP 200 but its VOTable parser reported `E04` and yielded no rows; neighbour attribution remains unresolved, with no retry or state change | `39ddce7` (plan), outcome recorded in this study | `studies/2026-12-06-gaia-4281707018268524928-neighbour-position-mast/` |
 
 | 2026-12-06 | p649 searched 9 eligible curves in an unoverlapped cone of HATS Npix 4341; no sequential-threshold flags; cumulative 58,639 eligible searches across 649 patches | `a017864` (plan); result checkpoint | `studies/2026-12-06-hats-n5-4341-p649/` |
+
+| 2026-12-06 | p650 exact object for Npix 6087 stopped pre-download at 1,556,818,714 bytes; separate p650 plan for Npix 10728 ran but its cone had no HATS rows (0 eligible), leaving cumulative eligible searches at 58,639 | `eae2de4` (plan); `5bcfe9a` (size stop); result checkpoint | `studies/2026-12-06-hats-n5-6087-p650/`, `studies/2026-12-06-hats-n5-10728-p650/` |

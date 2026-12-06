@@ -1,0 +1,17 @@
+{
+  "diagnostic_status": "post-hoc exploratory coverage check after frozen p650 run returned zero eligible curves",
+  "query_scope": "same local partition Norder=5, Dir=10000, Npix=10728; RA/Dec bounding box for the planned 0.08-degree cone plus 0.005-degree margin",
+  "raw_object_rows_in_bounding_box_by_filterid": [],
+  "sampled_partition_rows": 20,
+  "sampled_ra_range_deg": [
+    240.3229,
+    240.3531
+  ],
+  "sampled_dec_range_deg": [
+    -31.2783,
+    -31.2668
+  ],
+  "sampled_rows_map_to_nest_pixel": 10728,
+  "interpretation": "The partition is not empty, but the planned cone bounding box has no object rows in this HATS partition. This indicates a local catalogue coverage gap at this cone; it does not establish absence of astrophysical sources or explain the survey footprint.",
+  "no_period_search_performed": true
+}
