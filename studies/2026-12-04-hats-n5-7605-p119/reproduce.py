@@ -56,8 +56,8 @@ LEDGER_OUT = OUT_DIR / "EXPLORATION_LEDGER.md" if _OUT else REPO_ROOT / "studies
 OFFLINE = os.environ.get("ULTRA_OFFLINE", "") == "1"
 EVIDENCE_DIR = OUT_DIR / "evidence"
 EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
-CHECKPOINT_PATH = EVIDENCE_DIR / "checkpoint.json"
-CACHE_PATH = EVIDENCE_DIR / "external-cache.json"
+CHECKPOINT_PATH = data_paths.study_untracked_file(EVIDENCE_DIR, "checkpoint.json")
+CACHE_PATH = data_paths.study_untracked_file(EVIDENCE_DIR, "external-cache.json")
 
 PATCH_ID = "hats-n5-7605-p119"
 PARTITION = [5, 0, 7605]

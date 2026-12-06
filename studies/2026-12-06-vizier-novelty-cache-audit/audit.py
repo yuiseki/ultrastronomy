@@ -6,6 +6,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from ultrastronomy import data_paths
 
 ROOT = Path(__file__).resolve().parents[2]
 STUDIES = (
@@ -27,7 +28,7 @@ def local_name(tag: str) -> str:
 
 
 def audit_one(study: str) -> dict:
-    path = ROOT / "studies" / study / "evidence" / "external-cache.json"
+    path = data_paths.study_untracked_file(ROOT / "studies" / study / "evidence", "external-cache.json")
     result = {"study": study, "cache_present": path.is_file(), "responses": []}
     if not path.is_file():
         return result

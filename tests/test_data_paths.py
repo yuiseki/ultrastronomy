@@ -73,3 +73,37 @@ def test_specific_variables_override(monkeypatch, tmp_path):
     assert data_paths.atlas_dir() == tmp_path / "a"
     assert data_paths.resolve_atlas_file("job5424357.txt") == tmp_path / "a" / "job5424357.txt"
     assert data_paths.resolve_atlas_file(tmp_path / "x.txt") == tmp_path / "x.txt"
+
+
+def test_untracked_study_file_goes_under_tmp_studies(monkeypatch, tmp_path):
+    repo = tmp_path / "repo"
+    (repo / "studies" / "s1" / "evidence").mkdir(parents=True)
+    monkeypatch.setattr(data_paths, "repo_tmp_dir", lambda: repo / "tmp")
+    p = data_paths.study_untracked_file(repo / "studies" / "s1" / "evidence", "external-cache.json")
+    assert p == repo / "tmp" / "studies" / "s1" / "evidence" / "external-cache.json"
+    assert p.parent.is_dir()
+
+
+def test_committed_study_file_stays_where_it_is(monkeypatch, tmp_path):
+    repo = tmp_path / "repo"
+    ev = repo / "studies" / "s1" / "evidence"
+    ev.mkdir(parents=True)
+    (ev / "external-cache.json").write_text("{}")
+    monkeypatch.setattr(data_paths, "repo_tmp_dir", lambda: repo / "tmp")
+    assert data_paths.study_untracked_file(ev, "external-cache.json") == ev / "external-cache.json"
+
+
+def test_study_file_outside_studies_is_left_alone(monkeypatch, tmp_path):
+    monkeypatch.setattr(data_paths, "repo_tmp_dir", lambda: tmp_path / "repo" / "tmp")
+    out = tmp_path / "elsewhere" / "evidence"
+    assert data_paths.study_untracked_file(out, "checkpoint.json") == out / "checkpoint.json"
+
+
+STUDY_SCRIPTS = [p for p in PY_FILES if "studies" in p.parts]
+
+
+@pytest.mark.parametrize("path", STUDY_SCRIPTS, ids=lambda p: str(p.relative_to(ROOT)))
+def test_study_caches_are_not_written_into_the_study(path):
+    text = path.read_text(encoding="utf-8")
+    for name in ("external-cache.json", "checkpoint.json"):
+        assert f'EVIDENCE_DIR / "{name}"' not in text, "use data_paths.study_untracked_file"

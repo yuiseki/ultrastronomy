@@ -31,6 +31,8 @@ The checkout of this repository is your working directory, always. Do not work i
 
 - Every file that git does not track goes under `tmp/` at the top of the checkout. git ignores it.
 - `tmp/data/`: downloaded survey and catalogue data, one directory per source: `tmp/data/hats/ztf_dr24`, `tmp/data/atlas`, `tmp/data/tesscut`, `tmp/data/panstarrs`, `tmp/data/vizier`, and so on. This is the default of `ULTRA_DATA_DIR` (`src/ultrastronomy/data_paths.py`).
+- `tmp/studies/<study>/`: a study's caches and checkpoints (`external-cache.json`, `checkpoint.json`), and any other file of a study that is not committed. Scripts get these paths from `data_paths.study_untracked_file`; a cache committed with an older record stays in that record.
+- `tmp/hats-discovery/`: logs, exit codes and workflow state of `tools/hats_discovery.py`. Never write into `.git/`.
 - Anything else that is not tracked: scratch files, logs, intermediate outputs, raw responses that are not to be committed. Put each under its own subdirectory of `tmp/`, never directly in it.
 - Not in your home directory, not in a shared temporary directory such as `/tmp`, not in another repository.
 - Code finds data through `ultrastronomy.data_paths` (`data_dir()`, `hats_dir()`, `atlas_dir()`), never through an absolute path. A person who keeps data elsewhere sets `ULTRA_DATA_DIR`; you do not choose another place yourself.

@@ -42,8 +42,8 @@ STUDY_DIR = Path(__file__).resolve().parent
 REPO_ROOT = STUDY_DIR.parents[1]
 EVIDENCE_DIR = STUDY_DIR / "evidence"
 EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
-CHECKPOINT_PATH = EVIDENCE_DIR / "checkpoint.json"
-CACHE_PATH = EVIDENCE_DIR / "external-cache.json"
+CHECKPOINT_PATH = data_paths.study_untracked_file(EVIDENCE_DIR, "checkpoint.json")
+CACHE_PATH = data_paths.study_untracked_file(EVIDENCE_DIR, "external-cache.json")
 
 PATCH_ID = "hats-n5-7832-p010"
 PARTITION = [5, 0, 7832]

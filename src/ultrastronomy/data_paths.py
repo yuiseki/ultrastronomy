@@ -48,3 +48,26 @@ def resolve_atlas_file(local_file: str | os.PathLike[str]) -> Path:
     """
     p = Path(local_file)
     return p if p.is_absolute() else atlas_dir() / p
+
+
+def study_untracked_file(evidence_dir: str | os.PathLike[str], name: str) -> Path:
+    """Where a study keeps a file that is not part of its record: a cache or a checkpoint.
+
+    A file already in the study's directory (committed with the record) stays there, so old
+    records reproduce from what they committed. Otherwise a study under `studies/<name>/`
+    keeps it under `tmp/studies/<name>/`, with the same relative path; the directory is
+    created. A study written elsewhere (`ULTRA_STUDY_OUT_DIR`) keeps it where it writes.
+    """
+    evidence_dir = Path(evidence_dir)
+    in_place = evidence_dir / name
+    if in_place.exists():
+        return in_place
+    tmp = repo_tmp_dir()
+    studies = tmp.parent / "studies"
+    try:
+        rel = evidence_dir.resolve().relative_to(studies.resolve())
+    except ValueError:
+        return in_place
+    target = tmp / "studies" / rel / name
+    target.parent.mkdir(parents=True, exist_ok=True)
+    return target

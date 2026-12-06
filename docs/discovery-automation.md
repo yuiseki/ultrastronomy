@@ -24,7 +24,7 @@ uv run python tools/hats_discovery.py run studies/2026-12-04-hats-n5-363-p116
 uv run python tools/hats_discovery.py status studies/2026-12-04-hats-n5-363-p116
 ```
 
-Pass `--data-dir` when the HATS data root is not in `ULTRA_DATA_DIR` or the local default. `prepare` also accepts a manually selected `--partition NORDER,DIR,NPIX --ra RA --dec DEC`; the same geometry and overlap checks still apply.
+Pass `--data-dir` when the HATS data root is not in `ULTRA_DATA_DIR` or the default `tmp/data`. Logs, exit codes and workflow state go to `tmp/hats-discovery/`; caches and checkpoints of each patch to `tmp/studies/<patch>/`. `prepare` also accepts a manually selected `--partition NORDER,DIR,NPIX --ra RA --dec DEC`; the same geometry and overlap checks still apply.
 
 ## Human boundary
 

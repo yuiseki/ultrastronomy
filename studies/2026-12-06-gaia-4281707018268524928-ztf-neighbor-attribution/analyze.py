@@ -13,6 +13,7 @@ import numpy as np
 from astropy.io import ascii
 
 from ultrastronomy.periods2 import best_period
+from ultrastronomy import data_paths
 
 ROOT = Path(__file__).resolve().parents[2]
 TARGET_GAIA = 4281707018268524928
@@ -76,7 +77,7 @@ def main() -> None:
     partition = data_root / "hats/ztf_dr24/lc/dataset" / f"Norder={PARTITION[0]}" / f"Dir={PARTITION[1]}" / f"Npix={PARTITION[2]}" / "part0.snappy.parquet"
     if not partition.is_file():
         raise FileNotFoundError(f"pre-existing HATS partition unavailable: {partition.parent}")
-    cache_path = ROOT / "studies/2026-12-04-hats-n5-7605-p146/evidence/external-cache.json"
+    cache_path = data_paths.study_untracked_file(ROOT / "studies/2026-12-04-hats-n5-7605-p146/evidence", "external-cache.json")
     target, neighbour, cache_hash = gaia_rows(cache_path)
     ra0, dec0 = TARGET_RA_DEG, TARGET_DEC_DEG
     dra = (RADIUS_ARCSEC / 3600) / max(math.cos(math.radians(dec0)), 0.1)

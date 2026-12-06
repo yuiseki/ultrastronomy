@@ -36,6 +36,8 @@ Local data is found through environment variables, never through a path written 
 
 `ULTRA_ZTF_PARQUET` and `ULTRA_ATLAS_FILE` still override a single file where a script reads one. The ATLAS queue records `local_file` relative to `$ULTRA_ATLAS_DIR` (e.g. `job5424357.txt`). Evidence written before 2026-12-02 keeps the absolute paths it recorded at the time.
 
+A study's caches and checkpoints are not part of its record: scripts put them under `tmp/studies/<study>/` through `data_paths.study_untracked_file`, which keeps using a cache that an older record committed. Every other untracked file of a study goes there too.
+
 Most scripts write over their own study's records. The patch script of p013 can write elsewhere: `ULTRA_STUDY_OUT_DIR=<dir>` sends its evidence, `candidates.json`, a copy of the registry and the ledger there, and `ULTRA_OFFLINE=1` makes it fail rather than query a service whose answer is not already in `evidence/external-cache.json` (copy that file into `<dir>/evidence/` first). Run every computation on real data with memory and CPU limits.
 
 Third-party data: do not commit cached responses of external services or bulk catalogue output. Record the query, its time, a SHA-256 of the response, and the values the study uses. Figures carry the credit of the data they show. Terms per source: `docs/data-terms.md`; credits: `DATA_NOTICE.md`.

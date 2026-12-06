@@ -16,6 +16,8 @@ from pathlib import Path
 from typing import Any
 
 REPO = Path(__file__).resolve().parents[1]
+# Logs, exit codes and workflow state of runs: untracked, so under tmp/ (AGENTS.md, "Where files go").
+RUN_DIR = REPO / "tmp" / "hats-discovery"
 TEMPLATE = "studies/2026-12-04-hats-n5-7831-p114/reproduce.py"
 RADIUS_DEG = 0.08
 QUALITY = "catflags == 0, r=[15.5,18.2]"
@@ -40,11 +42,13 @@ def utc_date() -> str:
 
 
 def default_data_dir() -> str:
-    configured = os.environ.get("ULTRA_DATA_DIR", "").strip()
-    if configured:
-        return configured
-    local_dataset = Path.home() / "Workspaces" / "tmp" / "_datasets" / "ultrastronomy"
-    return str(local_dataset if local_dataset.exists() else Path.home() / "Workspaces" / "data" / "ultrastronomy")
+    from ultrastronomy import data_paths
+    return str(data_paths.data_dir())
+
+
+def run_file(patch_id: str, suffix: str) -> Path:
+    RUN_DIR.mkdir(parents=True, exist_ok=True)
+    return RUN_DIR / f"{patch_id}.{suffix}"
 
 
 def study_path(value: str) -> Path:
@@ -124,7 +128,7 @@ def _template_text() -> str:
 
 
 def _write_state(patch_id: str, **values: Any) -> None:
-    path = REPO / ".git" / f"{patch_id}.workflow.json"
+    path = run_file(patch_id, "workflow.json")
     previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     previous.update(values)
     previous["updated_at"] = datetime.now(timezone.utc).isoformat()
@@ -396,13 +400,12 @@ def cmd_run(args: argparse.Namespace) -> int:
     patch_id = patch_id.group(0)
     if bool(args.awaken_pane) != bool(args.awaken_pid):
         raise ValueError("--awaken-pane and --awaken-pid must be supplied together")
-    log_path = REPO / ".git" / f"{patch_id}.log"
-    exit_path = REPO / ".git" / f"{patch_id}.exit"
+    log_path = run_file(patch_id, "log")
+    exit_path = run_file(patch_id, "exit")
     env = os.environ.copy()
     if args.data_dir:
         env["ULTRA_DATA_DIR"] = str(Path(args.data_dir).expanduser().resolve())
-    if "ULTRA_DATA_DIR" not in env:
-        raise RuntimeError("set ULTRA_DATA_DIR or pass --data-dir")
+    env.setdefault("ULTRA_DATA_DIR", default_data_dir())
     command = [
         "systemd-run", "--user", "--scope", "-q", "-p", "MemoryMax=8G",
         "-p", "MemorySwapMax=0", "-p", "CPUQuota=400%", "--",
@@ -437,10 +440,10 @@ def cmd_status(args: argparse.Namespace) -> int:
     if not patch_id:
         raise ValueError(f"cannot infer patch id from directory {study.name}")
     patch_id = patch_id.group(0)
-    exit_path = REPO / ".git" / f"{patch_id}.exit"
-    log_path = REPO / ".git" / f"{patch_id}.log"
+    exit_path = run_file(patch_id, "exit")
+    log_path = run_file(patch_id, "log")
     print(f"patch={patch_id}")
-    state_path = REPO / ".git" / f"{patch_id}.workflow.json"
+    state_path = run_file(patch_id, "workflow.json")
     if state_path.exists():
         print(f"workflow={json.dumps(json.loads(state_path.read_text(encoding='utf-8')), ensure_ascii=False)}")
     print(f"exit={exit_path.read_text().strip() if exit_path.exists() else 'running or not started'}")

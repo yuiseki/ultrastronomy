@@ -15,7 +15,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 OUT = Path(__file__).parent / "evidence" / "vizier-recheck.json"
-CHECKPOINT = Path(__file__).parent / "evidence" / "vizier-recheck-checkpoint.json"
+from ultrastronomy import data_paths
+CHECKPOINT = data_paths.study_untracked_file(Path(__file__).parent / "evidence", "vizier-recheck-checkpoint.json")
 TARGETS = [
     {"ztf_id": "ZTFDR-702214200021219", "gaia_dr3": "204601453027026944", "ra": 72.0820465, "dec": 43.6828423},
     {"ztf_id": "ZTFDR-702214200020124", "gaia_dr3": "204607397261868288", "ra": 72.1367874, "dec": 43.7117500},
