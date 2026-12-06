@@ -81,6 +81,7 @@ def main() -> int:
         raise SystemExit(f"Refusing to overwrite analysis evidence: {OUT}")
     retrieval = json.loads(RETRIEVAL.read_text(encoding="utf-8"))
     data_dir = data_paths.data_dir()
+    gaia_matches = retrieval["gaia_query"].get("matches", [])
     sectors = []
     for item in retrieval["tess_cutouts"]:
         if item.get("result") != "saved_outside_git":
@@ -110,7 +111,6 @@ def main() -> int:
             row["separation_from_target_px"] <= 1.0 for row in variable_neighbours
         )
         sectors.append(sector)
-    gaia_matches = retrieval["gaia_query"].get("matches", [])
     nearest = gaia_matches[0] if gaia_matches else None
     result = {
         "target_ztf_id": retrieval["target_ztf_id"],

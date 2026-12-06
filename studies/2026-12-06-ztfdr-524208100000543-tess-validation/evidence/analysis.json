@@ -1,0 +1,116 @@
+{
+  "fap_interpretation": "periods2 FAP is reported descriptively; this analysis does not calibrate it for TESS",
+  "gaia_counterpart": {
+    "dec": "11.614128147262383",
+    "phot_g_mean_mag": "16.643423",
+    "phot_variable_flag": "VARIABLE",
+    "ra": "177.446781675076",
+    "ruwe": "1.047285",
+    "separation_deg": "5.94480001104761E-5",
+    "source_id": "3913555370978652672"
+  },
+  "gaia_source_id": "3913555370978652672",
+  "gaia_variable_flag_is_prior_classification": true,
+  "gaia_variable_neighbour_ambiguity_any_sector": true,
+  "gaia_variable_neighbours_within_one_arcmin": [
+    {
+      "dec": "11.614128147262383",
+      "phot_g_mean_mag": "16.643423",
+      "phot_variable_flag": "VARIABLE",
+      "ra": "177.446781675076",
+      "ruwe": "1.047285",
+      "separation_deg": "5.94480001104761E-5",
+      "source_id": "3913555370978652672"
+    }
+  ],
+  "novelty_assessment": "insufficiently_checked; unrestricted VizieR search incomplete; no unknown-object claim",
+  "period_screen_pass_all_selected_sectors": false,
+  "raw_data_paths": [
+    "tesscut/p666-ZTFDR-524208100000543/sector-0022-11px.zip",
+    "tesscut/p666-ZTFDR-524208100000543/sector-0072-11px.zip"
+  ],
+  "sectors": [
+    {
+      "aperture_pixel_bounds_zero_based_inclusive": [
+        4,
+        6,
+        4,
+        6
+      ],
+      "baseline_days": 27.12530517578125,
+      "gaia_variable_neighbour_ambiguity": true,
+      "gaia_variable_neighbours_in_tess_pixels": [
+        {
+          "separation_from_target_px": 0.010911806862013363,
+          "source_id": "3913555370978652672"
+        }
+      ],
+      "period_relative_match_to_ztf_or_harmonic": 22.148587657269307,
+      "period_screen_pass": false,
+      "period_search": {
+        "log10_fap": -53.963,
+        "n_points": 1102,
+        "period": 16.904858
+      },
+      "quality_zero_cadence_count": 1102,
+      "sector": 22,
+      "spatial_screen": {
+        "central5x5_to_outer_median_ratio": 0.9888973846338016,
+        "central_to_outer_pass": false,
+        "centroid_distance_px": 0.5469770826067187,
+        "centroid_pass": true,
+        "centroid_x": 4.946490707485313,
+        "centroid_y": 5.026666075100638,
+        "screen_pass": false
+      },
+      "target_pixel_x_zero_based": 5.491445294654532,
+      "target_pixel_y_zero_based": 5.073659977047418,
+      "time_system": "BTJD (days)",
+      "tstart": 1899.318110603515,
+      "tstop": 1926.48511619041,
+      "valid_positive_aperture_cadence_count": 1102
+    },
+    {
+      "aperture_pixel_bounds_zero_based_inclusive": [
+        5,
+        7,
+        5,
+        7
+      ],
+      "baseline_days": 23.27529303303527,
+      "gaia_variable_neighbour_ambiguity": true,
+      "gaia_variable_neighbours_in_tess_pixels": [
+        {
+          "separation_from_target_px": 0.010420522678088675,
+          "source_id": "3913555370978652672"
+        }
+      ],
+      "period_relative_match_to_ztf_or_harmonic": 15.779816124314642,
+      "period_screen_pass": false,
+      "period_search": {
+        "log10_fap": -300.0,
+        "n_points": 8017,
+        "period": 12.253897
+      },
+      "quality_zero_cadence_count": 8017,
+      "sector": 72,
+      "spatial_screen": {
+        "central5x5_to_outer_median_ratio": 1.0032695201858706,
+        "central_to_outer_pass": false,
+        "centroid_distance_px": 1.257857990792895,
+        "centroid_pass": true,
+        "centroid_x": 4.975421230490149,
+        "centroid_y": 5.00214485141304,
+        "screen_pass": false
+      },
+      "target_pixel_x_zero_based": 5.7802771770112145,
+      "target_pixel_y_zero_based": 5.968795579624227,
+      "time_system": "BTJD (days)",
+      "tstart": 3260.17474902129,
+      "tstop": 3285.582176394615,
+      "valid_positive_aperture_cadence_count": 8017
+    }
+  ],
+  "spatial_screen_pass_any_selected_sector": false,
+  "target_ztf_id": "ZTFDR-524208100000543"
+}

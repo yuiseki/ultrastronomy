@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ZTFDR-524208100000543",
+    "origin": "studies/2026-12-06-hats-n5-6951-p666",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-06T07:46:28Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-6951-p666/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=0.365138 d, log10_fap=-64.444"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-06T07:46:28Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-6951-p666/evidence/discovery-summary.json: passed local triage; novelty check status is insufficiently_checked"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-06T07:46:28Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-6951-p666/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-06T07:57:52Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-ztfdr-524208100000543-tess-validation/evidence/analysis.json: TESS sectors 22/72 did not recover the p666 period; spatial concentration criteria failed"
+          },
+          {
+            "kind": "external",
+            "source": "studies/2026-12-06-ztfdr-524208100000543-tess-validation/evidence/retrieval.json: Gaia DR3 3913555370978652672 at 0.214 arcsec with phot_variable_flag=VARIABLE"
+          },
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-ztfdr-524208100000543-tess-validation/evidence/injection.json: fixed-phase TESS sensitivity injection not recovered in sectors 22 and 72; inconclusive"
+          }
+        ]
+      }
+    ]
+  }
+]

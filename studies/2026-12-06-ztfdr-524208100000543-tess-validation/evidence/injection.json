@@ -1,0 +1,39 @@
+{
+  "detrending": "remove per-sector linear offset and trend from instrumental aperture magnitudes, then add sinusoid",
+  "fixed_phase_radians": 0.37,
+  "injected_period_days": 0.365138,
+  "injection_amplitude_source": "376 HATS r epochs with catflags == 0 from p666",
+  "interpretation": "A successful injection indicates algorithmic recoverability at the injected undiluted amplitude, not detection in the unmodified TESS data. A failed injection is inconclusive because only one fixed phase was tested.",
+  "no_tess_pixel_dilution_applied": true,
+  "period_algorithm": "ultrastronomy.periods2.best_period unchanged",
+  "sectors": [
+    {
+      "amplitude_injected_mag_semi_amplitude": 0.09091908482252624,
+      "recovered_period_search": {
+        "log10_fap": -41.004,
+        "n_points": 1102,
+        "period": 16.904858
+      },
+      "recovered_relative_match": 22.148587657269307,
+      "recovered_within_one_percent": false,
+      "sector": 22,
+      "valid_cadences": 1102
+    },
+    {
+      "amplitude_injected_mag_semi_amplitude": 0.09091908482252624,
+      "recovered_period_search": {
+        "log10_fap": -300.0,
+        "n_points": 8017,
+        "period": 14.862076
+      },
+      "recovered_relative_match": 19.351313749869913,
+      "recovered_within_one_percent": false,
+      "sector": 72,
+      "valid_cadences": 8017
+    }
+  ],
+  "single_phase_only": true,
+  "target_ztf_id": "ZTFDR-524208100000543",
+  "ztf_r_clean_epoch_count": 376,
+  "ztf_r_fixed_period_semi_amplitude_mag": 0.09091908482252624
+}

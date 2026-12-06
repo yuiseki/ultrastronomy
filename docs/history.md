@@ -255,3 +255,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p665 plan targeted the unsearched Npix 6087 tile, but the expected Parquet file was absent (directory existed but was empty); no time-series rows were read and no statistical trial or registry patch was recorded | `2ef4d5e` (plan), `5a4f24c` (failure record) | `studies/2026-12-06-hats-n5-6087-p665/` |
 
 | 2026-12-06 | Exploratory p666 searched 34 eligible curves in Npix 6951; one r/g-matched 0.36514 d periodic signal passed local triage and remains unresolved with novelty incomplete; cumulative searches 59,799 over 665 completed patches | `a5b7bed` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p666/` |
+
+| 2026-12-06 | Follow-up of p666 source found a Gaia DR3 `VARIABLE` source 0.214″ from the ZTF position; TESS sectors 22/72 did not recover the period, spatial concentration or the one-phase sensitivity injection, leaving support unresolved and novelty priority downgraded | `5ba976a` (pre-request plan); result checkpoint | `studies/2026-12-06-ztfdr-524208100000543-tess-validation/` |
