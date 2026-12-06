@@ -272,3 +272,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Exploratory p673 searched 173 eligible curves in Npix 6896; two threshold flags had matching r/g periods but were rejected by the preregistered alias/schedule triage. Cumulative searches: 60,920 over 672 completed patches. | e1bbd6a (plan); result checkpoint | studies/2026-12-06-hats-n5-6896-p673/ |
 
 | 2026-12-06 | Exploratory p674 searched 230 eligible curves in Npix 6896; one threshold flag failed the clean g-band period-match rule. Cumulative searches: 61,150 over 673 completed patches. | 36d46e0 (plan); result checkpoint | studies/2026-12-06-hats-n5-6896-p674/ |
+
+| 2026-12-06 | Preregistered and performed one-shot VSX/SIMBAD/Gaia identity screen for p670 survivor. Gaia DR3 counterpart at 0.031″ has `NOT_AVAILABLE` variability flag and no epoch photometry; VSX JSON parsing failed, SIMBAD timed out, and VizieR was not retried. Candidate remains unresolved with novelty incomplete; no ATLAS request. | `05bc1bf` (preregistered plan); result checkpoint | `studies/2026-12-06-ztfdr-524208400004042-novelty-screen/` |

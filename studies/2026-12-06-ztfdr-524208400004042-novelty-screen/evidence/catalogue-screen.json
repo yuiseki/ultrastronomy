@@ -1,0 +1,40 @@
+{
+  "target": "ZTFDR-524208400004042",
+  "ra_deg": 177.0140076,
+  "dec_deg": 10.4166985,
+  "ztf_period_days": {
+    "r": 5.787146,
+    "g": 5.782324
+  },
+  "one_attempt_per_endpoint": true,
+  "vsx_60arcsec": {
+    "retrieved_at_utc": "2026-12-06T09:27:22.729637+00:00",
+    "http_status": 200,
+    "response_sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+    "request_sha256": "21e6dd4d6ad6613d2ee59ce6bf236bd33905a1fe941ab39715ec0e8d55792e92",
+    "parse_error": "AttributeError"
+  },
+  "simbad_15arcsec": {
+    "retrieved_at_utc": "2026-12-06T09:27:23.579073+00:00",
+    "http_status": null,
+    "error": "TimeoutError: The read operation timed out",
+    "request_sha256": "dfb7795065fafac4bdba761c243648208b70dfc7ec4ce35ab99c70636df7ffcb"
+  },
+  "gaia_dr3_5arcsec_metadata": {
+    "retrieved_at_utc": "2026-12-06T09:27:53.995097+00:00",
+    "http_status": 200,
+    "response_sha256": "725c6f2bbe2b7c38070b00e1058a1d73d967128204f8aad7d0a99ad98ac8179f",
+    "request_sha256": "7dfaca89cf9bc132c928bbbe72546c55caaaf656ebe5b003ea974c1513510e10",
+    "rows": [
+      {
+        "source_id": "3913188786930520064",
+        "ra": "177.01401539414914",
+        "dec": "10.41669041423491",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "has_epoch_photometry": "false",
+        "phot_g_mean_mag": "17.573591",
+        "ruwe": "0.9380229"
+      }
+    ]
+  }
+}
