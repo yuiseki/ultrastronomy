@@ -1,0 +1,152 @@
+{
+  "patch_id": "hats-n5-6951-p694",
+  "completed_at": "2026-12-06T12:36:25Z",
+  "elapsed_sec": 9.66,
+  "partition": [
+    5,
+    0,
+    6951
+  ],
+  "ra_center": 178.219474,
+  "dec_center": 10.669785,
+  "radius_deg": 0.08,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 256,
+  "n_g_in_cone": 28,
+  "n_eligible_searched": 13,
+  "patch_log10_fap_threshold": -11.796036057373499,
+  "cumulative_n_searched": 61701,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 1,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 0,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-524207300001576",
+      "objectid": 524207300001576,
+      "ra": 178.2987976,
+      "dec": 10.6622038,
+      "n_points_r": 412,
+      "r_med": 15.9174,
+      "period_r": 5.562323,
+      "log10_fap_r": -13.965,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-524107300000645",
+        "n_points": 329,
+        "med_mag": 17.4125,
+        "period": 5.560812,
+        "log10_fap": -7.935,
+        "harmonic_match": true
+      },
+      "external": {
+        "vsx_60": {
+          "ok": false,
+          "n": 0,
+          "matches": []
+        },
+        "simbad_15": {
+          "ok": false,
+          "n": 0,
+          "matches": []
+        },
+        "vizier": {
+          "B/vsx/vsx@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "B/gcvs/gcvs_cat@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "J/ApJS/249/18/table2@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "J/AJ/156/241/table4@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "II/366/catv2021@20": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "I/358/varisum@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "I/358/vrmod@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "J/AJ/164/251/table1@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "J/A+A/705/A247/catalog@10": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "I/355/gaiadr3@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "I/355/gaiadr3@30": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "I/352/gedr3dis@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          },
+          "IV/39/tic82@5": {
+            "ok": false,
+            "n": 0,
+            "rows": [],
+            "error": "offline mode: no cached response; request skipped"
+          }
+        },
+        "vizier_inventory_5arcsec": {
+          "ok": false,
+          "complete": false,
+          "n_tables": 0,
+          "tables": []
+        }
+      },
+      "ps1": {
+        "ok": false,
+        "error": "offline mode: no cached response; request skipped",
+        "n_detections": null
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_registered_in_vsx_simbad"
+    }
+  ]
+}
