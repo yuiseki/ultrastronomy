@@ -176,3 +176,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | A preregistered one-request Gaia@AIP DR3 source-position check returned HTTP 502 without rows; neighbour attribution and candidate states remain unchanged | `fa25172` (plan), outcome in this study | `studies/2026-12-06-gaia-4281707018268524928-neighbour-position-aip/` |
 
 | 2026-12-06 | p641 searched 11 eligible curves in Npix 4341 and produced no threshold flags; cumulative total 58,561 searches | `338d0dc` (plan), `10db637` (result) | `studies/2026-12-06-hats-n5-4341-p641/` |
+
+| 2026-12-06 | p642 searched 7 eligible curves in Npix 4341 and produced no threshold flags; cumulative total 58,568 searches | `9e669f7` (plan), `82a4c2d` (result) | `studies/2026-12-06-hats-n5-4341-p642/` |
