@@ -292,3 +292,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 2026-12-06: p679 completed 25 periodic trials and local triage, with one unresolved signal. Offline-mode/template mismatch interrupted the script before catalogue screening. It is recorded as an in-progress statistical trial, with no live external requests and no novelty claim. Future generated offline scripts are being corrected; the frozen p679 plan and script remain unchanged.
 
 2026-12-06: Exploratory p680 searched 24 eligible curves in a separate Npix 10239 cone; no threshold flags. Registry total 61,359 eligible searches, 679 records including interrupted in-progress p679. `f79567f`.
+
+2026-12-06: Exploratory p681 searched 19 eligible curves in Npix 6896; no threshold flags. Registry total 61,378 eligible searches over 680 records, including interrupted p679. `9c18b19`.
