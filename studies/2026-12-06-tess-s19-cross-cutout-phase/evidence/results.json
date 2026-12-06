@@ -1,0 +1,63 @@
+{
+  "completed_at_utc": "2026-12-06T02:55:08.647812+00:00",
+  "analysis_mode": "exploratory_post_hoc",
+  "fixed_period_days": 2.6347872213352788,
+  "detrending": "five-day local quadratic, split at gaps >0.5 d",
+  "fit": "unweighted sine/cosine/intercept at fixed period; no period search or FAP",
+  "targets": {
+    "p489": {
+      "gaia_dr3_source_id": "204768441352883968",
+      "zip_sha256": "3acdd7cb5e30970611eea9e661d051693bd3933a8ffdd199ec6bab3dd2df7c2a",
+      "fits_member": "tess-s0019-1-2_70.801620_44.051353_11x11_astrocut.fits",
+      "sector": 19,
+      "camera": 1,
+      "ccd": 2,
+      "quality_zero_cadences": 1124,
+      "center5x5_phase_mean_rad": 2.6043980469563213,
+      "center5x5_phase_resultant": 0.99996501331031,
+      "center5x5_pixels_used": 25,
+      "outer_phase_mean_rad": 2.607336226558837,
+      "outer_phase_resultant": 0.9996458897645794,
+      "outer_pixels_used": 96
+    },
+    "p490": {
+      "gaia_dr3_source_id": "204779784365334528",
+      "zip_sha256": "1345f208b4ab20edfe3cf5ff728a505dcbe8e937ea462e608b30bab2c9bc52bb",
+      "fits_member": "tess-s0019-1-2_71.270584_43.640091_11x11_astrocut.fits",
+      "sector": 19,
+      "camera": 1,
+      "ccd": 2,
+      "quality_zero_cadences": 1124,
+      "center5x5_phase_mean_rad": 2.593082931854353,
+      "center5x5_phase_resultant": 0.9997772015789383,
+      "center5x5_pixels_used": 25,
+      "outer_phase_mean_rad": 2.5974502410020417,
+      "outer_phase_resultant": 0.9994308724341351,
+      "outer_pixels_used": 96
+    },
+    "p492": {
+      "gaia_dr3_source_id": "204904574637476096",
+      "zip_sha256": "61268166316a0af0910ab018faf5e629f206fdddb7f178b13195af5db35e7736",
+      "fits_member": "tess-s0019-1-2_71.689461_44.730556_11x11_astrocut.fits",
+      "sector": 19,
+      "camera": 1,
+      "ccd": 2,
+      "quality_zero_cadences": 1124,
+      "center5x5_phase_mean_rad": 2.5935780560229684,
+      "center5x5_phase_resultant": 0.9998656528361445,
+      "center5x5_pixels_used": 25,
+      "outer_phase_mean_rad": 2.56825907492576,
+      "outer_phase_resultant": 0.9921186997657975,
+      "outer_pixels_used": 96
+    }
+  },
+  "wrapped_pairwise_phase_difference_rad": {
+    "center5x5:p489-p490": 0.011315115101968143,
+    "center5x5:p489-p492": 0.010819990933352841,
+    "center5x5:p490-p492": -0.0004951241686153018,
+    "outer:p489-p490": 0.009885985556795429,
+    "outer:p489-p492": 0.03907715163307701,
+    "outer:p490-p492": 0.02919116607628158
+  },
+  "interpretation_limit": "Descriptive phases only; no null model, no physical cause identified, no candidate state transitions."
+}

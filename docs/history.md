@@ -192,3 +192,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p647 searched 7 eligible curves in Npix 4341 with no threshold flags; cumulative total 58,613 eligible searches | `40e6923` (plan), `c339c08` (result) | `studies/2026-12-06-hats-n5-4341-p647/` |
 
 | 2026-12-06 | p648 searched 17 eligible curves in Npix 4341 with no threshold flags; cumulative total 58,630 eligible searches | `1331111` (plan), `f1ffb77` (result) | `studies/2026-12-06-hats-n5-4341-p648/` |
+
+| 2026-12-06 | Exploratory post-hoc phase comparison found outer-pixel phase differences ≤0.040 rad across p489/p490/p492 Sector 19 cutouts at the fixed 2.634787 d period; consistent with a shared time-locked component, but no cause identified and candidate states unchanged | `0435bd9` (plan), outcome in this study | `studies/2026-12-06-tess-s19-cross-cutout-phase/` |
