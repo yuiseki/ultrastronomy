@@ -319,3 +319,9 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 2026-12-06: Three domain-restricted web-index searches for HQ-005's Gaia DR3 ID, ZTF ID, and coordinates plus period returned no indexed results; the NASA ADS interface itself was not queried successfully and no paper was opened. This is inconclusive and does not establish novelty. See `studies/2026-12-06-hq005-exact-literature-search/`.
 
 2026-12-06: Exploratory p689 searched 12 eligible curves in a separate non-overlapping cone in Npix 6896; none crossed its sequential threshold. Registry total 61,576 eligible light-curve trials over 688 records: 687 completed and p679 remains in progress. Unique-source count is not available. Plan `d09d190`; result `a06f1d4`.
+
+2026-12-06: Exploratory p690 searched 39 eligible curves in Npix 10239; no threshold flags or unresolved candidates. Registry total 61,615 eligible light-curve trials over 689 records: 688 completed and p679 remains in progress. Plan `32bc86f`; result `2e1c9b6`.
+
+2026-12-06: Exploratory p691 searched 15 eligible curves in Npix 6951; no threshold flags or unresolved candidates. Registry total 61,630 eligible light-curve trials over 690 records: 689 completed and p679 remains in progress. Plan `f8a13e0`; result `c47b54e`.
+
+2026-12-06: Exploratory p692 searched 13 eligible curves in Npix 6896; no threshold flags or unresolved candidates. Registry total 61,643 eligible light-curve trials over 691 records: 690 completed and p679 remains in progress. Plan `bf5fecb`; result `13d9b02`.
