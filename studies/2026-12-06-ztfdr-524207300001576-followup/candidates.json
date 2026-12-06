@@ -1,0 +1,60 @@
+[
+  {
+    "id": "3913244557081247744",
+    "origin": "studies/2026-12-06-hats-n5-6951-p694",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-06T12:36:25Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-6951-p694/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=5.562323 d, log10_fap=-13.965"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-06T12:36:25Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-6951-p694/evidence/discovery-summary.json: passed local triage; novelty check status is insufficiently_checked"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-06T12:36:25Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-6951-p694/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-06T12:48:05Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "external",
+            "source": "studies/2026-12-06-ztfdr-524207300001576-followup/evidence/catalog-checks.json: Gaia DR3 source 3913244557081247744 lies 0.0576 arcsec from the fixed ZTF position; phot_variable_flag=NOT_AVAILABLE"
+          },
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-ztfdr-524207300001576-followup/evidence/catalog-checks.json: VSX response not parsed, SIMBAD timed out, and TESSCut metadata not parsed; independent time-series validation unavailable"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "ZTFDR-524207300001576"
+    ]
+  }
+]
