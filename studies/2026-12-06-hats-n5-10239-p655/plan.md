@@ -1,0 +1,13 @@
+# Exploratory Discovery Plan: Patch `hats-n5-10239-p655`
+
+- **Date:** `2026-12-06`.
+- **Mode/index:** exploratory discovery, `k=655` after p654 in the canonical registry.
+- **Target selection:** Metadata-only selection from the published ZTF DR24 HATS `partition_info.csv`: unrepresented Norder-5 partitions, manifest rows 180,000–300,000, `|Dec|≤40°`, approximate `15°≤|Galactic latitude|≤30°`, and no registry overlap. Select the highest row-count partition with a cone center and 72 perimeter samples all inside the same HEALPix pixel. This selected Npix 10239 (299,941 manifest rows), center `(RA,Dec)=(135.0°,-2.0°)`, approximate Galactic latitude +27.2°. Row count is a transfer-planning proxy only, not a measure of usable cadence or variable-star yield. This is a metadata-selected, spatially biased exploratory sample, not an all-sky population estimate.
+- **Data source:** ZTF DR24 HATS light curves `[Norder=5, Dir=10000, Npix=10239]`, exact object `s3://ipac-irsa-ztf/ztf/enhanced/dr24/lc/hats/ztf_dr24_lc-hats/dataset/Norder=5/Dir=10000/Npix=10239/part0.snappy.parquet`. After this plan and script are pushed, issue one anonymous HEAD request. Fetch only if the object is at most 256 MiB. Verify its checksum against the existing release `lc/md5sums.txt` before placing it atomically under `ULTRA_HATS_DIR`; otherwise stop without transfer.
+- **Sky cone:** center `(RA,Dec)=(135.000000°,-2.000000°)`, radius `0.08°`. The center and 72 perimeter samples map to `[5,10000,10239]`; the registry overlap check with a `0.005°` buffer returns none.
+- **Selection:** frozen r-band (`filterid=2`), `catflags == 0`, `hmjd < 61041.0`, at least 100 clean epochs, median magnitude 15.5–18.2.
+- **Search:** frozen `periods2` v2 and the existing daily/lunar alias masks, unchanged. For eligible count `n`, require `log10(FAP) < -5 - log10(655 × 656) - log10(max(n,1))`.
+- **Triage/novelty:** local alias, brighter-neighbour and clean-g checks first. The official CDS notice still reports degraded VizieR access during incident response; run with `ULTRA_OFFLINE=1`, do not repeat those failed endpoints, and retain any locally surviving signal as `insufficiently_checked` until the catalogues can be searched completely. Do not queue an ATLAS request without completed novelty checks.
+- **Resources/reproduction:** any transfer and real-data query runs under `systemd-run --user --scope -q -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=400%`. Raw Parquet remains outside Git. Reproduction uses `ULTRA_HATS_DIR=/home/yuiseki/Workspaces/tmp/_datasets/ultrastronomy/hats/ztf_dr24`.
+
+This plan and its frozen script precede the exact-object HEAD request, any transfer, and all light-curve reads for this patch.
