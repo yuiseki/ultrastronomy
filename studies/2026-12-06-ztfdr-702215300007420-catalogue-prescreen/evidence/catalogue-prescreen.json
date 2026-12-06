@@ -1,0 +1,38 @@
+{
+  "target": "ZTFDR-702215300007420",
+  "ra_deg": 69.8189545,
+  "dec_deg": 43.1639099,
+  "locked_ztf_period_days": 4.430529,
+  "one_attempt_per_endpoint": true,
+  "vsx_60arcsec": {
+    "retrieved_at_utc": "2026-12-06T07:09:12.167878+00:00",
+    "http_status": 200,
+    "sha256": "1965cfcfdbfada606d2d55f965cf9019b42613daa9f450668d06c3087c356b33",
+    "xml_root": "VSXObjects",
+    "match_count": 1,
+    "matches": [
+      {
+        "name": "Gaia DR3 204707452820081408",
+        "offset_arcsec": 44.874,
+        "variability_type": "E",
+        "period_days": "4.21752"
+      }
+    ]
+  },
+  "gaia_dr3_5arcsec_metadata": {
+    "retrieved_at_utc": "2026-12-06T07:09:13.744015+00:00",
+    "http_status": 200,
+    "sha256": "1d6a214adbd10443c3595644965d65655f1209abbfcd1548e73cc5154ea1852c",
+    "match_count": 1,
+    "matches": [
+      {
+        "source_id": "204707384100581888",
+        "offset_arcsec": 0.05,
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "has_epoch_photometry": "false",
+        "phot_g_mean_mag": "16.031128",
+        "ruwe": "1.0163865"
+      }
+    ]
+  }
+}
