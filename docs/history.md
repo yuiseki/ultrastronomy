@@ -204,3 +204,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p651’s coverage-informed cone yielded 1,009 clean g-band series but zero r-band series with at least 20 clean epochs; no period test, cumulative searches remain 58,639 | `157cad4` (plan); result checkpoint | `studies/2026-12-06-hats-n5-10728-p651/` |
 
 | 2026-12-06 | Bounded post-hoc p651-neighborhood diagnostic: 13,652 r-band catalogue rows, 88,712 clean epochs total, but zero sources with 20 clean epochs; no periods computed | `2895f32` (diagnostic plan); result checkpoint | `studies/2026-12-06-hats-n5-10728-rband-coverage-audit/` |
+
+| 2026-12-06 | Partition-wide HATS Npix 10728 quality inventory: 50,397 r rows, 5,524 with ≥20 clean epochs, zero with ≥100; no period tests and no further cone search warranted under current cutoff | `9167a23` (plan); result checkpoint | `studies/2026-12-06-hats-n5-10728-partition-r-quality-audit/` |

@@ -1,0 +1,379 @@
+{
+  "partition": [
+    5,
+    10000,
+    10728
+  ],
+  "filterid": 2,
+  "cutoff_hmjd_exclusive": 61041.0,
+  "magnitude_range_inclusive": [
+    15.5,
+    18.2
+  ],
+  "aggregate_totals": {
+    "catalogue_rows": 50397,
+    "finite_non_null_epochs": 2637464,
+    "clean_epochs_before_cutoff": 474993,
+    "objects_ge_20_clean_epochs": 5524,
+    "objects_ge_100_clean_epochs": 0,
+    "objects_eligible_after_magnitude_cut": 0
+  },
+  "spatial_bins_deg": [
+    0.2,
+    0.2
+  ],
+  "bins": [
+    {
+      "ra_bin_deg": 238.60000000000002,
+      "dec_bin_deg": -30.6,
+      "catalogue_rows": 415,
+      "finite_non_null_epochs": 23585,
+      "clean_epochs_before_cutoff": 5728,
+      "objects_ge_20_clean_epochs": 173,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 238.60000000000002,
+      "dec_bin_deg": -30.400000000000002,
+      "catalogue_rows": 657,
+      "finite_non_null_epochs": 35974,
+      "clean_epochs_before_cutoff": 8796,
+      "objects_ge_20_clean_epochs": 287,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 238.8,
+      "dec_bin_deg": -30.6,
+      "catalogue_rows": 422,
+      "finite_non_null_epochs": 21504,
+      "clean_epochs_before_cutoff": 5322,
+      "objects_ge_20_clean_epochs": 162,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 238.8,
+      "dec_bin_deg": -30.400000000000002,
+      "catalogue_rows": 2509,
+      "finite_non_null_epochs": 132436,
+      "clean_epochs_before_cutoff": 32788,
+      "objects_ge_20_clean_epochs": 1047,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 238.8,
+      "dec_bin_deg": -30.200000000000003,
+      "catalogue_rows": 634,
+      "finite_non_null_epochs": 33074,
+      "clean_epochs_before_cutoff": 8240,
+      "objects_ge_20_clean_epochs": 257,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.0,
+      "dec_bin_deg": -30.6,
+      "catalogue_rows": 386,
+      "finite_non_null_epochs": 20724,
+      "clean_epochs_before_cutoff": 5049,
+      "objects_ge_20_clean_epochs": 157,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.0,
+      "dec_bin_deg": -30.400000000000002,
+      "catalogue_rows": 2632,
+      "finite_non_null_epochs": 143247,
+      "clean_epochs_before_cutoff": 35287,
+      "objects_ge_20_clean_epochs": 1127,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.0,
+      "dec_bin_deg": -30.200000000000003,
+      "catalogue_rows": 1817,
+      "finite_non_null_epochs": 98324,
+      "clean_epochs_before_cutoff": 24225,
+      "objects_ge_20_clean_epochs": 781,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.20000000000002,
+      "dec_bin_deg": -31.400000000000002,
+      "catalogue_rows": 897,
+      "finite_non_null_epochs": 46349,
+      "clean_epochs_before_cutoff": 5666,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.20000000000002,
+      "dec_bin_deg": -31.200000000000003,
+      "catalogue_rows": 2045,
+      "finite_non_null_epochs": 109457,
+      "clean_epochs_before_cutoff": 13681,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.20000000000002,
+      "dec_bin_deg": -31.0,
+      "catalogue_rows": 2093,
+      "finite_non_null_epochs": 109335,
+      "clean_epochs_before_cutoff": 13694,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.20000000000002,
+      "dec_bin_deg": -30.8,
+      "catalogue_rows": 2281,
+      "finite_non_null_epochs": 120653,
+      "clean_epochs_before_cutoff": 15097,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.20000000000002,
+      "dec_bin_deg": -30.6,
+      "catalogue_rows": 2168,
+      "finite_non_null_epochs": 111786,
+      "clean_epochs_before_cutoff": 23319,
+      "objects_ge_20_clean_epochs": 175,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.20000000000002,
+      "dec_bin_deg": -30.400000000000002,
+      "catalogue_rows": 1829,
+      "finite_non_null_epochs": 97392,
+      "clean_epochs_before_cutoff": 74162,
+      "objects_ge_20_clean_epochs": 1135,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.20000000000002,
+      "dec_bin_deg": -30.200000000000003,
+      "catalogue_rows": 98,
+      "finite_non_null_epochs": 4147,
+      "clean_epochs_before_cutoff": 3206,
+      "objects_ge_20_clean_epochs": 55,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.4,
+      "dec_bin_deg": -31.400000000000002,
+      "catalogue_rows": 1167,
+      "finite_non_null_epochs": 59852,
+      "clean_epochs_before_cutoff": 7413,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.4,
+      "dec_bin_deg": -31.200000000000003,
+      "catalogue_rows": 2713,
+      "finite_non_null_epochs": 141188,
+      "clean_epochs_before_cutoff": 17672,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.4,
+      "dec_bin_deg": -31.0,
+      "catalogue_rows": 2501,
+      "finite_non_null_epochs": 131877,
+      "clean_epochs_before_cutoff": 16504,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.4,
+      "dec_bin_deg": -30.8,
+      "catalogue_rows": 2642,
+      "finite_non_null_epochs": 135647,
+      "clean_epochs_before_cutoff": 17166,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.4,
+      "dec_bin_deg": -30.6,
+      "catalogue_rows": 1980,
+      "finite_non_null_epochs": 104597,
+      "clean_epochs_before_cutoff": 17270,
+      "objects_ge_20_clean_epochs": 77,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.4,
+      "dec_bin_deg": -30.400000000000002,
+      "catalogue_rows": 162,
+      "finite_non_null_epochs": 7752,
+      "clean_epochs_before_cutoff": 5937,
+      "objects_ge_20_clean_epochs": 91,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.60000000000002,
+      "dec_bin_deg": -31.400000000000002,
+      "catalogue_rows": 1114,
+      "finite_non_null_epochs": 59252,
+      "clean_epochs_before_cutoff": 7277,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.60000000000002,
+      "dec_bin_deg": -31.200000000000003,
+      "catalogue_rows": 2704,
+      "finite_non_null_epochs": 141033,
+      "clean_epochs_before_cutoff": 17666,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.60000000000002,
+      "dec_bin_deg": -31.0,
+      "catalogue_rows": 2541,
+      "finite_non_null_epochs": 128738,
+      "clean_epochs_before_cutoff": 16282,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.60000000000002,
+      "dec_bin_deg": -30.8,
+      "catalogue_rows": 2153,
+      "finite_non_null_epochs": 110058,
+      "clean_epochs_before_cutoff": 13964,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.60000000000002,
+      "dec_bin_deg": -30.6,
+      "catalogue_rows": 178,
+      "finite_non_null_epochs": 8409,
+      "clean_epochs_before_cutoff": 1073,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.8,
+      "dec_bin_deg": -31.400000000000002,
+      "catalogue_rows": 1026,
+      "finite_non_null_epochs": 54134,
+      "clean_epochs_before_cutoff": 6679,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.8,
+      "dec_bin_deg": -31.200000000000003,
+      "catalogue_rows": 2718,
+      "finite_non_null_epochs": 139994,
+      "clean_epochs_before_cutoff": 17470,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.8,
+      "dec_bin_deg": -31.0,
+      "catalogue_rows": 2066,
+      "finite_non_null_epochs": 106665,
+      "clean_epochs_before_cutoff": 13484,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 239.8,
+      "dec_bin_deg": -30.8,
+      "catalogue_rows": 202,
+      "finite_non_null_epochs": 9729,
+      "clean_epochs_before_cutoff": 1237,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 240.0,
+      "dec_bin_deg": -31.400000000000002,
+      "catalogue_rows": 958,
+      "finite_non_null_epochs": 50929,
+      "clean_epochs_before_cutoff": 6289,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 240.0,
+      "dec_bin_deg": -31.200000000000003,
+      "catalogue_rows": 2148,
+      "finite_non_null_epochs": 112480,
+      "clean_epochs_before_cutoff": 14063,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 240.0,
+      "dec_bin_deg": -31.0,
+      "catalogue_rows": 214,
+      "finite_non_null_epochs": 9692,
+      "clean_epochs_before_cutoff": 1224,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 240.20000000000002,
+      "dec_bin_deg": -31.400000000000002,
+      "catalogue_rows": 186,
+      "finite_non_null_epochs": 9718,
+      "clean_epochs_before_cutoff": 1130,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    },
+    {
+      "ra_bin_deg": 240.20000000000002,
+      "dec_bin_deg": -31.200000000000003,
+      "catalogue_rows": 141,
+      "finite_non_null_epochs": 7733,
+      "clean_epochs_before_cutoff": 933,
+      "objects_ge_20_clean_epochs": 0,
+      "objects_ge_100_clean_epochs": 0,
+      "objects_eligible_after_magnitude_cut": 0
+    }
+  ],
+  "periods_or_fap_computed": false,
+  "source_ids_written": false
+}
