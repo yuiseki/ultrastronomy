@@ -13,3 +13,7 @@ The first request succeeded but only its JSON structure and record count were pr
 ## Next step
 
 Use a separate preregistered method to obtain VizieR's own catalogue metadata or make one bounded all-catalogue query under the now-restored CDS service. Do not change the candidate state unless the full required novelty checks complete.
+
+## Direct VizieR all-catalogue attempt
+
+After preregistration in `plan-amendment-2.md`, one query to the official ASU TSV endpoint with `-source=*` returned HTTP 404. No catalogue response was received or retained. This is not a completed novelty search. The official CDS status notice found during this run specifically says the MOCServer was restored; the VizieR service page remains a separate notice describing degraded access (last updated 2026-11-09). Because the prior mirror attempts are already documented and the current VizieR query failed, no identical retries or mirror requests were made. Candidate novelty remains `insufficiently_checked`; no other state changed. The exact fixed query and outcome are in `evidence/vizier-asusearch-attempt.json`.

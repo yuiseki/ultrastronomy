@@ -1,0 +1,18 @@
+{
+  "retrieval_date_utc": "2026-12-06",
+  "exact_request_timestamp": null,
+  "endpoint": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv",
+  "query": {
+    "-source": "*",
+    "-c": "285.88186921579165 +5.430104006947649",
+    "-c.eq": "J2000",
+    "-c.rs": "5",
+    "-out.add": "_r,_RAJ,_DEJ"
+  },
+  "timeout_seconds": 60,
+  "response_cap_bytes": 5000000,
+  "outcome": "HTTPError",
+  "http_status": 404,
+  "response_body_retained": false,
+  "interpretation": "No catalogue result was obtained. The all-catalogue novelty check remains incomplete; do not infer absence from the HTTP error. No retry to this endpoint is planned in this study."
+}
