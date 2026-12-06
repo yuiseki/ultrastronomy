@@ -1,0 +1,60 @@
+{
+  "cutouts": [
+    {
+      "archive_members": [
+        "tess-s0045-4-4_177.014015_10.416690_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 8619840,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p670-remaining-sectors/sector-0045-11px.zip",
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=177.01401539414914&dec=10.41669041423491&x=11&y=11&units=px&sector=45",
+      "requested_at_utc": "2026-12-06T10:00:50.332605+00:00",
+      "response_bytes": 8620100,
+      "response_sha256": "32759213154d3ccef9e9501f85703c1a85e5710076f3466cce704d95abb1e01e",
+      "result": "saved_outside_git",
+      "sector": 45
+    },
+    {
+      "archive_members": [
+        "tess-s0046-3-4_177.014015_10.416690_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 9256320,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p670-remaining-sectors/sector-0046-11px.zip",
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=177.01401539414914&dec=10.41669041423491&x=11&y=11&units=px&sector=46",
+      "requested_at_utc": "2026-12-06T10:00:58.354196+00:00",
+      "response_bytes": 9256580,
+      "response_sha256": "f4e05b6d2e123ce0e9ec9ac76a7289e94e7cf58c34909472c69bef2c234236fa",
+      "result": "saved_outside_git",
+      "sector": 46
+    },
+    {
+      "archive_members": [
+        "tess-s0049-1-4_177.014015_10.416690_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 9302400,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p670-remaining-sectors/sector-0049-11px.zip",
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=177.01401539414914&dec=10.41669041423491&x=11&y=11&units=px&sector=49",
+      "requested_at_utc": "2026-12-06T10:01:06.067698+00:00",
+      "response_bytes": 9302660,
+      "response_sha256": "21c17b1289b0513484a9d99ed28cc7cf6e17b47ee5d95ef4716162337a7b7a23",
+      "result": "saved_outside_git",
+      "sector": 49
+    }
+  ],
+  "dec_deg": 10.41669041423491,
+  "gaia_dr3_source_id": "3913188786930520064",
+  "ra_deg": 177.01401539414914,
+  "raw_data_committed": false,
+  "selected_sector_ids": [
+    45,
+    46,
+    49
+  ],
+  "selection_basis": "all three remaining sectors from the prior committed MAST availability response; no new coverage query",
+  "target": "ZTFDR-524208400004042"
+}
