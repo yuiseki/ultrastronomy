@@ -13,7 +13,7 @@ Set `ULTRA_OFFLINE=1` to skip all external novelty services for a patch. In this
 3. On success, the command makes a report from the recorded summary, runs `ultra candidates`, commits only the study result, registry, and ledger, pushes, and writes an activity entry with `amem`.
 4. `status studies/<patch>` shows the exit code and last log lines.
 
-The command refuses to prepare another patch while a planned patch remains absent from the result registry. That prevents a second unregistered plan from reusing the next sequential-test index.
+The command refuses to prepare another patch while a planned patch remains absent from the result registry, unless that study has a machine-readable `evidence/terminal-state.json` explicitly closing it before any time-series read with `counts_as_trial: false`. This preserves the statistical index while allowing a documented acquisition stop or missing-file result to be closed. The human-readable patch suffix is unique across study directories and is separate from the registry's sequential statistical index.
 
 ## Examples
 

@@ -1,0 +1,6 @@
+{
+  "state": "closed_before_time_series_read",
+  "counts_as_trial": false,
+  "reason": "The exact expected Parquet file was absent; no light-curve rows were read and no download was attempted.",
+  "evidence": "studies/2026-12-06-hats-n5-6087-p665/report.md"
+}

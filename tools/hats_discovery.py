@@ -232,6 +232,11 @@ def cmd_prepare(args: argparse.Namespace) -> int:
     for path in (REPO / "studies").glob("*-hats-n*-p*/plan.md"):
         m = re.search(r"(hats-n\d+-\d+-p\d+)", path.parent.name)
         if m and m.group(1) not in recorded:
+            terminal = path.parent / "evidence" / "terminal-state.json"
+            if terminal.is_file():
+                state = json.loads(terminal.read_text(encoding="utf-8"))
+                if state.get("state") == "closed_before_time_series_read" and state.get("counts_as_trial") is False:
+                    continue
             unrecorded_plans.append(path.parent.name)
     if unrecorded_plans:
         raise RuntimeError(f"finish or resume planned patches before preparing another: {sorted(unrecorded_plans)}")
@@ -255,7 +260,13 @@ def cmd_prepare(args: argparse.Namespace) -> int:
     overlaps = reg.check_overlap(ra, dec, RADIUS_DEG)
     if overlaps:
         raise ValueError(f"proposed cone overlaps earlier work: {overlaps}")
-    patch_id = f"hats-n{part[0]}-{part[2]}-p{patch_index:03d}"
+    suffixes = []
+    for path in (REPO / "studies").iterdir():
+        match = re.search(r"-p(\d+)$", path.name)
+        if match:
+            suffixes.append(int(match.group(1)))
+    patch_suffix = max(suffixes, default=0) + 1
+    patch_id = f"hats-n{part[0]}-{part[2]}-p{patch_suffix:03d}"
     name = f"{utc_date()}-{patch_id}"
     rel = Path("studies") / name
     dest = REPO / rel
@@ -278,7 +289,7 @@ def cmd_prepare(args: argparse.Namespace) -> int:
     plan = f"""# Exploratory Discovery Plan: Patch `{patch_id}`
 
 - **Date:** `{utc_date()}`.
-- **Mode:** Exploratory discovery; sequential patch after p{patch_index - 1:03d}.
+- **Mode:** Exploratory discovery; human-readable patch label p{patch_suffix:03d}.
 - **Patch index:** `k = {patch_index}` in `studies/exploration-registry.json` ({patch_index - 1} recorded patches at planning time).
 - **Data source:** locally present ZTF DR24 HATS light-curve partition `{part}`.
 - **Sky cone:** center `(RA, Dec) = ({ra:.6f}°, {dec:+.6f}°)`, radius `0.08°`. Center and 72 perimeter samples map to NESTED HEALPix `{part}`; registry overlap check is clear.

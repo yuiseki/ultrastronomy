@@ -1,0 +1,6 @@
+{
+  "state": "closed_before_time_series_read",
+  "counts_as_trial": false,
+  "reason": "The corrected public object metadata reported a 1,556,818,714-byte file, exceeding the preregistered 256 MiB acquisition limit; no bytes were downloaded and no light-curve data were read.",
+  "evidence": "studies/2026-12-06-hats-n5-6087-p650/acquisition-stop.md"
+}
