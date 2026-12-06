@@ -212,3 +212,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p652 bounded cone check found no filterid 1/2 catalogue rows; no light curves or periods were available at that position | `f288905` (diagnostic plan); result checkpoint | `studies/2026-12-06-hats-n6-28846-p652-coverage-audit/` |
 
 | 2026-12-06 | p653 searched 15 eligible HATS curves in Npix 6951; zero sequential-threshold flags; cumulative eligible searches 58,654 | `2a6e4de` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p653/` |
+
+| 2026-12-06 | p654 searched 8 eligible HATS curves in Npix 6896; zero sequential-threshold flags; cumulative eligible searches 58,662 | `e0c68fc` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6896-p654/` |

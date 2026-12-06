@@ -1,0 +1,14 @@
+{
+  "patch_id": "hats-n5-6896-p654",
+  "source": "s3://ipac-irsa-ztf/ztf/enhanced/dr24/lc/hats/ztf_dr24_lc-hats/dataset/Norder=5/Dir=0/Npix=6896/part0.snappy.parquet",
+  "local_path_relative_to_ultra_hats_dir": "lc/dataset/Norder=5/Dir=0/Npix=6896/part0.snappy.parquet",
+  "ultra_hats_dir": "/home/yuiseki/Workspaces/tmp/_datasets/ultrastronomy/hats/ztf_dr24",
+  "bytes": 131147154,
+  "release_md5": "29eabddb3af10ebd4b856b042ac2782d",
+  "computed_md5": "29eabddb3af10ebd4b856b042ac2782d",
+  "sha256": "47a6aba4d74b90ab4036dbe3118c4bf76e316221d2fdbf05f330844ba4ff1375",
+  "md5_verified": true,
+  "sha256_computed_at_utc": "2026-12-06T04:05:13Z",
+  "source_timestamp_preserved": "2026-05-20T04:39:26Z",
+  "raw_data_committed": false
+}
