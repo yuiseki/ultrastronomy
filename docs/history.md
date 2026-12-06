@@ -148,3 +148,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p630 completed with 2 eligible light curves and no flags; cumulative total 58,416 searches | `c45fda4` (plan), `06f85a7` (result) | `studies/2026-12-06-hats-n5-4341-p630/` |
 
 | 2026-12-06 | Post-hoc fixed-period TESS pixel diagnostic found a spatially broad 2.634787 d component in all three p489/p490/p492 Sector 19 cutouts on Camera 1 / CCD 2; candidate states unchanged | `d9d213a` (plan), outcome in this study | `studies/2026-12-06-tess-s19-common-period/` |
+
+| 2026-12-06 | p631 searched 14 eligible curves in Npix 1902 and p632 searched 21; neither produced threshold flags; cumulative total 58,451 searches and 632 patches | `bc01422`/`4a0321e` (p631), `13a9986`/`cff5f1d` (p632) | `studies/2026-12-06-hats-n5-1902-p631/`, `studies/2026-12-06-hats-n5-1902-p632/` |
