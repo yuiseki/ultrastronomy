@@ -216,3 +216,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p654 searched 8 eligible HATS curves in Npix 6896; zero sequential-threshold flags; cumulative eligible searches 58,662 | `e0c68fc` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6896-p654/` |
 
 | 2026-12-06 | p655 searched 41 eligible HATS curves in Npix 10239; zero sequential-threshold flags; cumulative eligible searches 58,703 | `0c73e98` (plan); result checkpoint | `studies/2026-12-06-hats-n5-10239-p655/` |
+
+| 2026-12-06 | p656 searched 308 eligible HATS curves in a non-overlapping 0.25° cone in Npix 10239; one unresolved signal passed the sequential threshold; cumulative eligible searches 59,011 | `936284e` (plan); result checkpoint | `studies/2026-12-06-hats-n5-10239-p656/` |
