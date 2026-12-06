@@ -165,4 +165,6 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 
 | 2026-12-06 | p637 searched 13 eligible curves in Npix 4341 and produced no threshold flags; cumulative total 58,506 searches | `2670a6a` (plan), `2190e04` (result) | `studies/2026-12-06-hats-n5-4341-p637/` |
 
+| 2026-12-06 | p638 searched 18 eligible curves in Npix 4341 and produced no threshold flags; cumulative total 58,524 searches | `f34ef39` (plan), `18f7689` (result) | `studies/2026-12-06-hats-n5-4341-p638/` |
+
 | 2026-12-06 | A preregistered one-request Gaia DR3 variability-flag check through ARI TAP returned HTTP 400 before CSV; cause undetermined and source/candidate states unchanged | `7428e84` (plan), outcome in this study | `studies/2026-12-06-atlas-supported-gaia-dr3-variability-ari/` |
