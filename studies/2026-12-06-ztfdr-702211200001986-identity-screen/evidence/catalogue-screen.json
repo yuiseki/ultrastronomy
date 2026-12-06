@@ -1,0 +1,41 @@
+{
+  "dec_deg": 42.2774467,
+  "gaia_dr3_15arcsec": {
+    "content_type": "text/html;charset=UTF-8",
+    "error": "HTTPError 503",
+    "http_status": 503,
+    "request_sha256": "460ba8245eb3d7373f1ad4d8125c964b6ff4765add714e0265c22602ed5e2b55",
+    "response_bytes": 1151,
+    "response_sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+    "retrieved_at_utc": "2026-12-06T10:36:43.389778+00:00"
+  },
+  "one_attempt_per_endpoint": true,
+  "p676_period_days": {
+    "g": 0.4172,
+    "r": 0.417198
+  },
+  "ra_deg": 70.223053,
+  "simbad_15arcsec": {
+    "error": "TimeoutError: The read operation timed out",
+    "http_status": null,
+    "request_sha256": "2b5a6c04d94fdb5cfa9fbd989f42dafb23a2254f55087538a8595e53bd0b469e",
+    "retrieved_at_utc": "2026-12-06T10:36:12.974796+00:00"
+  },
+  "target_ztf_id": "ZTFDR-702211200001986",
+  "vsx_60arcsec": {
+    "content_type": "application/json",
+    "http_status": 200,
+    "match_count": 1,
+    "matches": [
+      {
+        "name": "Gaia DR3 204421820313699712",
+        "offset_arcsec": 0.091,
+        "variability_type": "E"
+      }
+    ],
+    "request_sha256": "55377d9c447b0e430d91cc49bbec193fedd620467018a3e64778c229eea1db9b",
+    "response_bytes": 369,
+    "response_sha256": "c628baca4e45af4e9833f97b97f94ab5a621836332929d378016ef37fc90c9bd",
+    "retrieved_at_utc": "2026-12-06T10:36:12.194766+00:00"
+  }
+}
