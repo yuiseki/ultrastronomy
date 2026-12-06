@@ -307,4 +307,6 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 
 2026-12-06: Exploratory p687 searched 14 eligible curves in a non-overlapping cone in Npix 6951; no threshold flags or unresolved candidates. Registry total 61,519 eligible light-curve trials over 686 records: 685 completed and p679 still in progress. Unique celestial-object count is not available from this total. Plan `7dc6558`; result `05b3a7f`.
 
+2026-12-06: Prepared a bounded future VizieR inventory-and-batch feasibility check for HQ-005. The official service page still reports degraded access, so no request was made; the candidate remains `insufficiently_checked`. The plan caps the follow-up at one inventory request and 32 table-query requests, with strict coverage/completion gates. See `studies/2026-12-06-hq005-vizier-batched-search-plan/`.
+
 2026-12-06: Retrospective comparison of p489/p490/p492 TESS summaries found p489 and p492 share the same recorded 2.634787-day full-range maximum on Sector 19 camera 1/CCD 2. Existing localization statistics use each target's separate ZTF-locked period and do not test the shared peak's location; cause remains unresolved. `33cbe41` plan; see `studies/2026-12-06-p489-p490-p492-tess-common-mode/`.
