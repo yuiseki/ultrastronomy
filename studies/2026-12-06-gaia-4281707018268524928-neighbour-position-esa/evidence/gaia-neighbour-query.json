@@ -1,0 +1,37 @@
+{
+  "comparison": {
+    "epoch_note": "Gaia DR3 catalogue coordinates are compared without proper-motion propagation to the ZTF centroid epoch.",
+    "gaia_neighbor_to_ztf_488212400046505_arcsec": 0.1847710329377038,
+    "gaia_pair_position_angle_deg": 328.805475022116,
+    "gaia_pair_separation_arcsec": 4.702676491967669,
+    "neighbor_to_ztf_position_angle_deg": 330.9654755744826,
+    "ztf_neighbor_from_gaia_target_arcsec": 4.887321194064953,
+    "ztf_neighbor_position_angle_deg": 328.8871195466339
+  },
+  "complete_fixed_pair": true,
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "http_status": 200,
+  "parsed_rows": [
+    {
+      "dec": 5.430104006947649,
+      "phot_g_mean_mag": 15.771872,
+      "pmdec": -0.2786879106406198,
+      "pmra": 5.7078226467569735,
+      "ra": 285.88186921579165,
+      "source_id": 4281707018268524928
+    },
+    {
+      "dec": 5.431221432725671,
+      "phot_g_mean_mag": 19.905422,
+      "pmdec": -3.1599435508151146,
+      "pmra": -4.760026160592531,
+      "ra": 285.8811895731577,
+      "source_id": 4281707018265731072
+    }
+  ],
+  "query": "SELECT source_id, ra, dec, pmra, pmdec, phot_g_mean_mag FROM gaiadr3.gaia_source WHERE source_id IN (4281707018268524928, 4281707018265731072)",
+  "raw_response_retained": false,
+  "requested_at_utc": "2026-12-06T10:08:31.459956+00:00",
+  "response_bytes": 255,
+  "response_sha256": "46f8a3c40e5747e7922df788b5ae719f24a310a54da524c1ac5c63d2bcb2c991"
+}
