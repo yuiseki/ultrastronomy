@@ -239,3 +239,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p662 searched 116 eligible curves in a registry-selected gap in Npix 363; two crossed the sequential threshold, one failed g/r period agreement, and one unresolved source showed a 23.824 d same-survey period match; cumulative searches 59,656 | `fdf8656` (plan); result checkpoint | `studies/2026-12-06-hats-n5-363-p662/` |
 
 | 2026-12-06 | A one-shot p662 novelty screen found a close Gaia DR3 source with `NOT_AVAILABLE` variability flag and no Gaia epoch photometry; VSX could not be parsed, SIMBAD returned HTTP 400, and VizieR returned non-parseable content, leaving novelty incomplete and no independent period validation | `ca066ef` (plan); result checkpoint | `studies/2026-12-06-ztfdr-702211100001981-novelty-screen/` |
+
+| 2026-12-06 | p663 searched 107 eligible curves in a geometry-selected gap in Npix 363; one unresolved candidate passed local triage with matched r/g periods near 4.4305 d; cumulative searches 59,763 | `356255f` (plan); result checkpoint | `studies/2026-12-06-hats-n5-363-p663/` |
