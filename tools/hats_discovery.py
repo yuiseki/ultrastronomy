@@ -271,6 +271,10 @@ def cmd_prepare(args: argparse.Namespace) -> int:
     script = _replace_once(script, r'^PARTITION = \[.*\]$', f"PARTITION = {part!r}")
     script = _replace_once(script, r"^RA_CENTER = .*?$", f"RA_CENTER = {ra:.6f}")
     script = _replace_once(script, r"^DEC_CENTER = .*?$", f"DEC_CENTER = {dec:.6f}")
+    if os.environ.get("ULTRA_OFFLINE", "") == "1":
+        novelty_plan = "`ULTRA_OFFLINE=1`; no external catalogue, Pan-STARRS, or ATLAS request will be made. Any survivor remains `insufficiently_checked` unless existing evidence is complete."
+    else:
+        novelty_plan = "schedule aliases, brighter ZTF neighbours within 5 arcseconds and matched clean g-band periodicity precede live VSX, SIMBAD, targeted and unrestricted VizieR, Gaia DR3 and Pan-STARRS1 DR2 checks. Incomplete all-catalogue inventory remains `insufficiently_checked`."
     plan = f"""# Exploratory Discovery Plan: Patch `{patch_id}`
 
 - **Date:** `{utc_date()}`.
@@ -280,7 +284,7 @@ def cmd_prepare(args: argparse.Namespace) -> int:
 - **Sky cone:** center `(RA, Dec) = ({ra:.6f}°, {dec:+.6f}°)`, radius `0.08°`. Center and 72 perimeter samples map to NESTED HEALPix `{part}`; registry overlap check is clear.
 - **Selection:** clean ZTF `r` band (`filterid = 2`), `catflags == 0`, `hmjd < 61041.0`, at least 100 good epochs, and median magnitude 15.5–18.2.
 - **Search:** frozen `periods2` version 2 with daily and lunar alias masking. Survival threshold is the sequential rule for k={patch_index} and eligible count n: `log10 FAP < -5 - log10({patch_index} × {patch_index + 1}) - log10(max(n, 1))`.
-- **Checks:** schedule aliases, brighter ZTF neighbours within 5 arcseconds and matched clean g-band periodicity precede live VSX, SIMBAD, targeted and unrestricted VizieR, Gaia DR3 and Pan-STARRS1 DR2 checks. Incomplete all-catalogue inventory remains `insufficiently_checked`.
+- **Novelty checks:** {novelty_plan}
 - **Independent validation:** no ATLAS request in this patch; surviving candidates remain unresolved without independent-survey evidence.
 - **External actions:** no catalogue submissions or account creation.
 

@@ -4,6 +4,8 @@
 
 Use `next` to run the normal workflow from cone selection through a pushed result in one command. It still commits and pushes the frozen plan before it reads light curves.
 
+Set `ULTRA_OFFLINE=1` to skip all external novelty services for a patch. In this mode, the generated plan explicitly records that no external catalogue, Pan-STARRS, or ATLAS request will be made, and any survivor without existing complete evidence remains `insufficiently_checked`.
+
 ## One-patch workflow
 
 1. `prepare` chooses a cone from locally available partitions using file metadata, prior cone centers, the registry, and a seeded random sequence. It skips partitions whose recorded searches all returned zero eligible stars, samples around known in-pixel centers to find open space efficiently, rejects overlap and any cone whose center or perimeter leaves the selected HEALPix pixel, and writes a plan plus frozen per-patch reproduction script. It commits and pushes both before any light curves are read.
