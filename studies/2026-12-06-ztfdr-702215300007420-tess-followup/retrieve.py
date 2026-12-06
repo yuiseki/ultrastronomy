@@ -81,10 +81,18 @@ ORDER BY separation_deg ASC"""
     gaia_body = gaia.pop("_body")
     gaia["query"] = adql
     gaia["matches"] = []
+    gaia["response_row_count"] = None
     if gaia.get("http_status") == 200 and not gaia.get("oversize"):
         try:
-            for row in csv.DictReader(StringIO(gaia_body.decode("utf-8", errors="replace"))):
-                gaia["matches"].append(row)
+            relevant_ids = {"204707384100581888", "204707452820081408"}
+            response_rows = list(csv.DictReader(StringIO(gaia_body.decode("utf-8", errors="replace"))))
+            gaia["response_row_count"] = len(response_rows)
+            for row in response_rows:
+                if row.get("source_id") in relevant_ids:
+                    gaia["matches"].append({key: row.get(key) for key in (
+                        "source_id", "ra", "dec", "separation_deg", "phot_g_mean_mag",
+                        "ruwe", "phot_variable_flag"
+                    )})
         except Exception as exc:
             gaia["parse_error"] = type(exc).__name__
     record["gaia_query"] = gaia
@@ -133,7 +141,8 @@ ORDER BY separation_deg ASC"""
     EVIDENCE.write_text(json.dumps(record, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(json.dumps({
         "gaia_http_status": gaia.get("http_status"),
-        "gaia_rows": len(gaia.get("matches", [])),
+        "gaia_response_row_count": gaia.get("response_row_count"),
+        "gaia_retained_match_count": len(gaia.get("matches", [])),
         "tess_sector_status": sectors.get("http_status"),
         "available_sector_count": len(sectors.get("available_sectors", [])),
         "selected_sector_ids": selected,

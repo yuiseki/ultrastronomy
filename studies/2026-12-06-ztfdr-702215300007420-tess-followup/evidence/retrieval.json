@@ -1,0 +1,104 @@
+{
+  "dec_deg": 43.1639099,
+  "gaia_query": {
+    "content_type": "text/csv",
+    "http_status": 200,
+    "matches": [
+      {
+        "dec": "43.16389672292734",
+        "phot_g_mean_mag": "16.031128",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "69.81894874749766",
+        "ruwe": "1.0163865",
+        "separation_deg": "1.3828976848483646E-5",
+        "source_id": "204707384100581888"
+      },
+      {
+        "dec": "43.17299667044058",
+        "phot_g_mean_mag": "19.922592",
+        "phot_variable_flag": "VARIABLE",
+        "ra": "69.80726509205164",
+        "ruwe": "1.122964",
+        "separation_deg": "0.012460157622939613",
+        "source_id": "204707452820081408"
+      }
+    ],
+    "query": "SELECT TOP 100 source_id, ra, dec,\nDISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 69.8189545, 43.1639099)) AS separation_deg,\nphot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, ruwe, phot_variable_flag\nFROM gaiadr3.gaia_source\nWHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 69.8189545, 43.1639099, 0.0166666666667))\nORDER BY separation_deg ASC",
+    "requested_at_utc": "2026-12-06T07:23:28.918691+00:00",
+    "response_bytes": 6475,
+    "response_row_count": 50,
+    "response_sha256": "aedde22e90942773667ae80f66ce498c9e6ffc08cfb37945272e1ffb7ac6ed09",
+    "timeout_seconds": 120,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+100+source_id%2C+ra%2C+dec%2C%0ADISTANCE%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+POINT%28%27ICRS%27%2C+69.8189545%2C+43.1639099%29%29+AS+separation_deg%2C%0Aphot_g_mean_mag%2C+phot_bp_mean_mag%2C+phot_rp_mean_mag%2C+ruwe%2C+phot_variable_flag%0AFROM+gaiadr3.gaia_source%0AWHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+69.8189545%2C+43.1639099%2C+0.0166666666667%29%29%0AORDER+BY+separation_deg+ASC"
+  },
+  "ra_deg": 69.8189545,
+  "raw_data_committed": false,
+  "selected_sector_ids": [
+    19,
+    86
+  ],
+  "target_ztf_id": "ZTFDR-702215300007420",
+  "tess_cutouts": [
+    {
+      "archive_members": [
+        "tess-s0019-1-2_69.818955_43.163910_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 2911680,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p663-ZTFDR-702215300007420/sector-0019-11px.zip",
+      "requested_at_utc": "2026-12-06T07:23:33.010952+00:00",
+      "response_bytes": 2911938,
+      "response_sha256": "2f32776ded2cdf55faccc8705658be3a582ad33fbc40364434fe54be90b952e6",
+      "result": "saved_outside_git",
+      "sector": 19,
+      "timeout_seconds": 120,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=69.8189545&dec=43.1639099&x=11&y=11&units=px&sector=19"
+    },
+    {
+      "archive_members": [
+        "tess-s0086-1-1_69.818955_43.163910_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 27901440,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p663-ZTFDR-702215300007420/sector-0086-11px.zip",
+      "requested_at_utc": "2026-12-06T07:23:49.047246+00:00",
+      "response_bytes": 27901698,
+      "response_sha256": "e691de09a8c3aa82eaefb941c1c3fdb7b9bf05c922bd5636a7d366e5b387e5ed",
+      "result": "saved_outside_git",
+      "sector": 86,
+      "timeout_seconds": 120,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=69.8189545&dec=43.1639099&x=11&y=11&units=px&sector=86"
+    }
+  ],
+  "tess_sector_query": {
+    "available_sectors": [
+      {
+        "camera": "1",
+        "ccd": "2",
+        "sector": "0019",
+        "sectorName": "tess-s0019-1-2"
+      },
+      {
+        "camera": "1",
+        "ccd": "2",
+        "sector": "0059",
+        "sectorName": "tess-s0059-1-2"
+      },
+      {
+        "camera": "1",
+        "ccd": "1",
+        "sector": "0086",
+        "sectorName": "tess-s0086-1-1"
+      }
+    ],
+    "content_type": "application/json",
+    "http_status": 200,
+    "requested_at_utc": "2026-12-06T07:23:31.921906+00:00",
+    "response_bytes": 226,
+    "response_sha256": "3b761003d4d9d5e773813eed781336f92556570e1e5423d00ea7d31f0a8530b7",
+    "timeout_seconds": 120,
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=69.8189545&dec=43.1639099"
+  }
+}
