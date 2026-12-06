@@ -1,0 +1,82 @@
+{
+  "patch_id": "hats-n5-363-p677",
+  "completed_at": "2026-12-06T10:49:46Z",
+  "elapsed_sec": 225.97,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 70.68,
+  "dec_center": 42.12,
+  "radius_deg": 0.03,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 168,
+  "n_g_in_cone": 74,
+  "n_eligible_searched": 49,
+  "patch_log10_fap_threshold": -12.350731444655295,
+  "cumulative_n_searched": 61260,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 2,
+  "n_surviving_unresolved": 0,
+  "n_rejected": 2,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702211100043567",
+      "objectid": 702211100043567,
+      "ra": 70.6846848,
+      "dec": 42.1178322,
+      "n_points_r": 894,
+      "r_med": 16.1138,
+      "period_r": 0.510625,
+      "log10_fap_r": -69.523,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100031182",
+        "n_points": 500,
+        "med_mag": 17.0633,
+        "period": 0.51062,
+        "log10_fap": -45.427,
+        "harmonic_match": true
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-702211100038887",
+      "objectid": 702211100038887,
+      "ra": 70.6780777,
+      "dec": 42.1209526,
+      "n_points_r": 873,
+      "r_med": 18.1453,
+      "period_r": 0.792716,
+      "log10_fap_r": -14.336,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "neighbour_or_blend",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100019802",
+        "n_points": 495,
+        "med_mag": 18.4704,
+        "period": 0.826047,
+        "log10_fap": -0.622,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    }
+  ]
+}
