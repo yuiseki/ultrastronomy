@@ -1,0 +1,163 @@
+{
+  "dec_deg": -0.2834003,
+  "gaia_query": {
+    "content_type": "text/csv",
+    "http_status": 200,
+    "matches": [
+      {
+        "dec": "-0.2834120106169075",
+        "phot_bp_mean_mag": "18.119833",
+        "phot_g_mean_mag": "17.631983",
+        "phot_rp_mean_mag": "16.978735",
+        "phot_variable_flag": "VARIABLE",
+        "ra": "134.87089802560607",
+        "ruwe": "0.95598656",
+        "separation_deg": "1.2001341047323645E-5",
+        "source_id": "5764593641700956800"
+      },
+      {
+        "dec": "-0.287818052512548",
+        "phot_bp_mean_mag": "20.768942",
+        "phot_g_mean_mag": "20.558239",
+        "phot_rp_mean_mag": "19.75055",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "134.86912115052945",
+        "ruwe": "1.0492901",
+        "separation_deg": "0.004760716356077578",
+        "source_id": "5764593641700954240"
+      },
+      {
+        "dec": "-0.27696319818809895",
+        "phot_bp_mean_mag": "21.072376",
+        "phot_g_mean_mag": "20.94979",
+        "phot_rp_mean_mag": "20.263243",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "134.87665796815185",
+        "ruwe": "",
+        "separation_deg": "0.008639599373158864",
+        "source_id": "5764593676060698368"
+      },
+      {
+        "dec": "-0.28949406349998247",
+        "phot_bp_mean_mag": "22.028564",
+        "phot_g_mean_mag": "21.062601",
+        "phot_rp_mean_mag": "20.29259",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "134.88428420017664",
+        "ruwe": "",
+        "separation_deg": "0.014710181614279044",
+        "source_id": "5764593469903161472"
+      },
+      {
+        "dec": "-0.28373569117673675",
+        "phot_bp_mean_mag": "20.378525",
+        "phot_g_mean_mag": "19.605022",
+        "phot_rp_mean_mag": "18.674644",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "134.85545499448799",
+        "ruwe": "1.0110353",
+        "separation_deg": "0.015443858650515025",
+        "source_id": "5764593710420433024"
+      },
+      {
+        "dec": "-0.26828648818633727",
+        "phot_bp_mean_mag": "20.576273",
+        "phot_g_mean_mag": "21.147322",
+        "phot_rp_mean_mag": "19.784231",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "134.87643046320434",
+        "ruwe": "",
+        "separation_deg": "0.016095450348892624",
+        "source_id": "5764593749075053440"
+      }
+    ],
+    "query": "SELECT TOP 100 source_id, ra, dec,\nDISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 134.8708954, -0.2834003)) AS separation_deg,\nphot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, ruwe, phot_variable_flag\nFROM gaiadr3.gaia_source\nWHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 134.8708954, -0.2834003, 0.0166666666667))\nORDER BY separation_deg ASC",
+    "requested_at_utc": "2026-12-06T04:38:03.627053+00:00",
+    "response_bytes": 880,
+    "response_sha256": "0fa4dd0f34d7344fe88ccf8a8a0b59c236f4ef82d06147a14290b3db43983fa6",
+    "timeout_seconds": 120,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+100+source_id%2C+ra%2C+dec%2C%0ADISTANCE%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+POINT%28%27ICRS%27%2C+134.8708954%2C+-0.2834003%29%29+AS+separation_deg%2C%0Aphot_g_mean_mag%2C+phot_bp_mean_mag%2C+phot_rp_mean_mag%2C+ruwe%2C+phot_variable_flag%0AFROM+gaiadr3.gaia_source%0AWHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+134.8708954%2C+-0.2834003%2C+0.0166666666667%29%29%0AORDER+BY+separation_deg+ASC"
+  },
+  "ra_deg": 134.8708954,
+  "raw_data_committed": false,
+  "selected_sector_ids": [
+    8,
+    99
+  ],
+  "target_ztf_id": "ZTFDR-415215400005173",
+  "tess_cutouts": [
+    {
+      "archive_members": [
+        "tess-s0008-1-4_134.870895_-0.283400_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 2448000,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p656-ZTFDR-415215400005173/sector-0008-11px.zip",
+      "requested_at_utc": "2026-12-06T04:38:12.083490+00:00",
+      "response_bytes": 2448260,
+      "response_sha256": "0866cf56e32ed130c4b321328af19e55c190f03cbc30f0d48b59f3552b794f4d",
+      "result": "saved_outside_git",
+      "sector": 8,
+      "timeout_seconds": 120,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=134.8708954&dec=-0.2834003&x=11&y=11&units=px&sector=8"
+    },
+    {
+      "archive_members": [
+        "tess-s0099-1-3_134.870895_-0.283400_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 21493440,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p656-ZTFDR-415215400005173/sector-0099-11px.zip",
+      "requested_at_utc": "2026-12-06T04:38:17.303709+00:00",
+      "response_bytes": 21493700,
+      "response_sha256": "bd0fce4514ff6f9512a475e47d9e8091d784e968891a645e4383b2634833ba43",
+      "result": "saved_outside_git",
+      "sector": 99,
+      "timeout_seconds": 120,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=134.8708954&dec=-0.2834003&x=11&y=11&units=px&sector=99"
+    }
+  ],
+  "tess_sector_query": {
+    "available_sectors": [
+      {
+        "camera": "1",
+        "ccd": "4",
+        "sector": "0008",
+        "sectorName": "tess-s0008-1-4"
+      },
+      {
+        "camera": "1",
+        "ccd": "3",
+        "sector": "0034",
+        "sectorName": "tess-s0034-1-3"
+      },
+      {
+        "camera": "1",
+        "ccd": "3",
+        "sector": "0061",
+        "sectorName": "tess-s0061-1-3"
+      },
+      {
+        "camera": "1",
+        "ccd": "3",
+        "sector": "0088",
+        "sectorName": "tess-s0088-1-3"
+      },
+      {
+        "camera": "1",
+        "ccd": "3",
+        "sector": "0099",
+        "sectorName": "tess-s0099-1-3"
+      }
+    ],
+    "content_type": "application/json",
+    "http_status": 200,
+    "requested_at_utc": "2026-12-06T04:38:10.872664+00:00",
+    "response_bytes": 368,
+    "response_sha256": "fe996b3d8df71ac4f5519df26d4d414484e58d99c1d3d431c7f425c6425ba943",
+    "timeout_seconds": 120,
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=134.8708954&dec=-0.2834003"
+  }
+}
