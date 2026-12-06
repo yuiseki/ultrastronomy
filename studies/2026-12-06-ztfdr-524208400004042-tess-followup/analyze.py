@@ -51,6 +51,6 @@ def main():
       "spatial_screen_pass_any_selected_sector":any(s["spatial_screen"]["screen_pass"] for s in sectors),
       "raw_data_paths":[x["local_path_relative_to_ultra_data_dir"] for x in r["cutouts"] if x.get("result")=="saved_outside_git"]}
     OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
-    print(json.dumps({k:result[k] for k in ("target","gaia_source_id","period_screen_pass_all_selected_sectors","spatial_screen_pass_any_selected_sector","sectors","evidence")}|{"evidence":str(OUT)},ensure_ascii=False,indent=2))
+    print(json.dumps({k:result[k] for k in ("target","gaia_source_id","period_screen_pass_all_selected_sectors","spatial_screen_pass_any_selected_sector","sectors")}|{"evidence":str(OUT)},ensure_ascii=False,indent=2))
     return 0
 if __name__=="__main__": raise SystemExit(main())
