@@ -270,3 +270,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Exploratory p672 searched 350 eligible curves in a geometry-selected Npix 6896 cone; no curves crossed the locked sequential threshold. The first launcher attempt failed before reading data due to a path typo; the retry completed with the committed plan unchanged. Cumulative searches: 60,747 over 671 completed patches. | `f76a43c` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6896-p672/` |
 
 | 2026-12-06 | Exploratory p673 searched 173 eligible curves in Npix 6896; two threshold flags had matching r/g periods but were rejected by the preregistered alias/schedule triage. Cumulative searches: 60,920 over 672 completed patches. | e1bbd6a (plan); result checkpoint | studies/2026-12-06-hats-n5-6896-p673/ |
+
+| 2026-12-06 | Exploratory p674 searched 230 eligible curves in Npix 6896; one threshold flag failed the clean g-band period-match rule. Cumulative searches: 61,150 over 673 completed patches. | 36d46e0 (plan); result checkpoint | studies/2026-12-06-hats-n5-6896-p674/ |
