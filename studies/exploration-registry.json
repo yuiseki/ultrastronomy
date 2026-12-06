@@ -20582,7 +20582,9 @@
         "ZTFDR-702211200002993"
       ],
       "novelty_candidate_ids": [],
-      "prior_reported_ids": [],
+      "prior_reported_ids": [
+        "ZTFDR-702211200001986"
+      ],
       "status": "completed",
       "checkpoint": {
         "n_done": 38,
@@ -20611,6 +20613,7 @@
     "ZTFDR-450206300001360",
     "ZTFDR-482204300002267",
     "ZTFDR-482204400002912",
+    "ZTFDR-702211200001986",
     "ZTFDR-702211200046320"
   ]
 }
