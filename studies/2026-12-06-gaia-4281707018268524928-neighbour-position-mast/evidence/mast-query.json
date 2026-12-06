@@ -1,0 +1,22 @@
+{
+  "endpoint": "https://mast.stsci.edu/vo-conesearch/api/v0.1/gaiadr3",
+  "requested_at_utc": "2026-12-06T03:01:09.568471+00:00",
+  "query_parameters": {
+    "RA": "285.8818665",
+    "DEC": "5.4301300",
+    "SR": "0.003000",
+    "format": "votable"
+  },
+  "query_sha256": "c24ecae07e1410280e66b130af94f3bd2b6c44fb541a92cce9bd0105b5e404d6",
+  "http_status": 200,
+  "timeout_seconds": 30,
+  "response_cap_bytes": 262144,
+  "response_bytes": 30242,
+  "response_sha256": "ec65e6e5882e949df4142e8b77f2a80d034992351606bb74e18397379f639475",
+  "oversized": false,
+  "error_class": null,
+  "parse_error": "E04",
+  "returned_rows": 0,
+  "complete_for_fixed_ids": false,
+  "retry_count": 0
+}
