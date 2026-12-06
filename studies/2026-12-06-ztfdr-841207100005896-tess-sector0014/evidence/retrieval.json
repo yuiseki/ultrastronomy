@@ -1,0 +1,26 @@
+{
+  "archive_members": [
+    "tess-s0014-4-3_145.158539_68.598831_11x11_astrocut.fits"
+  ],
+  "archive_uncompressed_bytes": 3127680,
+  "content_type": "application/zip",
+  "endpoint": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut",
+  "http_status": 200,
+  "max_response_bytes": 134217728,
+  "parameters": {
+    "dec": "68.5988312",
+    "ra": "145.1585388",
+    "sector": "14",
+    "units": "px",
+    "x": "11",
+    "y": "11"
+  },
+  "requested_at_utc": "2026-12-06T00:05:28.776481+00:00",
+  "response_bytes": 3127940,
+  "response_sha256": "bb366ebae904a17bd32fcabbc389d8f5b4cd81841b25c73e3ff27fb40bc25a12",
+  "result": "saved_outside_git",
+  "retry_count": 0,
+  "target": "TIC 159504711 / ZTFDR-841207100005896",
+  "tic_id": 159504711,
+  "timeout_seconds": 120
+}
