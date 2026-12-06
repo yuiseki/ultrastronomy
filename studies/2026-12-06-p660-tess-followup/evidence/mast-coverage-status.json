@@ -1,0 +1,32 @@
+{
+  "source": "MAST CAOM Cone API",
+  "targets": {
+    "A": {
+      "ra_deg": 70.11562,
+      "dec_deg": 42.7062
+    },
+    "B": {
+      "ra_deg": 70.0407,
+      "dec_deg": 42.62114
+    }
+  },
+  "retrieved_at_utc": "2026-12-06T05:59:22.540334+00:00",
+  "attempts": [
+    {
+      "scope": "two coordinate coverage metadata queries",
+      "outcome": "no output artifact; initial request remained active beyond 80 seconds and produced no saved response; not interpreted as no TESS coverage"
+    },
+    {
+      "scope": "target A metadata query, one controlled diagnostic retry",
+      "http_response": "MAST JSON status ERROR",
+      "outcome": "no observation rows accepted; MAST service error detail was not preserved by the first script"
+    },
+    {
+      "scope": "target A one-request diagnostic with 45-second timeout",
+      "outcome": "TimeoutError during response read"
+    }
+  ],
+  "scientific_state_change": false,
+  "tess_coverage_status": "unknown; no coverage determination",
+  "novelty_status": "insufficiently_checked"
+}
