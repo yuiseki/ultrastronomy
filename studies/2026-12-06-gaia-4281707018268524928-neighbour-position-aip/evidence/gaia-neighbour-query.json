@@ -1,0 +1,18 @@
+{
+  "study": "studies/2026-12-06-gaia-4281707018268524928-neighbour-position-aip",
+  "retrieved_at_utc": "2026-12-06T01:36:22.037695+00:00",
+  "service_url": "https://gaia.aip.de/tap/sync",
+  "requested_source_ids": [
+    "4281707018268524928",
+    "4281707018265731072"
+  ],
+  "request_count": 1,
+  "retry_count": 0,
+  "http_status": 502,
+  "response_bytes": 11,
+  "response_sha256": "8bc36331ef8b0fc6c198c090bdd4acc3c01185392d2c4d4cd1963fc8b00bde11",
+  "response_limit_exceeded": false,
+  "csv_parse_ok": false,
+  "complete_under_plan": false,
+  "rows": []
+}

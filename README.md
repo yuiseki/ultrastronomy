@@ -108,3 +108,6 @@ A planned Gaia DR3 `phot_variable_flag` cross-check for the six ATLAS-supported 
 P636 searched no eligible light curves; p637 searched 13, p638 searched 18, p639 searched 10, and p640 searched 16, with no threshold flags in any of them. The registry now totals 58,550 eligible searches. See the [p636](studies/2026-12-06-hats-n5-4341-p636/report.md), [p637](studies/2026-12-06-hats-n5-4341-p637/report.md), [p638](studies/2026-12-06-hats-n5-4341-p638/report.md), [p639](studies/2026-12-06-hats-n5-4341-p639/report.md), and [p640](studies/2026-12-06-hats-n5-4341-p640/report.md) records.
 
 A one-request Gaia DR3 variability-flag cross-check through ARI TAP returned HTTP 400 before CSV; no flags were obtained and candidate states remain unchanged. The cause is undetermined and the request was not retried. See the [ARI result](studies/2026-12-06-atlas-supported-gaia-dr3-variability-ari/report.md).
+
+
+A preregistered single Gaia@AIP TAP request for the coordinates of the known 4.618-arcsec Gaia neighbour of DR3 4281707018268524928 returned HTTP 502 without rows. No retry was made; neighbour position and source attribution remain unresolved, and candidate states are unchanged. See the [bounded result](studies/2026-12-06-gaia-4281707018268524928-neighbour-position-aip/report.md).
