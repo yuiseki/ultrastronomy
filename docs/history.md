@@ -300,3 +300,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 2026-12-06: Exploratory p683 searched 11 eligible curves in Npix 6896; no threshold flags. Registry total 61,416 eligible searches over 682 records, including interrupted p679. `16b1be6`.
 
 2026-12-06: Exploratory p684 searched 39 eligible curves in Npix 10239; no threshold flags. Registry total 61,455 eligible searches over 683 records, including interrupted p679. `1a2f14c`.
+
+2026-12-06: Retrospective comparison of p489/p490/p492 TESS summaries found p489 and p492 share the same recorded 2.634787-day full-range maximum on Sector 19 camera 1/CCD 2. Existing localization statistics use each target's separate ZTF-locked period and do not test the shared peak's location; cause remains unresolved. `33cbe41` plan; see `studies/2026-12-06-p489-p490-p492-tess-common-mode/`.
