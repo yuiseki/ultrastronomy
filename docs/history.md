@@ -309,4 +309,6 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 
 2026-12-06: Prepared a bounded future VizieR inventory-and-batch feasibility check for HQ-005. The official service page still reports degraded access, so no request was made; the candidate remains `insufficiently_checked`. The plan caps the follow-up at one inventory request and 32 table-query requests, with strict coverage/completion gates. See `studies/2026-12-06-hq005-vizier-batched-search-plan/`.
 
+2026-12-06: Preregistered a one-request exploratory VizieR `J/*` wildcard pilot for HQ-005 using the documented category selector on the CfA mirror. This is a partial literature-catalogue screen only; it cannot satisfy the unrestricted all-catalogue novelty gate. See `studies/2026-12-06-hq005-vizier-j-wildcard-pilot/`.
+
 2026-12-06: Retrospective comparison of p489/p490/p492 TESS summaries found p489 and p492 share the same recorded 2.634787-day full-range maximum on Sector 19 camera 1/CCD 2. Existing localization statistics use each target's separate ZTF-locked period and do not test the shared peak's location; cause remains unresolved. `33cbe41` plan; see `studies/2026-12-06-p489-p490-p492-tess-common-mode/`.
