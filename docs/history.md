@@ -243,3 +243,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p663 searched 107 eligible curves in a geometry-selected gap in Npix 363; one unresolved candidate passed local triage with matched r/g periods near 4.4305 d; cumulative searches 59,763 | `356255f` (plan); result checkpoint | `studies/2026-12-06-hats-n5-363-p663/` |
 
 | 2026-12-06 | p663 pre-screen found a Gaia DR3 source 0.050″ from the target with no variability flag or epoch photometry; nearest VSX type-E source was 44.874″ away and is not the target; SIMBAD/VizieR remain unchecked | `8a80946` (plan); result checkpoint | `studies/2026-12-06-ztfdr-702215300007420-catalogue-prescreen/` |
+
+| 2026-12-06 | A corrected single SIMBAD TAP query matched Gaia DR2 `204707384100581888` at 0.018″, consistent with the Gaia DR3 source position but without variability classification or period; VizieR remains incomplete | `6dadaa0` (plan); result checkpoint | `studies/2026-12-06-ztfdr-702215300007420-simbad-minimal-query/` |

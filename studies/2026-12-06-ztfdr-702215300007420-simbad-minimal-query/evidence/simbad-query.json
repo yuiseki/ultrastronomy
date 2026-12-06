@@ -1,0 +1,17 @@
+{
+  "target": "ZTFDR-702215300007420",
+  "ra_deg": 69.8189545,
+  "dec_deg": 43.1639099,
+  "request_count": 1,
+  "retrieved_at_utc": "2026-12-06T07:11:08.584174+00:00",
+  "http_status": 200,
+  "response_sha256": "335043545d5e01878ad2eaa7b8bdec21edba78b1a2ebd3ba7a708f5bf9846c71",
+  "match_count": 1,
+  "matches": [
+    {
+      "main_id": "Gaia DR2 204707384100581888",
+      "offset_arcsec": 0.018,
+      "otype": "*"
+    }
+  ]
+}
