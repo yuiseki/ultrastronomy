@@ -190,3 +190,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p646 searched 10 eligible curves in Npix 4341 with no threshold flags; cumulative total 58,606 eligible searches | `2137c24` (plan), `2f001d2` (result) | `studies/2026-12-06-hats-n5-4341-p646/` |
 
 | 2026-12-06 | p647 searched 7 eligible curves in Npix 4341 with no threshold flags; cumulative total 58,613 eligible searches | `40e6923` (plan), `c339c08` (result) | `studies/2026-12-06-hats-n5-4341-p647/` |
+
+| 2026-12-06 | p648 searched 17 eligible curves in Npix 4341 with no threshold flags; cumulative total 58,630 eligible searches | `1331111` (plan), `f1ffb77` (result) | `studies/2026-12-06-hats-n5-4341-p648/` |
