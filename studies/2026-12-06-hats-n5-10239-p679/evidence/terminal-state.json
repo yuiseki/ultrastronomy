@@ -1,0 +1,16 @@
+{
+  "state": "interrupted_after_local_triage",
+  "counts_as_trial": true,
+  "data_read": true,
+  "patch_id": "hats-n5-10239-p679",
+  "patch_index": 678,
+  "eligible_searched": 25,
+  "threshold_flags": 1,
+  "local_triage_passed_ids": [
+    "ZTFDR-415210200007574"
+  ],
+  "novelty_status": "insufficiently_checked",
+  "independent_validation": "not_attempted",
+  "external_requests_sent": 0,
+  "reason": "The committed offline plan said no external requests, but the frozen reproduction script raised when it encountered an uncached VSX response. Search and local triage completed; novelty and independent validation did not. No retry or live request was made."
+}

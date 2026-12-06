@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ZTFDR-415210200007574",
+    "origin": "studies/2026-12-06-hats-n5-10239-p679",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-06T11:03:10Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-10239-p679/evidence/terminal-state.json and .git/hats-n5-10239-p679.log: r=17.24, P=0.564526 d, log10FAP=-48.80; 25 eligible light curves, 1 threshold flag."
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-06T11:03:10Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-10239-p679/reproduce.py control flow and .git/hats-n5-10239-p679.log: external validation was reached after all local alias, neighbour and g-band period-match checks passed."
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-06T11:03:10Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-10239-p679/evidence/terminal-state.json: offline workflow stopped before novelty inventory or independent validation; do not treat as unknown."
+          }
+        ]
+      }
+    ]
+  }
+]

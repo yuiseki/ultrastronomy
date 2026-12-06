@@ -93,12 +93,32 @@ def _keep_activity(note: str) -> None:
     )
 
 
+def _apply_offline_mode(text: str) -> str:
+    old = '''    if OFFLINE:
+        raise RuntimeError(f"ULTRA_OFFLINE=1 and no cached response for {key}")'''
+    new = '''    if OFFLINE:
+        return {
+            "ok": False,
+            "status": None,
+            "url": url,
+            "checked_at": utc_now(),
+            "body": "",
+            "error": "offline mode: no cached response; request skipped",
+        }'''
+    if old not in text:
+        raise RuntimeError("cannot apply offline behavior to the frozen HATS template")
+    return text.replace(old, new, 1)
+
+
 def _template_text() -> str:
     # Read the frozen template from Git, never from a possibly modified worktree copy.
     text = git("show", f"HEAD:{TEMPLATE}")
     from ultrastronomy.vizier_response import patch_discovery_template
     try:
-        return patch_discovery_template(text)
+        text = patch_discovery_template(text)
+        if os.environ.get("ULTRA_OFFLINE", "") == "1":
+            text = _apply_offline_mode(text)
+        return text
     except ValueError as exc:
         raise RuntimeError(str(exc)) from exc
 
