@@ -1,0 +1,41 @@
+{
+  "target": "ZTFDR-702211100001981",
+  "ra_deg": 70.7872314,
+  "dec_deg": 42.2868805,
+  "locked_ztf_period_days": 23.823994,
+  "one_attempt_per_endpoint": true,
+  "vsx_60arcsec": {
+    "retrieved_at_utc": "2026-12-06T06:53:09.562809+00:00",
+    "http_status": 200,
+    "response_sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+    "parse_error": "AttributeError"
+  },
+  "simbad_idia_15arcsec": {
+    "retrieved_at_utc": "2026-12-06T06:53:10.164716+00:00",
+    "http_status": 400,
+    "response_sha256": "71c0b4be8534ba65f9ae0ce16b18aff8fc12b094db5082b6b51a4dd9ce765766",
+    "error": "HTTPError 400"
+  },
+  "vizier_idia_5arcsec_unrestricted": {
+    "retrieved_at_utc": "2026-12-06T06:53:11.971327+00:00",
+    "http_status": 200,
+    "response_sha256": "055d5ff8c006f1d49cfe0ecc12e1c3aba0491fc1864972d6508fbfbae0bc144d",
+    "parse_error": "ParseError"
+  },
+  "gaia_dr3_5arcsec_metadata": {
+    "retrieved_at_utc": "2026-12-06T06:56:06.594323+00:00",
+    "http_status": 200,
+    "response_sha256": "f74da79edb17f3190f3e979c738194aa6d591274f01a83f819027bd03c015006",
+    "match_count": 1,
+    "matches": [
+      {
+        "source_id": "204366810372579200",
+        "offset_arcsec": 0.064,
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "has_epoch_photometry": "false",
+        "phot_g_mean_mag": "17.248775",
+        "ruwe": "0.9802995"
+      }
+    ]
+  }
+}
