@@ -16,7 +16,7 @@ from astropy.io.votable import parse_single_table
 
 ROOT = Path(__file__).resolve().parents[2]
 STUDY = Path(__file__).resolve().parent
-SOURCE_EVIDENCE = ROOT / "studies/2026-12-06-gaia-4281707018268524928-ztf-neighbor-attribution/evidence/ztf-neighbor-attribution.json"
+SOURCE_EVIDENCE = ROOT / "studies/2026-12-06-gaia-4281707018268524928-ztf-neighbor-attribution/evidence/local-ztf-neighbours.json"
 ENDPOINT = "https://mast.stsci.edu/vo-conesearch/api/v0.1/gaiadr3"
 TARGET_ID = "4281707018268524928"
 NEIGHBOUR_ID = "4281707018265731072"
