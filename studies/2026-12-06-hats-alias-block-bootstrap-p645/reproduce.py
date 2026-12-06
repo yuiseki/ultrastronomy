@@ -81,37 +81,50 @@ def main() -> None:
         median = float(np.median(mags))
         safe_errors = np.maximum(errors, np.finfo(float).tiny)
         blocks = _night_blocks(times, (mags - median) / safe_errors)
-        null_faps = []
+        simulated_series: list[np.ndarray] = []
+        injection_meta: list[tuple[float, float]] = []
         for _ in range(N_NULL):
             simulated = _draw_block_null(blocks, times, safe_errors, median, rng)
-            result = periods2.best_period(times, simulated)
-            null_faps.append(None if result is None else float(result["log10_fap"]))
+            simulated_series.append(simulated)
 
-        injection_rows = []
         amplitude_base = float(np.median(safe_errors))
         for period in PERIODS:
             for multiplier in AMPLITUDE_MULTIPLIERS:
-                recovered = alias_captured = 0
                 for _ in range(N_INJECTION):
                     noise = _draw_block_null(blocks, times, safe_errors, median, rng)
                     phase = float(rng.uniform(0, 2 * math.pi))
                     signal = 0.5 * multiplier * amplitude_base * np.sin(2 * math.pi * times / period + phase)
-                    result = periods2.best_period(times, noise + signal)
-                    if result is None:
-                        continue
-                    found_period = float(result["period"])
-                    if min(abs(found_period - target) / target
-                           for target in (period, period / 2, period * 2)) <= 0.01:
-                        recovered += 1
-                    if abs(found_period - ALIAS_PERIOD) / ALIAS_PERIOD <= 0.02:
-                        alias_captured += 1
-                injection_rows.append({
-                    "injected_period_days": period,
-                    "peak_to_peak_amplitude_median_error_multiple": multiplier,
-                    "n": N_INJECTION,
-                    "recovered_within_1pct_or_harmonic": recovered,
-                    "alias_0_199562d_captured_within_2pct": alias_captured,
-                })
+                    simulated_series.append(noise + signal)
+                    injection_meta.append((period, multiplier))
+
+        # All simulations share the exact same observation times. Searching them
+        # together reuses periods2's frequency/trigonometric work while preserving
+        # each series' independent best-period and FAP calculation.
+        results = periods2.best_periods(times, simulated_series)
+        null_faps = [None if result is None else float(result["log10_fap"])
+                     for result in results[:N_NULL]]
+        injection_results = results[N_NULL:]
+
+        injection_rows = []
+        for period, multiplier in injection_meta:
+            recovered = alias_captured = 0
+            for result in injection_results[:N_INJECTION]:
+                if result is None:
+                    continue
+                found_period = float(result["period"])
+                if min(abs(found_period - target) / target
+                       for target in (period, period / 2, period * 2)) <= 0.01:
+                    recovered += 1
+                if abs(found_period - ALIAS_PERIOD) / ALIAS_PERIOD <= 0.02:
+                    alias_captured += 1
+            injection_rows.append({
+                "injected_period_days": period,
+                "peak_to_peak_amplitude_median_error_multiple": multiplier,
+                "n": N_INJECTION,
+                "recovered_within_1pct_or_harmonic": recovered,
+                "alias_0_199562d_captured_within_2pct": alias_captured,
+            })
+            injection_results = injection_results[N_INJECTION:]
 
         valid = [x for x in null_faps if x is not None]
         tails = {}
