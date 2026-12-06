@@ -1,0 +1,41 @@
+{
+  "target": "ZTFDR-702211200046320",
+  "ra_deg": 70.3076935,
+  "dec_deg": 42.1845245,
+  "locked_ztf_period_days": 0.888228,
+  "one_attempt_per_endpoint": true,
+  "vsx_60arcsec": {
+    "retrieved_at_utc": "2026-12-06T06:25:38.998732+00:00",
+    "http_status": 200,
+    "response_sha256": "d9c6a4d55724a67e25cddea245ba89da5d93299ba025cd513010a51aa8e1cf32",
+    "match_count": 1,
+    "matches": [
+      {
+        "name": "Gaia DR3 204370555583824896",
+        "offset_arcsec": 0.053,
+        "variability_type": "E"
+      }
+    ]
+  },
+  "simbad_15arcsec": {
+    "retrieved_at_utc": "2026-12-06T06:25:39.600654+00:00",
+    "http_status": 400,
+    "response_sha256": "5bd2681b41c9792b2a7986991150543efe4ef1dcff8da50b4fde4875b55a0423",
+    "error": "HTTPError 400"
+  },
+  "vizier_cfa_harvard_5arcsec": {
+    "retrieved_at_utc": "2026-12-06T06:25:40.377121+00:00",
+    "http_status": null,
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "gaia_dr3_5arcsec_metadata": {
+    "retrieved_at_utc": "2026-12-06T06:27:52.134085+00:00",
+    "http_status": 200,
+    "response_sha256": "6192a4fc0ea78f4088d51f746f4f7ab9c20907a041098e440f5770852d064876",
+    "csv_header_and_rows": [
+      "source_id,ra,dec,phot_variable_flag,has_epoch_photometry,phot_g_mean_mag,ruwe",
+      "204370555583824896,70.30769622345326,42.184503284917916,VARIABLE,true,16.172514,0.91362894",
+      "204370559881730432,70.30708573810232,42.18381522335421,NOT_AVAILABLE,false,17.635654,1.0068455"
+    ]
+  }
+}
