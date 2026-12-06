@@ -1,0 +1,150 @@
+{
+  "patch_id": "hats-n5-363-p660",
+  "completed_at": "2026-12-06T05:49:13Z",
+  "elapsed_sec": 705.6,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 70.1016,
+  "dec_center": 42.65,
+  "radius_deg": 0.06,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 1103,
+  "n_g_in_cone": 408,
+  "n_eligible_searched": 229,
+  "patch_log10_fap_threshold": -12.999580877367396,
+  "cumulative_n_searched": 59437,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 4,
+  "n_surviving_unresolved": 3,
+  "n_rejected": 1,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702215300023357",
+      "objectid": 702215300023357,
+      "ra": 70.1156158,
+      "dec": 42.7061996,
+      "n_points_r": 896,
+      "r_med": 16.5796,
+      "period_r": 0.15448,
+      "log10_fap_r": -168.889,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115300014389",
+        "n_points": 497,
+        "med_mag": 17.5113,
+        "period": 0.15448,
+        "log10_fap": -84.936,
+        "harmonic_match": true
+      },
+      "external": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1; VizieR service incident; no complete novelty check"
+      },
+      "ps1": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1"
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_submitted"
+    },
+    {
+      "id": "ZTFDR-702215300026204",
+      "objectid": 702215300026204,
+      "ra": 70.0406952,
+      "dec": 42.6211395,
+      "n_points_r": 894,
+      "r_med": 18.0784,
+      "period_r": 0.161547,
+      "log10_fap_r": -97.589,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115300016214",
+        "n_points": 485,
+        "med_mag": 19.0638,
+        "period": 0.161547,
+        "log10_fap": -22.008,
+        "harmonic_match": true
+      },
+      "external": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1; VizieR service incident; no complete novelty check"
+      },
+      "ps1": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1"
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_submitted"
+    },
+    {
+      "id": "ZTFDR-702215300024265",
+      "objectid": 702215300024265,
+      "ra": 70.1457596,
+      "dec": 42.6799469,
+      "n_points_r": 895,
+      "r_med": 17.2744,
+      "period_r": 0.332089,
+      "log10_fap_r": -17.479,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "alias_or_schedule",
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115300014964",
+        "n_points": 496,
+        "med_mag": 18.3874,
+        "period": 0.106121,
+        "log10_fap": -0.726,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    },
+    {
+      "id": "ZTFDR-1742207300014820",
+      "objectid": 1742207300014820,
+      "ra": 70.1156235,
+      "dec": 42.7061958,
+      "n_points_r": 124,
+      "r_med": 16.5707,
+      "period_r": 0.154477,
+      "log10_fap_r": -16.591,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702115300014389",
+        "n_points": 497,
+        "med_mag": 17.5113,
+        "period": 0.15448,
+        "log10_fap": -84.936,
+        "harmonic_match": true
+      },
+      "external": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1; VizieR service incident; no complete novelty check"
+      },
+      "ps1": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1"
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_submitted"
+    }
+  ]
+}
