@@ -259,3 +259,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Follow-up of p666 source found a Gaia DR3 `VARIABLE` source 0.214″ from the ZTF position; TESS sectors 22/72 did not recover the period, spatial concentration or the one-phase sensitivity injection, leaving support unresolved and novelty priority downgraded | `5ba976a` (pre-request plan); result checkpoint | `studies/2026-12-06-ztfdr-524208100000543-tess-validation/` |
 
 | 2026-12-06 | Exploratory p667 searched 34 eligible curves in a geometry-selected, non-overlapping cone in Npix 6951; no sequential-threshold flags; cumulative searches 59,833 over 666 completed patches | `80b0407` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p667/` |
+
+| 2026-12-06 | Exploratory p668 sampled a small cone in historically higher-yield Npix 1902, but found 22 r rows and zero eligible curves; no period trials, cumulative eligible searches remain 59,833 over 667 completed patches | `734c8ca` (plan); result checkpoint | `studies/2026-12-06-hats-n5-1902-p668/` |

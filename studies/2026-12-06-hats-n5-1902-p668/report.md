@@ -1,0 +1,7 @@
+# Exploratory discovery result: HATS patch p668
+
+The preregistered 0.04° cone centered at RA 141.70°, Dec +69.35° in local HATS NESTED pixel `[5,0,1902]` contained 22 r-band and 13 g-band catalogue rows, but **zero eligible r-band curves** met the fixed clean-epoch, magnitude and quality filters. Therefore there were no period trials, no threshold flags, and no candidate triage. The formula's n=0 floor gives the descriptive patch threshold `log10(FAP) < −10.648902`, but no curve was tested against it.
+
+The tile was targeted because its prior registry records summed to 1,081 eligible curves, 13 raw flags and six locally surviving leads across repeated, selected patches; one entry appeared in the novelty-candidate list. These previous runs do not predict this tiny cone's density and are not an unbiased estimate. The planned location was chosen from geometry only and not from light-curve values. The exact HATS partition was already present; no external request or download occurred.
+
+This patch is recorded as completed for exploration bookkeeping, but it contributes **zero** to the statistical trial count: cumulative eligible searches remain 59,833. Runtime was 0.35 s in the 8 GiB / 400% CPU scope. The plan and fixed script were committed before reading time-series rows. This sparse cone is a negative result for the sampled location only; it does not constrain the pixel or sky population.
