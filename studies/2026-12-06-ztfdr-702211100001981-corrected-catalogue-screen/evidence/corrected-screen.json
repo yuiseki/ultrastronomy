@@ -1,0 +1,21 @@
+{
+  "target": "ZTFDR-702211100001981",
+  "ra_deg": 70.7872314,
+  "dec_deg": 42.2868805,
+  "locked_ztf_period_days": 23.823994,
+  "one_attempt_each": true,
+  "vsx_60arcsec_xml": {
+    "retrieved_at_utc": "2026-12-06T07:12:45.523002+00:00",
+    "http_status": 200,
+    "response_sha256": "7053e0a8ef355016324421c7275e7b02381b3eaafe5b1f24e98024efdbf79c10",
+    "match_count": 0,
+    "matches": []
+  },
+  "simbad_idia_15arcsec": {
+    "retrieved_at_utc": "2026-12-06T07:12:47.087676+00:00",
+    "http_status": 200,
+    "response_sha256": "dacceb2c2f16c1784e0ddc3d6fbb0833563438603b26cb28ee27b7f8a60a6cba",
+    "match_count": 0,
+    "matches": []
+  }
+}
