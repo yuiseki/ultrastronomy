@@ -1,0 +1,68 @@
+{
+  "fap_interpretation": "periods2 FAP is descriptive; not calibrated for TESS",
+  "gaia_source_id": "3913188786930520064",
+  "novelty_assessment": "insufficiently_checked; unrestricted VizieR and literature checks incomplete",
+  "period_screen_pass_all_selected_sectors": false,
+  "raw_data_paths": [
+    "tesscut/p670-ZTFDR-524208400004042/sector-0022-11px.zip",
+    "tesscut/p670-ZTFDR-524208400004042/sector-0072-11px.zip"
+  ],
+  "sectors": [
+    {
+      "baseline_days": 27.12530517578125,
+      "period_relative_match_to_ztf_or_harmonic": 0.46055223075415763,
+      "period_screen_pass": false,
+      "period_search": {
+        "log10_fap": -54.056,
+        "n_points": 1102,
+        "period": 16.904858
+      },
+      "quality_zero_cadence_count": 1102,
+      "sector": 22,
+      "spatial_screen": {
+        "central5x5_to_outer_median_ratio": 0.9793154649978931,
+        "central_to_outer_pass": false,
+        "centroid_distance_px": 0.050853007289291964,
+        "centroid_pass": true,
+        "centroid_x": 4.986832801185237,
+        "centroid_y": 5.017552645525589,
+        "screen_pass": false
+      },
+      "target_pixel_x_zero_based": 5.004943359297187,
+      "target_pixel_y_zero_based": 5.065071442177424,
+      "time_system": "BTJD days",
+      "tstart": 1899.318110603515,
+      "tstop": 1926.48511619041,
+      "valid_positive_aperture_cadence_count": 1102
+    },
+    {
+      "baseline_days": 23.27529303303527,
+      "period_relative_match_to_ztf_or_harmonic": 0.058716766433748235,
+      "period_screen_pass": false,
+      "period_search": {
+        "log10_fap": -300.0,
+        "n_points": 8017,
+        "period": 12.253897
+      },
+      "quality_zero_cadence_count": 8017,
+      "sector": 72,
+      "spatial_screen": {
+        "central5x5_to_outer_median_ratio": 0.999047063240574,
+        "central_to_outer_pass": false,
+        "centroid_distance_px": 0.5122748889955219,
+        "centroid_pass": true,
+        "centroid_x": 4.995239051991081,
+        "centroid_y": 5.001068083740942,
+        "screen_pass": false
+      },
+      "target_pixel_x_zero_based": 5.016227258399822,
+      "target_pixel_y_zero_based": 5.512912842517584,
+      "time_system": "BTJD days",
+      "tstart": 3260.17474902129,
+      "tstop": 3285.582176394615,
+      "valid_positive_aperture_cadence_count": 8017
+    }
+  ],
+  "spatial_screen_pass_any_selected_sector": false,
+  "target": "ZTFDR-524208400004042"
+}

@@ -1,0 +1,83 @@
+{
+  "cutouts": [
+    {
+      "archive_members": [
+        "tess-s0022-1-4_177.014015_10.416690_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 3144960,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p670-ZTFDR-524208400004042/sector-0022-11px.zip",
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=177.01401539414914&dec=10.41669041423491&x=11&y=11&units=px&sector=22",
+      "requested_at_utc": "2026-12-06T09:34:30.656179+00:00",
+      "response_bytes": 3145220,
+      "response_sha256": "0ac147713d937d63db77e60ec2c695d3ee8be69a91cd80605e159e3c54917018",
+      "result": "saved_outside_git",
+      "sector": 22
+    },
+    {
+      "archive_members": [
+        "tess-s0072-4-4_177.014015_10.416690_11x11_astrocut.fits"
+      ],
+      "archive_uncompressed_bytes": 26645760,
+      "content_type": "application/zip",
+      "http_status": 200,
+      "local_path_relative_to_ultra_data_dir": "tesscut/p670-ZTFDR-524208400004042/sector-0072-11px.zip",
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=177.01401539414914&dec=10.41669041423491&x=11&y=11&units=px&sector=72",
+      "requested_at_utc": "2026-12-06T09:34:37.298408+00:00",
+      "response_bytes": 26646020,
+      "response_sha256": "30ade9ad865acbe8f8814bf6dce8e772b5a17cf0987c0a58aadc17f436175697",
+      "result": "saved_outside_git",
+      "sector": 72
+    }
+  ],
+  "dec_deg": 10.41669041423491,
+  "gaia_dr3_source_id": "3913188786930520064",
+  "ra_deg": 177.01401539414914,
+  "raw_data_committed": false,
+  "sector_query": {
+    "available_sectors": [
+      {
+        "camera": "1",
+        "ccd": "4",
+        "sector": "0022",
+        "sectorName": "tess-s0022-1-4"
+      },
+      {
+        "camera": "4",
+        "ccd": "4",
+        "sector": "0045",
+        "sectorName": "tess-s0045-4-4"
+      },
+      {
+        "camera": "3",
+        "ccd": "4",
+        "sector": "0046",
+        "sectorName": "tess-s0046-3-4"
+      },
+      {
+        "camera": "1",
+        "ccd": "4",
+        "sector": "0049",
+        "sectorName": "tess-s0049-1-4"
+      },
+      {
+        "camera": "4",
+        "ccd": "4",
+        "sector": "0072",
+        "sectorName": "tess-s0072-4-4"
+      }
+    ],
+    "content_type": "application/json",
+    "http_status": 200,
+    "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=177.01401539414914&dec=10.41669041423491",
+    "requested_at_utc": "2026-12-06T09:34:29.289885+00:00",
+    "response_bytes": 368,
+    "response_sha256": "c6d05ec4be163b2f3a28efb06ba157ec01235ad29fa02eb235b4404971b16f33"
+  },
+  "selected_sector_ids": [
+    22,
+    72
+  ],
+  "target": "ZTFDR-524208400004042"
+}

@@ -1,0 +1,42 @@
+{
+  "clean_r_epochs": 419,
+  "fixed_phase_radians": 0.37,
+  "hats_partition": [
+    5,
+    0,
+    6951
+  ],
+  "hats_r_fixed_period_semi_amplitude_mag": 0.02612362466679095,
+  "interpretation": "A recovered injection would show algorithmic sensitivity only at this undiluted amplitude and phase. A failed single-phase injection is inconclusive and does not refute the ZTF signal.",
+  "no_tess_pixel_dilution_applied": true,
+  "period_algorithm": "ultrastronomy.periods2.best_period unchanged",
+  "sectors": [
+    {
+      "injected_semi_amplitude_mag": 0.02612362466679095,
+      "recovered_period_search": {
+        "log10_fap": -43.675,
+        "n_points": 1102,
+        "period": 16.904858
+      },
+      "recovered_relative_match": 0.46055223075415763,
+      "recovered_within_one_percent": false,
+      "sector": 22,
+      "valid_cadences": 1102
+    },
+    {
+      "injected_semi_amplitude_mag": 0.02612362466679095,
+      "recovered_period_search": {
+        "log10_fap": -300.0,
+        "n_points": 8017,
+        "period": 12.253897
+      },
+      "recovered_relative_match": 0.058716766433748235,
+      "recovered_within_one_percent": false,
+      "sector": 72,
+      "valid_cadences": 8017
+    }
+  ],
+  "single_phase_only": true,
+  "target": "ZTFDR-524208400004042",
+  "ztf_fixed_period_days": 5.787146
+}
