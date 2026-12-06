@@ -156,4 +156,6 @@ p683 searched 11 eligible curves in a separate cone in Npix 6896; no threshold f
 
 p684 searched 39 eligible curves in another non-overlapping cone in Npix 10239; no threshold flags. The registry totals 61,455 eligible searches over 683 records, including interrupted p679. See the [p684 result](studies/2026-12-06-hats-n5-10239-p684/report.md).
 
+p685 searched 34 eligible curves in another non-overlapping Npix 10239 cone; no threshold flags. The registry totals 61,489 eligible searches over 684 records, including interrupted p679. See the [p685 result](studies/2026-12-06-hats-n5-10239-p685/report.md).
+
 The retrospective p489/p490/p492 TESS comparison found the same stored 2.634787-day full-range maximum for p489 and p492 on Sector 19 camera 1/CCD 2, while p490's maximum differed. The localization summaries were measured at each target's own ZTF-locked period, so they do not test whether that repeated peak is detector common mode. No candidate states changed; the cause remains unresolved. See the [exploratory comparison](studies/2026-12-06-p489-p490-p492-tess-common-mode/report.md).
