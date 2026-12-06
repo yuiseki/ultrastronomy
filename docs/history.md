@@ -188,3 +188,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Preregistered p645 nightly-block pilot: 634/800, 366/800, and 98/800 null realizations fell below nominal FAP 0.05, 0.01, and 0.001; 477/480 injected strongest peaks recovered and 0/480 fell near the 0.199562 d alias. Eight sources were not verified constant, so this is not FAP calibration. | `04c5d06` (plan), `0679559` (batching), `c20f3df` (aggregation fix); report follows | `studies/2026-12-06-hats-alias-block-bootstrap-p645/` |
 
 | 2026-12-06 | p646 searched 10 eligible curves in Npix 4341 with no threshold flags; cumulative total 58,606 eligible searches | `2137c24` (plan), `2f001d2` (result) | `studies/2026-12-06-hats-n5-4341-p646/` |
+
+| 2026-12-06 | p647 searched 7 eligible curves in Npix 4341 with no threshold flags; cumulative total 58,613 eligible searches | `40e6923` (plan), `c339c08` (result) | `studies/2026-12-06-hats-n5-4341-p647/` |
