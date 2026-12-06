@@ -251,3 +251,7 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Preregistered p663 TESS follow-up retrieved sectors 19 and 86; neither period search nor a single fixed-phase HATS-amplitude injection recovered 4.430529 d, and pixel concentration failed in both sectors; the centroid was closer to the target than the known VSX neighbour, but independent support remains unresolved and novelty remains incomplete | `bec9528` (plan); result checkpoint | `studies/2026-12-06-ztfdr-702215300007420-tess-followup/` |
 
 | 2026-12-06 | Exploratory p664 searched 2 eligible r-band curves at the geometry-selected maximum-clearance gap in Npix 4341; no threshold flags or candidates; cumulative searches 59,765 across 664 patches | `9d012d6` (plan); result checkpoint | `studies/2026-12-06-hats-n5-4341-p664/` |
+
+| 2026-12-06 | p665 plan targeted the unsearched Npix 6087 tile, but the expected Parquet file was absent (directory existed but was empty); no time-series rows were read and no statistical trial or registry patch was recorded | `2ef4d5e` (plan), `5a4f24c` (failure record) | `studies/2026-12-06-hats-n5-6087-p665/` |
+
+| 2026-12-06 | Exploratory p666 searched 34 eligible curves in Npix 6951; one r/g-matched 0.36514 d periodic signal passed local triage and remains unresolved with novelty incomplete; cumulative searches 59,799 over 665 completed patches | `a5b7bed` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p666/` |

@@ -1,0 +1,57 @@
+{
+  "patch_id": "hats-n5-6951-p666",
+  "completed_at": "2026-12-06T07:46:28Z",
+  "elapsed_sec": 23.77,
+  "partition": [
+    5,
+    0,
+    6951
+  ],
+  "ra_center": 177.5,
+  "dec_center": 11.5,
+  "radius_deg": 0.16,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 488,
+  "n_g_in_cone": 61,
+  "n_eligible_searched": 34,
+  "patch_log10_fap_threshold": -12.177774791515661,
+  "cumulative_n_searched": 59799,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 1,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 0,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-524208100000543",
+      "objectid": 524208100000543,
+      "ra": 177.4467468,
+      "dec": 11.6141768,
+      "n_points_r": 376,
+      "r_med": 16.6507,
+      "period_r": 0.365138,
+      "log10_fap_r": -64.444,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-524108100000226",
+        "n_points": 367,
+        "med_mag": 16.9407,
+        "period": 0.365144,
+        "log10_fap": -64.668,
+        "harmonic_match": true
+      },
+      "external": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1; VizieR service incident; no complete novelty check"
+      },
+      "ps1": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1"
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_submitted"
+    }
+  ]
+}
