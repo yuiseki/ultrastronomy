@@ -152,3 +152,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | p631 searched 14 eligible curves in Npix 1902 and p632 searched 21; neither produced threshold flags; cumulative total 58,451 searches and 632 patches | `bc01422`/`4a0321e` (p631), `13a9986`/`cff5f1d` (p632) | `studies/2026-12-06-hats-n5-1902-p631/`, `studies/2026-12-06-hats-n5-1902-p632/` |
 
 | 2026-12-06 | p633 searched 10 eligible curves in Npix 4341 and produced no threshold flags; cumulative total 58,461 searches and 633 patches | `2fd5733` (plan), `0abffc2` (result) | `studies/2026-12-06-hats-n5-4341-p633/` |
+
+| 2026-12-06 | p634 searched 17 eligible curves in Npix 4341 and produced no threshold flags; cumulative total 58,478 searches and 634 patches | `a20ae54` (plan), `6d2e551` (result) | `studies/2026-12-06-hats-n5-4341-p634/` |
