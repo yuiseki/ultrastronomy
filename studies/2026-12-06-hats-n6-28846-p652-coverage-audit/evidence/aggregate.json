@@ -1,0 +1,21 @@
+{
+  "partition": [
+    6,
+    20000,
+    28846
+  ],
+  "cone_center_deg": [
+    260.75,
+    -29.0
+  ],
+  "r_radius_deg": 0.08,
+  "g_radius_deg": 0.083,
+  "cutoff_hmjd_exclusive": 61041.0,
+  "magnitude_range_inclusive": [
+    15.5,
+    18.2
+  ],
+  "by_filterid": {},
+  "periods_or_fap_computed": false,
+  "source_ids_written": false
+}

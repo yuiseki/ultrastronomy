@@ -208,3 +208,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Partition-wide HATS Npix 10728 quality inventory: 50,397 r rows, 5,524 with ≥20 clean epochs, zero with ≥100; no period tests and no further cone search warranted under current cutoff | `9167a23` (plan); result checkpoint | `studies/2026-12-06-hats-n5-10728-partition-r-quality-audit/` |
 
 | 2026-12-06 | p652 fetched one 77,050,057-byte Norder 6 HATS partition after size check and MD5 verification; its cone had zero eligible curves and no periods were tested | `91208d8` (plan); result checkpoint | `studies/2026-12-06-hats-n6-28846-p652/` |
+
+| 2026-12-06 | p652 bounded cone check found no filterid 1/2 catalogue rows; no light curves or periods were available at that position | `f288905` (diagnostic plan); result checkpoint | `studies/2026-12-06-hats-n6-28846-p652-coverage-audit/` |
