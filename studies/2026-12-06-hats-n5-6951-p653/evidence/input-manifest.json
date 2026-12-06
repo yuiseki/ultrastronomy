@@ -1,0 +1,16 @@
+{
+  "dataset": "ZTF DR24 HATS light curves",
+  "partition": [
+    5,
+    0,
+    6951
+  ],
+  "source_uri": "s3://ipac-irsa-ztf/ztf/enhanced/dr24/lc/hats/ztf_dr24_lc-hats/dataset/Norder=5/Dir=0/Npix=6951/part0.snappy.parquet",
+  "local_store_relative_path": "lc/dataset/Norder=5/Dir=0/Npix=6951/part0.snappy.parquet",
+  "retrieved_at_utc": "2026-12-06T03:58:41.918015+00:00",
+  "content_length_bytes": 123996986,
+  "official_md5": "fb6fc82a46d75f12cf270061c3ad5477",
+  "sha256": "82a0d4d4159f1a5f19d7475dc4d4f66ad014f9edde1c578c6253fe229a206258",
+  "md5_verified": true,
+  "raw_data_committed": false
+}
