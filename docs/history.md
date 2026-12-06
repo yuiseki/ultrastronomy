@@ -327,3 +327,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 2026-12-06: Exploratory p692 searched 13 eligible curves in Npix 6896; no threshold flags or unresolved candidates. Registry total 61,643 eligible light-curve trials over 691 records: 690 completed and p679 remains in progress. Plan `bf5fecb`; result `13d9b02`.
 
 2026-12-06: Exploratory p693 searched 45 eligible curves in Npix 10239; no threshold flags or unresolved candidates. Registry total 61,688 eligible light-curve trials over 692 records: 691 completed and p679 remains in progress. Plan `ee20ed7`; result `bcdd286`.
+
+2026-12-06: A preregistered direct NASA ADS UI check for HQ-005 sent three exact public-interface requests; each returned HTTP 202 HTML without an inspectable result page. No literature conclusion follows, and candidate states remain unchanged. See `studies/2026-12-06-hq005-ads-ui-search/`.

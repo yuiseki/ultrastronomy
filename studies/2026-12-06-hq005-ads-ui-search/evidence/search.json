@@ -1,0 +1,45 @@
+{
+  "study": "studies/2026-12-06-hq005-ads-ui-search",
+  "candidate": {
+    "gaia_dr3_id": "2828937044813337216",
+    "ztf_id": "ZTFDR-598204100004979"
+  },
+  "method": "unauthenticated direct requests to the public NASA ADS search UI; no API key or .env was read",
+  "checked_at": "2026-12-06T12:24:57Z",
+  "attempts": [
+    {
+      "query": "2828937044813337216",
+      "url": "https://ui.adsabs.harvard.edu/search/q=2828937044813337216",
+      "http_status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "response_bytes": 2099,
+      "title": null,
+      "result_count": null,
+      "parse_status": "no_search_results_page"
+    },
+    {
+      "query": "ZTFDR-598204100004979",
+      "url": "https://ui.adsabs.harvard.edu/search/q=ZTFDR-598204100004979",
+      "http_status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "response_bytes": 2099,
+      "title": null,
+      "result_count": null,
+      "parse_status": "no_search_results_page"
+    },
+    {
+      "query": "344.461175 +16.554323 1.623919",
+      "url": "https://ui.adsabs.harvard.edu/search/q=344.461175%20%2B16.554323%201.623919",
+      "http_status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "response_bytes": 2099,
+      "title": null,
+      "result_count": null,
+      "parse_status": "no_search_results_page"
+    }
+  ],
+  "raw_responses_saved": false,
+  "response_hashes_recorded": false,
+  "literature_conclusion": "inconclusive; the ADS UI did not expose search results",
+  "candidate_state_changed": false
+}
