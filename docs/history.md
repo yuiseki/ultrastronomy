@@ -138,3 +138,13 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Retrospective registry audit summarized 540 patches / 57,453 searches and descriptive post-triage yield by partition; Npix 7832 ranked highest in candidate records per recorded compute hour, with strong selection-bias limits | `fd62ccd` (plan), result in this study | `studies/2026-12-06-exploration-yield-audit/` |
 
 | 2026-12-06 | p541 searched 1 eligible curve in Npix 1902 and produced no threshold flags; cumulative total 57,454 searches and 541 patches | `f8120d1` (plan), `9598da2` (result) | `studies/2026-12-05-hats-n5-1902-p541/` |
+
+| 2026-12-06 | Bounded Gaia DR4 follow-up linked the p502 candidate and comparison to probable counterparts with epoch-photometry flags; DataLink disconnected before returning time series | `62710f5` (plan), `9cec2c5` (outcome) | `studies/2026-12-06-p502-gaia-dr4-epoch-followup/` |
+
+| 2026-12-06 | p628 completed with 18 eligible light curves and no flags; cumulative total 58,408 searches | `e5fc358` (plan), `392a3d5` (result), `3fe3156` (reconciliation) | `studies/2026-12-06-hats-n5-1902-p628/` |
+
+| 2026-12-06 | p629 completed with 6 eligible light curves and no flags; cumulative total 58,414 searches | `772be74` (plan), `5bc4920` (result) | `studies/2026-12-06-hats-n5-1902-p629/` |
+
+| 2026-12-06 | p630 completed with 2 eligible light curves and no flags; cumulative total 58,416 searches | `c45fda4` (plan), `06f85a7` (result) | `studies/2026-12-06-hats-n5-4341-p630/` |
+
+| 2026-12-06 | Post-hoc fixed-period TESS pixel diagnostic found a spatially broad 2.634787 d component in all three p489/p490/p492 Sector 19 cutouts on Camera 1 / CCD 2; candidate states unchanged | `d9d213a` (plan), outcome in this study | `studies/2026-12-06-tess-s19-common-period/` |

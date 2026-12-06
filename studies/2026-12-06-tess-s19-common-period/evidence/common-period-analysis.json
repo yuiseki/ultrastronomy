@@ -1,0 +1,84 @@
+{
+  "all_three_broad_common_response": true,
+  "analysis_mode": "exploratory_post_hoc",
+  "fixed_period_days": 2.6347872213352788,
+  "interpretation_limit": "No null calibration, independent sample, or source attribution; no candidate state changes.",
+  "rule": "broad response if outer/center median amplitude >= 0.5 and outer phase resultant >= 0.8",
+  "targets": {
+    "p489": {
+      "broad_common_response_rule_passed": true,
+      "cadence_days": 0.02081298828125,
+      "camera": 1,
+      "ccd": 2,
+      "center5x5_median_amplitude_e_per_s": 5.76460106940953,
+      "center5x5_phase_resultant": 0.99996501331031,
+      "center5x5_pixels_n": 25,
+      "fits_member": "tess-s0019-1-2_70.801620_44.051353_11x11_astrocut.fits",
+      "fixed_period_days": 2.6347872213352788,
+      "gaia_dr3_source_id": "204768441352883968",
+      "outer_median_amplitude_e_per_s": 5.765291141653815,
+      "outer_phase_resultant": 0.9996458897645794,
+      "outer_pixels_n": 96,
+      "outer_to_center_amplitude_ratio": 1.000119708586245,
+      "quality_zero_cadences": 1124,
+      "raw_zip_sha256": "3acdd7cb5e30970611eea9e661d051693bd3933a8ffdd199ec6bab3dd2df7c2a",
+      "sector": 19,
+      "target_pixel_xy": [
+        5.344947790242544,
+        5.440122313928132
+      ],
+      "time_end_btjd": 1841.1406860351562,
+      "time_start_btjd": 1816.0993041992188
+    },
+    "p490": {
+      "broad_common_response_rule_passed": true,
+      "cadence_days": 0.02081298828125,
+      "camera": 1,
+      "ccd": 2,
+      "center5x5_median_amplitude_e_per_s": 5.319573573709753,
+      "center5x5_phase_resultant": 0.9997772015789385,
+      "center5x5_pixels_n": 25,
+      "fits_member": "tess-s0019-1-2_71.270584_43.640091_11x11_astrocut.fits",
+      "fixed_period_days": 2.6347872213352788,
+      "gaia_dr3_source_id": "204779784365334528",
+      "outer_median_amplitude_e_per_s": 5.668751868413354,
+      "outer_phase_resultant": 0.9994308724341353,
+      "outer_pixels_n": 96,
+      "outer_to_center_amplitude_ratio": 1.0656402792188646,
+      "quality_zero_cadences": 1124,
+      "raw_zip_sha256": "1345f208b4ab20edfe3cf5ff728a505dcbe8e937ea462e608b30bab2c9bc52bb",
+      "sector": 19,
+      "target_pixel_xy": [
+        5.039579483754945,
+        5.3510071694966745
+      ],
+      "time_end_btjd": 1841.1406860351562,
+      "time_start_btjd": 1816.0993041992188
+    },
+    "p492": {
+      "broad_common_response_rule_passed": true,
+      "cadence_days": 0.02081298828125,
+      "camera": 1,
+      "ccd": 2,
+      "center5x5_median_amplitude_e_per_s": 5.572290628955054,
+      "center5x5_phase_resultant": 0.9998656528361445,
+      "center5x5_pixels_n": 25,
+      "fits_member": "tess-s0019-1-2_71.689461_44.730556_11x11_astrocut.fits",
+      "fixed_period_days": 2.6347872213352788,
+      "gaia_dr3_source_id": "204904574637476096",
+      "outer_median_amplitude_e_per_s": 5.579774617311064,
+      "outer_phase_resultant": 0.9921186997657977,
+      "outer_pixels_n": 96,
+      "outer_to_center_amplitude_ratio": 1.0013430721500995,
+      "quality_zero_cadences": 1124,
+      "raw_zip_sha256": "61268166316a0af0910ab018faf5e629f206fdddb7f178b13195af5db35e7736",
+      "sector": 19,
+      "target_pixel_xy": [
+        5.327863397893685,
+        5.781014666441104
+      ],
+      "time_end_btjd": 1841.1406860351562,
+      "time_start_btjd": 1816.0993041992188
+    }
+  }
+}
