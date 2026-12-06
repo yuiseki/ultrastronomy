@@ -265,3 +265,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Adaptive exploratory p669 searched 58 eligible curves in a separate Npix 6951 cone; no sequential-threshold flags; cumulative searches 59,891 over 668 completed patches | `6ce62a6` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p669/` |
 
 | 2026-12-06 | Adaptive exploratory p670 searched 334 eligible curves in a 0.40° Npix 6951 cone; one r/g period-matched signal passed the sequential threshold and remains unresolved with novelty unchecked; cumulative searches 60,225 over 669 completed patches | `7bf2177` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p670/` |
+
+| 2026-12-06 | Adaptive exploratory p671 searched 172 eligible curves in Npix 6951; three raw threshold flags were all rejected by alias/schedule or g-band mismatch checks, including a 0.199562 d alias-screen rejection; cumulative searches 60,397 over 670 completed patches | `c2b2714` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p671/` |
