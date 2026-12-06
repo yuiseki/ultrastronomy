@@ -99,3 +99,5 @@ Apache-2.0. The list of known objects is from Quintin et al. (2026), arXiv:2511.
 
 
 The bounded HQ-002 VizieR route checks did not complete an all-catalogue search: two CDS URLs returned HTTP 404, and the distinct mirror and asynchronous TAP job-creation requests ended before an HTTP response. The official CDS status page currently reports degraded access during incident response. HQ-002 novelty therefore remains `insufficiently_checked`; see the [mirror route study](studies/2026-12-06-hq002-vizier-astro-mirror-check/report.md) and [TAP pilot](studies/2026-12-06-vizier-tap-async-schema-pilot/report.md).
+
+A single preregistered request to the separately documented China-VO VizieR mirror also ended with `URLError` before an HTTP response; it was not retried. This does not establish catalogue absence. HQ-002 remains independently supported but novelty-unchecked; see the [China-VO route result](studies/2026-12-06-hq002-chinavo-vizier-check/report.md).

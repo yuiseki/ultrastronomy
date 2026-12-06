@@ -1,0 +1,26 @@
+{
+  "catalogues_examined": null,
+  "complete_under_preregistered_rule": false,
+  "elapsed_seconds": 79.891,
+  "endpoint": "https://vizier.china-vo.org/viz-bin/votable",
+  "error_class": "URLError",
+  "error_or_overflow_marker": false,
+  "http_status": null,
+  "known_variable_catalogue_match_present": false,
+  "max_response_bytes": 20971520,
+  "parameters": {
+    "-c": "245.359139+0.812494",
+    "-c.rs": "5.0",
+    "-out.add": "_r",
+    "-out.max": "10000"
+  },
+  "query_statuses": [],
+  "redirect_followup": false,
+  "requested_at_utc": "2026-12-06T00:47:45.427747+00:00",
+  "response_bytes": 0,
+  "response_limit_exceeded": false,
+  "response_sha256": null,
+  "retry_count": 0,
+  "timeout_seconds": 60,
+  "votable_parsed": false
+}
