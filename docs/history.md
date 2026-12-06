@@ -221,5 +221,7 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 
 | 2026-12-06 | Exploratory p657 searched 32 eligible HATS r-band curves in the planned spatial gap in Npix 10239; no threshold flags or candidates; cumulative eligible searches 59,043 | `cf51304` (plan); result checkpoint | `studies/2026-12-06-hats-n5-10239-p657/` |
 
+| 2026-12-06 | Exploratory p658 searched 154 eligible HATS r-band curves in the p655–p657 coverage gap in Npix 10239; no threshold flags or candidates; cumulative eligible searches 59,197 | `2a345af` (plan); result checkpoint | `studies/2026-12-06-hats-n5-10239-p658/` |
+
 
 | 2026-12-06 | Independent follow-up of p656 found a close Gaia DR3 `VARIABLE` classification; TESS sectors 8/99 did not pass period or spatial criteria, and a single fixed-phase injection was recovered only in sector 99 without pixel dilution; the ZTF period remains unresolved and the source is not an unknown object | `ce70223` (pre-request plan); follow-up result | `studies/2026-12-06-ztfdr-415215400005173-independent-validation/` |
