@@ -1,0 +1,37 @@
+{
+  "target_gaia_dr3_id": "4281707018268524928",
+  "target_ztf_id": "ZTFDR-488212400034592",
+  "target_icrs_ra_deg": 285.88186921579165,
+  "target_icrs_dec_deg": 5.430104006947649,
+  "radius_arcsec": 5,
+  "service": "https://alasky.cds.unistra.fr/MocServer/query",
+  "retrieval_date_utc": "2026-12-06",
+  "exact_request_timestamp": null,
+  "requests": [
+    {
+      "purpose": "initial response-shape diagnostic; response body was not retained",
+      "http_status": 200,
+      "content_type": "application/json;charset=UTF-8",
+      "bytes": 1639053,
+      "sha256": "4f67575a18e229153257adad83ff3cbf5b68b04bbe071f1146acd60718ac1709",
+      "records": 722,
+      "record_shape": "JSON list of dataset records"
+    },
+    {
+      "purpose": "one-time corrective metadata-only inventory",
+      "http_status": 200,
+      "content_type": "application/json;charset=UTF-8",
+      "bytes": 113565,
+      "sha256": "5ded1ca650497bdf241abf7a61c611d430b08762108cec7ba12c1cb7c27d06b9",
+      "records": 722,
+      "records_identified_as_vizier": 1,
+      "vizier_record": {
+        "ID": "CDS/P/DM/vizMine",
+        "obs_collection": "VizieR",
+        "obs_title": "vizMine: density map for all VizieR tables"
+      },
+      "catalogue_table_ids_returned": 0
+    }
+  ],
+  "interpretation": "MOCServer coverage records did not provide per-catalogue table identifiers at the target position; this method cannot establish all-catalogue novelty or drive VizieR table batches. No candidate catalogue data or raw response was retained."
+}
