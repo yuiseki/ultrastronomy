@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ZTFDR-702211200002993",
+    "origin": "studies/2026-12-06-hats-n5-363-p676",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "unresolved",
+        "at": "2026-12-06T10:28:01Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-363-p676/evidence/discovery-summary.json: r=1.584585 d, g=1.584512 d; both passed local triage; novelty insufficiently_checked"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-06T10:44:06.118930+00:00",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "external",
+            "source": "studies/2026-12-06-ztfdr-702211200002993-identity-screen/evidence/catalogue-screen.json: VSX type-E at 0.030 arcsec and Gaia DR3 phot_variable_flag=VARIABLE at 0.0641 arcsec; period recovery not tested; SIMBAD timed out; VizieR incomplete. Scientific support remains unresolved, novelty remains insufficiently_checked."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+# p676 second lead identity and partial novelty screen
+
+The one-shot VSX query for `ZTFDR-702211200002993` returned a type-E entry named `Gaia DR3 204421339277279872` at 0.030 arcsec from the fixed ZTF DR24 centroid. ESA Gaia DR3 returned the same source at 0.0641 arcsec with `phot_variable_flag=VARIABLE` (G=17.679, RUWE=1.110). These close positional matches establish prior catalogue identification/classification and lower this lead's priority as an unknown-object candidate. They do not independently recover the p676 1.584585 d ZTF period; no epoch time series was requested.
+
+SIMBAD TAP timed out once. It was not retried. VizieR was not queried because its recent all-catalogue ASU request returned HTTP 404 and the service condition is unchanged. Thus the full novelty inventory remains incomplete despite the strong prior classification. Scientific support remains `unresolved`, external registration remains `not_submitted`, and no ATLAS request was made. The first p676 lead also has a nearly coincident VSX type-E entry; both p676 leads are therefore deprioritized for an unknown-object claim while retaining their original unresolved scientific state.
+
+Bounded request metadata, response hashes, and positional matches are in `evidence/catalogue-screen.json`; no raw response bodies were retained. The fixed requests and stopping rules were committed before these requests in `9865f6a`.

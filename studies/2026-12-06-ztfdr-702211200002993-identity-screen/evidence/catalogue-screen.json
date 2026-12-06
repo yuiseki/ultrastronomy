@@ -1,0 +1,102 @@
+{
+  "dec_deg": 42.2458267,
+  "gaia_dr3_15arcsec": {
+    "content_type": "text/csv",
+    "http_status": 200,
+    "matches": [
+      {
+        "dec": "42.24580890221877",
+        "phot_g_mean_mag": "17.679129",
+        "phot_variable_flag": "VARIABLE",
+        "ra": "70.19159680797992",
+        "ruwe": "1.1101016",
+        "separation_arcsec": 0.0641,
+        "source_id": "204421339277279872"
+      },
+      {
+        "dec": "42.2444395418095",
+        "phot_g_mean_mag": "18.51524",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "70.1911995862577",
+        "ruwe": "1.0049021",
+        "separation_arcsec": 5.1048,
+        "source_id": "204421343571030912"
+      },
+      {
+        "dec": "42.243945877691004",
+        "phot_g_mean_mag": "18.934744",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "70.19123813395029",
+        "ruwe": "1.5160568",
+        "separation_arcsec": 6.8382,
+        "source_id": "204421343573683584"
+      },
+      {
+        "dec": "42.2457311169327",
+        "phot_g_mean_mag": "20.525112",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "70.18880431059067",
+        "ruwe": "1.1069095",
+        "separation_arcsec": 7.4504,
+        "source_id": "204421343572265856"
+      },
+      {
+        "dec": "42.24676845670719",
+        "phot_g_mean_mag": "17.2934",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "70.19609735680595",
+        "ruwe": "0.9739598",
+        "separation_arcsec": 12.4632,
+        "source_id": "204421339277281920"
+      },
+      {
+        "dec": "42.248784569641714",
+        "phot_g_mean_mag": "19.947067",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ra": "70.18787992796683",
+        "ruwe": "0.9781521",
+        "separation_arcsec": 14.5433,
+        "source_id": "204421412290505728"
+      }
+    ],
+    "request_sha256": "a500006ad5cce20ee3f8b566c2a8b8ccf5c0f4565d586e1e81e718a0e69a79b6",
+    "response_bytes": 582,
+    "response_sha256": "f7f27f0f6a8fc4a03201770e2626a8ed472ff84f74864b848e9c60513c8481d2",
+    "retrieved_at_utc": "2026-12-06T10:43:08.003750+00:00",
+    "row_count": 6
+  },
+  "one_attempt_per_endpoint": true,
+  "p676_period_days": {
+    "g": 1.584512,
+    "r": 1.584585
+  },
+  "ra_deg": 70.191597,
+  "simbad_15arcsec": {
+    "error": "TimeoutError: The read operation timed out",
+    "http_status": null,
+    "request_sha256": "a2fd06b22f3b451c274cb5c2e3d20b49be13edc86a33e833651ad64e10b8488b",
+    "retrieved_at_utc": "2026-12-06T10:42:37.594052+00:00"
+  },
+  "target_ztf_id": "ZTFDR-702211200002993",
+  "vsx_60arcsec": {
+    "content_type": "application/json",
+    "http_status": 200,
+    "match_count": 2,
+    "matches": [
+      {
+        "name": "Gaia DR3 204421339277279872",
+        "offset_arcsec": 0.03,
+        "variability_type": "E"
+      },
+      {
+        "name": "Gaia DR3 204374403874629760",
+        "offset_arcsec": 56.659,
+        "variability_type": "RS"
+      }
+    ],
+    "request_sha256": "5e282b96adeaeaa765f99a50aad6942405f5625215293be4f5ea3807618d82c6",
+    "response_bytes": 686,
+    "response_sha256": "cb1ca105eec5c82493ee51f0fac33518a33daddff7524b113014d16282ebfd18",
+    "retrieved_at_utc": "2026-12-06T10:42:36.905469+00:00"
+  }
+}
