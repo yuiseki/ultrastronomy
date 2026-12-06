@@ -1,0 +1,85 @@
+{
+  "patch_id": "hats-n5-363-p662",
+  "completed_at": "2026-12-06T06:48:49Z",
+  "elapsed_sec": 663.14,
+  "partition": [
+    5,
+    0,
+    363
+  ],
+  "ra_center": 70.8,
+  "dec_center": 42.24,
+  "radius_deg": 0.06,
+  "quality_filter": "catflags == 0, r=[15.5,18.2]",
+  "n_r_in_cone": 617,
+  "n_g_in_cone": 204,
+  "n_eligible_searched": 116,
+  "patch_log10_fap_threshold": -12.706829507071392,
+  "cumulative_n_searched": 59656,
+  "cumulative_log10_fap_threshold": -10.0,
+  "n_flagged": 2,
+  "n_surviving_unresolved": 1,
+  "n_rejected": 1,
+  "flagged_objects": [
+    {
+      "id": "ZTFDR-702211100001981",
+      "objectid": 702211100001981,
+      "ra": 70.7872314,
+      "dec": 42.2868805,
+      "n_points_r": 896,
+      "r_med": 17.1828,
+      "period_r": 23.823994,
+      "log10_fap_r": -40.377,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100001262",
+        "n_points": 498,
+        "med_mag": 18.2143,
+        "period": 23.821658,
+        "log10_fap": -5.771,
+        "harmonic_match": true
+      },
+      "external": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1; VizieR service incident; no complete novelty check"
+      },
+      "ps1": {
+        "status": "not_run",
+        "reason": "ULTRA_OFFLINE=1"
+      },
+      "final_state": "unresolved",
+      "prior_literature_status": "insufficiently_checked",
+      "external_registration_status": "not_submitted"
+    },
+    {
+      "id": "ZTFDR-702211100005571",
+      "objectid": 702211100005571,
+      "ra": 70.7862625,
+      "dec": 42.1810112,
+      "n_points_r": 896,
+      "r_med": 16.7599,
+      "period_r": 7.194866,
+      "log10_fap_r": -24.597,
+      "passes_cumulative_threshold": true,
+      "local_triage_reasons": [
+        "g_band_missing_or_period_mismatch"
+      ],
+      "g_band": {
+        "found": true,
+        "g_objectid": "ZTFDR-702111100003448",
+        "n_points": 500,
+        "med_mag": 17.961,
+        "period": 1.157879,
+        "log10_fap": -1.858,
+        "harmonic_match": false
+      },
+      "external": null,
+      "ps1": null,
+      "final_state": "rejected",
+      "prior_literature_status": "not_checked_local_rejected",
+      "external_registration_status": "not_checked_local_rejected"
+    }
+  ]
+}

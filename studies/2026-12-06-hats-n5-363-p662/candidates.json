@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ZTFDR-702211100001981",
+    "origin": "studies/2026-12-06-hats-n5-363-p662",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-06T06:48:49Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-363-p662/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=23.823994 d, log10_fap=-40.377"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-06T06:48:49Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-363-p662/evidence/discovery-summary.json: passed local triage; novelty check status is insufficiently_checked"
+          }
+        ]
+      },
+      {
+        "state": "unresolved",
+        "at": "2026-12-06T06:48:49Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-363-p662/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZTFDR-702211100005571",
+    "origin": "studies/2026-12-06-hats-n5-363-p662",
+    "exploratory": true,
+    "history": [
+      {
+        "state": "flagged",
+        "at": "2026-12-06T06:48:49Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-363-p662/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=7.194866 d, log10_fap=-24.597"
+          }
+        ]
+      },
+      {
+        "state": "rejected",
+        "at": "2026-12-06T06:48:49Z",
+        "recorded_by": "agent",
+        "reason": "insufficient_data",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-363-p662/evidence/discovery-summary.json: rejected (g_band_missing_or_period_mismatch)"
+          }
+        ]
+      }
+    ]
+  }
+]
