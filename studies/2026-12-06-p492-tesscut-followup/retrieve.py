@@ -10,13 +10,14 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from zipfile import BadZipFile, ZipFile
+from ultrastronomy.data_paths import data_dir
 
 ROOT = Path(__file__).parent
 URL = (
     "https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
     "?ra=71.6894608&dec=44.7305565&y=11&x=11&units=px&sector=19"
 )
-DATA_DIR = Path("/Workspaces/tmp/_datasets/ultrastronomy/tesscut")
+DATA_DIR = (data_dir() / "tesscut")
 RAW_FILE = DATA_DIR / "p492-sector0019-11px.zip"
 MANIFEST = ROOT / "evidence" / "retrieval.json"
 MAX_BYTES = 128 * 1024 * 1024

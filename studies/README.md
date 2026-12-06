@@ -30,7 +30,7 @@ Local data is found through environment variables, never through a path written 
 
 | Variable | What | Default |
 |---|---|---|
-| `ULTRA_DATA_DIR` | root of the local data | `~/Workspaces/data/ultrastronomy` |
+| `ULTRA_DATA_DIR` | root of the local data | `tmp/data` in the checkout (ignored by git) |
 | `ULTRA_HATS_DIR` | ZTF DR24 HATS store | `$ULTRA_DATA_DIR/hats/ztf_dr24` |
 | `ULTRA_ATLAS_DIR` | downloaded ATLAS forced-photometry files | `$ULTRA_DATA_DIR/atlas` |
 

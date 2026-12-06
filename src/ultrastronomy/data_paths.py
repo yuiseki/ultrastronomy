@@ -1,6 +1,7 @@
 """Where local survey data lives, named by environment variables, never by a machine's absolute path.
 
-- `ULTRA_DATA_DIR`: the root of all local data (default: `~/Workspaces/data/ultrastronomy`).
+- `ULTRA_DATA_DIR`: the root of all local data (default: `tmp/data` in this repository's checkout;
+  `tmp/` is ignored by git and holds everything that is not tracked).
 - `ULTRA_HATS_DIR`: the ZTF DR24 HATS store (default: `$ULTRA_DATA_DIR/hats/ztf_dr24`).
 - `ULTRA_ATLAS_DIR`: downloaded ATLAS forced-photometry files (default: `$ULTRA_DATA_DIR/atlas`).
 
@@ -14,9 +15,14 @@ import os
 from pathlib import Path
 
 
+def repo_tmp_dir() -> Path:
+    """`tmp/` of the checkout this module runs from: the place for every untracked file."""
+    return Path(__file__).resolve().parents[2] / "tmp"
+
+
 def data_dir() -> Path:
     env = os.environ.get("ULTRA_DATA_DIR", "").strip()
-    return Path(env).expanduser() if env else Path.home() / "Workspaces" / "data" / "ultrastronomy"
+    return Path(env).expanduser() if env else repo_tmp_dir() / "data"
 
 
 def hats_dir() -> Path:

@@ -11,9 +11,10 @@ from zipfile import ZipFile
 import numpy as np
 from astropy.io import fits
 from astropy.wcs import WCS
+from ultrastronomy.data_paths import data_dir
 
 ROOT = Path(__file__).parent
-DATA = Path("/Workspaces/tmp/_datasets/ultrastronomy/tesscut")
+DATA = (data_dir() / "tesscut")
 PERIOD_D = 2.6347872213352788
 GAP_D = 0.5
 TREND_D = 5.0

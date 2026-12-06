@@ -15,10 +15,11 @@ from astropy.timeseries import LombScargle
 from astropy.wcs import WCS
 
 from analyze import savgol_trend
+from ultrastronomy.data_paths import data_dir
 
 
 ROOT = Path(__file__).parent
-RAW = Path("/Workspaces/tmp/_datasets/ultrastronomy/tesscut/p490-sector0019-11px.zip")
+RAW = (data_dir() / "tesscut/p490-sector0019-11px.zip")
 OUT = ROOT / "evidence" / "exploratory-prebgsub-analysis.json"
 RA_DEG, DEC_DEG = 71.2705841, 43.6400909
 REFERENCE_PERIOD_D = 0.740463

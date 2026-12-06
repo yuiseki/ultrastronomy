@@ -25,6 +25,16 @@ Missions run through the harness:
 | `ztf-nuclear-transients` | Flares at the centres of galaxies, in ZTF alerts. About 110 requests, 8 minutes | `missions/ztf-nuclear-transients/README.md` |
 | `ztf-uncatalogued-periods` | Discovery through the harness: flags uncatalogued periodic stars in fetched patches | `missions/ztf-uncatalogued-periods/README.md` |
 
+## Where files go
+
+The checkout of this repository is your working directory, always. Do not work in, write to, or read data from anywhere outside it.
+
+- Every file that git does not track goes under `tmp/` at the top of the checkout. git ignores it.
+- `tmp/data/`: downloaded survey and catalogue data, one directory per source: `tmp/data/hats/ztf_dr24`, `tmp/data/atlas`, `tmp/data/tesscut`, `tmp/data/panstarrs`, `tmp/data/vizier`, and so on. This is the default of `ULTRA_DATA_DIR` (`src/ultrastronomy/data_paths.py`).
+- Anything else that is not tracked: scratch files, logs, intermediate outputs, raw responses that are not to be committed. Put each under its own subdirectory of `tmp/`, never directly in it.
+- Not in your home directory, not in a shared temporary directory such as `/tmp`, not in another repository.
+- Code finds data through `ultrastronomy.data_paths` (`data_dir()`, `hats_dir()`, `atlas_dir()`), never through an absolute path. A person who keeps data elsewhere sets `ULTRA_DATA_DIR`; you do not choose another place yourself.
+
 ## Rules for every agent
 
 1. Numbers come from programs, never from memory or estimate.

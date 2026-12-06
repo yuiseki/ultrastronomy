@@ -6,3 +6,5 @@ __pycache__/
 runs/
 # lock file of the ATLAS job queue (src/ultrastronomy/atlas_queue.py)
 *.json.lock
+# untracked working files and local data (AGENTS.md, "Where files go")
+/tmp/

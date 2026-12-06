@@ -8,9 +8,10 @@ import math
 from pathlib import Path
 
 import numpy as np
+from ultrastronomy.data_paths import data_dir
 
 ROOT = Path(__file__).parent
-RAW = Path("/Workspaces/tmp/_datasets/ultrastronomy/panstarrs/p553-detection.json")
+RAW = (data_dir() / "panstarrs/p553-detection.json")
 OUT = ROOT / "evidence" / "analysis.json"
 RA, DEC = 144.2073364, 69.1180801
 OBJID = 190941442073612429

@@ -12,10 +12,11 @@ from zipfile import ZipFile
 import numpy as np
 from astropy.io import fits
 from astropy.wcs import WCS
+from ultrastronomy.data_paths import data_dir
 
 
 ROOT = Path(__file__).parent
-RAW = Path("/Workspaces/tmp/_datasets/ultrastronomy/tesscut/p490-sector0019-11px.zip")
+RAW = (data_dir() / "tesscut/p490-sector0019-11px.zip")
 OUT = ROOT / "evidence" / "pixel-modulation.json"
 RA, DEC, PERIOD = 71.2705841, 43.6400909, 0.740463
 WINDOW_DAYS, GAP_DAYS = 5.0, 0.5

@@ -34,7 +34,23 @@ def test_there_are_files_to_check():
 
 @pytest.mark.parametrize("path", PY_FILES, ids=lambda p: str(p.relative_to(ROOT)))
 def test_no_home_paths_in_code(path):
-    assert "/home/" not in path.read_text(encoding="utf-8")
+    text = path.read_text(encoding="utf-8")
+    assert "/home/" not in text
+    assert "/Workspaces/" not in text, "use ultrastronomy.data_paths, not a machine's directory"
+    assert "_datasets/" not in text, "use ultrastronomy.data_paths, not a machine's directory"
+
+
+def test_default_data_dir_is_inside_the_repository(monkeypatch):
+    for v in ("ULTRA_DATA_DIR", "ULTRA_HATS_DIR", "ULTRA_ATLAS_DIR"):
+        monkeypatch.delenv(v, raising=False)
+    assert data_paths.repo_tmp_dir() == ROOT / "tmp"
+    assert data_paths.data_dir() == ROOT / "tmp" / "data"
+    assert data_paths.hats_dir() == ROOT / "tmp" / "data" / "hats" / "ztf_dr24"
+
+
+def test_tmp_is_ignored_by_git():
+    out = subprocess.run(["git", "check-ignore", "-q", "tmp/data/x"], cwd=ROOT)
+    assert out.returncode == 0
 
 
 def test_defaults_follow_data_dir(monkeypatch, tmp_path):

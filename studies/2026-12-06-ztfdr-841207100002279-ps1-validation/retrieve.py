@@ -9,9 +9,10 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from ultrastronomy.data_paths import data_dir
 
 ROOT = Path(__file__).parent
-RAW = Path("/Workspaces/tmp/_datasets/ultrastronomy/panstarrs/p555-detection.json")
+RAW = (data_dir() / "panstarrs/p555-detection.json")
 MANIFEST = ROOT / "evidence" / "retrieval.json"
 BASE = "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.json"
 PARAMS = {"ra": "144.8022614", "dec": "69.0230637", "radius": "0.001", "pagesize": "500"}

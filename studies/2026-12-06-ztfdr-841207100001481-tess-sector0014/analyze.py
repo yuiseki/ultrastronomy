@@ -12,9 +12,10 @@ import numpy as np
 from astropy.io import fits
 from astropy.timeseries import LombScargle
 from astropy.wcs import WCS
+from ultrastronomy.data_paths import data_dir
 
 ROOT = Path(__file__).parent
-RAW = Path("/Workspaces/tmp/_datasets/ultrastronomy/tesscut/p553-sector0014-11px.zip")
+RAW = (data_dir() / "tesscut/p553-sector0014-11px.zip")
 OUT = ROOT / "evidence" / "analysis.json"
 RA, DEC, PERIOD = 144.2073364, 69.1180801, 0.740389
 GAP_DAYS, TREND_DAYS = 0.5, 5.0

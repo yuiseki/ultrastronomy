@@ -24,7 +24,7 @@ Rediscovery rules do not apply to studies, and the reverse: `measured.md`, the r
 
 ## Local HATS data
 
-`src/ultrastronomy/hats_store.py` reads a local copy of ZTF DR24 in HATS Parquet form, at `$ULTRA_HATS_DIR` (default under the user's home). Partitions already on disk are reused before any new one is downloaded; downloads are checked against the published MD5 sums. The raw data never enters the repository. DuckDB is used for the queries; it and the other study dependencies install with `uv sync --extra studies`. Data locations come from `ULTRA_DATA_DIR`, `ULTRA_HATS_DIR` and `ULTRA_ATLAS_DIR` (`src/ultrastronomy/data_paths.py`).
+`src/ultrastronomy/hats_store.py` reads a local copy of ZTF DR24 in HATS Parquet form, at `$ULTRA_HATS_DIR` (default `tmp/data/hats/ztf_dr24` in the checkout; every untracked file lives under `tmp/`, `AGENTS.md`, "Where files go"). Partitions already on disk are reused before any new one is downloaded; downloads are checked against the published MD5 sums. The raw data never enters the repository. DuckDB is used for the queries; it and the other study dependencies install with `uv sync --extra studies`. Data locations come from `ULTRA_DATA_DIR`, `ULTRA_HATS_DIR` and `ULTRA_ATLAS_DIR` (`src/ultrastronomy/data_paths.py`).
 
 ## Many stars, one threshold
 
