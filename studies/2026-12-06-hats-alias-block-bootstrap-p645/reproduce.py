@@ -90,12 +90,12 @@ def main() -> None:
         amplitude_base = float(np.median(safe_errors))
         for period in PERIODS:
             for multiplier in AMPLITUDE_MULTIPLIERS:
+                injection_meta.append((period, multiplier))
                 for _ in range(N_INJECTION):
                     noise = _draw_block_null(blocks, times, safe_errors, median, rng)
                     phase = float(rng.uniform(0, 2 * math.pi))
                     signal = 0.5 * multiplier * amplitude_base * np.sin(2 * math.pi * times / period + phase)
                     simulated_series.append(noise + signal)
-                    injection_meta.append((period, multiplier))
 
         # All simulations share the exact same observation times. Searching them
         # together reuses periods2's frequency/trigonometric work while preserving

@@ -16,3 +16,12 @@ injection simulations, fixed seed, data, thresholds, and per-series frozen
 period-search/FAP calculation are unchanged. This is an execution optimization,
 not a change to the scientific plan. The completed result will record this
 deviation and the aborted, non-result-producing attempt.
+
+The first completed batched run exposed an injection aggregation defect during
+output review: metadata was appended once per realization while the reducer
+consumed ten realizations per row. Its output is preserved as
+`evidence/invalid-batched-results.json`; its null FAP tallies are structurally
+complete, but no injection result from that file is used. The metadata now has
+one row per preregistered period/amplitude cell, matching the ten-result
+reduction. The fixed random seed and generated simulation order are unchanged;
+the corrected run writes `evidence/results.json`.
