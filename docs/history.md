@@ -160,3 +160,9 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | A separately preregistered single China-VO VizieR all-catalogue request for HQ-002 ended with `URLError` before an HTTP response; novelty remains unchecked | `280d96a` (plan), outcome recorded in this study | `studies/2026-12-06-hq002-chinavo-vizier-check/` |
 
 | 2026-12-06 | A preregistered one-request Gaia DR3 variability-flag cross-check for six ATLAS-supported sources returned HTTP 503 before CSV; candidate and novelty states unchanged | `27e2e8d` (plan), outcome recorded in this study | `studies/2026-12-06-atlas-supported-gaia-dr3-variability-crosscheck/` |
+
+| 2026-12-06 | p636 searched 0 eligible curves in Npix 4341; no flags and cumulative total unchanged at 58,493 searches | `9461686` (plan), `7b12713` (result) | `studies/2026-12-06-hats-n5-4341-p636/` |
+
+| 2026-12-06 | p637 searched 13 eligible curves in Npix 4341 and produced no threshold flags; cumulative total 58,506 searches | `2670a6a` (plan), `2190e04` (result) | `studies/2026-12-06-hats-n5-4341-p637/` |
+
+| 2026-12-06 | A preregistered one-request Gaia DR3 variability-flag check through ARI TAP returned HTTP 400 before CSV; cause undetermined and source/candidate states unchanged | `7428e84` (plan), outcome in this study | `studies/2026-12-06-atlas-supported-gaia-dr3-variability-ari/` |
