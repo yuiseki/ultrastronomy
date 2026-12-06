@@ -9,7 +9,7 @@ from ultrastronomy import data_paths
 
 ROOT=Path(__file__).parent
 OUT=ROOT/"evidence"/"retrieval.json"
-RA,DEC=177.0140076,10.4166985
+RA,DEC=177.01401539414914,10.41669041423491
 SECTOR_URL="https://mast.stsci.edu/tesscut/api/v0.1/sector"
 CUTOUT_URL="https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
 DATA_DIR=data_paths.data_dir()/"tesscut"/"p670-ZTFDR-524208400004042"

@@ -8,7 +8,7 @@ The frozen p670 study reports RA=177.0140076°, Dec=+10.4166985°, r=17.4633, 41
 
 ## Fixed data requests
 
-1. Make one official MAST TESSCut sector-availability request for the fixed ICRS coordinate. Timeout 120 seconds, response cap 2 MiB, no retries or alternate endpoints.
+1. Make one official MAST TESSCut sector-availability request centered on Gaia DR3 `3913188786930520064` at RA=177.01401539414914°, Dec=+10.41669041423491°. Timeout 120 seconds, response cap 2 MiB, no retries or alternate endpoints.
 2. If sectors are returned, select the earliest and latest available sectors (one if only one is available; at most two total). Make one official 11×11-pixel TESSCut request for each selected sector, requesting SPOC FFI data. Timeout 120 seconds, cap each response at 128 MiB; no retries, alternate sectors, or archive products.
 3. Save raw ZIPs only under `$ULTRA_DATA_DIR/tesscut/p670-ZTFDR-524208400004042/`, outside Git. Retain request parameters, UTC timestamps, HTTP status, byte counts, SHA-256, archive members and aggregate analysis results. Do not commit raw cutouts or pixel arrays. Use Gaia DR3 attribution to ESA/Gaia DPAC.
 
