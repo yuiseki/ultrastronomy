@@ -1,0 +1,9 @@
+# Exploratory discovery result: HATS patch p670
+
+The preregistered 0.40° cone centered at RA 177.08°, Dec +10.76° in local HATS NESTED pixel `[5,0,6951]` contained 4,831 r-band and 668 g-band catalogue rows. The frozen selection yielded 334 eligible r-band curves. One crossed the sequential threshold `log10(FAP) < −13.175247` (k=669, n=334): `ZTFDR-524208400004042`, with r period 5.787146 d, `log10(FAP)=−15.373`, and 419 r epochs. Its clean g-band counterpart has period 5.782324 d, 361 epochs, and `log10(FAP)=−2.64`; the periods are a harmonic match under the pre-existing local triage. It passed the recorded local triage, with no local rejection reason.
+
+The candidate remains scientifically unresolved. VSX, SIMBAD, unrestricted VizieR, and PS1 checks were not run (`ULTRA_OFFLINE=1`); prior literature is `insufficiently_checked`, and external registration is `not_submitted`. No ATLAS request was made. The period search FAP is not empirically calibrated against correlated HATS noise, and matching ZTF bands do not constitute independent validation. This is a flagged signal, not an unknown-object discovery.
+
+The registry now records 60,225 eligible searches over 669 completed patches. p665 read no time-series rows and is not a statistical trial; p668 added no eligible curves. Runtime was 164.2 s inside the 8 GiB / 400% CPU scope. The locked plan and fixed script were committed as `7bf2177` before the HATS time-series read. The adaptive geometry was selected to increase trial count within the available local partition after earlier results were known; this result cannot estimate sky-wide yield. Raw HATS data and the large execution checkpoint are not stored in Git.
+
+Reproduction: `ULTRA_HATS_DIR` pointing to the existing local store and the repository's `studies/2026-12-06-hats-n5-6951-p670/reproduce.py`, under the resource scope in `AGENTS.md`. The compact computed result is in `evidence/discovery-summary.json`.

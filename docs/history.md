@@ -263,3 +263,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 | 2026-12-06 | Exploratory p668 sampled a small cone in historically higher-yield Npix 1902, but found 22 r rows and zero eligible curves; no period trials, cumulative eligible searches remain 59,833 over 667 completed patches | `734c8ca` (plan); result checkpoint | `studies/2026-12-06-hats-n5-1902-p668/` |
 
 | 2026-12-06 | Adaptive exploratory p669 searched 58 eligible curves in a separate Npix 6951 cone; no sequential-threshold flags; cumulative searches 59,891 over 668 completed patches | `6ce62a6` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p669/` |
+
+| 2026-12-06 | Adaptive exploratory p670 searched 334 eligible curves in a 0.40° Npix 6951 cone; one r/g period-matched signal passed the sequential threshold and remains unresolved with novelty unchecked; cumulative searches 60,225 over 669 completed patches | `7bf2177` (plan); result checkpoint | `studies/2026-12-06-hats-n5-6951-p670/` |
