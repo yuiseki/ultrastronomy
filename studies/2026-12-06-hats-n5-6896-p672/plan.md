@@ -1,0 +1,12 @@
+# Exploratory discovery plan: HATS patch p672
+
+- **Date:** 2026-12-06.
+- **Patch label / sequential index:** `p672` / `k=671`. The registry contains 670 completed records; the failed p665 attempt is not a trial and p668 had zero eligible curves.
+- **Question:** does a larger local cone in the sparsely explored ZTF DR24 HATS NESTED pixel `[5,0,6896]` yield clean periodic sources under the unchanged `periods2` screen?
+- **Selection rationale:** p654 is the only prior cone in this partition; it searched 8 eligible curves in a 0.08° radius. A geometry-only 0.02° center grid over RA 154–161°, Dec +7–+13° tested radii 0.16°, 0.24°, 0.32°, 0.40°, and 0.48°. All 36 sampled perimeter points (10° spacing) must map to Npix 6896, and the proposed cone must have no overlap against the complete registry with a 0.005° buffer. For radius 0.48°, 1,653 centers passed these checks; the selected center `(RA, Dec)=(157.50°, +11.38°)` maximizes clearance from prior patches (minimum distance to the prior p654 circle boundary about 1.30°). This is adaptive and geometry-selected, not a random sky sample. No time-series values were inspected in selecting the cone.
+- **Data availability:** the existing local partition `lc/dataset/Norder=5/Dir=0/Npix=6896/part0.snappy.parquet` was checked for presence only. No download is planned.
+- **Selection:** local partition only; r band (`filterid=2`), `catflags == 0`, HMJD < 61041, at least 100 clean epochs and median r in [15.5,18.2] inclusive. Use clean g-band curves only for the existing local triage.
+- **Analysis and decision:** unchanged `periods2`, alias/schedule, brighter-neighbour and g-band checks. After measuring eligible count `n`, survival requires `log10(FAP) < -5 - log10(671 × 672) - log10(max(n,1))`. Do not change thresholds, algorithm, or filters after opening the cone.
+- **External services:** run with `ULTRA_OFFLINE=1`; no catalogue, PS1 or ATLAS request. Novelty is not established by this patch; any survivor stays `insufficiently_checked` unless already-completed evidence satisfies all required checks.
+- **Limitations:** the center and radius were selected adaptively from registry geometry. Any yield is local to this cone and cannot be generalized to the sky. The FAP is not empirically calibrated for correlated HATS noise.
+- **Reproducibility/resources:** commit this plan and fixed script before reading time-series values. Use the repository's `systemd-run` 8 GiB / 400% CPU scope. Store compact results, not raw light curves.
