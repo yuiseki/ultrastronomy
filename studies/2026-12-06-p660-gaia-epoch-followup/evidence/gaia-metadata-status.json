@@ -1,0 +1,41 @@
+{
+  "retrieved_at_utc": "2026-12-06T06:03:45.563530+00:00",
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query_scope": "two fixed 5-arcsec cones; Gaia DR3 source metadata only",
+  "http_status": 200,
+  "response_sha256": "4cd29c4ce33c9ac5427110afc0b00d316edcf181c56b82efe3bb0a6706255fbe",
+  "raw_response_bytes": 304,
+  "status": "success",
+  "targets": [
+    {
+      "target": "A",
+      "matches_within_5_arcsec": [
+        {
+          "source_id": "204632995266104448",
+          "separation_arcsec": 0.0376,
+          "phot_variable_flag": "VARIABLE",
+          "has_epoch_photometry": "true",
+          "phot_g_mean_mag": "16.796837",
+          "phot_bp_mean_mag": "17.324932",
+          "phot_rp_mean_mag": "15.923338"
+        }
+      ]
+    },
+    {
+      "target": "B",
+      "matches_within_5_arcsec": [
+        {
+          "source_id": "204444703900016768",
+          "separation_arcsec": 0.0552,
+          "phot_variable_flag": "VARIABLE",
+          "has_epoch_photometry": "true",
+          "phot_g_mean_mag": "18.128077",
+          "phot_bp_mean_mag": "18.8079",
+          "phot_rp_mean_mag": "17.306353"
+        }
+      ]
+    }
+  ],
+  "epoch_products_requested": false,
+  "note": "This is a metadata cross-match only; no epoch photometry was retrieved."
+}
