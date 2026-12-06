@@ -325,3 +325,5 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 2026-12-06: Exploratory p691 searched 15 eligible curves in Npix 6951; no threshold flags or unresolved candidates. Registry total 61,630 eligible light-curve trials over 690 records: 689 completed and p679 remains in progress. Plan `f8a13e0`; result `c47b54e`.
 
 2026-12-06: Exploratory p692 searched 13 eligible curves in Npix 6896; no threshold flags or unresolved candidates. Registry total 61,643 eligible light-curve trials over 691 records: 690 completed and p679 remains in progress. Plan `bf5fecb`; result `13d9b02`.
+
+2026-12-06: Exploratory p693 searched 45 eligible curves in Npix 10239; no threshold flags or unresolved candidates. Registry total 61,688 eligible light-curve trials over 692 records: 691 completed and p679 remains in progress. Plan `ee20ed7`; result `bcdd286`.
