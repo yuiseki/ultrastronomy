@@ -5,19 +5,41 @@
     "exploratory": true,
     "history": [
       {
+        "state": "flagged",
+        "at": "2026-12-06T10:28:01Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-363-p676/evidence/discovery-summary.json: ZTF DR24 catflags==0 r-band P=1.584585 d, log10_fap=-15.874"
+          }
+        ]
+      },
+      {
+        "state": "candidate",
+        "at": "2026-12-06T10:28:01Z",
+        "recorded_by": "agent",
+        "evidence": [
+          {
+            "kind": "computed",
+            "source": "studies/2026-12-06-hats-n5-363-p676/evidence/discovery-summary.json: passed local triage; novelty check status is insufficiently_checked"
+          }
+        ]
+      },
+      {
         "state": "unresolved",
         "at": "2026-12-06T10:28:01Z",
         "recorded_by": "agent",
         "evidence": [
           {
             "kind": "computed",
-            "source": "studies/2026-12-06-hats-n5-363-p676/evidence/discovery-summary.json: r=1.584585 d, g=1.584512 d; both passed local triage; novelty insufficiently_checked"
+            "source": "studies/2026-12-06-hats-n5-363-p676/evidence/discovery-summary.json: awaiting independent non-ZTF time-series period recovery (ATLAS candidate queued if eligible)"
           }
         ]
       },
       {
         "state": "unresolved",
-        "at": "2026-12-06T10:44:06.118930+00:00",
+        "at": "2026-12-06T10:43:08Z",
         "recorded_by": "agent",
         "evidence": [
           {
