@@ -141,7 +141,7 @@ Historical snapshot (2026-12-02): 13 HATS patches and 10,859 light-curve searche
 
 | 2026-12-06 | Bounded Gaia DR4 follow-up linked the p502 candidate and comparison to probable counterparts with epoch-photometry flags; DataLink disconnected before returning time series | `62710f5` (plan), `9cec2c5` (outcome) | `studies/2026-12-06-p502-gaia-dr4-epoch-followup/` |
 
-| 2026-12-06 | p628 completed with 18 eligible light curves and no flags; cumulative total 58,408 searches | `e5fc358` (plan), `392a3d5` (result), `3fe3156` (reconciliation) | `studies/2026-12-06-hats-n5-1902-p628/` |
+| 2026-12-06 | p628 completed with 18 eligible light curves and no flags; cumulative total 58,408 searches | `e5fc358` (plan), `392a3d5` (result), `3fe3156` (reconciliation) | `studies/2026-12-05-hats-n5-1902-p628/` |
 
 | 2026-12-06 | p629 completed with 6 eligible light curves and no flags; cumulative total 58,414 searches | `772be74` (plan), `5bc4920` (result) | `studies/2026-12-06-hats-n5-1902-p629/` |
 
