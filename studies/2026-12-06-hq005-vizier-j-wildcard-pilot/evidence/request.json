@@ -1,0 +1,30 @@
+{
+  "study": "studies/2026-12-06-hq005-vizier-j-wildcard-pilot",
+  "candidate": {
+    "gaia_dr3_id": "2828937044813337216",
+    "ztf_id": "ZTFDR-598204100004979"
+  },
+  "query": {
+    "service": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "source_selector": "J/*",
+    "ra_deg": 344.461175,
+    "dec_deg": 16.554323,
+    "radius_arcsec": 5,
+    "out_max_per_table": 100,
+    "include_separation": true,
+    "out_form": "mini"
+  },
+  "attempts": 1,
+  "checked_at": "2026-12-06T11:55:13.768932+00:00",
+  "http_status": 200,
+  "content_type": "text/tab-separated-values",
+  "response_bytes": 0,
+  "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "transport_error": null,
+  "parse_status": "failed_empty_response",
+  "query_error_marker": false,
+  "truncation_marker": false,
+  "catalogue_tables_accounted": null,
+  "matching_rows": null,
+  "raw_response_saved": false
+}
