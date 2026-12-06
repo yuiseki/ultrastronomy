@@ -1,0 +1,5 @@
+# Exploratory HATS patch p675 result
+
+The preregistered 0.03° cone centered at RA 70.08°, Dec +42.52° in local HATS NESTED pixel `[5,0,363]` contained 122 r-band and 44 g-band rows. The locked clean-r selection yielded 23 eligible curves. None crossed the unchanged sequential threshold `log10(FAP) < −12.019692` (k=674, n=23), so there were no flags, candidates, or local-triage rejections.
+
+The run took 2.66 s in the required 8 GiB / 400% CPU scope and used only the existing local partition. `ULTRA_OFFLINE=1` prevented catalogue and independent-survey requests. Novelty and external registration were not assessed. The canonical registry now records 61,173 eligible light-curve searches over 674 completed patches; unique-source counts are not stored. This geometry-selected cone is not a random sample and cannot calibrate FAP or support generalization to the sky. The fixed plan and script were committed before opening the data as `a7c85cc`; compact results are in `evidence/discovery-summary.json` and `candidates.json`.
