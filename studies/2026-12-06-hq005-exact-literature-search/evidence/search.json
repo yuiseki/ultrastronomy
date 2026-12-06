@@ -1,0 +1,30 @@
+{
+  "study": "studies/2026-12-06-hq005-exact-literature-search",
+  "candidate": {
+    "gaia_dr3_id": "2828937044813337216",
+    "ztf_id": "ZTFDR-598204100004979",
+    "ra_deg": 344.461175,
+    "dec_deg": 16.554323,
+    "ztf_r_period_day": 1.623919
+  },
+  "checked_at_utc_date": "2026-12-06",
+  "provider": "domain-restricted web search for ui.adsabs.harvard.edu",
+  "queries": [
+    {
+      "query": "site:ui.adsabs.harvard.edu \"2828937044813337216\"",
+      "provider_result": "no web search results"
+    },
+    {
+      "query": "site:ui.adsabs.harvard.edu \"ZTFDR-598204100004979\"",
+      "provider_result": "no web search results"
+    },
+    {
+      "query": "site:ui.adsabs.harvard.edu \"344.461175\" \"16.554323\" \"1.623919\"",
+      "provider_result": "no web search results"
+    }
+  ],
+  "direct_ads_interface_response_obtained": false,
+  "primary_paper_opened": false,
+  "interpretation": "The three domain-restricted web searches produced no indexed results. They are not direct NASA ADS zero-hit responses and do not establish that no paper exists.",
+  "novelty_state_changed": false
+}
