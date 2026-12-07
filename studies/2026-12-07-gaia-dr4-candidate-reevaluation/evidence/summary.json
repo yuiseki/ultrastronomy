@@ -1,0 +1,753 @@
+{
+ "cone_partly_outside_store": [],
+ "credit": "ESA/Gaia/DPAC (Gaia Collaboration et al. 2016b; 2026b)",
+ "gaia_consistent": [
+  "ZTFDR-415215400005173",
+  "ZTFDR-430212200004362",
+  "ZTFDR-430213100003325",
+  "ZTFDR-430213100004619",
+  "ZTFDR-430213200005392",
+  "ZTFDR-450205300001140",
+  "ZTFDR-482203300018724",
+  "ZTFDR-482204400027539",
+  "ZTFDR-488212100018457",
+  "ZTFDR-488212400007436",
+  "ZTFDR-488212400034592",
+  "ZTFDR-524208100000543",
+  "ZTFDR-702211200001986",
+  "ZTFDR-702211200046320",
+  "ZTFDR-702214200010210",
+  "ZTFDR-702214200014427",
+  "ZTFDR-702214200021219",
+  "ZTFDR-702214200024944",
+  "ZTFDR-702214200045702",
+  "ZTFDR-702214300000055",
+  "ZTFDR-702215100008543",
+  "ZTFDR-702215100013315",
+  "ZTFDR-702215100018803",
+  "ZTFDR-702215100020399",
+  "ZTFDR-702215300005845",
+  "ZTFDR-702215300007015",
+  "ZTFDR-702215300013630",
+  "ZTFDR-702215300018427",
+  "ZTFDR-702215300026204",
+  "ZTFDR-702215400005503",
+  "ZTFDR-702215400011501",
+  "ZTFDR-743203400006823",
+  "ZTFDR-743203400009393",
+  "ZTFDR-743203400011957",
+  "ZTFDR-743203400012859",
+  "ZTFDR-743203400014594",
+  "ZTFDR-743203400026085",
+  "ZTFDR-743203400031266",
+  "ZTFDR-743203400033422",
+  "ZTFDR-841207100002279",
+  "ZTFDR-841207100003497"
+ ],
+ "method": {
+  "analysis": "studies/2026-12-07-gaia-dr4-poc/analyze.py analyse_band, imported unchanged",
+  "cone_radius_arcsec": 5.0,
+  "gaia_consistent": "primary G band match_class == 'match' and not flagged by the scanning-law test (precession comb or 6 h spin); periods2 FAP not interpreted",
+  "group_radius_arcsec": 1.5,
+  "primary_radius_arcsec": 1.5
+ },
+ "n_counterpart": 109,
+ "n_ids": 111,
+ "n_objects": 110,
+ "n_objects_with_more_than_one_id": 1,
+ "n_sources_epoch_photometry": 141,
+ "n_sources_within_5arcsec": 143,
+ "no_counterpart_within_1.5arcsec": [],
+ "no_position_in_committed_records": [
+  "ZTFDR-415210200007574"
+ ],
+ "not_in_store": [],
+ "objects_with_period_conflicts": [],
+ "p_ref_in_g_in_more_than_one_source": [],
+ "p_ref_in_g_only_in_a_neighbour": [],
+ "plan": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/plan.md",
+ "primary_class_table_period_agrees": [
+  "ZTFDR-415215400005173",
+  "ZTFDR-430213100003325",
+  "ZTFDR-430213100004619",
+  "ZTFDR-430213200005392",
+  "ZTFDR-450205300001140",
+  "ZTFDR-482204400027539",
+  "ZTFDR-524208100000543",
+  "ZTFDR-702211200001986",
+  "ZTFDR-702211200002993",
+  "ZTFDR-702211200046320",
+  "ZTFDR-702215300026204",
+  "ZTFDR-702215400010036",
+  "ZTFDR-702215400011501",
+  "ZTFDR-743203400011957",
+  "ZTFDR-743203400014594",
+  "ZTFDR-743203400033422",
+  "ZTFDR-841207100002279",
+  "ZTFDR-841207100005896"
+ ],
+ "primary_g_band": {
+  "harmonic": 2,
+  "match": 42,
+  "no match": 63,
+  "no_epoch_photometry": 0,
+  "too_few_points": 2
+ },
+ "primary_g_band_objects": {
+  "harmonic": [
+   "ZTFDR-702215300037081",
+   "ZTFDR-702215400010036"
+  ],
+  "match": [
+   "ZTFDR-415215400005173",
+   "ZTFDR-430212200004362",
+   "ZTFDR-430213100003325",
+   "ZTFDR-430213100004619",
+   "ZTFDR-430213200005392",
+   "ZTFDR-450205300001140",
+   "ZTFDR-482203300018724",
+   "ZTFDR-482204400027539",
+   "ZTFDR-488212100018457",
+   "ZTFDR-488212400007436",
+   "ZTFDR-488212400034592",
+   "ZTFDR-524208100000543",
+   "ZTFDR-702211100001981",
+   "ZTFDR-702211200001986",
+   "ZTFDR-702211200046320",
+   "ZTFDR-702214200010210",
+   "ZTFDR-702214200014427",
+   "ZTFDR-702214200021219",
+   "ZTFDR-702214200024944",
+   "ZTFDR-702214200045702",
+   "ZTFDR-702214300000055",
+   "ZTFDR-702215100008543",
+   "ZTFDR-702215100013315",
+   "ZTFDR-702215100018803",
+   "ZTFDR-702215100020399",
+   "ZTFDR-702215300005845",
+   "ZTFDR-702215300007015",
+   "ZTFDR-702215300013630",
+   "ZTFDR-702215300018427",
+   "ZTFDR-702215300026204",
+   "ZTFDR-702215400005503",
+   "ZTFDR-702215400011501",
+   "ZTFDR-743203400006823",
+   "ZTFDR-743203400009393",
+   "ZTFDR-743203400011957",
+   "ZTFDR-743203400012859",
+   "ZTFDR-743203400014594",
+   "ZTFDR-743203400026085",
+   "ZTFDR-743203400031266",
+   "ZTFDR-743203400033422",
+   "ZTFDR-841207100002279",
+   "ZTFDR-841207100003497"
+  ],
+  "no match": [
+   "ZTFDR-430211200007048",
+   "ZTFDR-430212100004332",
+   "ZTFDR-430212200004571",
+   "ZTFDR-430212300000794",
+   "ZTFDR-450206300001360",
+   "ZTFDR-482204300002267",
+   "ZTFDR-482204400002912",
+   "ZTFDR-488208100004459",
+   "ZTFDR-488211300097025",
+   "ZTFDR-488212400015629",
+   "ZTFDR-488212400042807",
+   "ZTFDR-524207300001576",
+   "ZTFDR-524208400004042",
+   "ZTFDR-598204100004979",
+   "ZTFDR-598208400012345",
+   "ZTFDR-702211200002993",
+   "ZTFDR-702214200006107",
+   "ZTFDR-702214200010408",
+   "ZTFDR-702214200014820",
+   "ZTFDR-702214200016072",
+   "ZTFDR-702214200019481",
+   "ZTFDR-702214200019983",
+   "ZTFDR-702214200020124",
+   "ZTFDR-702214200023124",
+   "ZTFDR-702214200023186",
+   "ZTFDR-702214200025381",
+   "ZTFDR-702214200027384",
+   "ZTFDR-702214300000278",
+   "ZTFDR-702214300000918",
+   "ZTFDR-702214300006835",
+   "ZTFDR-702214300008585",
+   "ZTFDR-702214300009645",
+   "ZTFDR-702214300011691",
+   "ZTFDR-702215100008464",
+   "ZTFDR-702215100012577",
+   "ZTFDR-702215100018559",
+   "ZTFDR-702215100019016",
+   "ZTFDR-702215100024244",
+   "ZTFDR-702215100032110",
+   "ZTFDR-702215100035173",
+   "ZTFDR-702215100044066",
+   "ZTFDR-702215200041126",
+   "ZTFDR-702215300006799",
+   "ZTFDR-702215300007420",
+   "ZTFDR-702215300021794",
+   "ZTFDR-702215300034959",
+   "ZTFDR-702215400008413",
+   "ZTFDR-702215400012708",
+   "ZTFDR-702215400013147",
+   "ZTFDR-702215400018120",
+   "ZTFDR-702215400018915",
+   "ZTFDR-702215400019731",
+   "ZTFDR-702215400023620",
+   "ZTFDR-702215400029553",
+   "ZTFDR-743203400002775",
+   "ZTFDR-743203400008373",
+   "ZTFDR-743203400008419",
+   "ZTFDR-743203400009913",
+   "ZTFDR-743203400011453",
+   "ZTFDR-841206200001299",
+   "ZTFDR-841207100001481",
+   "ZTFDR-841207100005896",
+   "ZTFDR-841207200001955"
+  ],
+  "no_epoch_photometry": [],
+  "too_few_points": [
+   "ZTFDR-450206100005618",
+   "ZTFDR-702215300023357"
+  ]
+ },
+ "primary_phot_g_freq_match_or_harmonic": [
+  "ZTFDR-430212200004362",
+  "ZTFDR-430213100003325",
+  "ZTFDR-430213100004619",
+  "ZTFDR-430213200005392",
+  "ZTFDR-482203300018724",
+  "ZTFDR-482204400027539",
+  "ZTFDR-488212100018457",
+  "ZTFDR-488212400007436",
+  "ZTFDR-488212400034592",
+  "ZTFDR-524208100000543",
+  "ZTFDR-598208400012345",
+  "ZTFDR-702211100001981",
+  "ZTFDR-702211200001986",
+  "ZTFDR-702211200046320",
+  "ZTFDR-702214200010210",
+  "ZTFDR-702214200014427",
+  "ZTFDR-702214200021219",
+  "ZTFDR-702214200025381",
+  "ZTFDR-702214200045702",
+  "ZTFDR-702215100008543",
+  "ZTFDR-702215100013315",
+  "ZTFDR-702215100018803",
+  "ZTFDR-702215100019016",
+  "ZTFDR-702215100020399",
+  "ZTFDR-702215300005845",
+  "ZTFDR-702215300007015",
+  "ZTFDR-702215300018427",
+  "ZTFDR-702215300026204",
+  "ZTFDR-702215400005503",
+  "ZTFDR-702215400011501",
+  "ZTFDR-702215400012708",
+  "ZTFDR-702215400018120",
+  "ZTFDR-702215400023620",
+  "ZTFDR-743203400006823",
+  "ZTFDR-743203400008373",
+  "ZTFDR-743203400008419",
+  "ZTFDR-743203400009393",
+  "ZTFDR-743203400009913",
+  "ZTFDR-743203400012859",
+  "ZTFDR-743203400014594",
+  "ZTFDR-743203400026085",
+  "ZTFDR-743203400031266",
+  "ZTFDR-743203400033422",
+  "ZTFDR-841206200001299",
+  "ZTFDR-841207100002279",
+  "ZTFDR-841207100003497",
+  "ZTFDR-841207100005896"
+ ],
+ "primary_publishes_variability_class": [
+  "ZTFDR-415215400005173",
+  "ZTFDR-430211200007048",
+  "ZTFDR-430212100004332",
+  "ZTFDR-430212200004362",
+  "ZTFDR-430212200004571",
+  "ZTFDR-430212300000794",
+  "ZTFDR-430213100003325",
+  "ZTFDR-430213100004619",
+  "ZTFDR-430213200005392",
+  "ZTFDR-450205300001140",
+  "ZTFDR-450206100005618",
+  "ZTFDR-450206300001360",
+  "ZTFDR-482203300018724",
+  "ZTFDR-482204300002267",
+  "ZTFDR-482204400002912",
+  "ZTFDR-482204400027539",
+  "ZTFDR-488208100004459",
+  "ZTFDR-488211300097025",
+  "ZTFDR-488212100018457",
+  "ZTFDR-488212400007436",
+  "ZTFDR-488212400015629",
+  "ZTFDR-488212400034592",
+  "ZTFDR-488212400042807",
+  "ZTFDR-524207300001576",
+  "ZTFDR-524208100000543",
+  "ZTFDR-524208400004042",
+  "ZTFDR-598204100004979",
+  "ZTFDR-598208400012345",
+  "ZTFDR-702211100001981",
+  "ZTFDR-702211200001986",
+  "ZTFDR-702211200002993",
+  "ZTFDR-702211200046320",
+  "ZTFDR-702214200006107",
+  "ZTFDR-702214200010210",
+  "ZTFDR-702214200010408",
+  "ZTFDR-702214200014427",
+  "ZTFDR-702214200014820",
+  "ZTFDR-702214200016072",
+  "ZTFDR-702214200019481",
+  "ZTFDR-702214200019983",
+  "ZTFDR-702214200021219",
+  "ZTFDR-702214200023124",
+  "ZTFDR-702214200023186",
+  "ZTFDR-702214200024944",
+  "ZTFDR-702214200025381",
+  "ZTFDR-702214200027384",
+  "ZTFDR-702214200045702",
+  "ZTFDR-702214300000055",
+  "ZTFDR-702214300000278",
+  "ZTFDR-702214300000918",
+  "ZTFDR-702214300006835",
+  "ZTFDR-702214300008585",
+  "ZTFDR-702214300009645",
+  "ZTFDR-702214300011691",
+  "ZTFDR-702215100008464",
+  "ZTFDR-702215100008543",
+  "ZTFDR-702215100012577",
+  "ZTFDR-702215100013315",
+  "ZTFDR-702215100018559",
+  "ZTFDR-702215100018803",
+  "ZTFDR-702215100019016",
+  "ZTFDR-702215100020399",
+  "ZTFDR-702215100024244",
+  "ZTFDR-702215100032110",
+  "ZTFDR-702215100035173",
+  "ZTFDR-702215100044066",
+  "ZTFDR-702215200041126",
+  "ZTFDR-702215300005845",
+  "ZTFDR-702215300006799",
+  "ZTFDR-702215300007015",
+  "ZTFDR-702215300007420",
+  "ZTFDR-702215300013630",
+  "ZTFDR-702215300018427",
+  "ZTFDR-702215300021794",
+  "ZTFDR-702215300026204",
+  "ZTFDR-702215300034959",
+  "ZTFDR-702215300037081",
+  "ZTFDR-702215400005503",
+  "ZTFDR-702215400008413",
+  "ZTFDR-702215400010036",
+  "ZTFDR-702215400011501",
+  "ZTFDR-702215400013147",
+  "ZTFDR-702215400018120",
+  "ZTFDR-702215400018915",
+  "ZTFDR-702215400019731",
+  "ZTFDR-702215400023620",
+  "ZTFDR-702215400029553",
+  "ZTFDR-743203400002775",
+  "ZTFDR-743203400006823",
+  "ZTFDR-743203400008373",
+  "ZTFDR-743203400008419",
+  "ZTFDR-743203400009393",
+  "ZTFDR-743203400009913",
+  "ZTFDR-743203400011453",
+  "ZTFDR-743203400011957",
+  "ZTFDR-743203400012859",
+  "ZTFDR-743203400014594",
+  "ZTFDR-743203400026085",
+  "ZTFDR-743203400031266",
+  "ZTFDR-743203400033422",
+  "ZTFDR-841206200001299",
+  "ZTFDR-841207100001481",
+  "ZTFDR-841207100002279",
+  "ZTFDR-841207100003497",
+  "ZTFDR-841207100005896",
+  "ZTFDR-841207200001955"
+ ],
+ "records_commit": "ae269f7ee12a56b8c64db0f420ba330ad253261c",
+ "registry_commit": "628b8b10fb6ae5dc0b31cca8b6ee1d00cc033cce",
+ "repeat_of_poc": [
+  {
+   "band": "G",
+   "identical": true,
+   "object": "ZTFDR-430212200004362",
+   "poc": {
+    "best_period_d": 0.421197,
+    "match_class": "match",
+    "n_kept": 63,
+    "periods2_log10_fap_not_interpreted": -2.605
+   },
+   "poc_label": "HQ-004",
+   "poc_p_ref_d": 0.421176,
+   "rank_this_poc": [
+    2,
+    2
+   ],
+   "source_id": 4409349323138564352,
+   "this": {
+    "best_period_d": 0.421197,
+    "match_class": "match",
+    "n_kept": 63,
+    "periods2_log10_fap_not_interpreted": -2.605
+   },
+   "this_p_ref_d": 0.421176
+  },
+  {
+   "band": "BP",
+   "identical": true,
+   "object": "ZTFDR-430212200004362",
+   "poc": {
+    "best_period_d": 0.159331,
+    "match_class": "no match",
+    "n_kept": 62,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "poc_label": "HQ-004",
+   "poc_p_ref_d": 0.421176,
+   "rank_this_poc": [
+    8611,
+    8611
+   ],
+   "source_id": 4409349323138564352,
+   "this": {
+    "best_period_d": 0.159331,
+    "match_class": "no match",
+    "n_kept": 62,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "this_p_ref_d": 0.421176
+  },
+  {
+   "band": "RP",
+   "identical": true,
+   "object": "ZTFDR-430212200004362",
+   "poc": {
+    "best_period_d": 7.531412,
+    "match_class": "no match",
+    "n_kept": 58,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "poc_label": "HQ-004",
+   "poc_p_ref_d": 0.421176,
+   "rank_this_poc": [
+    8704,
+    8704
+   ],
+   "source_id": 4409349323138564352,
+   "this": {
+    "best_period_d": 7.531412,
+    "match_class": "no match",
+    "n_kept": 58,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "this_p_ref_d": 0.421176
+  },
+  {
+   "band": "G",
+   "identical": true,
+   "object": "ZTFDR-430213100003325",
+   "poc": {
+    "best_period_d": 0.663749,
+    "match_class": "match",
+    "n_kept": 86,
+    "periods2_log10_fap_not_interpreted": -2.551
+   },
+   "poc_label": "HQ-002",
+   "poc_p_ref_d": 0.663738,
+   "rank_this_poc": [
+    1,
+    1
+   ],
+   "source_id": 4408609661049194368,
+   "this": {
+    "best_period_d": 0.663749,
+    "match_class": "match",
+    "n_kept": 86,
+    "periods2_log10_fap_not_interpreted": -2.551
+   },
+   "this_p_ref_d": 0.663738
+  },
+  {
+   "band": "BP",
+   "identical": true,
+   "object": "ZTFDR-430213100003325",
+   "poc": {
+    "best_period_d": 0.171436,
+    "match_class": "no match",
+    "n_kept": 83,
+    "periods2_log10_fap_not_interpreted": -0.175
+   },
+   "poc_label": "HQ-002",
+   "poc_p_ref_d": 0.663738,
+   "rank_this_poc": [
+    7657,
+    7657
+   ],
+   "source_id": 4408609661049194368,
+   "this": {
+    "best_period_d": 0.171436,
+    "match_class": "no match",
+    "n_kept": 83,
+    "periods2_log10_fap_not_interpreted": -0.175
+   },
+   "this_p_ref_d": 0.663738
+  },
+  {
+   "band": "RP",
+   "identical": true,
+   "object": "ZTFDR-430213100003325",
+   "poc": {
+    "best_period_d": 0.272937,
+    "match_class": "no match",
+    "n_kept": 80,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "poc_label": "HQ-002",
+   "poc_p_ref_d": 0.663738,
+   "rank_this_poc": [
+    1220,
+    1220
+   ],
+   "source_id": 4408609661049194368,
+   "this": {
+    "best_period_d": 0.272937,
+    "match_class": "no match",
+    "n_kept": 80,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "this_p_ref_d": 0.663738
+  },
+  {
+   "band": "G",
+   "identical": true,
+   "object": "ZTFDR-430213100004619",
+   "poc": {
+    "best_period_d": 6.174041,
+    "match_class": "match",
+    "n_kept": 84,
+    "periods2_log10_fap_not_interpreted": -2.324
+   },
+   "poc_label": "HQ-003",
+   "poc_p_ref_d": 6.180168,
+   "rank_this_poc": [
+    540,
+    540
+   ],
+   "source_id": 4408522284236062592,
+   "this": {
+    "best_period_d": 6.174041,
+    "match_class": "match",
+    "n_kept": 84,
+    "periods2_log10_fap_not_interpreted": -2.324
+   },
+   "this_p_ref_d": 6.180168
+  },
+  {
+   "band": "BP",
+   "identical": true,
+   "object": "ZTFDR-430213100004619",
+   "poc": {
+    "best_period_d": 2.20573,
+    "match_class": "no match",
+    "n_kept": 81,
+    "periods2_log10_fap_not_interpreted": -0.162
+   },
+   "poc_label": "HQ-003",
+   "poc_p_ref_d": 6.180168,
+   "rank_this_poc": [
+    12060,
+    12060
+   ],
+   "source_id": 4408522284236062592,
+   "this": {
+    "best_period_d": 2.20573,
+    "match_class": "no match",
+    "n_kept": 81,
+    "periods2_log10_fap_not_interpreted": -0.162
+   },
+   "this_p_ref_d": 6.180168
+  },
+  {
+   "band": "RP",
+   "identical": true,
+   "object": "ZTFDR-430213100004619",
+   "poc": {
+    "best_period_d": 6.375059,
+    "match_class": "no match",
+    "n_kept": 82,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "poc_label": "HQ-003",
+   "poc_p_ref_d": 6.180168,
+   "rank_this_poc": [
+    11214,
+    11214
+   ],
+   "source_id": 4408522284236062592,
+   "this": {
+    "best_period_d": 6.375059,
+    "match_class": "no match",
+    "n_kept": 82,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "this_p_ref_d": 6.180168
+  },
+  {
+   "band": "G",
+   "identical": true,
+   "object": "ZTFDR-430213200005392",
+   "poc": {
+    "best_period_d": 0.634744,
+    "match_class": "match",
+    "n_kept": 93,
+    "periods2_log10_fap_not_interpreted": -7.121
+   },
+   "poc_label": "HQ-001",
+   "poc_p_ref_d": 0.634616,
+   "rank_this_poc": [
+    510,
+    510
+   ],
+   "source_id": 4408556953212027520,
+   "this": {
+    "best_period_d": 0.634744,
+    "match_class": "match",
+    "n_kept": 93,
+    "periods2_log10_fap_not_interpreted": -7.121
+   },
+   "this_p_ref_d": 0.634616
+  },
+  {
+   "band": "BP",
+   "identical": true,
+   "object": "ZTFDR-430213200005392",
+   "poc": {
+    "best_period_d": 0.307948,
+    "match_class": "no match",
+    "n_kept": 83,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "poc_label": "HQ-001",
+   "poc_p_ref_d": 0.634616,
+   "rank_this_poc": [
+    15823,
+    15823
+   ],
+   "source_id": 4408556953212027520,
+   "this": {
+    "best_period_d": 0.307948,
+    "match_class": "no match",
+    "n_kept": 83,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "this_p_ref_d": 0.634616
+  },
+  {
+   "band": "RP",
+   "identical": true,
+   "object": "ZTFDR-430213200005392",
+   "poc": {
+    "best_period_d": 0.258261,
+    "match_class": "no match",
+    "n_kept": 76,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "poc_label": "HQ-001",
+   "poc_p_ref_d": 0.634616,
+   "rank_this_poc": [
+    2291,
+    2291
+   ],
+   "source_id": 4408556953212027520,
+   "this": {
+    "best_period_d": 0.258261,
+    "match_class": "no match",
+    "n_kept": 76,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "this_p_ref_d": 0.634616
+  },
+  {
+   "band": "G",
+   "identical": true,
+   "object": "ZTFDR-598204100004979",
+   "poc": {
+    "best_period_d": 16.421056,
+    "match_class": "no match",
+    "n_kept": 95,
+    "periods2_log10_fap_not_interpreted": -3.822
+   },
+   "poc_label": "HQ-005",
+   "poc_p_ref_d": 1.623919,
+   "rank_this_poc": [
+    838,
+    838
+   ],
+   "source_id": 2828937044814121728,
+   "this": {
+    "best_period_d": 16.421056,
+    "match_class": "no match",
+    "n_kept": 95,
+    "periods2_log10_fap_not_interpreted": -3.822
+   },
+   "this_p_ref_d": 1.623919
+  },
+  {
+   "band": "BP",
+   "identical": true,
+   "object": "ZTFDR-598204100004979",
+   "poc": {
+    "best_period_d": 9.423202,
+    "match_class": "no match",
+    "n_kept": 91,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "poc_label": "HQ-005",
+   "poc_p_ref_d": 1.623919,
+   "rank_this_poc": [
+    8045,
+    8045
+   ],
+   "source_id": 2828937044814121728,
+   "this": {
+    "best_period_d": 9.423202,
+    "match_class": "no match",
+    "n_kept": 91,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "this_p_ref_d": 1.623919
+  },
+  {
+   "band": "RP",
+   "identical": true,
+   "object": "ZTFDR-598204100004979",
+   "poc": {
+    "best_period_d": 0.283801,
+    "match_class": "no match",
+    "n_kept": 87,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "poc_label": "HQ-005",
+   "poc_p_ref_d": 1.623919,
+   "rank_this_poc": [
+    15528,
+    15528
+   ],
+   "source_id": 2828937044814121728,
+   "this": {
+    "best_period_d": 0.283801,
+    "match_class": "no match",
+    "n_kept": 87,
+    "periods2_log10_fap_not_interpreted": 0.0
+   },
+   "this_p_ref_d": 1.623919
+  }
+ ],
+ "unchanged": "no scientific, novelty or external-registration state is changed by this study"
+}
