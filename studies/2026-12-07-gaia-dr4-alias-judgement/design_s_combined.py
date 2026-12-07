@@ -36,13 +36,11 @@ def main() -> None:
                 kr = sum(accept(ss[x], s, c, a) for x in real if x in ss)
                 grid.append({"sig24_max": s, "corr_max": c, "astro_sig35_max": a,
                              "null_accepted": kn, "null_n": len(null), "real_accepted": kr, "real_n": len(real)})
-    accepted_null = {x: ss[x] for x in null if x in ss and accept(ss[x], 10, 0.5, 100)}
+    accepted_null = sorted(x for x in null if x in ss and accept(ss[x], 10, 0.5, 100))  # ids only: no Gaia values committed
     out = {"definition": __doc__, "grid": grid, "null_accepted_at_loosest": accepted_null}
     (HERE / "evidence/design-s-combined.json").write_text(json.dumps(out, indent=1) + "\n")
     for g in grid:
         print(g["sig24_max"], g["corr_max"], g["astro_sig35_max"], f'{g["null_accepted"]}/{g["null_n"]}', f'{g["real_accepted"]}/{g["real_n"]}')
-    for x, r in accepted_null.items():
-        print(x, {k: round(r[k], 3) for k in COLS})
 
 
 if __name__ == "__main__":
