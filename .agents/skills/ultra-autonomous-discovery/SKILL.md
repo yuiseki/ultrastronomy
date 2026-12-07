@@ -41,7 +41,7 @@ VSX accepts one submission at a time from a first-time contributor, and that slo
 6. Rank for follow-up: no prior report in the completed checks, a clear signal in both ZTF bands, low alias and blending risk (isolated in Gaia DR3), suitable for independent data (brightness and declination for ATLAS), a plausible physical class. Write the ranking in the ledger with Gaia DR3 ids.
 7. For the top of the ranking only: a validation study (`ultra-follow-up`) and, when every condition of "ATLAS forced photometry" holds, an ATLAS request through the queue. `insufficiently_checked` blocks both the request and any novelty claim.
 8. Prepare `HUMAN_QUEUE.md` items for what only a person can do: scientific review, a VSX submission, recording an acceptance. Never wait on them.
-9. Checkpoint: registry, ledger and finished studies. Under the maintainer's standing approval in their own environment, commit and push at each checkpoint (a finished patch, a finished validation, a ledger repair); a partial computation is not committed as if done. Any other participant decides themselves whether to commit or publish.
+9. Checkpoint: registry, ledger and finished studies (never `README.md`; `AGENTS.md`, "Where files go"). Under the maintainer's standing approval in their own environment, commit and push at each checkpoint (a finished patch, a finished validation, a ledger repair); a partial computation is not committed as if done. Any other participant decides themselves whether to commit or publish.
 10. Next patch, until the budget is reached. Then stop and say where the next agent resumes.
 
 Prior-reported stars leave the novelty ranking, not the records: they keep their scientific state and their studies.

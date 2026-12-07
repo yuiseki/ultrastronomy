@@ -35,6 +35,7 @@ The checkout of this repository is your working directory, always. Do not work i
 - `tmp/cache/<study>/`: the files of a study that are not committed: caches and checkpoints (`external-cache.json`, `checkpoint.json`) and run logs. Scripts get these paths from `data_paths.study_untracked_file`; a cache committed with an older record stays in that record.
 - `tmp/hats-discovery/`: logs, exit codes and workflow state of `tools/hats_discovery.py`. Never write into `.git/`.
 - `tmp/gaia-dr4-store/`: logs of `tools/gaia_dr4_store.py`.
+- `README.md` introduces the project to people; it is not a research ledger. Do not add a study's results, patch counts, candidates or progress to it: they belong in the study, the registry, `docs/history.md` (milestones) and `HUMAN_QUEUE.md`. Change `README.md` only when the project reaches a major milestone, and then replace what it says rather than append.
 - Anything else that is not tracked: scratch files, logs, intermediate outputs, raw responses that are not to be committed. Put each under its own subdirectory of `tmp/`, never directly in it.
 - Not in your home directory, not in a shared temporary directory such as `/tmp`, not in another repository.
 - Code finds data through `ultrastronomy.data_paths` (`data_dir()`, `hats_dir()`, `atlas_dir()`), never through an absolute path. A person who keeps data elsewhere sets `ULTRA_DATA_DIR`; you do not choose another place yourself.
