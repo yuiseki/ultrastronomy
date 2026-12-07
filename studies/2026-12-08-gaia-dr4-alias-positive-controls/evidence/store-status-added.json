@@ -1,0 +1,211 @@
+{
+ "complete": true,
+ "manifest_records": 522,
+ "products": {
+  "All-source/AllSourceFlags": {
+   "bytes_expected": 148285658,
+   "bytes_present": 148285658,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Cross_match/Dr3Neighbourhood": {
+   "bytes_expected": 89758735,
+   "bytes_present": 89758735,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "GaiaSource": {
+   "bytes_expected": 2235035004,
+   "bytes_present": 2235035004,
+   "files_expected": 11,
+   "files_present_verified": 11,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Photometry/EpochPhotometry": {
+   "bytes_expected": 23436714031,
+   "bytes_present": 23436714031,
+   "files_expected": 110,
+   "files_present_verified": 110,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "SpuriousSignal": {
+   "bytes_expected": 669572477,
+   "bytes_present": 669572477,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Variability/VariCepheid": {
+   "bytes_expected": 520614,
+   "bytes_present": 520614,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Variability/VariClassifierResult": {
+   "bytes_expected": 118381057,
+   "bytes_present": 118381057,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Variability/VariEclipsingBinary": {
+   "bytes_expected": 1576085,
+   "bytes_present": 1576085,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Variability/VariLongPeriodVariable": {
+   "bytes_expected": 4261669,
+   "bytes_present": 4261669,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Variability/VariRotationModulation": {
+   "bytes_expected": 20005849,
+   "bytes_present": 20005849,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Variability/VariRrlyrae": {
+   "bytes_expected": 613720,
+   "bytes_present": 613720,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Variability/VariShortTimescale": {
+   "bytes_expected": 545523,
+   "bytes_present": 545523,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  },
+  "Variability/VariSummary": {
+   "bytes_expected": 504507035,
+   "bytes_present": 504507035,
+   "files_expected": 7,
+   "files_present_verified": 7,
+   "regions_in_product": [
+    "712130",
+    "71220",
+    "71221",
+    "71230",
+    "712331",
+    "713220",
+    "713221"
+   ]
+  }
+ },
+ "regions": [
+  "712331",
+  "713220",
+  "712130",
+  "71221",
+  "713221",
+  "71220",
+  "71230"
+ ],
+ "source": "https://cdn.gea.esac.esa.int/Gaia/gdr4"
+}
