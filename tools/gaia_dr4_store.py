@@ -91,7 +91,8 @@ def cmd_fetch(a) -> None:
         log.flush()
 
     say(f"== start {gaia_dr4._now()} files={len(entries)} bytes={sum(e.bytes for e in entries)}")
-    res = gaia_dr4.fetch_all(entries, root, budget_bytes=int(a.budget_gb * 1e9), log=say)
+    res = gaia_dr4.fetch_all(entries, root, budget_bytes=int(a.budget_gb * 1e9), log=say,
+                              workers=a.workers)
     say(f"== done {gaia_dr4._now()} ok={len(res['ok'])} failed={len(res['failed'])}")
     (LOG_DIR / "last-failures.json").write_text(json.dumps(res["failed"], indent=1))
     print(json.dumps({"ok": len(res["ok"]), "failed": len(res["failed"])}))
@@ -153,6 +154,7 @@ def main() -> None:
         s.add_argument("--regions", required=True)
         if name == "fetch":
             s.add_argument("--budget-gb", type=float, required=True)
+            s.add_argument("--workers", type=int, default=4)
         if name == "status":
             s.add_argument("--out")
     s = sub.add_parser("schema")

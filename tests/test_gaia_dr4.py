@@ -247,3 +247,15 @@ def test_cone_search_returns_sources_with_their_distance(store):
     rows = gaia_dr4.cone(244.123523, 0.674412, 5.0 / 3600, store)
     assert [r["source_id"] for r in rows] == [HQ001, HQ001 + 1]
     assert rows[1]["dist_arcsec"] == pytest.approx(3.6, abs=0.01)
+
+
+def test_fetch_all_in_parallel_gets_every_file_and_one_manifest_line_each(tmp_path):
+    datas = [bytes([i]) * (100 + i) for i in range(12)]
+    entries = [_entry(d, name=f"EpochPhotometry_7221_001_{i:03d}.parquet") for i, d in enumerate(datas)]
+    srv = FakeServer({gaia_dr4.url_of(e): d for e, d in zip(entries, datas)})
+    out = gaia_dr4.fetch_all(entries, tmp_path, budget_bytes=10**6, urlopen=srv, workers=4)
+    assert len(out["ok"]) == 12 and not out["failed"]
+    lines = (tmp_path / "manifest.jsonl").read_text().splitlines()
+    assert sorted(json.loads(x)["rel"] for x in lines) == sorted(e.rel for e in entries)
+    for e, d in zip(entries, datas):
+        assert (tmp_path / e.product / e.rel).read_bytes() == d

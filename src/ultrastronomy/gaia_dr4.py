@@ -21,6 +21,7 @@ import hashlib
 import json
 import math
 import re
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -158,9 +159,12 @@ def read_manifest(root: Path) -> dict[str, dict]:
     return out
 
 
+_MANIFEST_LOCK = threading.Lock()
+
+
 def _append_manifest(root: Path, rec: dict) -> None:
     root.mkdir(parents=True, exist_ok=True)
-    with _manifest_path(root).open("a") as fh:
+    with _MANIFEST_LOCK, _manifest_path(root).open("a") as fh:
         fh.write(json.dumps(rec, sort_keys=True) + "\n")
 
 
@@ -250,6 +254,7 @@ def fetch_all(
     retries: int = 3,
     backoff_sec: float = 30.0,
     log: Callable[[str], None] = lambda s: None,
+    workers: int = 1,
 ) -> dict:
     """Fetch every entry; a failing file is retried, then reported, and the rest continue.
 
@@ -261,21 +266,27 @@ def fetch_all(
     need = sum(e.bytes for e in todo)
     if need > budget_bytes:
         raise BudgetError(f"{need} bytes to fetch, budget {budget_bytes}")
-    ok, failed = [], []
-    for i, e in enumerate(entries, 1):
+    def one(i: int, e: FileEntry) -> tuple[str, dict]:
         for attempt in range(retries + 1):
             try:
                 rec = fetch_file(e, root, urlopen=urlopen)
-                ok.append(rec)
                 log(f"[{i}/{len(entries)}] {'skip' if rec.get('skipped') else 'ok  '} {e.product}/{e.rel}")
-                break
+                return "ok", rec
             except (urllib.error.URLError, OSError, ChecksumError, TimeoutError) as exc:
                 if attempt == retries:
-                    failed.append({**asdict(e), "error": f"{type(exc).__name__}: {exc}", "at_utc": _now()})
                     log(f"[{i}/{len(entries)}] FAIL {e.product}/{e.rel}: {exc}")
-                else:
-                    time.sleep(backoff_sec * (attempt + 1))
-    return {"ok": ok, "failed": failed}
+                    return "failed", {**asdict(e), "error": f"{type(exc).__name__}: {exc}", "at_utc": _now()}
+                time.sleep(backoff_sec * (attempt + 1))
+        raise AssertionError("unreachable")
+
+    if workers <= 1:
+        results = [one(i, e) for i, e in enumerate(entries, 1)]
+    else:
+        from concurrent.futures import ThreadPoolExecutor
+
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            results = list(pool.map(lambda ie: one(*ie), enumerate(entries, 1)))
+    return {"ok": [r for k, r in results if k == "ok"], "failed": [r for k, r in results if k == "failed"]}
 
 
 # --- queries ----------------------------------------------------------------------------------
