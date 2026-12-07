@@ -167,3 +167,12 @@ def test_status_counts_rows_per_table(tmp_path):
 
 def read_rec(root, rel):
     return cs.read_manifest(root)[rel]
+
+
+def test_iter_rows_streams_chunk_by_chunk(tmp_path):
+    cs.fetch_table(SPEC, "t", tmp_path, chunk_rows=10, urlopen=FakeMirror(n=25))
+    it = cs.iter_rows("J/X/1", "t", tmp_path)
+    cols = next(it)
+    assert cols == ["recno", "ID", "Per"]
+    rows = list(it)
+    assert sorted(int(r[0]) for r in rows) == list(range(1, 26))

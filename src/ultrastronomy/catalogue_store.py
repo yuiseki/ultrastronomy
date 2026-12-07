@@ -266,3 +266,20 @@ def status(root: Path | None = None) -> dict:
         if r["route"] not in t["routes"]:
             t["routes"].append(r["route"])
     return out
+
+
+def iter_rows(cat_id: str, table: str, root: Path | None = None):
+    """Yield the column names, then every row, one chunk in memory at a time (chunk order)."""
+    root = Path(root or default_root())
+    d = cat_dir(root, cat_id) / table
+    cols: list[str] | None = None
+    for p in sorted(d.glob("part-*.tsv.gz")):
+        c, _u, rows = parse_asu_tsv(gzip.decompress(p.read_bytes()).decode("utf-8", errors="replace"))
+        if cols is None:
+            cols = c
+            yield cols
+        elif c != cols:
+            raise ExportError(f"{p}: columns differ from the first chunk")
+        yield from rows
+    if cols is None:
+        raise FileNotFoundError(f"no local chunks for {cat_id}/{table}")
