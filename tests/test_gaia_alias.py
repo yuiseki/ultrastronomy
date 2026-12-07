@@ -46,6 +46,7 @@ def test_s_rule_parameters_are_recorded():
 
 
 def test_baseline_equals_the_poc_scan_flags_on_a_dense_grid():
+    pytest.importorskip("duckdb")  # the PoC script imports it; CI runs without the studies extra
     import importlib.util
     from pathlib import Path
     p = Path(__file__).resolve().parents[1] / "studies/2026-12-07-gaia-dr4-poc/analyze.py"
