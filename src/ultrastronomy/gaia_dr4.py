@@ -358,8 +358,23 @@ def query_by_source_ids(
 
 
 def epoch_photometry(source_ids: Iterable[int], root: Path | None = None, columns: list[str] | None = None):
-    """Epoch photometry rows (one per source, list columns) from the local store."""
-    return query_by_source_ids(EPOCH, source_ids, root, columns)
+    """Epoch photometry of each source as one dict of lists, ordered by `transit_id`.
+
+    The files hold one row per transit; this gathers them. `columns` defaults to G, BP and RP
+    times, fluxes, flux errors and `g_n_obs`; `transit_id` is always included.
+    """
+    cols = columns or [
+        "g_obs_time", "g_flux", "g_flux_error", "g_n_obs",
+        "bp_obs_time", "bp_flux", "bp_flux_error", "rp_obs_time", "rp_flux", "rp_flux_error",
+    ]
+    cols = ["transit_id"] + [c for c in cols if c not in ("source_id", "transit_id")]
+    rows = query_by_source_ids(EPOCH, source_ids, root, cols)
+    out: dict[int, dict] = {}
+    for r in sorted(rows, key=lambda r: (r["source_id"], r["transit_id"])):
+        d = out.setdefault(r["source_id"], {"source_id": r["source_id"], **{c: [] for c in cols}})
+        for c in cols:
+            d[c].append(r[c])
+    return [out[s] for s in sorted(out)]
 
 
 def _cone_regions(ra: float, dec: float, radius_deg: float, regions: list[str]) -> set[str]:

@@ -209,15 +209,17 @@ def store(tmp_path):
     a = HQ001
     b = HQ001 + 1
     far = (5 << 24) << 35  # tile 5, region 5
+    # Real layout: one row per transit (schemas.json of the store study), not list columns.
     ep = tmp_path / "Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_001.parquet"
     _write(con, ep, f"""
         SELECT * FROM (VALUES
-          ({a}::BIGINT, [1.0, 2.0]::DOUBLE[], [100.0, 110.0]::DOUBLE[], [1, 1]::INT[]),
-          ({b}::BIGINT, [1.5]::DOUBLE[], [50.0]::DOUBLE[], [1]::INT[])
-        ) t(source_id, g_obs_time, g_flux, g_n_obs)""")
+          ({a}::BIGINT, 2::BIGINT, 2.0::DOUBLE, 110.0::FLOAT, 1::INT),
+          ({b}::BIGINT, 3::BIGINT, 1.5::DOUBLE, 50.0::FLOAT, 1::INT),
+          ({a}::BIGINT, 1::BIGINT, 1.0::DOUBLE, 100.0::FLOAT, 1::INT)
+        ) t(source_id, transit_id, g_obs_time, g_flux, g_n_obs)""")
     ep2 = tmp_path / "Photometry/EpochPhotometry/data/region=5/sector_001/EpochPhotometry_5_001_001.parquet"
-    _write(con, ep2, f"SELECT {far}::BIGINT AS source_id, [9.0]::DOUBLE[] AS g_obs_time, "
-                     "[1.0]::DOUBLE[] AS g_flux, [1]::INT[] AS g_n_obs")
+    _write(con, ep2, f"SELECT {far}::BIGINT AS source_id, 1::BIGINT AS transit_id, 9.0::DOUBLE AS g_obs_time, "
+                     "1.0::FLOAT AS g_flux, 1::INT AS g_n_obs")
     gs = tmp_path / "GaiaSource/data/region=7221/sector_001/GaiaSource_7221_001_001.parquet"
     _write(con, gs, f"""
         SELECT * FROM (VALUES
@@ -227,11 +229,19 @@ def store(tmp_path):
     return tmp_path
 
 
-def test_epoch_photometry_by_source_ids_reads_only_their_regions(store):
+def test_epoch_photometry_gathers_transit_rows_into_lists_ordered_by_transit(store):
     rows = gaia_dr4.epoch_photometry([HQ001, HQ001 + 1], store, columns=["g_obs_time", "g_flux"])
-    assert {r["source_id"] for r in rows} == {HQ001, HQ001 + 1}
-    one = next(r for r in rows if r["source_id"] == HQ001)
+    assert [r["source_id"] for r in rows] == [HQ001, HQ001 + 1]
+    one = rows[0]
+    assert one["transit_id"] == [1, 2]
+    assert one["g_obs_time"] == [1.0, 2.0]
     assert one["g_flux"] == [100.0, 110.0]
+    assert rows[1]["g_flux"] == [50.0]
+
+
+def test_query_by_source_ids_returns_the_rows_as_stored(store):
+    rows = gaia_dr4.query_by_source_ids(gaia_dr4.EPOCH, [HQ001], store, columns=["g_flux"])
+    assert sorted(r["g_flux"] for r in rows) == [100.0, 110.0]
 
 
 def test_epoch_photometry_for_an_id_outside_the_store_is_reported(store):

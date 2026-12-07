@@ -1,0 +1,294 @@
+{
+ "complete": true,
+ "manifest_records": 324,
+ "products": {
+  "All-source/AllSourceFlags": {
+   "bytes_expected": 426185813,
+   "bytes_present": 426185813,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Cross_match/Dr3Neighbourhood": {
+   "bytes_expected": 147340749,
+   "bytes_present": 147340749,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "GaiaSource": {
+   "bytes_expected": 3128190056,
+   "bytes_present": 3128190056,
+   "files_expected": 14,
+   "files_present_verified": 14,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Photometry/EpochPhotometry": {
+   "bytes_expected": 36568714006,
+   "bytes_present": 36568714006,
+   "files_expected": 168,
+   "files_present_verified": 168,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "SpuriousSignal": {
+   "bytes_expected": 915995544,
+   "bytes_present": 915995544,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Variability/VariCepheid": {
+   "bytes_expected": 869281,
+   "bytes_present": 869281,
+   "files_expected": 12,
+   "files_present_verified": 12,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Variability/VariClassifierResult": {
+   "bytes_expected": 158806048,
+   "bytes_present": 158806048,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Variability/VariEclipsingBinary": {
+   "bytes_expected": 1535231,
+   "bytes_present": 1535231,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Variability/VariLongPeriodVariable": {
+   "bytes_expected": 1842958,
+   "bytes_present": 1842958,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Variability/VariRotationModulation": {
+   "bytes_expected": 210158990,
+   "bytes_present": 210158990,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Variability/VariRrlyrae": {
+   "bytes_expected": 1659076,
+   "bytes_present": 1659076,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Variability/VariShortTimescale": {
+   "bytes_expected": 1679546,
+   "bytes_present": 1679546,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  },
+  "Variability/VariSummary": {
+   "bytes_expected": 685140964,
+   "bytes_present": 685140964,
+   "files_expected": 13,
+   "files_present_verified": 13,
+   "regions_in_product": [
+    "01122",
+    "131",
+    "403",
+    "411",
+    "432",
+    "623",
+    "630",
+    "7002232",
+    "71231",
+    "7221",
+    "9333",
+    "A1322",
+    "A223"
+   ]
+  }
+ },
+ "regions": [
+  "01122",
+  "131",
+  "403",
+  "411",
+  "432",
+  "623",
+  "630",
+  "7002232",
+  "71231",
+  "7221",
+  "9333",
+  "A1322",
+  "A223"
+ ],
+ "source": "https://cdn.gea.esac.esa.int/Gaia/gdr4"
+}

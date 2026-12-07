@@ -1,0 +1,5388 @@
+{
+ "GaiaSource": {
+  "example_file": "GaiaSource/data/region=01122/sector_001/GaiaSource_01122_001_001.parquet",
+  "num_rows": 651422,
+  "num_row_groups": 2,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.GaiaSourceImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "designation",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "winning_source_id_astro",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "winning_source_id_phot",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "random_index",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometry_origin",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "unreliable_astrometry",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "unreliable_g_photometry",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ref_epoch",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ra",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ra_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "dec",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "dec_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "parallax",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "parallax_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "parallax_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pm",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pmra",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pmra_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pmdec",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pmdec_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pseudocolour",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pseudocolour_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_params",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "tentative_parallax_bias",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "blended",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ra_dec_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ra_parallax_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ra_pmra_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ra_pmdec_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "dec_parallax_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "dec_pmra_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "dec_pmdec_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "parallax_pmra_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "parallax_pmdec_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pmra_pmdec_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ra_pseudocolour_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "dec_pseudocolour_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "parallax_pseudocolour_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pmra_pseudocolour_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pmdec_pseudocolour_corr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_n_obs_al",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_n_obs_ac",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_n_good_obs_al",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_gof_al",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_chi2_al",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_excess_noise",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_primary_flag",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_used_in_astrometry",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "nu_eff_used_in_astrometry",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_matched_transits",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "visibility_periods_used",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astrometric_sigma5d_max",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ipd_gof_harmonic_amplitude",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ipd_gof_harmonic_phase",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ipd_frac_multi_peak",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ipd_frac_odd_win",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ipd_frac_high_gof",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ruwe",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_photometry_origin",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_n_obs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_mean_flux",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_mean_flux_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_mean_flux_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_mean_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "colour_origin",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_bp_n_obs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_bp_mean_flux",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_bp_mean_flux_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_bp_mean_flux_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_bp_mean_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_rp_n_obs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_rp_mean_flux",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_rp_mean_flux_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_rp_mean_flux_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_rp_mean_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_proc_flag",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "radial_velocity_origin",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "radial_velocity",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "radial_velocity_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_nb_transits",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_expected_sig_to_noise",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_renormalised_gof",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_invalid_reason",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_single_outlier_probability",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_systemic_rv",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "vbroad_origin",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "vbroad",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "vbroad_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "vbroad_nb_transits",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "vbroad_invalid_reason",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "grvs_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "grvs_mag_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "grvs_mag_nb_transits",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "grvs_mag_invalid_reason",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rvs_spec_sig_to_noise",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_assumed_sb2",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fraction_double_lined",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fraction_emission_lines",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "external_apparent_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "external_apparent_grvs_origin",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_variable_flag",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_variable_score",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_variable_best_class",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "classprob_dsc_combmod_quasar",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "classprob_dsc_combmod_galaxy",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "classprob_dsc_combmod_star",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "distance_gspphot",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ap_origin",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "teff",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "logg",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mh",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "extinction_origin",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ebpminrp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "l",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "b",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ecl_lon",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "ecl_lat",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "healpix_id",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "healpix29",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "SpuriousSignal": {
+  "example_file": "SpuriousSignal/data/region=01122/sector_001/SpuriousSignal_01122_001_001.parquet",
+  "num_rows": 650132,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.SpuriousSignalImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_n_obs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_freq",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_freq_ampl",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_freq_sde",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_freq_fap",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_n_obs_common_xp",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_corr_exf",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_n_obs_excl_epsl",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_corr_ipd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_ampl24",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_ampl2",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_ampl4",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_ampl24_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_ampl2_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_ampl4_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_sig24",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_sig2",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_sig4",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_red_chi2",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_g_scanangle_f2",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_n_obs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_circ_freq",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_circ_freq_fap",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_circ_scanangle_freq_offset",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_circ_scanangle_freq_fap",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_ampl35",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_ampl3",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_ampl5",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_ampl35_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_ampl3_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_ampl5_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_sig35",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_sig3",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_sig5",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_red_chi2",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "astro_scanangle_f2",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "All-source/AllSourceFlags": {
+  "example_file": "All-source/AllSourceFlags/data/region=01122/sector_001/AllSourceFlags_01122_001_001.parquet",
+  "num_rows": 856482,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.AllSourceFlagsImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "designation",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "random_index_as",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_gaia_source",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_variable_flag",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_variable_score",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_variable_best_class",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_qso_candidates",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_galaxy_candidates",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lens_num_components",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "non_single_star",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "sea_env_flag",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_xp",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_all_source_rvs_rv",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_all_source_rvs_vbroad",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_rvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_epoch_astrometry",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_epoch_image",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_epoch_photometry",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_epoch_rv",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_epoch_xp",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_epoch_rvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_mcmc_gspphot",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_class",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_class_ir",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_xp",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_xp_supp",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_rvs",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_chem",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_emission",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_hot",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_rvs_epoch",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_ap_xp_epoch",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "has_residual_image",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Cross_match/Dr3Neighbourhood": {
+  "example_file": "Cross_match/Dr3Neighbourhood/data/region=01122/sector_001/Dr3Neighbourhood_01122_001_001.parquet",
+  "num_rows": 672862,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.directdelivery.dmimpl.Dr3NeighbourhoodImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "dr3_source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "angular_distance",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "magnitude_difference",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "proper_motion_propagation",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "probable_match",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Variability/VariClassifierResult": {
+  "example_file": "Variability/VariClassifierResult/data/region=01122/sector_001/VariClassifierResult_01122_001_001.parquet",
+  "num_rows": 66044,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.VariClassifierResultImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "classifier_name",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "classifier_best_class_name",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "classifier_best_class_prob",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "used_in_training",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_acep",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_acv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_acyg",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_agn",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_arrd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_bcep",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_be_gcas",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_blap",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_blazar",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_cep",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_cp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_cv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_dcep",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_dsct_sxphe",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_ea_eb",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_ecl",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_ell",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_ep",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_ew",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_galaxy",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_gdor",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_hb",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_l",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_lpv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_m",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_microlensing",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_n",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_other",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_rcb",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_rr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_rrab",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_rrc",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_rrd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_rs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_s",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_sdb",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_sdor",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_sn",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_solarlike",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_spb",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_sxari",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_syst",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_t2cep",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_wd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_wr",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_yso",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "prob_zzlep",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Variability/VariSummary": {
+  "example_file": "Variability/VariSummary/data/region=01122/sector_001/VariSummary_01122_001_001.parquet",
+  "num_rows": 86436,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.VariSummaryImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_selected_g_fov",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_obs_time_g_fov",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "time_duration_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_flux_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_flux_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "range_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "trimmed_range_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_flux_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "skewness_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "skewness_flux_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "kurtosis_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "kurtosis_flux_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mad_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "abbe_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "iqr_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "stetson_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_over_rms_err_mag_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "outlier_median_g_fov",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_selected_bp",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_obs_time_bp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "time_duration_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_flux_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_flux_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "range_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "trimmed_range_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_flux_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "skewness_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "skewness_flux_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "kurtosis_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "kurtosis_flux_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mad_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "abbe_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "iqr_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "stetson_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_over_rms_err_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "outlier_median_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_selected_rp",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_obs_time_rp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "time_duration_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_flux_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_flux_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "range_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "trimmed_range_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_flux_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "skewness_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "skewness_flux_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "kurtosis_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "kurtosis_flux_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mad_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "abbe_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "iqr_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "stetson_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_over_rms_err_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "outlier_median_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_selected_grvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_obs_time_grvs",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "time_duration_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "range_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "trimmed_range_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "skewness_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "kurtosis_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mad_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "abbe_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "iqr_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "stetson_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_over_rms_err_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "outlier_median_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_selected_gccd",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_obs_time_gccd",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "time_duration_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "range_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "trimmed_range_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "skewness_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "kurtosis_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mad_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "abbe_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "iqr_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "std_dev_over_rms_err_mag_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "outlier_median_gccd",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "stetson_mag_g_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "stetson_mag_g_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "stetson_mag_bp_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pearson_mag_g_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pearson_mag_g_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pearson_mag_bp_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "spearman_g_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "spearman_g_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "spearman_bp_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_classifier_result",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_classifier_feature",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_gvd_classifier_feature",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_unsupervised",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_rrlyrae",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_cepheid",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_planetary_transit",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_short_timescale",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_long_period_variable",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_eclipsing_binary",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_rotation_modulation",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_flaring_star",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_pms_oscillator",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_agn",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_yso",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_microlensing",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "in_vari_compact_companion",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Variability/VariRotationModulation": {
+  "example_file": "Variability/VariRotationModulation/data/region=01122/sector_001/VariRotationModulation_01122_001_001.parquet",
+  "num_rows": 8386,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.VariRotationModulationImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_segments",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "segments_start_time",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "DOUBLE",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_end_time",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "DOUBLE",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_colour_mag_intercept",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_colour_mag_intercept_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_colour_mag_slope",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_colour_mag_slope_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_correlation_coefficient",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_correlation_significance",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "num_outliers",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "outliers_time",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "DOUBLE",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rotation_period",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "DOUBLE",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rotation_period_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rotation_period_fap",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "best_rotation_period",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "best_rotation_period_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "best_rotation_period_fap",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_valid_segments",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_fit_amplitude",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_fit_amplitude",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_fit_amplitude",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_chi_square",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_chi_square",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_phase_coverage",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_phase_coverage",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "min_residuals_over_amplitude",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_residuals_over_amplitude",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "segments_g_unspotted",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_unspotted_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_unspotted",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_unspotted_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_unspotted",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_unspotted_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "g_unspotted",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_unspotted_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_unspotted",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_unspotted_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rp_unspotted",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rp_unspotted_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "segments_g_cos_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_cos_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_sin_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_sin_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_a0_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_a0_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_cos_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_cos_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_sin_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_sin_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_a0_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_a0_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_cos_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_cos_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_sin_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_sin_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_a0_term",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_a0_term_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_activity_index",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_activity_index_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_activity_index",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_activity_index_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_activity_index",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_activity_index_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "max_activity_index_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "max_activity_index_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "segments_bp_rp_corr_coeff",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_rp_corr_signif",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_rp_intercept",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_rp_intercept_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_rp_slope",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_rp_slope_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_model_reference_time",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "DOUBLE",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_g_chi_square",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_bp_chi_square",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "segments_rp_chi_square",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "cycle_period",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "cycle_period_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "cycle_period_fap",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_period",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_period_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_period_fap",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Variability/VariEclipsingBinary": {
+  "example_file": "Variability/VariEclipsingBinary/data/region=01122/sector_001/VariEclipsingBinary_01122_001_001.parquet",
+  "num_rows": 1250,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.VariEclipsingBinaryImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "global_ranking",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "frequency",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "frequency_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_reference_level",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_reference_level_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian1_phase",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian1_phase_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian1_sigma",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian1_sigma_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian1_depth",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian1_depth_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian2_phase",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian2_phase_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian2_sigma",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian2_sigma_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian2_depth",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_gaussian2_depth_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_cosine_half_period_amplitude",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_cosine_half_period_amplitude_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_cosine_half_period_phase",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "geom_model_cosine_half_period_phase_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_type",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_model_parameters",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reduced_chi2",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_primary_ecl_phase",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_primary_ecl_phase_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_primary_ecl_duration",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_primary_ecl_duration_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_primary_ecl_depth",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_primary_ecl_depth_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_secondary_ecl_phase",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_secondary_ecl_phase_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_secondary_ecl_duration",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_secondary_ecl_duration_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_secondary_ecl_depth",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "derived_secondary_ecl_depth_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "frequency_rv_consistency_flag",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "sample_classification",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_usable",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rp_usable",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "delta_global_ranking_bp_min_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "delta_global_ranking_rp_min_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_skewness",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_signal_to_noise",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_median",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_num_obs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "classification_score",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Variability/VariRrlyrae": {
+  "example_file": "Variability/VariRrlyrae/data/region=01122/sector_001/VariRrlyrae_01122_001_001.parquet",
+  "num_rows": 13,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.VariRrlyraeImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pf",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pf_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "p1_o",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "p1_o_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_g",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_bp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_bp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_rp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_rp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_grvs",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_rv",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_bp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_rp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "average_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "average_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_bp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_rp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "metallicity",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "metallicity_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_g",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_bp",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_rp",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_grvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_rv",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_mag_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p1_g",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p2_g",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p1_grvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p2_grvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p1_rv",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p2_rv",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_absorption",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_absorption_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lc_quality_flag_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lc_quality_flag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lc_quality_flag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lc_quality_flag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_quality_flag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi_rise",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_g",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_bp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_rp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_grvs",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_rv",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq1",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq1_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq2",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq2_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_g",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_g_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_g",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_g_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_grvs",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_grvs_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_grvs",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_grvs_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_rv",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_rv_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_rv",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_rv_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "best_classification",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mass",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mass_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "blazhko_flag",
+    "type": "BOOLEAN",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Variability/VariShortTimescale": {
+  "example_file": "Variability/VariShortTimescale/data/region=01122/sector_001/VariShortTimescale_01122_001_001.parquet",
+  "num_rows": 4142,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.VariShortTimescaleImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "amplitude_estimate",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "number_of_fov_transits",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mean_of_fov_abbe_values",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "variogram_num_points",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "variogram_char_timescales",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "variogram_values",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "DOUBLE",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "frequency",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Variability/VariCepheid": {
+  "example_file": "Variability/VariCepheid/data/region=01122/sector_001/VariCepheid_01122_001_001.parquet",
+  "num_rows": 7,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.VariCepheidImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pf",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "pf_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "p1_o",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "p1_o_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_g",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_bp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_bp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_rp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_rp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_grvs",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_rv",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "epoch_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_bp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_rp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "int_average_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "average_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "average_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_bp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_rp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "peak_to_peak_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "metallicity",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "metallicity_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_g_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_grvs_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r21_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "r31_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi21_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi31_rv_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_g",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_bp",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_rp",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_grvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_clean_epochs_rv",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_mag_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_mag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_mag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_mag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "zp_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p1_g",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p2_g",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p1_grvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p2_grvs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p1_rv",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_harmonics_for_p2_rv",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_absorption",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_absorption_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lc_quality_flag_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lc_quality_flag_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lc_quality_flag_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "lc_quality_flag_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rv_quality_flag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phi_rise",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_g",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_bp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_grvs",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "uniformity_index_rv",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_g",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_bp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_rp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_grvs",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "reference_time_rv",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq1",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq1_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq2",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq2_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_g",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_g_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_g",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_g_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_grvs",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_grvs_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_grvs",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_grvs_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_rv",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_ampl_rv_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_rv",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "fund_freq1_harmonic_phase_rv_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "p2_o",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "p2_o_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "type_best_classification",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "type2_best_sub_classification",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "mode_best_classification",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "multi_mode_best_classification",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "source_orbital_period",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "source_orbital_period_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "orbit_eccentricity",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "orbit_eccentricity_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "orbit_k",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "orbit_k_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "orbit_omega",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "orbit_omega_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "orbit_tp",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "orbit_tp_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Variability/VariLongPeriodVariable": {
+  "example_file": "Variability/VariLongPeriodVariable/data/region=01122/sector_001/VariLongPeriodVariable_01122_001_001.parquet",
+  "num_rows": 381,
+  "num_row_groups": 1,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.VariLongPeriodVariableImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "score_lpv",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_rp_spectra_valid_abbe",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "num_rp_spectra_two_valid_maxima",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_wl_rp_maximum",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_wl_rp_minimum",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_rp_flux_ratio_max_max",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_rp_flux_ratio_max_min",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "median_delta_wl_rp",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "chemical_type",
+    "type": "BYTE_ARRAY",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_reference_time",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_phot_num_frequencies",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_phot_frequency",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "DOUBLE",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_phot_frequency_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_phot_multiband_info",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "INT32",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_g_mean_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_g_mean_mag_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_g_amplitude",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_g_amplitude_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_g_phase",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_g_phase_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_g_qr5_residuals",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_rp_mean_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_rp_mean_mag_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_rp_amplitude",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rp_amplitude_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rp_phase",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rp_phase_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rp_qr5_residuals",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_bp_mean_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_bp_mean_mag_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_bp_amplitude",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_bp_amplitude_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_bp_phase",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_bp_phase_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_bp_qr5_residuals",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_rv_num_frequencies",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_rv_mean",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_rv_mean_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "model_rv_frequency",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "DOUBLE",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rv_frequency_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rv_amplitude",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rv_amplitude_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rv_phase",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rv_phase_error",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "FLOAT",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "model_rv_qr5_residuals",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   }
+  ]
+ },
+ "Photometry/EpochPhotometry": {
+  "example_file": "Photometry/EpochPhotometry/data/region=01122/sector_001/EpochPhotometry_01122_001_001.parquet",
+  "num_rows": 3750035,
+  "num_row_groups": 2,
+  "columns": [
+   {
+    "name": "gaia.cu9.archive.release.architecture.core.dmimpl.EpochPhotometryImpl",
+    "type": null,
+    "repetition": null
+   },
+   {
+    "name": "solution_id",
+    "type": "INT64",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "source_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "transit_id",
+    "type": "INT64",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_n_obs",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_obs_time",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_flux",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_flux_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_flux_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "g_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_obs_time",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_flux",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_flux_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_flux_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "bp_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rp_obs_time",
+    "type": "DOUBLE",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rp_flux",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rp_flux_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rp_flux_over_error",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "rp_mag",
+    "type": "FLOAT",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "transit_acq_flags",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "transit_proc_flags",
+    "type": "INT32",
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "phot_ccd_proc_flags",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "INT32",
+    "repetition": "REQUIRED"
+   },
+   {
+    "name": "xp_ccd_info_flags",
+    "type": null,
+    "repetition": "OPTIONAL"
+   },
+   {
+    "name": "list",
+    "type": null,
+    "repetition": "REPEATED"
+   },
+   {
+    "name": "element",
+    "type": "INT32",
+    "repetition": "REQUIRED"
+   }
+  ]
+ }
+}
