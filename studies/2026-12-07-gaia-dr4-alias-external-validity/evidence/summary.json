@@ -1,0 +1,551 @@
+{
+ "credit": "ZTF (Caltech/IPAC); ESA/Gaia/DPAC",
+ "controls": {
+  "n_pool": 645967,
+  "n_excluded_near_candidates": 182,
+  "n_screened": 200000,
+  "stop_reason": "pool or 200,000 screened exhausted",
+  "n_established": 3,
+  "n_controls": 3,
+  "established_outcomes": {
+   "control": 3
+  },
+  "stage_stops_over_all_chunks_processed": {
+   "screen": 177067,
+   "screen_not_evaluable": 21394,
+   "None": 28,
+   "halves": 208,
+   "r_period": 1303,
+   "g_no_neighbour_ge_50": 6,
+   "g_period": 19,
+   "established": 3
+  }
+ },
+ "N_controls_evaluated": 3,
+ "categories": {
+  "not_redetected": 1,
+  "redetected_on_comb": 2
+ },
+ "per_method": {
+  "B0": {
+   "redetected_off_comb_kept": 0,
+   "redetected_on_comb_accepted": 0,
+   "redetected_on_comb_rejected": 2,
+   "not_redetected": 1
+  },
+  "SA": {
+   "redetected_off_comb_kept": 0,
+   "redetected_on_comb_accepted": 1,
+   "redetected_on_comb_rejected": 1,
+   "not_redetected": 1
+  },
+  "SB": {
+   "redetected_off_comb_kept": 0,
+   "redetected_on_comb_accepted": 2,
+   "redetected_on_comb_rejected": 0,
+   "not_redetected": 1
+  }
+ },
+ "outcome_counts": {
+  "match": 2,
+  "harmonic": 0,
+  "other": 1,
+  "none": 0
+ },
+ "sa_rejection_reasons_on_comb": {
+  "phot_g_scanangle_sig24": 1
+ },
+ "E1": {
+  "k": 1,
+  "N": 2,
+  "min_N": 100,
+  "threshold_lower": 0.3,
+  "rate": 0.5,
+  "cp_lower": 0.025320565519103555,
+  "bootstrap_lower_p5": 0.0,
+  "n_clusters": 2,
+  "lower_used": 0.0,
+  "width_ratio_bootstrap_over_cp": 1.0533424532006401,
+  "evaluable": false,
+  "pass": false,
+  "reason": "N = 2 < 100: not evaluable, not met"
+ },
+ "E2": {
+  "k": 1,
+  "N": 3,
+  "min_N": 300,
+  "threshold_lower": 0.1,
+  "rate": 0.3333333333333333,
+  "cp_lower": 0.016952427508441392,
+  "bootstrap_lower_p5": 0.0,
+  "n_clusters": 3,
+  "lower_used": 0.0,
+  "width_ratio_bootstrap_over_cp": 1.0535823344466435,
+  "evaluable": false,
+  "pass": false,
+  "reason": "N = 3 < 300: not evaluable, not met"
+ },
+ "SB_reported_only": {
+  "E1_like": {
+   "k": 2,
+   "N": 2,
+   "min_N": 100,
+   "threshold_lower": 0.3,
+   "rate": 1.0,
+   "cp_lower": 0.22360679774997894,
+   "bootstrap_lower_p5": 1.0,
+   "n_clusters": 2,
+   "lower_used": 0.22360679774997894,
+   "width_ratio_bootstrap_over_cp": 0.0,
+   "evaluable": false,
+   "pass": false,
+   "reason": "N = 2 < 100: not evaluable, not met"
+  },
+  "E2_like": {
+   "k": 2,
+   "N": 3,
+   "min_N": 300,
+   "threshold_lower": 0.1,
+   "rate": 0.6666666666666666,
+   "cp_lower": 0.1353503621715837,
+   "bootstrap_lower_p5": 0.3333333333333333,
+   "n_clusters": 3,
+   "lower_used": 0.1353503621715837,
+   "width_ratio_bootstrap_over_cp": 0.6273726789734121,
+   "evaluable": false,
+   "pass": false,
+   "reason": "N = 3 < 300: not evaluable, not met"
+  }
+ },
+ "adoption": {
+  "E1_pass": false,
+  "E2_pass": false,
+  "SA_formally_adopted": false,
+  "rule": "SA adopted for independent support only if E1 and E2 both hold; not evaluable is not met"
+ },
+ "final_evaluation_reanalysis": {
+  "note": "the original result stands as recorded; this is a check of its intervals",
+  "bootstrap": "10000 resamples, seed 20261211; hosts for conditions 1-2, regions for 3-5; percentiles at 5/95 (this plan) and at 1.667/98.333 (the original alpha 0.05/3)",
+  "B0": {
+   "1_long_recovery": {
+    "rate": 0.0004,
+    "original_cp_lower": 9.606930317995754e-05,
+    "bootstrap_lower_p5": 0.0001,
+    "bootstrap_lower_alpha": 0.0,
+    "holds_bootstrap_alpha": false
+   },
+   "2_short_loss": {
+    "k": 0,
+    "original_cp_upper": 0.0008185337307927698,
+    "bootstrap_upper_p95": 0.0,
+    "bootstrap_upper_alpha": 0.0,
+    "holds_bootstrap_alpha": true
+   },
+   "3_false_positives": {
+    "gaussian": {
+     "k": 0,
+     "original_cp_upper": 0.0004093506493734189,
+     "bootstrap_upper_p95": 0.0,
+     "bootstrap_upper_alpha": 0.0,
+     "holds_bootstrap_alpha": true
+    },
+    "constant": {
+     "k": 0,
+     "original_cp_upper": 0.0004093506493734189,
+     "bootstrap_upper_p95": 0.0,
+     "bootstrap_upper_alpha": 0.0,
+     "holds_bootstrap_alpha": true
+    },
+    "possible": {
+     "k": 0,
+     "original_cp_upper": 0.0004093506493734189,
+     "bootstrap_upper_p95": 0.0,
+     "bootstrap_upper_alpha": 0.0,
+     "holds_bootstrap_alpha": true
+    }
+   },
+   "4_q_pooled": {
+    "original_n_p_ref_q_le_1e-3": 108,
+    "bootstrap_n_p_ref_q_le_1e-3": 109,
+    "holds_bootstrap_alpha": true,
+    "n_regions_in_sets": {
+     "gaussian": 13,
+     "constant": 13,
+     "possible": 13
+    }
+   },
+   "5_q_stratum_01122": {
+    "original_n_p_ref_q_le_1e-3": 102,
+    "bootstrap_n_p_ref_q_le_1e-3": 111,
+    "holds_bootstrap_alpha": true,
+    "n_regions_in_sets": {
+     "stratum_constant": 1,
+     "stratum_possible": 1
+    }
+   }
+  },
+  "SA": {
+   "1_long_recovery": {
+    "rate": 0.2844,
+    "original_cp_lower": 0.27482374477679716,
+    "bootstrap_lower_p5": 0.2756,
+    "bootstrap_lower_alpha": 0.2731,
+    "holds_bootstrap_alpha": true
+   },
+   "2_short_loss": {
+    "k": 0,
+    "original_cp_upper": 0.0008185337307927698,
+    "bootstrap_upper_p95": 0.0,
+    "bootstrap_upper_alpha": 0.0,
+    "holds_bootstrap_alpha": true
+   },
+   "3_false_positives": {
+    "gaussian": {
+     "k": 0,
+     "original_cp_upper": 0.0004093506493734189,
+     "bootstrap_upper_p95": 0.0,
+     "bootstrap_upper_alpha": 0.0,
+     "holds_bootstrap_alpha": true
+    },
+    "constant": {
+     "k": 0,
+     "original_cp_upper": 0.0004093506493734189,
+     "bootstrap_upper_p95": 0.0,
+     "bootstrap_upper_alpha": 0.0,
+     "holds_bootstrap_alpha": true
+    },
+    "possible": {
+     "k": 2,
+     "original_cp_upper": 0.0007750716247821221,
+     "bootstrap_upper_p95": 0.0004573092344149276,
+     "bootstrap_upper_alpha": 0.0005397848546442181,
+     "holds_bootstrap_alpha": true
+    }
+   },
+   "4_q_pooled": {
+    "original_n_p_ref_q_le_1e-3": 108,
+    "bootstrap_n_p_ref_q_le_1e-3": 109,
+    "holds_bootstrap_alpha": true,
+    "n_regions_in_sets": {
+     "gaussian": 13,
+     "constant": 13,
+     "possible": 13
+    }
+   },
+   "5_q_stratum_01122": {
+    "original_n_p_ref_q_le_1e-3": 102,
+    "bootstrap_n_p_ref_q_le_1e-3": 111,
+    "holds_bootstrap_alpha": true,
+    "n_regions_in_sets": {
+     "stratum_constant": 1,
+     "stratum_possible": 1
+    }
+   }
+  },
+  "SB": {
+   "1_long_recovery": {
+    "rate": 0.2992,
+    "original_cp_lower": 0.28947451663039203,
+    "bootstrap_lower_p5": 0.2904,
+    "bootstrap_lower_alpha": 0.287765,
+    "holds_bootstrap_alpha": true
+   },
+   "2_short_loss": {
+    "k": 0,
+    "original_cp_upper": 0.0008185337307927698,
+    "bootstrap_upper_p95": 0.0,
+    "bootstrap_upper_alpha": 0.0,
+    "holds_bootstrap_alpha": true
+   },
+   "3_false_positives": {
+    "gaussian": {
+     "k": 0,
+     "original_cp_upper": 0.0004093506493734189,
+     "bootstrap_upper_p95": 0.0,
+     "bootstrap_upper_alpha": 0.0,
+     "holds_bootstrap_alpha": true
+    },
+    "constant": {
+     "k": 0,
+     "original_cp_upper": 0.0004093506493734189,
+     "bootstrap_upper_p95": 0.0,
+     "bootstrap_upper_alpha": 0.0,
+     "holds_bootstrap_alpha": true
+    },
+    "possible": {
+     "k": 4,
+     "original_cp_upper": 0.001084997649176214,
+     "bootstrap_upper_p95": 0.0008553141585489833,
+     "bootstrap_upper_alpha": 0.001017290433498872,
+     "holds_bootstrap_alpha": false
+    }
+   },
+   "4_q_pooled": {
+    "original_n_p_ref_q_le_1e-3": 108,
+    "bootstrap_n_p_ref_q_le_1e-3": 109,
+    "holds_bootstrap_alpha": true,
+    "n_regions_in_sets": {
+     "gaussian": 13,
+     "constant": 13,
+     "possible": 13
+    }
+   },
+   "5_q_stratum_01122": {
+    "original_n_p_ref_q_le_1e-3": 102,
+    "bootstrap_n_p_ref_q_le_1e-3": 111,
+    "holds_bootstrap_alpha": true,
+    "n_regions_in_sets": {
+     "stratum_constant": 1,
+     "stratum_possible": 1
+    }
+   }
+  },
+  "caveats": [
+   "a bootstrap over clusters gives 0 for every P_ref and set with no event at all, so it cannot bound zero counts the way Clopper-Pearson does; the stratum sets lie in one region (01122), so their region bootstrap has a single cluster and returns the point estimate"
+  ]
+ },
+ "stratified": {
+  "phot_variable_best_class": {
+   "None": {
+    "n": 1,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 1
+   },
+   "RS": {
+    "n": 1,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 0,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 0,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 0
+   },
+   "SOLARLIKE": {
+    "n": 1,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 1
+   }
+  },
+  "phot_variable_flag": {
+   "VARIABLE": {
+    "n": 3,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 2,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 2,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 2
+   }
+  },
+  "class_tables": {
+   "none": {
+    "n": 3,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 2,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 2,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 2
+   }
+  },
+  "p_ztf_band_d": {
+   "8-15": {
+    "n": 3,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 2,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 2,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 2
+   }
+  },
+  "r_semi_amplitude_mag": {
+   "0.02-0.05": {
+    "n": 1,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 1
+   },
+   "0.05-0.1": {
+    "n": 1,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 1
+   },
+   "0.1-0.3": {
+    "n": 1,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 0,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 0,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 0
+   }
+  },
+  "median_g": {
+   "15-17": {
+    "n": 2,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 2,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 2,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 2
+   },
+   "<15": {
+    "n": 1,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 0,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 0,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 0
+   }
+  },
+  "gaia_g_points": {
+   "50-70": {
+    "n": 1,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 1
+   },
+   "70-90": {
+    "n": 1,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 0,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 0,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 0
+   },
+   ">=90": {
+    "n": 1,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 1
+   }
+  },
+  "diag_sig24": {
+   "4-7.206": {
+    "n": 1,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 1
+   },
+   "<=4": {
+    "n": 2,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 1
+   }
+  },
+  "diag_abs_corr_ipd": {
+   "<=0.3": {
+    "n": 3,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 2,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 2,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 2
+   }
+  },
+  "diag_abs_corr_exf": {
+   "<=0.3": {
+    "n": 3,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 2,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 2,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 2
+   }
+  },
+  "diag_astro_sig35": {
+   "<=3": {
+    "n": 2,
+    "not_redetected": 1,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 1,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 1,
+    "kept_by_SB": 1
+   },
+   "missing": {
+    "n": 1,
+    "not_redetected": 0,
+    "redetected_off_comb": 0,
+    "redetected_on_comb": 1,
+    "on_comb_SA_accepted": 0,
+    "on_comb_SB_accepted": 1,
+    "kept_by_B0": 0,
+    "kept_by_SA": 0,
+    "kept_by_SB": 1
+   }
+  }
+ }
+}
