@@ -1,0 +1,2990 @@
+{
+ "credit": "ESA/Gaia/DPAC; catalogue authors and VizieR",
+ "exploratory": true,
+ "search_seconds": 5832.3,
+ "methods": {
+  "P2": "periods2.best_period",
+  "G0": "periods_gaia G0",
+  "G0s": "periods_gaia Variant('G0s', spin_half_width=0.01)"
+ },
+ "null_reproduction_P2_vs_committed_validation_period_mismatches": 0,
+ "null_false_alarms": {
+  "gaussian": {
+   "P2": {
+    "N": 10000,
+    "-2": {
+     "k": 9,
+     "rate": 0.0009,
+     "k_off_comb": 9,
+     "upper_off_comb_alpha_0.05/3": 0.001784333562141399
+    },
+    "-3": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    },
+    "-4": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    },
+    "-5": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    }
+   },
+   "G0": {
+    "N": 10000,
+    "-2": {
+     "k": 10,
+     "rate": 0.001,
+     "k_off_comb": 10,
+     "upper_off_comb_alpha_0.05/3": 0.0019173738186443866
+    },
+    "-3": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    },
+    "-4": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    },
+    "-5": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    }
+   },
+   "G0s": {
+    "N": 10000,
+    "-2": {
+     "k": 10,
+     "rate": 0.001,
+     "k_off_comb": 10,
+     "upper_off_comb_alpha_0.05/3": 0.0019173738186443866
+    },
+    "-3": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    },
+    "-4": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    },
+    "-5": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    }
+   }
+  },
+  "constant": {
+   "P2": {
+    "N": 10000,
+    "-2": {
+     "k": 15,
+     "rate": 0.0015,
+     "k_off_comb": 10,
+     "upper_off_comb_alpha_0.05/3": 0.0019173738186443866
+    },
+    "-3": {
+     "k": 3,
+     "rate": 0.0003,
+     "k_off_comb": 2,
+     "upper_off_comb_alpha_0.05/3": 0.0007750716247821221
+    },
+    "-4": {
+     "k": 1,
+     "rate": 0.0001,
+     "k_off_comb": 1,
+     "upper_off_comb_alpha_0.05/3": 0.0006045412016177111
+    },
+    "-5": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    }
+   },
+   "G0": {
+    "N": 10000,
+    "-2": {
+     "k": 17,
+     "rate": 0.0017,
+     "k_off_comb": 9,
+     "upper_off_comb_alpha_0.05/3": 0.001784333562141399
+    },
+    "-3": {
+     "k": 4,
+     "rate": 0.0004,
+     "k_off_comb": 1,
+     "upper_off_comb_alpha_0.05/3": 0.0006045412016177111
+    },
+    "-4": {
+     "k": 1,
+     "rate": 0.0001,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    },
+    "-5": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    }
+   },
+   "G0s": {
+    "N": 10000,
+    "-2": {
+     "k": 17,
+     "rate": 0.0017,
+     "k_off_comb": 9,
+     "upper_off_comb_alpha_0.05/3": 0.001784333562141399
+    },
+    "-3": {
+     "k": 4,
+     "rate": 0.0004,
+     "k_off_comb": 1,
+     "upper_off_comb_alpha_0.05/3": 0.0006045412016177111
+    },
+    "-4": {
+     "k": 1,
+     "rate": 0.0001,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    },
+    "-5": {
+     "k": 0,
+     "rate": 0.0,
+     "k_off_comb": 0,
+     "upper_off_comb_alpha_0.05/3": 0.0004093506493734189
+    }
+   }
+  },
+  "possible": {
+   "P2": {
+    "N": 10000,
+    "-2": {
+     "k": 325,
+     "rate": 0.0325,
+     "k_off_comb": 100,
+     "upper_off_comb_alpha_0.05/3": 0.012340164650847859
+    },
+    "-3": {
+     "k": 160,
+     "rate": 0.016,
+     "k_off_comb": 30,
+     "upper_off_comb_alpha_0.05/3": 0.0043964795855705695
+    },
+    "-4": {
+     "k": 78,
+     "rate": 0.0078,
+     "k_off_comb": 4,
+     "upper_off_comb_alpha_0.05/3": 0.001084997649176214
+    },
+    "-5": {
+     "k": 33,
+     "rate": 0.0033,
+     "k_off_comb": 2,
+     "upper_off_comb_alpha_0.05/3": 0.0007750716247821221
+    }
+   },
+   "G0": {
+    "N": 10000,
+    "-2": {
+     "k": 364,
+     "rate": 0.0364,
+     "k_off_comb": 85,
+     "upper_off_comb_alpha_0.05/3": 0.010677689443695633
+    },
+    "-3": {
+     "k": 184,
+     "rate": 0.0184,
+     "k_off_comb": 26,
+     "upper_off_comb_alpha_0.05/3": 0.0039176625494576015
+    },
+    "-4": {
+     "k": 93,
+     "rate": 0.0093,
+     "k_off_comb": 4,
+     "upper_off_comb_alpha_0.05/3": 0.001084997649176214
+    },
+    "-5": {
+     "k": 43,
+     "rate": 0.0043,
+     "k_off_comb": 2,
+     "upper_off_comb_alpha_0.05/3": 0.0007750716247821221
+    }
+   },
+   "G0s": {
+    "N": 10000,
+    "-2": {
+     "k": 364,
+     "rate": 0.0364,
+     "k_off_comb": 85,
+     "upper_off_comb_alpha_0.05/3": 0.010677689443695633
+    },
+    "-3": {
+     "k": 184,
+     "rate": 0.0184,
+     "k_off_comb": 26,
+     "upper_off_comb_alpha_0.05/3": 0.0039176625494576015
+    },
+    "-4": {
+     "k": 93,
+     "rate": 0.0093,
+     "k_off_comb": 4,
+     "upper_off_comb_alpha_0.05/3": 0.001084997649176214
+    },
+    "-5": {
+     "k": 43,
+     "rate": 0.0043,
+     "k_off_comb": 2,
+     "upper_off_comb_alpha_0.05/3": 0.0007750716247821221
+    }
+   }
+  }
+ },
+ "q_after_B0": {
+  "P2": {
+   "-2": {
+    "n_p_ref_q_le_1e-3": 82,
+    "worst": [
+     {
+      "p_ref": 2.679229,
+      "q": 0.0016495537189547115,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 8
+      }
+     },
+     {
+      "p_ref": 5.539226,
+      "q": 0.0016495537189547115,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 8
+      }
+     },
+     {
+      "p_ref": 2.810688,
+      "q": 0.0016495537189547115,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 8
+      }
+     },
+     {
+      "p_ref": 3.188404,
+      "q": 0.0016495537189547115,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 8
+      }
+     },
+     {
+      "p_ref": 5.562323,
+      "q": 0.001373447394702749,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 6
+      }
+     }
+    ]
+   },
+   "-3": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 2.679229,
+      "q": 0.0009337145706560693,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 3
+      }
+     },
+     {
+      "p_ref": 4.507936,
+      "q": 0.0009337145706560693,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 3
+      }
+     },
+     {
+      "p_ref": 2.537382,
+      "q": 0.0009337145706560693,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 3
+      }
+     },
+     {
+      "p_ref": 3.494752,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 1,
+       "possible": 2
+      }
+     },
+     {
+      "p_ref": 5.539226,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 2
+      }
+     }
+    ]
+   },
+   "-4": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 1.723534,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 8.247597,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 6.011056,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 4.878145,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 1,
+       "possible": 0
+      }
+     },
+     {
+      "p_ref": 0.841687,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     }
+    ]
+   },
+   "-5": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 1.723534,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 8.247597,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 0.841687,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 2.063853,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 2.14036,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     }
+    ]
+   }
+  },
+  "G0": {
+   "-2": {
+    "n_p_ref_q_le_1e-3": 89,
+    "worst": [
+     {
+      "p_ref": 3.188404,
+      "q": 0.001512727899068548,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 7
+      }
+     },
+     {
+      "p_ref": 4.878145,
+      "q": 0.001373447394702749,
+      "k": {
+       "gaussian": 0,
+       "constant": 1,
+       "possible": 6
+      }
+     },
+     {
+      "p_ref": 4.507936,
+      "q": 0.001373447394702749,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 6
+      }
+     },
+     {
+      "p_ref": 2.679229,
+      "q": 0.0012311457737701134,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 5
+      }
+     },
+     {
+      "p_ref": 5.562323,
+      "q": 0.0012311457737701134,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 5
+      }
+     }
+    ]
+   },
+   "-3": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 4.507936,
+      "q": 0.0009337145706560693,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 3
+      }
+     },
+     {
+      "p_ref": 2.679229,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 2
+      }
+     },
+     {
+      "p_ref": 3.494752,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 1,
+       "possible": 2
+      }
+     },
+     {
+      "p_ref": 2.063853,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 2
+      }
+     },
+     {
+      "p_ref": 11.853269,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 2
+      }
+     }
+    ]
+   },
+   "-4": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 1.723534,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 8.247597,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 6.011056,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 0.841687,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 2.063853,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     }
+    ]
+   },
+   "-5": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 1.723534,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 8.247597,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 0.841687,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 2.063853,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 2.14036,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     }
+    ]
+   }
+  },
+  "G0s": {
+   "-2": {
+    "n_p_ref_q_le_1e-3": 89,
+    "worst": [
+     {
+      "p_ref": 3.188404,
+      "q": 0.001512727899068548,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 7
+      }
+     },
+     {
+      "p_ref": 4.878145,
+      "q": 0.001373447394702749,
+      "k": {
+       "gaussian": 0,
+       "constant": 1,
+       "possible": 6
+      }
+     },
+     {
+      "p_ref": 4.507936,
+      "q": 0.001373447394702749,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 6
+      }
+     },
+     {
+      "p_ref": 2.679229,
+      "q": 0.0012311457737701134,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 5
+      }
+     },
+     {
+      "p_ref": 5.562323,
+      "q": 0.0012311457737701134,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 5
+      }
+     }
+    ]
+   },
+   "-3": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 4.507936,
+      "q": 0.0009337145706560693,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 3
+      }
+     },
+     {
+      "p_ref": 2.679229,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 2
+      }
+     },
+     {
+      "p_ref": 3.494752,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 1,
+       "possible": 2
+      }
+     },
+     {
+      "p_ref": 2.063853,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 2
+      }
+     },
+     {
+      "p_ref": 11.853269,
+      "q": 0.0007750716247821221,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 2
+      }
+     }
+    ]
+   },
+   "-4": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 1.723534,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 8.247597,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 6.011056,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 0.841687,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 2.063853,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     }
+    ]
+   },
+   "-5": {
+    "n_p_ref_q_le_1e-3": 111,
+    "worst": [
+     {
+      "p_ref": 1.723534,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 8.247597,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 0.841687,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 2.063853,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     },
+     {
+      "p_ref": 2.14036,
+      "q": 0.0006045412016177111,
+      "k": {
+       "gaussian": 0,
+       "constant": 0,
+       "possible": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "T_M": {
+  "P2": -3.0,
+  "G0": -3.0,
+  "G0s": -3.0
+ },
+ "controls_search_stage": {
+  "P2": {
+   "-2": {
+    "all": {
+     "n": 5095,
+     "redetected": 874,
+     "match": 771
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 73,
+      "match": 2,
+      "harmonic": 71
+     },
+     "other": {
+      "n": 44,
+      "redetected": 23,
+      "match": 23,
+      "harmonic": 0
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 211,
+      "match": 202,
+      "harmonic": 9
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 567,
+      "match": 544,
+      "harmonic": 23
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 177,
+      "match": 158,
+      "harmonic": 19
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 22,
+      "match": 4,
+      "harmonic": 18
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 294,
+      "match": 271,
+      "harmonic": 23
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 200,
+      "match": 190,
+      "harmonic": 10
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 181,
+      "match": 148,
+      "harmonic": 33
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 62,
+      "match": 58,
+      "harmonic": 4
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 812,
+      "match": 713,
+      "harmonic": 99
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 203,
+      "match": 184,
+      "harmonic": 19
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 348,
+      "match": 312,
+      "harmonic": 36
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 106,
+      "match": 98,
+      "harmonic": 8
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 217,
+      "match": 177,
+      "harmonic": 40
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 172,
+      "match": 149,
+      "harmonic": 23
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 516,
+      "match": 462,
+      "harmonic": 54
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 186,
+      "match": 160,
+      "harmonic": 26
+     }
+    }
+   },
+   "-3": {
+    "all": {
+     "n": 5095,
+     "redetected": 734,
+     "match": 650
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 66,
+      "match": 2,
+      "harmonic": 64
+     },
+     "other": {
+      "n": 44,
+      "redetected": 22,
+      "match": 22,
+      "harmonic": 0
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 182,
+      "match": 175,
+      "harmonic": 7
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 464,
+      "match": 451,
+      "harmonic": 13
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 141,
+      "match": 128,
+      "harmonic": 13
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 13,
+      "match": 2,
+      "harmonic": 11
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 246,
+      "match": 225,
+      "harmonic": 21
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 174,
+      "match": 165,
+      "harmonic": 9
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 160,
+      "match": 130,
+      "harmonic": 30
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 59,
+      "match": 55,
+      "harmonic": 4
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 675,
+      "match": 595,
+      "harmonic": 80
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 161,
+      "match": 147,
+      "harmonic": 14
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 286,
+      "match": 259,
+      "harmonic": 27
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 89,
+      "match": 83,
+      "harmonic": 6
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 198,
+      "match": 161,
+      "harmonic": 37
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 127,
+      "match": 109,
+      "harmonic": 18
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 434,
+      "match": 391,
+      "harmonic": 43
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 173,
+      "match": 150,
+      "harmonic": 23
+     }
+    }
+   },
+   "-4": {
+    "all": {
+     "n": 5095,
+     "redetected": 565,
+     "match": 497
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 56,
+      "match": 1,
+      "harmonic": 55
+     },
+     "other": {
+      "n": 44,
+      "redetected": 21,
+      "match": 21,
+      "harmonic": 0
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 143,
+      "match": 138,
+      "harmonic": 5
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 345,
+      "match": 337,
+      "harmonic": 8
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 99,
+      "match": 88,
+      "harmonic": 11
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 11,
+      "match": 1,
+      "harmonic": 10
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 180,
+      "match": 166,
+      "harmonic": 14
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 143,
+      "match": 135,
+      "harmonic": 8
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 132,
+      "match": 107,
+      "harmonic": 25
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 50,
+      "match": 46,
+      "harmonic": 4
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 515,
+      "match": 451,
+      "harmonic": 64
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 120,
+      "match": 109,
+      "harmonic": 11
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 216,
+      "match": 195,
+      "harmonic": 21
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 66,
+      "match": 62,
+      "harmonic": 4
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 163,
+      "match": 131,
+      "harmonic": 32
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 88,
+      "match": 76,
+      "harmonic": 12
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 325,
+      "match": 289,
+      "harmonic": 36
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 152,
+      "match": 132,
+      "harmonic": 20
+     }
+    }
+   },
+   "-5": {
+    "all": {
+     "n": 5095,
+     "redetected": 435,
+     "match": 380
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 47,
+      "match": 1,
+      "harmonic": 46
+     },
+     "other": {
+      "n": 44,
+      "redetected": 17,
+      "match": 17,
+      "harmonic": 0
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 115,
+      "match": 111,
+      "harmonic": 4
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 256,
+      "match": 251,
+      "harmonic": 5
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 73,
+      "match": 67,
+      "harmonic": 6
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 8,
+      "match": 0,
+      "harmonic": 8
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 127,
+      "match": 115,
+      "harmonic": 12
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 118,
+      "match": 110,
+      "harmonic": 8
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 109,
+      "match": 88,
+      "harmonic": 21
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 45,
+      "match": 41,
+      "harmonic": 4
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 390,
+      "match": 339,
+      "harmonic": 51
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 99,
+      "match": 89,
+      "harmonic": 10
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 171,
+      "match": 153,
+      "harmonic": 18
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 38,
+      "match": 36,
+      "harmonic": 2
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 127,
+      "match": 102,
+      "harmonic": 25
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 57,
+      "match": 49,
+      "harmonic": 8
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 244,
+      "match": 215,
+      "harmonic": 29
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 134,
+      "match": 116,
+      "harmonic": 18
+     }
+    }
+   }
+  },
+  "G0": {
+   "-2": {
+    "all": {
+     "n": 5095,
+     "redetected": 990,
+     "match": 878
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 85,
+      "match": 2,
+      "harmonic": 83
+     },
+     "other": {
+      "n": 44,
+      "redetected": 25,
+      "match": 24,
+      "harmonic": 1
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 221,
+      "match": 212,
+      "harmonic": 9
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 659,
+      "match": 640,
+      "harmonic": 19
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 171,
+      "match": 154,
+      "harmonic": 17
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 136,
+      "match": 122,
+      "harmonic": 14
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 297,
+      "match": 268,
+      "harmonic": 29
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 205,
+      "match": 186,
+      "harmonic": 19
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 181,
+      "match": 148,
+      "harmonic": 33
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 71,
+      "match": 66,
+      "harmonic": 5
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 919,
+      "match": 812,
+      "harmonic": 107
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 243,
+      "match": 225,
+      "harmonic": 18
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 394,
+      "match": 354,
+      "harmonic": 40
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 120,
+      "match": 113,
+      "harmonic": 7
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 233,
+      "match": 186,
+      "harmonic": 47
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 189,
+      "match": 163,
+      "harmonic": 26
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 592,
+      "match": 535,
+      "harmonic": 57
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 209,
+      "match": 180,
+      "harmonic": 29
+     }
+    }
+   },
+   "-3": {
+    "all": {
+     "n": 5095,
+     "redetected": 834,
+     "match": 740
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 77,
+      "match": 2,
+      "harmonic": 75
+     },
+     "other": {
+      "n": 44,
+      "redetected": 24,
+      "match": 23,
+      "harmonic": 1
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 191,
+      "match": 184,
+      "harmonic": 7
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 542,
+      "match": 531,
+      "harmonic": 11
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 136,
+      "match": 124,
+      "harmonic": 12
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 111,
+      "match": 101,
+      "harmonic": 10
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 249,
+      "match": 223,
+      "harmonic": 26
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 178,
+      "match": 162,
+      "harmonic": 16
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 160,
+      "match": 130,
+      "harmonic": 30
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 68,
+      "match": 63,
+      "harmonic": 5
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 766,
+      "match": 677,
+      "harmonic": 89
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 197,
+      "match": 183,
+      "harmonic": 14
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 325,
+      "match": 293,
+      "harmonic": 32
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 99,
+      "match": 94,
+      "harmonic": 5
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 213,
+      "match": 170,
+      "harmonic": 43
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 141,
+      "match": 120,
+      "harmonic": 21
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 499,
+      "match": 452,
+      "harmonic": 47
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 194,
+      "match": 168,
+      "harmonic": 26
+     }
+    }
+   },
+   "-4": {
+    "all": {
+     "n": 5095,
+     "redetected": 638,
+     "match": 563
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 65,
+      "match": 1,
+      "harmonic": 64
+     },
+     "other": {
+      "n": 44,
+      "redetected": 22,
+      "match": 22,
+      "harmonic": 0
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 153,
+      "match": 148,
+      "harmonic": 5
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 398,
+      "match": 392,
+      "harmonic": 6
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 98,
+      "match": 88,
+      "harmonic": 10
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 81,
+      "match": 71,
+      "harmonic": 10
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 181,
+      "match": 165,
+      "harmonic": 16
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 146,
+      "match": 132,
+      "harmonic": 14
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 132,
+      "match": 107,
+      "harmonic": 25
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 57,
+      "match": 53,
+      "harmonic": 4
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 581,
+      "match": 510,
+      "harmonic": 71
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 144,
+      "match": 133,
+      "harmonic": 11
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 245,
+      "match": 221,
+      "harmonic": 24
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 74,
+      "match": 71,
+      "harmonic": 3
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 175,
+      "match": 138,
+      "harmonic": 37
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 98,
+      "match": 85,
+      "harmonic": 13
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 369,
+      "match": 329,
+      "harmonic": 40
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 171,
+      "match": 149,
+      "harmonic": 22
+     }
+    }
+   },
+   "-5": {
+    "all": {
+     "n": 5095,
+     "redetected": 486,
+     "match": 424
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 55,
+      "match": 1,
+      "harmonic": 54
+     },
+     "other": {
+      "n": 44,
+      "redetected": 19,
+      "match": 19,
+      "harmonic": 0
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 120,
+      "match": 116,
+      "harmonic": 4
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 292,
+      "match": 288,
+      "harmonic": 4
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 73,
+      "match": 67,
+      "harmonic": 6
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 54,
+      "match": 46,
+      "harmonic": 8
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 130,
+      "match": 116,
+      "harmonic": 14
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 120,
+      "match": 107,
+      "harmonic": 13
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 109,
+      "match": 88,
+      "harmonic": 21
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 53,
+      "match": 49,
+      "harmonic": 4
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 433,
+      "match": 375,
+      "harmonic": 58
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 114,
+      "match": 104,
+      "harmonic": 10
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 193,
+      "match": 172,
+      "harmonic": 21
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 43,
+      "match": 41,
+      "harmonic": 2
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 136,
+      "match": 107,
+      "harmonic": 29
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 62,
+      "match": 53,
+      "harmonic": 9
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 273,
+      "match": 239,
+      "harmonic": 34
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 151,
+      "match": 132,
+      "harmonic": 19
+     }
+    }
+   }
+  },
+  "G0s": {
+   "-2": {
+    "all": {
+     "n": 5095,
+     "redetected": 990,
+     "match": 878
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 85,
+      "match": 2,
+      "harmonic": 83
+     },
+     "other": {
+      "n": 44,
+      "redetected": 25,
+      "match": 24,
+      "harmonic": 1
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 221,
+      "match": 212,
+      "harmonic": 9
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 659,
+      "match": 640,
+      "harmonic": 19
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 171,
+      "match": 154,
+      "harmonic": 17
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 136,
+      "match": 122,
+      "harmonic": 14
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 297,
+      "match": 268,
+      "harmonic": 29
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 205,
+      "match": 186,
+      "harmonic": 19
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 181,
+      "match": 148,
+      "harmonic": 33
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 71,
+      "match": 66,
+      "harmonic": 5
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 919,
+      "match": 812,
+      "harmonic": 107
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 243,
+      "match": 225,
+      "harmonic": 18
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 394,
+      "match": 354,
+      "harmonic": 40
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 120,
+      "match": 113,
+      "harmonic": 7
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 233,
+      "match": 186,
+      "harmonic": 47
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 189,
+      "match": 163,
+      "harmonic": 26
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 592,
+      "match": 535,
+      "harmonic": 57
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 209,
+      "match": 180,
+      "harmonic": 29
+     }
+    }
+   },
+   "-3": {
+    "all": {
+     "n": 5095,
+     "redetected": 834,
+     "match": 740
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 77,
+      "match": 2,
+      "harmonic": 75
+     },
+     "other": {
+      "n": 44,
+      "redetected": 24,
+      "match": 23,
+      "harmonic": 1
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 191,
+      "match": 184,
+      "harmonic": 7
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 542,
+      "match": 531,
+      "harmonic": 11
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 136,
+      "match": 124,
+      "harmonic": 12
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 111,
+      "match": 101,
+      "harmonic": 10
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 249,
+      "match": 223,
+      "harmonic": 26
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 178,
+      "match": 162,
+      "harmonic": 16
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 160,
+      "match": 130,
+      "harmonic": 30
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 68,
+      "match": 63,
+      "harmonic": 5
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 766,
+      "match": 677,
+      "harmonic": 89
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 197,
+      "match": 183,
+      "harmonic": 14
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 325,
+      "match": 293,
+      "harmonic": 32
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 99,
+      "match": 94,
+      "harmonic": 5
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 213,
+      "match": 170,
+      "harmonic": 43
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 141,
+      "match": 120,
+      "harmonic": 21
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 499,
+      "match": 452,
+      "harmonic": 47
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 194,
+      "match": 168,
+      "harmonic": 26
+     }
+    }
+   },
+   "-4": {
+    "all": {
+     "n": 5095,
+     "redetected": 638,
+     "match": 563
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 65,
+      "match": 1,
+      "harmonic": 64
+     },
+     "other": {
+      "n": 44,
+      "redetected": 22,
+      "match": 22,
+      "harmonic": 0
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 153,
+      "match": 148,
+      "harmonic": 5
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 398,
+      "match": 392,
+      "harmonic": 6
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 98,
+      "match": 88,
+      "harmonic": 10
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 81,
+      "match": 71,
+      "harmonic": 10
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 181,
+      "match": 165,
+      "harmonic": 16
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 146,
+      "match": 132,
+      "harmonic": 14
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 132,
+      "match": 107,
+      "harmonic": 25
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 57,
+      "match": 53,
+      "harmonic": 4
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 581,
+      "match": 510,
+      "harmonic": 71
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 144,
+      "match": 133,
+      "harmonic": 11
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 245,
+      "match": 221,
+      "harmonic": 24
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 74,
+      "match": 71,
+      "harmonic": 3
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 175,
+      "match": 138,
+      "harmonic": 37
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 98,
+      "match": 85,
+      "harmonic": 13
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 369,
+      "match": 329,
+      "harmonic": 40
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 171,
+      "match": 149,
+      "harmonic": 22
+     }
+    }
+   },
+   "-5": {
+    "all": {
+     "n": 5095,
+     "redetected": 486,
+     "match": 424
+    },
+    "type": {
+     "eclipsing": {
+      "n": 135,
+      "redetected": 55,
+      "match": 1,
+      "harmonic": 54
+     },
+     "other": {
+      "n": 44,
+      "redetected": 19,
+      "match": 19,
+      "harmonic": 0
+     },
+     "rotation": {
+      "n": 657,
+      "redetected": 120,
+      "match": 116,
+      "harmonic": 4
+     },
+     "semiregular_long": {
+      "n": 4259,
+      "redetected": 292,
+      "match": 288,
+      "harmonic": 4
+     }
+    },
+    "p_ref_band": {
+     "15-25.7": {
+      "n": 605,
+      "redetected": 73,
+      "match": 67,
+      "harmonic": 6
+     },
+     "25.7-34.6": {
+      "n": 537,
+      "redetected": 54,
+      "match": 46,
+      "harmonic": 8
+     },
+     "34.6-60": {
+      "n": 1926,
+      "redetected": 130,
+      "match": 116,
+      "harmonic": 14
+     },
+     "60-100": {
+      "n": 1608,
+      "redetected": 120,
+      "match": 107,
+      "harmonic": 13
+     },
+     "8-15": {
+      "n": 419,
+      "redetected": 109,
+      "match": 88,
+      "harmonic": 21
+     }
+    },
+    "tier": {
+     "A": {
+      "n": 124,
+      "redetected": 53,
+      "match": 49,
+      "harmonic": 4
+     },
+     "B": {
+      "n": 4971,
+      "redetected": 433,
+      "match": 375,
+      "harmonic": 58
+     }
+    },
+    "median_g": {
+     "13-15": {
+      "n": 1671,
+      "redetected": 114,
+      "match": 104,
+      "harmonic": 10
+     },
+     "15-17": {
+      "n": 2161,
+      "redetected": 193,
+      "match": 172,
+      "harmonic": 21
+     },
+     "<13": {
+      "n": 697,
+      "redetected": 43,
+      "match": 41,
+      "harmonic": 2
+     },
+     ">=17": {
+      "n": 566,
+      "redetected": 136,
+      "match": 107,
+      "harmonic": 29
+     }
+    },
+    "g_epochs": {
+     "50-70": {
+      "n": 1162,
+      "redetected": 62,
+      "match": 53,
+      "harmonic": 9
+     },
+     "70-90": {
+      "n": 3065,
+      "redetected": 273,
+      "match": 239,
+      "harmonic": 34
+     },
+     ">=90": {
+      "n": 868,
+      "redetected": 151,
+      "match": 132,
+      "harmonic": 19
+     }
+    }
+   }
+  }
+ },
+ "paired_vs_P2_at_-3": {
+  "G0": {
+   "-2": {
+    "b": 267,
+    "c": 11,
+    "gain_pp": 5.024533856722277,
+    "rotation_b": 40,
+    "rotation_c": 1,
+    "by_p_ref_band_b_c": {
+     "15-25.7": [
+      35,
+      5
+     ],
+     "25.7-34.6": [
+      123,
+      0
+     ],
+     "34.6-60": [
+      54,
+      3
+     ],
+     "60-100": [
+      34,
+      3
+     ],
+     "8-15": [
+      21,
+      0
+     ]
+    }
+   },
+   "-3": {
+    "b": 111,
+    "c": 11,
+    "gain_pp": 1.9627085377821394,
+    "rotation_b": 10,
+    "rotation_c": 1,
+    "by_p_ref_band_b_c": {
+     "15-25.7": [
+      0,
+      5
+     ],
+     "25.7-34.6": [
+      98,
+      0
+     ],
+     "34.6-60": [
+      6,
+      3
+     ],
+     "60-100": [
+      7,
+      3
+     ],
+     "8-15": [
+      0,
+      0
+     ]
+    }
+   },
+   "-4": {
+    "b": 77,
+    "c": 173,
+    "gain_pp": -1.8842001962708539,
+    "rotation_b": 8,
+    "rotation_c": 37,
+    "by_p_ref_band_b_c": {
+     "15-25.7": [
+      0,
+      43
+     ],
+     "25.7-34.6": [
+      68,
+      0
+     ],
+     "34.6-60": [
+      3,
+      68
+     ],
+     "60-100": [
+      6,
+      34
+     ],
+     "8-15": [
+      0,
+      28
+     ]
+    }
+   },
+   "-5": {
+    "b": 53,
+    "c": 301,
+    "gain_pp": -4.867517173699706,
+    "rotation_b": 4,
+    "rotation_c": 66,
+    "by_p_ref_band_b_c": {
+     "15-25.7": [
+      0,
+      68
+     ],
+     "25.7-34.6": [
+      45,
+      4
+     ],
+     "34.6-60": [
+      3,
+      119
+     ],
+     "60-100": [
+      5,
+      59
+     ],
+     "8-15": [
+      0,
+      51
+     ]
+    }
+   }
+  },
+  "G0s": {
+   "-2": {
+    "b": 267,
+    "c": 11,
+    "gain_pp": 5.024533856722277,
+    "rotation_b": 40,
+    "rotation_c": 1,
+    "by_p_ref_band_b_c": {
+     "15-25.7": [
+      35,
+      5
+     ],
+     "25.7-34.6": [
+      123,
+      0
+     ],
+     "34.6-60": [
+      54,
+      3
+     ],
+     "60-100": [
+      34,
+      3
+     ],
+     "8-15": [
+      21,
+      0
+     ]
+    }
+   },
+   "-3": {
+    "b": 111,
+    "c": 11,
+    "gain_pp": 1.9627085377821394,
+    "rotation_b": 10,
+    "rotation_c": 1,
+    "by_p_ref_band_b_c": {
+     "15-25.7": [
+      0,
+      5
+     ],
+     "25.7-34.6": [
+      98,
+      0
+     ],
+     "34.6-60": [
+      6,
+      3
+     ],
+     "60-100": [
+      7,
+      3
+     ],
+     "8-15": [
+      0,
+      0
+     ]
+    }
+   },
+   "-4": {
+    "b": 77,
+    "c": 173,
+    "gain_pp": -1.8842001962708539,
+    "rotation_b": 8,
+    "rotation_c": 37,
+    "by_p_ref_band_b_c": {
+     "15-25.7": [
+      0,
+      43
+     ],
+     "25.7-34.6": [
+      68,
+      0
+     ],
+     "34.6-60": [
+      3,
+      68
+     ],
+     "60-100": [
+      6,
+      34
+     ],
+     "8-15": [
+      0,
+      28
+     ]
+    }
+   },
+   "-5": {
+    "b": 53,
+    "c": 301,
+    "gain_pp": -4.867517173699706,
+    "rotation_b": 4,
+    "rotation_c": 66,
+    "by_p_ref_band_b_c": {
+     "15-25.7": [
+      0,
+      68
+     ],
+     "25.7-34.6": [
+      45,
+      4
+     ],
+     "34.6-60": [
+      3,
+      119
+     ],
+     "60-100": [
+      5,
+      59
+     ],
+     "8-15": [
+      0,
+      51
+     ]
+    }
+   }
+  }
+ },
+ "controls_alias_stage": {
+  "P2": {
+   "-2": {
+    "redetected": 874,
+    "off_comb_kept_by_B0": 33,
+    "on_comb": 841,
+    "on_comb_SA_accepts": 376,
+    "kept_after_SA": 409
+   },
+   "-3": {
+    "redetected": 734,
+    "off_comb_kept_by_B0": 30,
+    "on_comb": 704,
+    "on_comb_SA_accepts": 302,
+    "kept_after_SA": 332
+   },
+   "-4": {
+    "redetected": 565,
+    "off_comb_kept_by_B0": 26,
+    "on_comb": 539,
+    "on_comb_SA_accepts": 218,
+    "kept_after_SA": 244
+   },
+   "-5": {
+    "redetected": 435,
+    "off_comb_kept_by_B0": 22,
+    "on_comb": 413,
+    "on_comb_SA_accepts": 164,
+    "kept_after_SA": 186
+   }
+  },
+  "G0": {
+   "-2": {
+    "redetected": 990,
+    "off_comb_kept_by_B0": 33,
+    "on_comb": 957,
+    "on_comb_SA_accepts": 429,
+    "kept_after_SA": 462
+   },
+   "-3": {
+    "redetected": 834,
+    "off_comb_kept_by_B0": 30,
+    "on_comb": 804,
+    "on_comb_SA_accepts": 348,
+    "kept_after_SA": 378
+   },
+   "-4": {
+    "redetected": 638,
+    "off_comb_kept_by_B0": 26,
+    "on_comb": 612,
+    "on_comb_SA_accepts": 250,
+    "kept_after_SA": 276
+   },
+   "-5": {
+    "redetected": 486,
+    "off_comb_kept_by_B0": 22,
+    "on_comb": 464,
+    "on_comb_SA_accepts": 186,
+    "kept_after_SA": 208
+   }
+  },
+  "G0s": {
+   "-2": {
+    "redetected": 990,
+    "off_comb_kept_by_B0": 33,
+    "on_comb": 957,
+    "on_comb_SA_accepts": 429,
+    "kept_after_SA": 462
+   },
+   "-3": {
+    "redetected": 834,
+    "off_comb_kept_by_B0": 30,
+    "on_comb": 804,
+    "on_comb_SA_accepts": 348,
+    "kept_after_SA": 378
+   },
+   "-4": {
+    "redetected": 638,
+    "off_comb_kept_by_B0": 26,
+    "on_comb": 612,
+    "on_comb_SA_accepts": 250,
+    "kept_after_SA": 276
+   },
+   "-5": {
+    "redetected": 486,
+    "off_comb_kept_by_B0": 22,
+    "on_comb": 464,
+    "on_comb_SA_accepts": 186,
+    "kept_after_SA": 208
+   }
+  }
+ },
+ "failure_analysis_not_redetected_by_any_method_at_-3": {
+  "n": 4250,
+  "of": 5095,
+  "where_G0_best_period_lands": {
+   "other": 2298,
+   "comb_and_f_ref_pm_comb": 1234,
+   "match_or_harmonic_but_fap_above_-3": 234,
+   "precession_comb": 146,
+   "f_ref_pm_comb": 127,
+   "yearly_alias_of_f_ref": 109,
+   "yearly_alias_of_f_ref/2 f_ref": 68,
+   "yearly_alias_of_2f_ref f_ref": 32,
+   "spin_4_8": 2
+  },
+  "by_type": {
+   "semiregular_long": {
+    "precession_comb": 142,
+    "other": 2052,
+    "f_ref_pm_comb": 81,
+    "yearly_alias_of_2f_ref f_ref": 27,
+    "comb_and_f_ref_pm_comb": 1101,
+    "yearly_alias_of_f_ref/2 f_ref": 53,
+    "match_or_harmonic_but_fap_above_-3": 169,
+    "yearly_alias_of_f_ref": 81,
+    "spin_4_8": 2
+   },
+   "rotation": {
+    "yearly_alias_of_f_ref": 25,
+    "other": 206,
+    "match_or_harmonic_but_fap_above_-3": 53,
+    "comb_and_f_ref_pm_comb": 118,
+    "f_ref_pm_comb": 44,
+    "yearly_alias_of_f_ref/2 f_ref": 13,
+    "yearly_alias_of_2f_ref f_ref": 5,
+    "precession_comb": 1
+   },
+   "eclipsing": {
+    "other": 29,
+    "yearly_alias_of_f_ref/2 f_ref": 2,
+    "yearly_alias_of_f_ref": 3,
+    "f_ref_pm_comb": 2,
+    "match_or_harmonic_but_fap_above_-3": 11,
+    "comb_and_f_ref_pm_comb": 8,
+    "precession_comb": 3
+   },
+   "other": {
+    "comb_and_f_ref_pm_comb": 7,
+    "other": 11,
+    "match_or_harmonic_but_fap_above_-3": 1
+   }
+  },
+  "rank_of_catalogue_period_peak_in_G0_periodogram": {
+   ">20": 2751,
+   "6-20": 653,
+   "3-5": 345,
+   "1": 235,
+   "2": 217,
+   "no_peak_near_ref": 49
+  },
+  "robust_scatter_bins_failures": {
+   "0.05-0.1": 1424,
+   "0.02-0.05": 1856,
+   "0.01-0.02": 377,
+   "0.005-0.01": 123,
+   "<0.005": 54,
+   ">=0.1": 416
+  },
+  "robust_scatter_bins_redetected": {
+   "0.02-0.05": 358,
+   ">=0.1": 113,
+   "0.05-0.1": 295,
+   "0.01-0.02": 58,
+   "0.005-0.01": 19,
+   "<0.005": 2
+  },
+  "note": "places checked in order: yearly aliases (f_ref, 2f_ref, f_ref/2 +- 1 or 2/365.25), spin aliases (4k +- f_ref), spin 4/8, comb (with or without f_ref +- comb), f_ref +- comb, f < 0.02; tolerance max(2 % of f_ref, 2 grid steps)"
+ },
+ "spectral_window_median_over_controls": {
+  "spin_4": 0.05785003210079912,
+  "spin_8": 0.004486159491099493,
+  "year": 0.020443244976428833,
+  "day_1": 0.01240907325212145,
+  "moon": 0.03658363477003748,
+  "precession_63d": 0.016227764213400275,
+  "precession_2x": 0.03019226973872035,
+  "fov_13.5": 0.009235931835685465,
+  "comb_median": 0.02096175777057338,
+  "comb_max": 0.28924522572378897,
+  "random_median": 0.00632736333751544
+ },
+ "spectral_window_note": "W(f) = |sum exp(2 pi i f t)|^2 / n^2 on each control's G times; random_median: median over 200 random f in 0.01-10",
+ "injections": {
+  "recovery_by_band": {
+   "P2@-3": {
+    "0.1-0.3": {
+     "n": 1633,
+     "recovered": 879,
+     "recovered_off_comb": 879,
+     "harmonic": 5
+    },
+    "0.3-1": {
+     "n": 1808,
+     "recovered": 1005,
+     "recovered_off_comb": 1005,
+     "harmonic": 0
+    },
+    "1-3": {
+     "n": 1573,
+     "recovered": 877,
+     "recovered_off_comb": 877,
+     "harmonic": 0
+    },
+    "3-8": {
+     "n": 1345,
+     "recovered": 734,
+     "recovered_off_comb": 734,
+     "harmonic": 0
+    },
+    "8-20": {
+     "n": 1310,
+     "recovered": 723,
+     "recovered_off_comb": 3,
+     "harmonic": 0
+    },
+    "20-50": {
+     "n": 1332,
+     "recovered": 499,
+     "recovered_off_comb": 0,
+     "harmonic": 1
+    },
+    "50-100": {
+     "n": 999,
+     "recovered": 542,
+     "recovered_off_comb": 0,
+     "harmonic": 1
+    }
+   },
+   "G0@-3": {
+    "0.1-0.3": {
+     "n": 1633,
+     "recovered": 909,
+     "recovered_off_comb": 909,
+     "harmonic": 1
+    },
+    "0.3-1": {
+     "n": 1808,
+     "recovered": 1038,
+     "recovered_off_comb": 1038,
+     "harmonic": 0
+    },
+    "1-3": {
+     "n": 1573,
+     "recovered": 897,
+     "recovered_off_comb": 897,
+     "harmonic": 0
+    },
+    "3-8": {
+     "n": 1345,
+     "recovered": 734,
+     "recovered_off_comb": 734,
+     "harmonic": 0
+    },
+    "8-20": {
+     "n": 1310,
+     "recovered": 723,
+     "recovered_off_comb": 3,
+     "harmonic": 0
+    },
+    "20-50": {
+     "n": 1332,
+     "recovered": 714,
+     "recovered_off_comb": 0,
+     "harmonic": 0
+    },
+    "50-100": {
+     "n": 999,
+     "recovered": 545,
+     "recovered_off_comb": 0,
+     "harmonic": 1
+    }
+   },
+   "G0s@-3": {
+    "0.1-0.3": {
+     "n": 1633,
+     "recovered": 901,
+     "recovered_off_comb": 901,
+     "harmonic": 3
+    },
+    "0.3-1": {
+     "n": 1808,
+     "recovered": 1038,
+     "recovered_off_comb": 1038,
+     "harmonic": 0
+    },
+    "1-3": {
+     "n": 1573,
+     "recovered": 897,
+     "recovered_off_comb": 897,
+     "harmonic": 0
+    },
+    "3-8": {
+     "n": 1345,
+     "recovered": 734,
+     "recovered_off_comb": 734,
+     "harmonic": 0
+    },
+    "8-20": {
+     "n": 1310,
+     "recovered": 723,
+     "recovered_off_comb": 3,
+     "harmonic": 0
+    },
+    "20-50": {
+     "n": 1332,
+     "recovered": 714,
+     "recovered_off_comb": 0,
+     "harmonic": 0
+    },
+    "50-100": {
+     "n": 999,
+     "recovered": 545,
+     "recovered_off_comb": 0,
+     "harmonic": 1
+    }
+   }
+  },
+  "short_loss_vs_P2_at_-3": {
+   "G0": {
+    "T": -3.0,
+    "c": 0,
+    "n_short": 6359
+   },
+   "G0s": {
+    "T": -3.0,
+    "c": 0,
+    "n_short": 6359
+   }
+  }
+ },
+ "stopping_rule_1": {
+  "per_method": {
+   "G0": {
+    "T_M": -3.0,
+    "gain_pp": 1.9627085377821394,
+    "gain_ge_2pp": false,
+    "false_alarm_after_B0_not_above_P2_at_-3": {
+     "gaussian": true,
+     "constant": true,
+     "possible": true
+    },
+    "false_alarm_raw_not_above_P2_at_-3": {
+     "gaussian": true,
+     "constant": false,
+     "possible": false
+    },
+    "met": false
+   },
+   "G0s": {
+    "T_M": -3.0,
+    "gain_pp": 1.9627085377821394,
+    "gain_ge_2pp": false,
+    "false_alarm_after_B0_not_above_P2_at_-3": {
+     "gaussian": true,
+     "constant": true,
+     "possible": true
+    },
+    "false_alarm_raw_not_above_P2_at_-3": {
+     "gaussian": true,
+     "constant": false,
+     "possible": false
+    },
+    "met": false
+   }
+  },
+  "met_by_any": false,
+  "reading": "gain = (b - c)/N paired against P2 at -3 on the 5,095 controls; false alarms compared per design null set after B0 (as in adoption condition 3), raw counts also shown"
+ }
+}
