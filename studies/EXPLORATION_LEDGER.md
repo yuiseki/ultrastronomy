@@ -7,6 +7,8 @@
 - **Cumulative Bonferroni threshold**: `log10_fap < -10.0`
 - **Unique surviving candidate IDs (all)**: `111`
 - **High-novelty candidates (no prior report in searched catalogues)**: `11`
+  - **of which reassessed since with a prior report**: `11` (`novelty_reassessments`)
+  - **still without a prior report**: `0`
 - **Prior-reported candidates (scientific state preserved, deprioritized for first VSX slot)**: `9`
 
 | Patch ID | Partition | Center (RA, Dec) | Radius | Algorithm | Filter | Searched | Patch Thr. | Cum. N | Flagged | Novelty | Prior-Rep. | Status |

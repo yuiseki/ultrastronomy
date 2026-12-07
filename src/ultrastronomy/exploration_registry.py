@@ -187,6 +187,35 @@ class ExplorationRegistry:
         self.data["prior_reported_ids"] = sorted(prior_ids)
         self.data["updated_at"] = utc_now()
 
+    NOVELTY_STATUSES = (
+        "not_found_in_searched_catalogues",
+        "prior_automated_classification",
+        "prior_period_or_paper",
+        "insufficiently_checked",
+    )
+
+    def reassess_novelty(self, object_id: str, status: str, evidence: str, at: str | None = None) -> None:
+        """Record a novelty check made after the patch, beside the patch records.
+
+        Patch records keep what was known when the patch was explored; a later check (a new
+        catalogue such as Gaia DR4) goes in `novelty_reassessments` and never edits them.
+        """
+        if status not in self.NOVELTY_STATUSES:
+            raise ValueError(f"unknown novelty status {status!r}")
+        if object_id not in set(self.data.get("known_candidate_ids", [])):
+            raise ValueError(f"{object_id} is not a known candidate id")
+        self.data.setdefault("novelty_reassessments", {})[object_id] = {
+            "status": status, "evidence": evidence, "at": at or utc_now(),
+        }
+
+    def novelty_candidates_still_open(self) -> list[str]:
+        """Novelty candidates of the patches with no later reassessment finding a prior report."""
+        re = self.data.get("novelty_reassessments", {})
+        return [
+            c for c in self.data.get("novelty_candidate_ids", [])
+            if re.get(c, {}).get("status") not in ("prior_automated_classification", "prior_period_or_paper")
+        ]
+
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(
@@ -205,6 +234,8 @@ class ExplorationRegistry:
             f"- **Cumulative Bonferroni threshold**: `log10_fap < {self.data['cumulative_log10_fap_threshold']:.1f}`",
             f"- **Unique surviving candidate IDs (all)**: `{len(self.data.get('known_candidate_ids', []))}`",
             f"- **High-novelty candidates (no prior report in searched catalogues)**: `{len(self.data.get('novelty_candidate_ids', []))}`",
+            f"  - **of which reassessed since with a prior report**: `{len(self.data.get('novelty_candidate_ids', [])) - len(self.novelty_candidates_still_open())}` (`novelty_reassessments`)",
+            f"  - **still without a prior report**: `{len(self.novelty_candidates_still_open())}`",
             f"- **Prior-reported candidates (scientific state preserved, deprioritized for first VSX slot)**: `{len(self.data.get('prior_reported_ids', []))}`",
             "",
             "| Patch ID | Partition | Center (RA, Dec) | Radius | Algorithm | Filter | Searched | Patch Thr. | Cum. N | Flagged | Novelty | Prior-Rep. | Status |",

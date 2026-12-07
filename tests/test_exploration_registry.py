@@ -199,3 +199,39 @@ def test_registry_threshold_for_next_patch_and_recorded_patches(tmp_path: Path) 
     before = reg.alpha_spending_threshold("p1", 346)
     reg.add_or_update_patch(_patch("p3", 30.0, 10_000))
     assert reg.alpha_spending_threshold("p1", 346) == before
+
+
+def test_novelty_reassessment_is_kept_apart_from_patch_records(tmp_path: Path) -> None:
+    """A later novelty check is recorded beside the patches, never by editing a patch record."""
+    reg = ExplorationRegistry(tmp_path / "r.json")
+    p = _patch("p-1", 10.0, 100)
+    p.surviving_ids = ["A", "B"]
+    p.novelty_candidate_ids = ["A", "B"]
+    reg.add_or_update_patch(p)
+    reg.reassess_novelty("A", "prior_period_or_paper", "studies/x/", at="2026-12-07T00:00:00Z")
+    reg.save()
+
+    reg2 = ExplorationRegistry(tmp_path / "r.json")
+    assert reg2.patches[0]["novelty_candidate_ids"] == ["A", "B"]
+    assert reg2.data["novelty_reassessments"]["A"] == {
+        "status": "prior_period_or_paper", "evidence": "studies/x/", "at": "2026-12-07T00:00:00Z"
+    }
+    assert reg2.novelty_candidates_still_open() == ["B"]
+    # Survives a later patch update.
+    reg2.add_or_update_patch(_patch("p-2", 50.0, 10))
+    assert reg2.novelty_candidates_still_open() == ["B"]
+    md = reg2.render_ledger_markdown()
+    assert "High-novelty candidates (no prior report in searched catalogues)**: `2`" in md
+    assert "of which reassessed since with a prior report**: `1`" in md
+    assert "still without a prior report**: `1`" in md
+
+
+def test_novelty_reassessment_refuses_an_unknown_status_or_id(tmp_path: Path) -> None:
+    reg = ExplorationRegistry(tmp_path / "r.json")
+    p = _patch("p-1", 10.0, 100)
+    p.surviving_ids = ["A"]
+    reg.add_or_update_patch(p)
+    with pytest.raises(ValueError):
+        reg.reassess_novelty("A", "novel", "studies/x/")
+    with pytest.raises(ValueError):
+        reg.reassess_novelty("Z", "prior_period_or_paper", "studies/x/")

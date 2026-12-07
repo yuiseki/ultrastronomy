@@ -31,7 +31,7 @@ Gaia DR4 (released 2026-12-02; 66 months of data, 2014-07-25 to 2020-01-20) give
 
 ## The four states
 
-A DR4 class or period of an object is novelty evidence (`prior_automated_classification`, or `prior_period_or_paper` for a published period that agrees). A Gaia period that agrees with ZTF is independent-survey evidence only under the rule fixed by the evaluation study. Neither changes external registration.
+A DR4 class or period of an object is novelty evidence (`prior_automated_classification`, or `prior_period_or_paper` for a published period that agrees). A Gaia period that agrees with ZTF is independent-survey evidence only under the rule fixed by the evaluation study. Neither changes external registration. A novelty status found after a patch was explored is recorded in the registry's `novelty_reassessments` (`ExplorationRegistry.reassess_novelty`), not by editing the patch record; the ledger shows how many patch-time novelty candidates are still without a prior report. On 2026-12-07 every one of the 11 had a DR4 entry (`studies/2026-12-07-gaia-dr4-candidate-reevaluation/`).
 
 ## Credit
 

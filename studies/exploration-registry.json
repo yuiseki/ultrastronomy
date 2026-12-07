@@ -21196,5 +21196,537 @@
     "ZTFDR-702211200001986",
     "ZTFDR-702211200002993",
     "ZTFDR-702211200046320"
-  ]
+  ],
+  "novelty_reassessments": {
+    "ZTFDR-415215400005173": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-430211200007048": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-430212100004332": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-430212200004362": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-430212200004571": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-430212300000794": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-430213100003325": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-430213100004619": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-430213200005392": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-450205300001140": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-450206100005618": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-450206300001360": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-482203300018724": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-482204300002267": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-482204400002912": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-482204400027539": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-488208100004459": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-488211300097025": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-488212100018457": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-488212400007436": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-488212400015629": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-488212400034592": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-488212400042807": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-524207300001576": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-524208100000543": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-524208400004042": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-598204100004979": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-598208400012345": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702211100001981": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702211200001986": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702211200002993": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702211200046320": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200006107": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200010210": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200010408": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200014427": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200014820": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200016072": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200019481": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200019983": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200021219": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200023124": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200023186": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200024944": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200025381": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200027384": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214200045702": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214300000055": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214300000278": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214300000918": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214300006835": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214300008585": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214300009645": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702214300011691": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100008464": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100008543": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100012577": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100013315": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100018559": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100018803": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100019016": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100020399": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100024244": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100032110": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100035173": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215100044066": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215200041126": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300005845": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300006799": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300007015": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300007420": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300013630": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300018427": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300021794": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300026204": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300034959": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215300037081": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400005503": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400008413": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400010036": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400011501": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400013147": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400018120": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400018915": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400019731": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400023620": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-702215400029553": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400002775": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400006823": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400008373": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400008419": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400009393": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400009913": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400011453": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400011957": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400012859": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400014594": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400026085": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400031266": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-743203400033422": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-841206200001299": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-841207100001481": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-841207100002279": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-841207100003497": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-841207100005896": {
+      "status": "prior_period_or_paper",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    },
+    "ZTFDR-841207200001955": {
+      "status": "prior_automated_classification",
+      "evidence": "studies/2026-12-07-gaia-dr4-candidate-reevaluation/",
+      "at": "2026-12-07T00:00:00Z"
+    }
+  }
 }
