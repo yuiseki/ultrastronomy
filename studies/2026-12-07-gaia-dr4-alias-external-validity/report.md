@@ -46,3 +46,7 @@ Injecting several signals into one host did not make the Clopper-Pearson bounds 
 SA: success of the five pre-set conditions recorded; formal adoption deferred; exploratory use allowed; no support state promoted on it. No candidate was re-judged.
 
 Credit: ZTF (Caltech/IPAC); ESA/Gaia/DPAC; Gaia Collaboration et al. (2016b, 2026b).
+
+## Yield pilot for a redesign (exploratory, ZTF only, after this report)
+
+`pilot_yield_v2.py` (output under `tmp/cache/`, not committed; no Gaia data read): first 50,000 r light curves by `sha256("extval2-pilot:" + objectid)`, with a prewhitened establishment (a short-period best signal and its first harmonic are subtracted before the 8-100 d band search; r and g agree within 1 %, both log10 FAP <= -10, half-split persistence). 394 pass the screen, 61 keep a band signal at <= -10 in r after the full search and prewhitening, 3 in g, 2 agree and persist: 4 per 100,000, about 26 over the whole local pool. Most band power of short-period variables disappears once their main signal is removed, and g loses most of the rest. Local ZTF light curves cannot supply the 300 controls E2 needs under either definition; a control set needs periods from another source.
