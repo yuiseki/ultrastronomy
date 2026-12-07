@@ -50,13 +50,25 @@
    | constant (300) | 2.11 % | 0 | 0 | 0 |
    | `POSSIBLE` (300) | 1.93 % | 0.036 % | 0.009 % | 0 |
 
-   Uniform frequencies on the grid give 2.02 %. For the shortest P_ref a single reference reaches 6.9 to 7.7 %. With a cut the counts are small: from 0 of 300 constant light curves passing -2, the joint rate is below about 1 % x 2 % = 2e-4 at 95 % (rule of three). Measuring it at -3 to -5 needs thousands of null light curves.
+   Uniform frequencies on the grid give 2.02 %. For the shortest P_ref a single reference reaches 6.9 to 7.7 %.
+
+   Joint events counted directly (`pilot_joint.py`, `evidence/pilot-joint-events.json`): for each P_ref, the number k of null light curves whose best period is a match or harmonic of P_ref and whose log10 FAP is at or below T, both on the same light curve; the largest k over the 111 P_ref, and its one-sided 95 % Clopper-Pearson upper bound (`intervals.clopper_pearson_upper`).
+
+   | Null set (N curves) | T = -2: max k, upper bound | T = -2 off comb | T = -3 | T = -3 off comb |
+   |---|---|---|---|---|
+   | Gaussian draws (1,500) | 1, 0.0032 | 1, 0.0032 | 0, 0.0020 | 0, 0.0020 |
+   | constant (300) | 0, 0.0099 | 0, 0.0099 | 0, 0.0099 | 0, 0.0099 |
+   | `POSSIBLE` (300) | 3, 0.026 | 1, 0.016 | 2, 0.021 | 1, 0.016 |
+
+   The pilot bounds the joint rate only to the order of 1e-2 per P_ref, and in `POSSIBLE` it observes joint events at -2 and -3 (up to 3 of 300 for one P_ref, about 1 %). The Gaussian draws are 5 per source on the same times and are counted as separate trials, which may be optimistic.
+
+   Correction (2026-12-07, before the main experiment's results were read): an earlier version of this report said "from 0 of 300 constant light curves passing -2, the joint rate is below about 1 % x 2 % = 2e-4 at 95 % (rule of three)". That multiplied a bound on the FAP pass rate by the no-cut match rate, assuming the two independent, which nothing guarantees; and the `POSSIBLE` counts above contradict it. It is replaced by the direct counts.
 7. Flags and errors (300 constant sources, 22,374 rows). Rows removed by the filters: median 0, at most 5 % of a source. Robust scatter over the epoch error: median 1.13 (quartiles 1.02 to 1.27); 1.69 below G 15, 1.22 at 15 to 17, 1.16 at 17 to 19, 1.07 fainter: the documented underestimate, largest for bright stars. `transit_acq_flags` and `transit_proc_flags` are non-zero in every row (needs the bit definitions); `phot_ccd_proc_flags` non-zero in 20.7 % of elements; `xp_ccd_info_flags` 1 non-zero of 44,748.
 
 ## What it means
 
 - Without a FAP cut, a Gaia best period lands on a given ZTF period (or its half or double) by chance about 2 % of the time; within 2 % alone, about 0.8 %. In the re-evaluation study 44 of 107 evaluable primaries matched or were harmonic; about 2 would by chance. As a population the agreement is real; for one object, a match without a cut carries a false-match probability of about 2 %, higher for short periods.
-- With log10 FAP <= -2 the rate is below about 2e-4 per object in the constant null and 3.6e-4 in `POSSIBLE`. That is the order of a usable independent-survey criterion; the main experiment must measure it with enough null light curves to state it, not bound it.
+- With log10 FAP <= -2, the pilot shows no joint event in 300 constant light curves (one-sided 95 % upper bound 0.0099 per P_ref) and up to 3 of 300 for one P_ref in `POSSIBLE` (upper bound 0.026). The pilot cannot show a false-match probability near 1e-3; that needs several thousand null light curves per set (zero events in N give an upper bound of 1 - 0.05^(1/N), at most 1e-3 only for N >= 2,995). (Corrected: this line said 2e-4 and 3.6e-4, from products that assumed independence; see experiment 6.)
 - A non-match is weak evidence against a period: about a third of injected sinusoids are missed, most below amplitude twice the scatter or fainter than G 19, and Gaia's rotation and eclipsing-binary periods are mostly not recovered as such (eclipsing binaries come out at half the orbital period, which the harmonic class already counts).
 - The scanning-law comb attracts real-data best frequencies, strongly in `POSSIBLE`. The comb flag is needed in any rule; the nominal FAP does not protect against it (as Gaia's own documentation says).
 - A search for "unclassified" Gaia sources means the `POSSIBLE` pool (462,790 sources in the 13 regions), not `NOT_AVAILABLE`, which has almost no epoch data.

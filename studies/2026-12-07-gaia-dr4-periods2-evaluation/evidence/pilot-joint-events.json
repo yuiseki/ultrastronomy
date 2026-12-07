@@ -1,0 +1,142 @@
+{
+ "definition": "A joint event for one null light curve and one reference period P_ref: the best period is a match (within 2 %) or harmonic (P_ref/2, 2 P_ref) of P_ref AND log10 FAP <= T (AND, in the off-comb variant, the best frequency is not on the precession comb). No independence between FAP and period agreement is assumed: both conditions are evaluated on the same light curve.",
+ "n_p_ref": 111,
+ "sets": {
+  "gaussian_draws": {
+   "n_curves": 1500,
+   "T=None": {
+    "k_total_pairs": 3452,
+    "k_max_over_p_ref": 103,
+    "p_ref_with_k_gt_0": 108,
+    "upper95_one_sided_at_k_max": 0.080382,
+    "upper95_one_sided_at_k0": 0.001995
+   },
+   "T=None,off_comb": {
+    "k_total_pairs": 3435,
+    "k_max_over_p_ref": 103,
+    "p_ref_with_k_gt_0": 105,
+    "upper95_one_sided_at_k_max": 0.080382,
+    "upper95_one_sided_at_k0": 0.001995
+   },
+   "T=-2": {
+    "k_total_pairs": 5,
+    "k_max_over_p_ref": 1,
+    "p_ref_with_k_gt_0": 5,
+    "upper95_one_sided_at_k_max": 0.003159,
+    "upper95_one_sided_at_k0": 0.001995
+   },
+   "T=-2,off_comb": {
+    "k_total_pairs": 5,
+    "k_max_over_p_ref": 1,
+    "p_ref_with_k_gt_0": 5,
+    "upper95_one_sided_at_k_max": 0.003159,
+    "upper95_one_sided_at_k0": 0.001995
+   },
+   "T=-3": {
+    "k_total_pairs": 0,
+    "k_max_over_p_ref": 0,
+    "p_ref_with_k_gt_0": 0,
+    "upper95_one_sided_at_k_max": 0.001995,
+    "upper95_one_sided_at_k0": 0.001995
+   },
+   "T=-3,off_comb": {
+    "k_total_pairs": 0,
+    "k_max_over_p_ref": 0,
+    "p_ref_with_k_gt_0": 0,
+    "upper95_one_sided_at_k_max": 0.001995,
+    "upper95_one_sided_at_k0": 0.001995
+   }
+  },
+  "constant": {
+   "n_curves": 300,
+   "T=None": {
+    "k_total_pairs": 702,
+    "k_max_over_p_ref": 23,
+    "p_ref_with_k_gt_0": 105,
+    "upper95_one_sided_at_k_max": 0.10687,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=None,off_comb": {
+    "k_total_pairs": 695,
+    "k_max_over_p_ref": 23,
+    "p_ref_with_k_gt_0": 103,
+    "upper95_one_sided_at_k_max": 0.10687,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=-2": {
+    "k_total_pairs": 0,
+    "k_max_over_p_ref": 0,
+    "p_ref_with_k_gt_0": 0,
+    "upper95_one_sided_at_k_max": 0.009936,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=-2,off_comb": {
+    "k_total_pairs": 0,
+    "k_max_over_p_ref": 0,
+    "p_ref_with_k_gt_0": 0,
+    "upper95_one_sided_at_k_max": 0.009936,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=-3": {
+    "k_total_pairs": 0,
+    "k_max_over_p_ref": 0,
+    "p_ref_with_k_gt_0": 0,
+    "upper95_one_sided_at_k_max": 0.009936,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=-3,off_comb": {
+    "k_total_pairs": 0,
+    "k_max_over_p_ref": 0,
+    "p_ref_with_k_gt_0": 0,
+    "upper95_one_sided_at_k_max": 0.009936,
+    "upper95_one_sided_at_k0": 0.009936
+   }
+  },
+  "possible": {
+   "n_curves": 300,
+   "T=None": {
+    "k_total_pairs": 643,
+    "k_max_over_p_ref": 14,
+    "p_ref_with_k_gt_0": 110,
+    "upper95_one_sided_at_k_max": 0.071994,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=None,off_comb": {
+    "k_total_pairs": 608,
+    "k_max_over_p_ref": 14,
+    "p_ref_with_k_gt_0": 104,
+    "upper95_one_sided_at_k_max": 0.071994,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=-2": {
+    "k_total_pairs": 12,
+    "k_max_over_p_ref": 3,
+    "p_ref_with_k_gt_0": 9,
+    "upper95_one_sided_at_k_max": 0.025641,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=-2,off_comb": {
+    "k_total_pairs": 7,
+    "k_max_over_p_ref": 1,
+    "p_ref_with_k_gt_0": 7,
+    "upper95_one_sided_at_k_max": 0.015715,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=-3": {
+    "k_total_pairs": 3,
+    "k_max_over_p_ref": 2,
+    "p_ref_with_k_gt_0": 2,
+    "upper95_one_sided_at_k_max": 0.020836,
+    "upper95_one_sided_at_k0": 0.009936
+   },
+   "T=-3,off_comb": {
+    "k_total_pairs": 1,
+    "k_max_over_p_ref": 1,
+    "p_ref_with_k_gt_0": 1,
+    "upper95_one_sided_at_k_max": 0.015715,
+    "upper95_one_sided_at_k0": 0.009936
+   }
+  }
+ },
+ "note": "gaussian_draws are 5 draws per source on the same times; they are counted as separate trials, which is optimistic if draws on one time sampling are correlated."
+}
