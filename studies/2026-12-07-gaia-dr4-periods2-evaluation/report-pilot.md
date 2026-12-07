@@ -52,7 +52,7 @@
 
    Uniform frequencies on the grid give 2.02 %. For the shortest P_ref a single reference reaches 6.9 to 7.7 %.
 
-   Joint events counted directly (`pilot_joint.py`, `evidence/pilot-joint-events.json`): for each P_ref, the number k of null light curves whose best period is a match or harmonic of P_ref and whose log10 FAP is at or below T, both on the same light curve; the largest k over the 111 P_ref, and its one-sided 95 % Clopper-Pearson upper bound (`intervals.clopper_pearson_upper`).
+   Joint events counted directly (`pilot_joint.py`, `evidence/pilot-joint-events.json`): for each P_ref, the number k of null light curves whose best period is a match or harmonic of P_ref and whose log10 FAP is at or below T, both on the same light curve; the largest k over the 111 P_ref, and its one-sided 95 % Clopper-Pearson upper bound (`binomial.clopper_pearson_upper`).
 
    | Null set (N curves) | T = -2: max k, upper bound | T = -2 off comb | T = -3 | T = -3 off comb |
    |---|---|---|---|---|

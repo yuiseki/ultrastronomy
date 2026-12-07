@@ -7,7 +7,7 @@ period agreement is assumed: both conditions are evaluated on the same light cur
 
 For each null set, T in {none, -2, -3} and comb variant: per P_ref the count k of light curves
 with the event out of N, the largest k over the P_ref, and the one-sided 95 % Clopper-Pearson
-upper bound (`intervals.clopper_pearson_upper`) of k/N. Reads only evidence/pilot-*.jsonl.
+upper bound (`binomial.clopper_pearson_upper`) of k/N. Reads only evidence/pilot-*.jsonl.
 
 Run from the repository root: uv run python studies/2026-12-07-gaia-dr4-periods2-evaluation/pilot_joint.py
 """
@@ -18,7 +18,7 @@ import importlib.util
 import json
 from pathlib import Path
 
-from ultrastronomy.intervals import clopper_pearson_upper
+from ultrastronomy.binomial import clopper_pearson_upper
 
 HERE = Path(__file__).resolve().parent
 EV = HERE / "evidence"
