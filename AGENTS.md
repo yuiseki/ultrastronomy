@@ -5,7 +5,7 @@ ultrastronomy is research on public sky data, done by people with their AI agent
 - Rediscovery: re-find objects astronomers already know, with a locked plan, to measure how well a search works. The program recomputes every number.
 - Exploratory discovery: search unexplored sky for periodic variable stars that no catalogue lists, validate what is flagged with independent data, and prepare what a person needs to submit it.
 
-`docs/research-workflow.md` is the reference for how both are done: the four separate states of an object, the novelty checks, the multiple-testing threshold, ATLAS, the Human Action Queue, approvals, budgets and checkpoints. Read it before exploratory work. `docs/history.md` says what has happened so far.
+`docs/research-workflow.md` is the reference for how both are done: the four separate states of an object, the novelty checks, the multiple-testing threshold, ATLAS, the Human Action Queue, approvals, budgets and checkpoints. Read it before exploratory work. `docs/history.md` says what has happened so far. `docs/gaia-dr4.md` says how Gaia DR4 is kept locally and what to watch for in its time series.
 
 ## Where to start
 
@@ -30,10 +30,11 @@ Missions run through the harness:
 The checkout of this repository is your working directory, always. Do not work in, write to, or read data from anywhere outside it.
 
 - Every file that git does not track goes under `tmp/` at the top of the checkout. git ignores it.
-- `tmp/data/`: downloaded survey and catalogue data, one directory per source: `tmp/data/hats/ztf_dr24`, `tmp/data/atlas`, `tmp/data/tesscut`, `tmp/data/panstarrs`, `tmp/data/vizier`, and so on. This is the default of `ULTRA_DATA_DIR` (`src/ultrastronomy/data_paths.py`).
+- `tmp/data/`: downloaded survey and catalogue data, one directory per source: `tmp/data/hats/ztf_dr24`, `tmp/data/atlas`, `tmp/data/tesscut`, `tmp/data/panstarrs`, `tmp/data/vizier`, `tmp/data/gaia-dr4` (the official Gaia DR4 layout, `docs/gaia-dr4.md`), and so on. This is the default of `ULTRA_DATA_DIR` (`src/ultrastronomy/data_paths.py`).
 - `studies/<study>/` is the one place of a study: its plan, scripts, evidence and report, drafts included. There is no second tree of study directories.
 - `tmp/cache/<study>/`: the files of a study that are not committed: caches and checkpoints (`external-cache.json`, `checkpoint.json`) and run logs. Scripts get these paths from `data_paths.study_untracked_file`; a cache committed with an older record stays in that record.
 - `tmp/hats-discovery/`: logs, exit codes and workflow state of `tools/hats_discovery.py`. Never write into `.git/`.
+- `tmp/gaia-dr4-store/`: logs of `tools/gaia_dr4_store.py`.
 - Anything else that is not tracked: scratch files, logs, intermediate outputs, raw responses that are not to be committed. Put each under its own subdirectory of `tmp/`, never directly in it.
 - Not in your home directory, not in a shared temporary directory such as `/tmp`, not in another repository.
 - Code finds data through `ultrastronomy.data_paths` (`data_dir()`, `hats_dir()`, `atlas_dir()`), never through an absolute path. A person who keeps data elsewhere sets `ULTRA_DATA_DIR`; you do not choose another place yourself.
