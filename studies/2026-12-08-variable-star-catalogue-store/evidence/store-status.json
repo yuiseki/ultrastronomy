@@ -1,0 +1,147 @@
+{
+ "root": "data_dir()/vizier",
+ "catalogues": {
+  "II/366": {
+   "catv2021": {
+    "n_rows": 687695,
+    "n_chunks": 4,
+    "all_verified": true,
+    "routes": [
+     "vizier_export"
+    ]
+   },
+   "_files": {
+    "n_rows": 0,
+    "n_chunks": 1,
+    "all_verified": true,
+    "routes": [
+     "vizier_meta"
+    ]
+   }
+  },
+  "J/AJ/156/241": {
+   "table4": {
+    "n_rows": 4817370,
+    "n_chunks": 25,
+    "all_verified": true,
+    "routes": [
+     "vizier_export"
+    ]
+   },
+   "_files": {
+    "n_rows": 0,
+    "n_chunks": 1,
+    "all_verified": true,
+    "routes": [
+     "vizier_meta"
+    ]
+   }
+  },
+  "J/AJ/170/15": {
+   "table1": {
+    "n_rows": 272,
+    "n_chunks": 1,
+    "all_verified": true,
+    "routes": [
+     "vizier_export"
+    ]
+   },
+   "_files": {
+    "n_rows": 0,
+    "n_chunks": 1,
+    "all_verified": true,
+    "routes": [
+     "vizier_meta"
+    ]
+   }
+  },
+  "J/ApJS/249/18": {
+   "table2": {
+    "n_rows": 781602,
+    "n_chunks": 4,
+    "all_verified": true,
+    "routes": [
+     "vizier_export"
+    ]
+   },
+   "table3": {
+    "n_rows": 1381527,
+    "n_chunks": 7,
+    "all_verified": true,
+    "routes": [
+     "vizier_export"
+    ]
+   },
+   "_files": {
+    "n_rows": 0,
+    "n_chunks": 1,
+    "all_verified": true,
+    "routes": [
+     "vizier_meta"
+    ]
+   }
+  },
+  "J/MNRAS/519/5271": {
+   "table": {
+    "n_rows": 378861,
+    "n_chunks": 2,
+    "all_verified": true,
+    "routes": [
+     "vizier_export"
+    ]
+   },
+   "_files": {
+    "n_rows": 0,
+    "n_chunks": 1,
+    "all_verified": true,
+    "routes": [
+     "vizier_meta"
+    ]
+   }
+  }
+ },
+ "specs": {
+  "J/MNRAS/519/5271": {
+   "title": "New ASAS-SN variable stars using g band light curves (Christy+, 2023)",
+   "bibcode": "2023MNRAS.519.5271C",
+   "tables": [
+    "table"
+   ],
+   "terms": "Cite the paper (2023MNRAS.519.5271C) and acknowledge VizieR. No licence is stated in the export; the files are kept locally and not redistributed in Git."
+  },
+  "J/ApJS/249/18": {
+   "title": "The ZTF catalog of periodic variable stars (Chen+, 2020)",
+   "bibcode": "2020ApJS..249...18C",
+   "tables": [
+    "table2",
+    "table3"
+   ],
+   "terms": "Cite the paper (2020ApJS..249...18C) and acknowledge VizieR. No licence is stated in the export; the files are kept locally and not redistributed in Git."
+  },
+  "II/366": {
+   "title": "ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)",
+   "bibcode": "2018MNRAS.477.3145J",
+   "tables": [
+    "catv2021"
+   ],
+   "terms": "Cite the paper (2018MNRAS.477.3145J and the later ASAS-SN variable-star papers listed in the ReadMe) and acknowledge VizieR. No licence is stated in the export; the files are kept locally and not redistributed in Git."
+  },
+  "J/AJ/156/241": {
+   "title": "A first catalog of variable stars measured by ATLAS (Heinze+, 2018)",
+   "bibcode": "2018AJ....156..241H",
+   "tables": [
+    "table4"
+   ],
+   "terms": "Cite the paper (2018AJ....156..241H) and acknowledge VizieR. No licence is stated in the export; the files are kept locally and not redistributed in Git."
+  },
+  "J/AJ/170/15": {
+   "title": "Rotation periods of 272 stars from TESS & ZTF (Hattori+, 2025)",
+   "bibcode": "2025AJ....170...15H",
+   "tables": [
+    "table1"
+   ],
+   "terms": "Cite the paper (2025AJ....170...15H) and acknowledge VizieR. No licence is stated in the export; the files are kept locally and not redistributed in Git."
+  }
+ },
+ "credit": "This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France (Ochsenbein et al. 2000, A&AS 143, 23)."
+}
