@@ -1,0 +1,2764 @@
+{
+ "definition": "Apply the validated Gaia DR4 support rule (plan.md) to the exploration candidates.\n\nInputs, committed: the re-evaluation study's evidence/objects.json and the validation study's\nevidence/validation-summary.json. No new data is read. Writes evidence/application.json and\ncandidates.json. Run from the repository root: uv run python studies/2026-12-08-gaia-dr4-support-application/apply.py\n",
+ "n_objects": 110,
+ "n_meets_rule": 17,
+ "n_does_not_meet": 92,
+ "n_not_applicable": 1,
+ "promoted_ids": [
+  "ZTFDR-482204400027539",
+  "ZTFDR-488212100018457",
+  "ZTFDR-488212400007436",
+  "ZTFDR-524208100000543",
+  "ZTFDR-702211200046320",
+  "ZTFDR-702214200010210",
+  "ZTFDR-702215100020399",
+  "ZTFDR-702215300005845",
+  "ZTFDR-702215300007015",
+  "ZTFDR-702215300026204",
+  "ZTFDR-702215400005503",
+  "ZTFDR-743203400012859",
+  "ZTFDR-743203400026085",
+  "ZTFDR-743203400033422",
+  "ZTFDR-841207100003497"
+ ],
+ "objects": [
+  {
+   "ids": [
+    "ZTFDR-415210200007574"
+   ],
+   "p_ref_d": 0.564526,
+   "states_before": {
+    "ZTFDR-415210200007574": "unresolved"
+   },
+   "result": "not_applicable",
+   "why": "no_position_in_committed_records"
+  },
+  {
+   "ids": [
+    "ZTFDR-415215400005173"
+   ],
+   "p_ref_d": 0.317774,
+   "states_before": {
+    "ZTFDR-415215400005173": "unresolved"
+   },
+   "gaia_dr4_source_id": 5764593641700956800,
+   "dist_arcsec": 0.0382,
+   "n_points": 76,
+   "best_period_d": 0.317785,
+   "match_class": "match",
+   "log10_fap": -1.062,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-430211200007048"
+   ],
+   "p_ref_d": 2.679229,
+   "states_before": {
+    "ZTFDR-430211200007048": "unresolved"
+   },
+   "gaia_dr4_source_id": 4409202744493607168,
+   "dist_arcsec": 0.1158,
+   "n_points": 63,
+   "best_period_d": 16.420397,
+   "match_class": "no match",
+   "log10_fap": -0.295,
+   "on_comb": true,
+   "q_at_minus3": 0.0007751813790085643,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-430212100004332"
+   ],
+   "p_ref_d": 0.541723,
+   "states_before": {
+    "ZTFDR-430212100004332": "unresolved"
+   },
+   "gaia_dr4_source_id": 4409224356770696064,
+   "dist_arcsec": 0.0745,
+   "n_points": 65,
+   "best_period_d": 5.863654,
+   "match_class": "no match",
+   "log10_fap": -0.343,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-430212200004362"
+   ],
+   "p_ref_d": 0.421176,
+   "states_before": {
+    "ZTFDR-430212200004362": "independently_supported"
+   },
+   "gaia_dr4_source_id": 4409349323138564352,
+   "dist_arcsec": 0.1391,
+   "n_points": 63,
+   "best_period_d": 0.421197,
+   "match_class": "match",
+   "log10_fap": -2.605,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-430212200004571"
+   ],
+   "p_ref_d": 43.620473,
+   "states_before": {
+    "ZTFDR-430212200004571": "unresolved"
+   },
+   "gaia_dr4_source_id": 4409339564973024000,
+   "dist_arcsec": 0.0949,
+   "n_points": 64,
+   "best_period_d": 45.54539,
+   "match_class": "no match",
+   "log10_fap": -1.392,
+   "on_comb": true,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-430212300000794"
+   ],
+   "p_ref_d": 1.806019,
+   "states_before": {
+    "ZTFDR-430212300000794": "unresolved"
+   },
+   "gaia_dr4_source_id": 4409130726482996096,
+   "dist_arcsec": 0.1187,
+   "n_points": 63,
+   "best_period_d": 5.230553,
+   "match_class": "no match",
+   "log10_fap": -1.924,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-430213100003325"
+   ],
+   "p_ref_d": 0.663738,
+   "states_before": {
+    "ZTFDR-430213100003325": "independently_supported"
+   },
+   "gaia_dr4_source_id": 4408609661049194368,
+   "dist_arcsec": 0.105,
+   "n_points": 86,
+   "best_period_d": 0.663749,
+   "match_class": "match",
+   "log10_fap": -2.551,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-430213100004619"
+   ],
+   "p_ref_d": 6.180168,
+   "states_before": {
+    "ZTFDR-430213100004619": "independently_supported"
+   },
+   "gaia_dr4_source_id": 4408522284236062592,
+   "dist_arcsec": 0.0838,
+   "n_points": 84,
+   "best_period_d": 6.174041,
+   "match_class": "match",
+   "log10_fap": -2.324,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-430213200005392"
+   ],
+   "p_ref_d": 0.634616,
+   "states_before": {
+    "ZTFDR-430213200005392": "independently_supported"
+   },
+   "gaia_dr4_source_id": 4408556953212027520,
+   "dist_arcsec": 0.181,
+   "n_points": 93,
+   "best_period_d": 0.634744,
+   "match_class": "match",
+   "log10_fap": -7.121,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-450205300001140"
+   ],
+   "p_ref_d": 0.397781,
+   "states_before": {
+    "ZTFDR-450205300001140": "unresolved"
+   },
+   "gaia_dr4_source_id": 2512639538418479616,
+   "dist_arcsec": 0.1056,
+   "n_points": 54,
+   "best_period_d": 0.397779,
+   "match_class": "match",
+   "log10_fap": -0.001,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-450206100005618"
+   ],
+   "p_ref_d": 0.468794,
+   "states_before": {
+    "ZTFDR-450206100005618": "unresolved"
+   },
+   "gaia_dr4_source_id": 2512942763109603712,
+   "dist_arcsec": 0.0857,
+   "n_points": null,
+   "best_period_d": null,
+   "match_class": null,
+   "log10_fap": null,
+   "on_comb": null,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": false,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-450206300001360"
+   ],
+   "p_ref_d": 1.219015,
+   "states_before": {
+    "ZTFDR-450206300001360": "unresolved"
+   },
+   "gaia_dr4_source_id": 2512801647664034048,
+   "dist_arcsec": 0.0928,
+   "n_points": 54,
+   "best_period_d": 5.704439,
+   "match_class": "no match",
+   "log10_fap": -0.764,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-482203300018724"
+   ],
+   "p_ref_d": 0.749818,
+   "states_before": {
+    "ZTFDR-482203300018724": "unresolved"
+   },
+   "gaia_dr4_source_id": 4408628451528557952,
+   "dist_arcsec": 0.2163,
+   "n_points": 81,
+   "best_period_d": 0.749776,
+   "match_class": "match",
+   "log10_fap": -2.97,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-482204300002267"
+   ],
+   "p_ref_d": 36.421347,
+   "states_before": {
+    "ZTFDR-482204300002267": "unresolved"
+   },
+   "gaia_dr4_source_id": 4408871722778037376,
+   "dist_arcsec": 0.1448,
+   "n_points": 76,
+   "best_period_d": 9.265985,
+   "match_class": "no match",
+   "log10_fap": -1.14,
+   "on_comb": true,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-482204400002912"
+   ],
+   "p_ref_d": 12.372347,
+   "states_before": {
+    "ZTFDR-482204400002912": "unresolved"
+   },
+   "gaia_dr4_source_id": 4408906426112884096,
+   "dist_arcsec": 0.1602,
+   "n_points": 97,
+   "best_period_d": 11.283652,
+   "match_class": "no match",
+   "log10_fap": -2.796,
+   "on_comb": true,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-482204400027539"
+   ],
+   "p_ref_d": 0.260163,
+   "states_before": {
+    "ZTFDR-482204400027539": "unresolved"
+   },
+   "gaia_dr4_source_id": 4408812692747640960,
+   "dist_arcsec": 0.1615,
+   "n_points": 89,
+   "best_period_d": 0.260165,
+   "match_class": "match",
+   "log10_fap": -9.773,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-488208100004459"
+   ],
+   "p_ref_d": 0.825356,
+   "states_before": {
+    "ZTFDR-488208100004459": "unresolved"
+   },
+   "gaia_dr4_source_id": 4281299541833974016,
+   "dist_arcsec": 0.146,
+   "n_points": 73,
+   "best_period_d": 0.881658,
+   "match_class": "no match",
+   "log10_fap": -0.267,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-488211300097025"
+   ],
+   "p_ref_d": 0.129529,
+   "states_before": {
+    "ZTFDR-488211300097025": "unresolved"
+   },
+   "gaia_dr4_source_id": 4281444716035931520,
+   "dist_arcsec": 0.1004,
+   "n_points": 85,
+   "best_period_d": 8.149084,
+   "match_class": "no match",
+   "log10_fap": -3.573,
+   "on_comb": true,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-488212100018457"
+   ],
+   "p_ref_d": 1.723534,
+   "states_before": {
+    "ZTFDR-488212100018457": "unresolved"
+   },
+   "gaia_dr4_source_id": 4281770583784770560,
+   "dist_arcsec": 0.0915,
+   "n_points": 89,
+   "best_period_d": 1.723889,
+   "match_class": "match",
+   "log10_fap": -4.861,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-488212400007436"
+   ],
+   "p_ref_d": 8.016741,
+   "states_before": {
+    "ZTFDR-488212400007436": "unresolved"
+   },
+   "gaia_dr4_source_id": 4281506529206418944,
+   "dist_arcsec": 0.1183,
+   "n_points": 104,
+   "best_period_d": 8.01186,
+   "match_class": "match",
+   "log10_fap": -6.418,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-488212400015629"
+   ],
+   "p_ref_d": 0.895403,
+   "states_before": {
+    "ZTFDR-488212400015629": "unresolved"
+   },
+   "gaia_dr4_source_id": 4281466122153471488,
+   "dist_arcsec": 0.1169,
+   "n_points": 98,
+   "best_period_d": 2.50538,
+   "match_class": "no match",
+   "log10_fap": -0.097,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-488212400034592"
+   ],
+   "p_ref_d": 0.312283,
+   "states_before": {
+    "ZTFDR-488212400034592": "independently_supported"
+   },
+   "gaia_dr4_source_id": 4281707018268524928,
+   "dist_arcsec": 0.0959,
+   "n_points": 104,
+   "best_period_d": 0.312291,
+   "match_class": "match",
+   "log10_fap": -11.095,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-488212400042807"
+   ],
+   "p_ref_d": 8.247597,
+   "states_before": {
+    "ZTFDR-488212400042807": "unresolved"
+   },
+   "gaia_dr4_source_id": 4281692793336713600,
+   "dist_arcsec": 0.1193,
+   "n_points": 100,
+   "best_period_d": 12.286167,
+   "match_class": "no match",
+   "log10_fap": -6.616,
+   "on_comb": true,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-524207300001576"
+   ],
+   "p_ref_d": 5.562323,
+   "states_before": {
+    "ZTFDR-524207300001576": "unresolved"
+   },
+   "gaia_dr4_source_id": 3913244557081247744,
+   "dist_arcsec": 0.0645,
+   "n_points": 58,
+   "best_period_d": 15.933083,
+   "match_class": "no match",
+   "log10_fap": -1.253,
+   "on_comb": true,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-524208100000543"
+   ],
+   "p_ref_d": 0.365138,
+   "states_before": {
+    "ZTFDR-524208100000543": "unresolved"
+   },
+   "gaia_dr4_source_id": 3913555370978652672,
+   "dist_arcsec": 0.2399,
+   "n_points": 54,
+   "best_period_d": 0.365148,
+   "match_class": "match",
+   "log10_fap": -6.067,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-524208400004042"
+   ],
+   "p_ref_d": 5.787146,
+   "states_before": {
+    "ZTFDR-524208400004042": "unresolved"
+   },
+   "gaia_dr4_source_id": 3913188786930520064,
+   "dist_arcsec": 0.0469,
+   "n_points": 60,
+   "best_period_d": 2.064839,
+   "match_class": "no match",
+   "log10_fap": -0.926,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-598204100004979"
+   ],
+   "p_ref_d": 1.623919,
+   "states_before": {
+    "ZTFDR-598204100004979": "independently_supported"
+   },
+   "gaia_dr4_source_id": 2828937044814121728,
+   "dist_arcsec": 0.0582,
+   "n_points": 95,
+   "best_period_d": 16.421056,
+   "match_class": "no match",
+   "log10_fap": -3.822,
+   "on_comb": true,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-598208400012345"
+   ],
+   "p_ref_d": 48.764953,
+   "states_before": {
+    "ZTFDR-598208400012345": "unresolved"
+   },
+   "gaia_dr4_source_id": 2829307099195717504,
+   "dist_arcsec": 0.0739,
+   "n_points": 95,
+   "best_period_d": 6.049878,
+   "match_class": "no match",
+   "log10_fap": -1.282,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702211100001981"
+   ],
+   "p_ref_d": 23.823994,
+   "states_before": {
+    "ZTFDR-702211100001981": "unresolved"
+   },
+   "gaia_dr4_source_id": 204366810372579200,
+   "dist_arcsec": 0.0663,
+   "n_points": 53,
+   "best_period_d": 23.793653,
+   "match_class": "match",
+   "log10_fap": -3.168,
+   "on_comb": true,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702211200001986"
+   ],
+   "p_ref_d": 0.417198,
+   "states_before": {
+    "ZTFDR-702211200001986": "unresolved"
+   },
+   "gaia_dr4_source_id": 204421820313699712,
+   "dist_arcsec": 0.0821,
+   "n_points": 63,
+   "best_period_d": 0.417184,
+   "match_class": "match",
+   "log10_fap": -0.001,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702211200002993"
+   ],
+   "p_ref_d": 1.584585,
+   "states_before": {
+    "ZTFDR-702211200002993": "unresolved"
+   },
+   "gaia_dr4_source_id": 204421339277279872,
+   "dist_arcsec": 0.067,
+   "n_points": 62,
+   "best_period_d": 0.39616,
+   "match_class": "no match",
+   "log10_fap": -0.425,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702211200046320"
+   ],
+   "p_ref_d": 0.888228,
+   "states_before": {
+    "ZTFDR-702211200046320": "unresolved"
+   },
+   "gaia_dr4_source_id": 204370555583824896,
+   "dist_arcsec": 0.0775,
+   "n_points": 72,
+   "best_period_d": 0.888206,
+   "match_class": "match",
+   "log10_fap": -4.468,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200006107"
+   ],
+   "p_ref_d": 6.011056,
+   "states_before": {
+    "ZTFDR-702214200006107": "unresolved"
+   },
+   "gaia_dr4_source_id": 204812593616086272,
+   "dist_arcsec": 0.0857,
+   "n_points": 64,
+   "best_period_d": 1.066773,
+   "match_class": "no match",
+   "log10_fap": -0.188,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200010210"
+   ],
+   "p_ref_d": 0.284734,
+   "states_before": {
+    "ZTFDR-702214200010210": "unresolved"
+   },
+   "gaia_dr4_source_id": 204628494138201344,
+   "dist_arcsec": 0.061,
+   "n_points": 59,
+   "best_period_d": 0.284737,
+   "match_class": "match",
+   "log10_fap": -6.398,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200010408"
+   ],
+   "p_ref_d": 0.11744,
+   "states_before": {
+    "ZTFDR-702214200010408": "unresolved"
+   },
+   "gaia_dr4_source_id": 204625543500210688,
+   "dist_arcsec": 0.0727,
+   "n_points": 54,
+   "best_period_d": 0.127786,
+   "match_class": "no match",
+   "log10_fap": -0.069,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200014427"
+   ],
+   "p_ref_d": 3.494752,
+   "states_before": {
+    "ZTFDR-702214200014427": "unresolved"
+   },
+   "gaia_dr4_source_id": 204623924296351360,
+   "dist_arcsec": 0.0556,
+   "n_points": 58,
+   "best_period_d": 3.499013,
+   "match_class": "match",
+   "log10_fap": -0.416,
+   "on_comb": false,
+   "q_at_minus3": 0.0006294441486855166,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200014820"
+   ],
+   "p_ref_d": 0.773554,
+   "states_before": {
+    "ZTFDR-702214200014820": "unresolved"
+   },
+   "gaia_dr4_source_id": 204621111097705856,
+   "dist_arcsec": 0.1382,
+   "n_points": 62,
+   "best_period_d": 2.331659,
+   "match_class": "no match",
+   "log10_fap": -0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200016072"
+   ],
+   "p_ref_d": 0.768371,
+   "states_before": {
+    "ZTFDR-702214200016072": "unresolved"
+   },
+   "gaia_dr4_source_id": 204611245552817280,
+   "dist_arcsec": 0.0758,
+   "n_points": 56,
+   "best_period_d": 0.517125,
+   "match_class": "no match",
+   "log10_fap": -0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200019481"
+   ],
+   "p_ref_d": 11.194365,
+   "states_before": {
+    "ZTFDR-702214200019481": "unresolved"
+   },
+   "gaia_dr4_source_id": 204616262074387840,
+   "dist_arcsec": 0.0739,
+   "n_points": 63,
+   "best_period_d": 10.61111,
+   "match_class": "no match",
+   "log10_fap": -1.54,
+   "on_comb": true,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200019983"
+   ],
+   "p_ref_d": 0.115205,
+   "states_before": {
+    "ZTFDR-702214200019983": "unresolved"
+   },
+   "gaia_dr4_source_id": 204604511043834368,
+   "dist_arcsec": 0.0731,
+   "n_points": 64,
+   "best_period_d": 0.220766,
+   "match_class": "no match",
+   "log10_fap": -0.272,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200020124"
+   ],
+   "p_ref_d": 0.133365,
+   "states_before": {
+    "ZTFDR-702214200020124": "unresolved"
+   },
+   "gaia_dr4_source_id": 204607397261868288,
+   "dist_arcsec": 0.1777,
+   "n_points": 58,
+   "best_period_d": 3.102879,
+   "match_class": "no match",
+   "log10_fap": -0.832,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200021219"
+   ],
+   "p_ref_d": 4.878145,
+   "states_before": {
+    "ZTFDR-702214200021219": "unresolved"
+   },
+   "gaia_dr4_source_id": 204601453027026944,
+   "dist_arcsec": 0.0519,
+   "n_points": 60,
+   "best_period_d": 4.870684,
+   "match_class": "match",
+   "log10_fap": -2.085,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200023124"
+   ],
+   "p_ref_d": 1.099329,
+   "states_before": {
+    "ZTFDR-702214200023124": "unresolved"
+   },
+   "gaia_dr4_source_id": 204603239733260160,
+   "dist_arcsec": 0.0662,
+   "n_points": 62,
+   "best_period_d": 4.002482,
+   "match_class": "no match",
+   "log10_fap": -0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200023186"
+   ],
+   "p_ref_d": 5.539226,
+   "states_before": {
+    "ZTFDR-702214200023186": "unresolved"
+   },
+   "gaia_dr4_source_id": 204600357812133376,
+   "dist_arcsec": 0.0572,
+   "n_points": 67,
+   "best_period_d": 1.91155,
+   "match_class": "no match",
+   "log10_fap": -2.693,
+   "on_comb": false,
+   "q_at_minus3": 0.0006294441486855166,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200024944"
+   ],
+   "p_ref_d": 0.841687,
+   "states_before": {
+    "ZTFDR-702214200024944": "unresolved"
+   },
+   "gaia_dr4_source_id": 204599773696610560,
+   "dist_arcsec": 0.0755,
+   "n_points": 60,
+   "best_period_d": 0.841666,
+   "match_class": "match",
+   "log10_fap": -0.316,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200025381"
+   ],
+   "p_ref_d": 0.690895,
+   "states_before": {
+    "ZTFDR-702214200025381": "unresolved"
+   },
+   "gaia_dr4_source_id": 204555896311100032,
+   "dist_arcsec": 0.068,
+   "n_points": 61,
+   "best_period_d": 0.540837,
+   "match_class": "no match",
+   "log10_fap": 0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200027384"
+   ],
+   "p_ref_d": 2.810688,
+   "states_before": {
+    "ZTFDR-702214200027384": "unresolved"
+   },
+   "gaia_dr4_source_id": 204557545579090048,
+   "dist_arcsec": 0.0706,
+   "n_points": 60,
+   "best_period_d": 20.305162,
+   "match_class": "no match",
+   "log10_fap": -0.926,
+   "on_comb": true,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214200045702"
+   ],
+   "p_ref_d": 0.139301,
+   "states_before": {
+    "ZTFDR-702214200045702": "unresolved"
+   },
+   "gaia_dr4_source_id": 204604030007302784,
+   "dist_arcsec": 0.0777,
+   "n_points": 61,
+   "best_period_d": 0.139301,
+   "match_class": "match",
+   "log10_fap": -1.542,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214300000055"
+   ],
+   "p_ref_d": 7.543248,
+   "states_before": {
+    "ZTFDR-702214300000055": "unresolved"
+   },
+   "gaia_dr4_source_id": 204540464490405120,
+   "dist_arcsec": 0.0474,
+   "n_points": 59,
+   "best_period_d": 7.566031,
+   "match_class": "match",
+   "log10_fap": -1.754,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214300000278"
+   ],
+   "p_ref_d": 2.063853,
+   "states_before": {
+    "ZTFDR-702214300000278": "unresolved"
+   },
+   "gaia_dr4_source_id": 204547714395173376,
+   "dist_arcsec": 0.0492,
+   "n_points": 62,
+   "best_period_d": 5.412278,
+   "match_class": "no match",
+   "log10_fap": -0.611,
+   "on_comb": false,
+   "q_at_minus3": 0.0006294441486855166,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214300000918"
+   ],
+   "p_ref_d": 5.688052,
+   "states_before": {
+    "ZTFDR-702214300000918": "unresolved"
+   },
+   "gaia_dr4_source_id": 204540498850066688,
+   "dist_arcsec": 0.0605,
+   "n_points": 60,
+   "best_period_d": 48.653613,
+   "match_class": "no match",
+   "log10_fap": -1.16,
+   "on_comb": true,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214300006835"
+   ],
+   "p_ref_d": 7.434572,
+   "states_before": {
+    "ZTFDR-702214300006835": "unresolved"
+   },
+   "gaia_dr4_source_id": 204531943274720128,
+   "dist_arcsec": 0.0491,
+   "n_points": 62,
+   "best_period_d": 0.878449,
+   "match_class": "no match",
+   "log10_fap": -0.046,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214300008585"
+   ],
+   "p_ref_d": 0.63446,
+   "states_before": {
+    "ZTFDR-702214300008585": "unresolved"
+   },
+   "gaia_dr4_source_id": 204520540140630784,
+   "dist_arcsec": 0.0389,
+   "n_points": 65,
+   "best_period_d": 0.735805,
+   "match_class": "no match",
+   "log10_fap": -0.271,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214300009645"
+   ],
+   "p_ref_d": 0.12101,
+   "states_before": {
+    "ZTFDR-702214300009645": "unresolved"
+   },
+   "gaia_dr4_source_id": 204527751384938240,
+   "dist_arcsec": 0.0731,
+   "n_points": 63,
+   "best_period_d": 0.271959,
+   "match_class": "no match",
+   "log10_fap": -0.286,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702214300011691"
+   ],
+   "p_ref_d": 3.82326,
+   "states_before": {
+    "ZTFDR-702214300011691": "unresolved"
+   },
+   "gaia_dr4_source_id": 204507586519553536,
+   "dist_arcsec": 0.0383,
+   "n_points": 64,
+   "best_period_d": 12.588931,
+   "match_class": "no match",
+   "log10_fap": -2.246,
+   "on_comb": true,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100008464"
+   ],
+   "p_ref_d": 4.644881,
+   "states_before": {
+    "ZTFDR-702215100008464": "unresolved"
+   },
+   "gaia_dr4_source_id": 204766280990061312,
+   "dist_arcsec": 0.1009,
+   "n_points": 62,
+   "best_period_d": 0.669744,
+   "match_class": "no match",
+   "log10_fap": -0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.0006294441486855166,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100008543"
+   ],
+   "p_ref_d": 0.698198,
+   "states_before": {
+    "ZTFDR-702215100008543": "unresolved"
+   },
+   "gaia_dr4_source_id": 204801327921150336,
+   "dist_arcsec": 0.0941,
+   "n_points": 54,
+   "best_period_d": 0.698139,
+   "match_class": "match",
+   "log10_fap": -1.763,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100012577"
+   ],
+   "p_ref_d": 1.647834,
+   "states_before": {
+    "ZTFDR-702215100012577": "unresolved"
+   },
+   "gaia_dr4_source_id": 204750608648464384,
+   "dist_arcsec": 0.0728,
+   "n_points": 62,
+   "best_period_d": 0.112561,
+   "match_class": "no match",
+   "log10_fap": 0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100013315"
+   ],
+   "p_ref_d": 0.644564,
+   "states_before": {
+    "ZTFDR-702215100013315": "unresolved"
+   },
+   "gaia_dr4_source_id": 204787029973705216,
+   "dist_arcsec": 0.0797,
+   "n_points": 60,
+   "best_period_d": 0.644541,
+   "match_class": "match",
+   "log10_fap": -1.963,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100018559"
+   ],
+   "p_ref_d": 0.740463,
+   "states_before": {
+    "ZTFDR-702215100018559": "unresolved"
+   },
+   "gaia_dr4_source_id": 204779784365334528,
+   "dist_arcsec": 0.0683,
+   "n_points": 65,
+   "best_period_d": 0.544152,
+   "match_class": "no match",
+   "log10_fap": -1.25,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100018803"
+   ],
+   "p_ref_d": 0.909559,
+   "states_before": {
+    "ZTFDR-702215100018803": "unresolved"
+   },
+   "gaia_dr4_source_id": 204744526976104192,
+   "dist_arcsec": 0.0865,
+   "n_points": 66,
+   "best_period_d": 0.909643,
+   "match_class": "match",
+   "log10_fap": -1.839,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100019016"
+   ],
+   "p_ref_d": 0.475293,
+   "states_before": {
+    "ZTFDR-702215100019016": "unresolved"
+   },
+   "gaia_dr4_source_id": 204697080473927168,
+   "dist_arcsec": 0.083,
+   "n_points": 67,
+   "best_period_d": 0.372271,
+   "match_class": "no match",
+   "log10_fap": -0.579,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100020399"
+   ],
+   "p_ref_d": 0.132115,
+   "states_before": {
+    "ZTFDR-702215100020399": "unresolved"
+   },
+   "gaia_dr4_source_id": 204697213614757376,
+   "dist_arcsec": 0.0817,
+   "n_points": 61,
+   "best_period_d": 0.132112,
+   "match_class": "match",
+   "log10_fap": -5.669,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100024244"
+   ],
+   "p_ref_d": 1.660761,
+   "states_before": {
+    "ZTFDR-702215100024244": "unresolved"
+   },
+   "gaia_dr4_source_id": 204588671203562752,
+   "dist_arcsec": 0.0853,
+   "n_points": 62,
+   "best_period_d": 0.980529,
+   "match_class": "no match",
+   "log10_fap": -0.249,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100032110"
+   ],
+   "p_ref_d": 3.188404,
+   "states_before": {
+    "ZTFDR-702215100032110": "unresolved"
+   },
+   "gaia_dr4_source_id": 204790912623927296,
+   "dist_arcsec": 0.0519,
+   "n_points": 61,
+   "best_period_d": 3.988206,
+   "match_class": "no match",
+   "log10_fap": -2.004,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100035173"
+   ],
+   "p_ref_d": 0.284704,
+   "states_before": {
+    "ZTFDR-702215100035173": "unresolved"
+   },
+   "gaia_dr4_source_id": 204854826030297472,
+   "dist_arcsec": 0.1008,
+   "n_points": 58,
+   "best_period_d": 5.439499,
+   "match_class": "no match",
+   "log10_fap": -0.011,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215100044066"
+   ],
+   "p_ref_d": 0.102647,
+   "states_before": {
+    "ZTFDR-702215100044066": "unresolved"
+   },
+   "gaia_dr4_source_id": 204768441352883968,
+   "dist_arcsec": 0.083,
+   "n_points": 58,
+   "best_period_d": 1.307399,
+   "match_class": "no match",
+   "log10_fap": -0.406,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215200041126"
+   ],
+   "p_ref_d": 0.139266,
+   "states_before": {
+    "ZTFDR-702215200041126": "unresolved"
+   },
+   "gaia_dr4_source_id": 204729412987988480,
+   "dist_arcsec": 0.1086,
+   "n_points": 60,
+   "best_period_d": 0.229698,
+   "match_class": "no match",
+   "log10_fap": -0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300005845"
+   ],
+   "p_ref_d": 0.265788,
+   "states_before": {
+    "ZTFDR-702215300005845": "unresolved"
+   },
+   "gaia_dr4_source_id": 204706185805128576,
+   "dist_arcsec": 0.0448,
+   "n_points": 69,
+   "best_period_d": 0.265798,
+   "match_class": "match",
+   "log10_fap": -3.092,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300006799"
+   ],
+   "p_ref_d": 0.691242,
+   "states_before": {
+    "ZTFDR-702215300006799": "unresolved"
+   },
+   "gaia_dr4_source_id": 204705567329657216,
+   "dist_arcsec": 0.0506,
+   "n_points": 72,
+   "best_period_d": 0.744497,
+   "match_class": "no match",
+   "log10_fap": -0.021,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300007015"
+   ],
+   "p_ref_d": 1.544855,
+   "states_before": {
+    "ZTFDR-702215300007015": "unresolved"
+   },
+   "gaia_dr4_source_id": 204663575434194944,
+   "dist_arcsec": 0.0324,
+   "n_points": 61,
+   "best_period_d": 1.544766,
+   "match_class": "match",
+   "log10_fap": -3.967,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300007420"
+   ],
+   "p_ref_d": 4.430529,
+   "states_before": {
+    "ZTFDR-702215300007420": "unresolved"
+   },
+   "gaia_dr4_source_id": 204707384100581888,
+   "dist_arcsec": 0.0535,
+   "n_points": 66,
+   "best_period_d": 3.394465,
+   "match_class": "no match",
+   "log10_fap": -1.415,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300013630"
+   ],
+   "p_ref_d": 0.777927,
+   "states_before": {
+    "ZTFDR-702215300013630": "unresolved"
+   },
+   "gaia_dr4_source_id": 204651996201637760,
+   "dist_arcsec": 0.0349,
+   "n_points": 73,
+   "best_period_d": 0.765321,
+   "match_class": "match",
+   "log10_fap": -1.548,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300018427"
+   ],
+   "p_ref_d": 0.12076,
+   "states_before": {
+    "ZTFDR-702215300018427": "unresolved"
+   },
+   "gaia_dr4_source_id": 204641211539768960,
+   "dist_arcsec": 0.0406,
+   "n_points": 70,
+   "best_period_d": 0.12076,
+   "match_class": "match",
+   "log10_fap": -2.227,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300021794"
+   ],
+   "p_ref_d": 4.056161,
+   "states_before": {
+    "ZTFDR-702215300021794": "unresolved"
+   },
+   "gaia_dr4_source_id": 204452336057160832,
+   "dist_arcsec": 0.0135,
+   "n_points": 71,
+   "best_period_d": 10.835138,
+   "match_class": "no match",
+   "log10_fap": -1.503,
+   "on_comb": true,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-1742207300014820",
+    "ZTFDR-702215300023357"
+   ],
+   "p_ref_d": 0.15448,
+   "states_before": {
+    "ZTFDR-1742207300014820": "unresolved",
+    "ZTFDR-702215300023357": "unresolved"
+   },
+   "gaia_dr4_source_id": 204632999564214400,
+   "dist_arcsec": 0.0374,
+   "n_points": null,
+   "best_period_d": null,
+   "match_class": null,
+   "log10_fap": null,
+   "on_comb": null,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": false,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300026204"
+   ],
+   "p_ref_d": 0.161547,
+   "states_before": {
+    "ZTFDR-702215300026204": "unresolved"
+   },
+   "gaia_dr4_source_id": 204444703900016768,
+   "dist_arcsec": 0.0517,
+   "n_points": 74,
+   "best_period_d": 0.16155,
+   "match_class": "match",
+   "log10_fap": -8.336,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300034959"
+   ],
+   "p_ref_d": 11.853269,
+   "states_before": {
+    "ZTFDR-702215300034959": "unresolved"
+   },
+   "gaia_dr4_source_id": 204452331762794880,
+   "dist_arcsec": 0.0548,
+   "n_points": 67,
+   "best_period_d": 1.240834,
+   "match_class": "no match",
+   "log10_fap": -0.867,
+   "on_comb": false,
+   "q_at_minus3": 0.0006294441486855166,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215300037081"
+   ],
+   "p_ref_d": 3.662161,
+   "states_before": {
+    "ZTFDR-702215300037081": "unresolved"
+   },
+   "gaia_dr4_source_id": 204722158785927168,
+   "dist_arcsec": 0.0393,
+   "n_points": 68,
+   "best_period_d": 7.445491,
+   "match_class": "harmonic",
+   "log10_fap": -0.001,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400005503"
+   ],
+   "p_ref_d": 1.147295,
+   "states_before": {
+    "ZTFDR-702215400005503": "unresolved"
+   },
+   "gaia_dr4_source_id": 204673367959736320,
+   "dist_arcsec": 0.0756,
+   "n_points": 65,
+   "best_period_d": 1.147469,
+   "match_class": "match",
+   "log10_fap": -3.068,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400008413"
+   ],
+   "p_ref_d": 4.507936,
+   "states_before": {
+    "ZTFDR-702215400008413": "unresolved"
+   },
+   "gaia_dr4_source_id": 204484359333424256,
+   "dist_arcsec": 0.0487,
+   "n_points": 58,
+   "best_period_d": 2.19833,
+   "match_class": "no match",
+   "log10_fap": -0.82,
+   "on_comb": false,
+   "q_at_minus3": 0.0007751813790085643,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400010036"
+   ],
+   "p_ref_d": 1.395502,
+   "states_before": {
+    "ZTFDR-702215400010036": "unresolved"
+   },
+   "gaia_dr4_source_id": 204481060801600000,
+   "dist_arcsec": 0.0544,
+   "n_points": 67,
+   "best_period_d": 0.702756,
+   "match_class": "harmonic",
+   "log10_fap": -0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400011501"
+   ],
+   "p_ref_d": 2.14036,
+   "states_before": {
+    "ZTFDR-702215400011501": "unresolved"
+   },
+   "gaia_dr4_source_id": 204515828556892160,
+   "dist_arcsec": 0.063,
+   "n_points": 65,
+   "best_period_d": 2.140339,
+   "match_class": "match",
+   "log10_fap": -1.138,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400012708"
+   ],
+   "p_ref_d": 0.734012,
+   "states_before": {
+    "ZTFDR-702215400012708": "unresolved"
+   },
+   "gaia_dr4_source_id": 204470267543581440,
+   "dist_arcsec": 0.0595,
+   "n_points": 60,
+   "best_period_d": 1.018629,
+   "match_class": "no match",
+   "log10_fap": -0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400013147"
+   ],
+   "p_ref_d": 14.96935,
+   "states_before": {
+    "ZTFDR-702215400013147": "unresolved"
+   },
+   "gaia_dr4_source_id": 204468553853785344,
+   "dist_arcsec": 0.0462,
+   "n_points": 61,
+   "best_period_d": 2.423223,
+   "match_class": "no match",
+   "log10_fap": -0.801,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400018120"
+   ],
+   "p_ref_d": 0.764954,
+   "states_before": {
+    "ZTFDR-702215400018120": "unresolved"
+   },
+   "gaia_dr4_source_id": 204452920172699392,
+   "dist_arcsec": 0.0718,
+   "n_points": 69,
+   "best_period_d": 1.124285,
+   "match_class": "no match",
+   "log10_fap": -0.568,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400018915"
+   ],
+   "p_ref_d": 1.6071,
+   "states_before": {
+    "ZTFDR-702215400018915": "unresolved"
+   },
+   "gaia_dr4_source_id": 204459311084239744,
+   "dist_arcsec": 0.0489,
+   "n_points": 57,
+   "best_period_d": 5.375642,
+   "match_class": "no match",
+   "log10_fap": -0.34,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400019731"
+   ],
+   "p_ref_d": 0.762904,
+   "states_before": {
+    "ZTFDR-702215400019731": "unresolved"
+   },
+   "gaia_dr4_source_id": 204497106799223168,
+   "dist_arcsec": 0.0731,
+   "n_points": 66,
+   "best_period_d": 2.682288,
+   "match_class": "no match",
+   "log10_fap": -0.965,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400023620"
+   ],
+   "p_ref_d": 0.711801,
+   "states_before": {
+    "ZTFDR-702215400023620": "unresolved"
+   },
+   "gaia_dr4_source_id": 204402578858382720,
+   "dist_arcsec": 0.0444,
+   "n_points": 59,
+   "best_period_d": 0.768734,
+   "match_class": "no match",
+   "log10_fap": -1.495,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-702215400029553"
+   ],
+   "p_ref_d": 0.108406,
+   "states_before": {
+    "ZTFDR-702215400029553": "unresolved"
+   },
+   "gaia_dr4_source_id": 204566960146761600,
+   "dist_arcsec": 0.0649,
+   "n_points": 67,
+   "best_period_d": 0.29714,
+   "match_class": "no match",
+   "log10_fap": -0.006,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400002775"
+   ],
+   "p_ref_d": 1.727203,
+   "states_before": {
+    "ZTFDR-743203400002775": "unresolved"
+   },
+   "gaia_dr4_source_id": 204904574637476096,
+   "dist_arcsec": 0.157,
+   "n_points": 57,
+   "best_period_d": 1.361625,
+   "match_class": "no match",
+   "log10_fap": -0.151,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400006823"
+   ],
+   "p_ref_d": 0.881701,
+   "states_before": {
+    "ZTFDR-743203400006823": "unresolved"
+   },
+   "gaia_dr4_source_id": 204899493693321472,
+   "dist_arcsec": 0.1395,
+   "n_points": 72,
+   "best_period_d": 0.88173,
+   "match_class": "match",
+   "log10_fap": -0.798,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400008373"
+   ],
+   "p_ref_d": 0.147825,
+   "states_before": {
+    "ZTFDR-743203400008373": "unresolved"
+   },
+   "gaia_dr4_source_id": 204886157817258624,
+   "dist_arcsec": 0.1335,
+   "n_points": 71,
+   "best_period_d": 0.153585,
+   "match_class": "no match",
+   "log10_fap": -0.362,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400008419"
+   ],
+   "p_ref_d": 0.407206,
+   "states_before": {
+    "ZTFDR-743203400008419": "unresolved"
+   },
+   "gaia_dr4_source_id": 204886059035611136,
+   "dist_arcsec": 0.151,
+   "n_points": 70,
+   "best_period_d": 0.50633,
+   "match_class": "no match",
+   "log10_fap": -0.113,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400009393"
+   ],
+   "p_ref_d": 0.562904,
+   "states_before": {
+    "ZTFDR-743203400009393": "unresolved"
+   },
+   "gaia_dr4_source_id": 204887635285921280,
+   "dist_arcsec": 0.1509,
+   "n_points": 63,
+   "best_period_d": 0.562906,
+   "match_class": "match",
+   "log10_fap": -1.604,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400009913"
+   ],
+   "p_ref_d": 0.467074,
+   "states_before": {
+    "ZTFDR-743203400009913": "unresolved"
+   },
+   "gaia_dr4_source_id": 204882550044587520,
+   "dist_arcsec": 0.1758,
+   "n_points": 69,
+   "best_period_d": 0.148704,
+   "match_class": "no match",
+   "log10_fap": -0.0,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400011453"
+   ],
+   "p_ref_d": 0.119004,
+   "states_before": {
+    "ZTFDR-743203400011453": "unresolved"
+   },
+   "gaia_dr4_source_id": 204873208493646464,
+   "dist_arcsec": 0.0979,
+   "n_points": 58,
+   "best_period_d": 0.427123,
+   "match_class": "no match",
+   "log10_fap": -0.139,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400011957"
+   ],
+   "p_ref_d": 2.537382,
+   "states_before": {
+    "ZTFDR-743203400011957": "unresolved"
+   },
+   "gaia_dr4_source_id": 204874789041645952,
+   "dist_arcsec": 0.1251,
+   "n_points": 52,
+   "best_period_d": 2.538388,
+   "match_class": "match",
+   "log10_fap": -0.002,
+   "on_comb": false,
+   "q_at_minus3": 0.0007751813790085643,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400012859"
+   ],
+   "p_ref_d": 0.549485,
+   "states_before": {
+    "ZTFDR-743203400012859": "unresolved"
+   },
+   "gaia_dr4_source_id": 204834377691078400,
+   "dist_arcsec": 0.1222,
+   "n_points": 69,
+   "best_period_d": 0.549465,
+   "match_class": "match",
+   "log10_fap": -5.754,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400014594"
+   ],
+   "p_ref_d": 2.614173,
+   "states_before": {
+    "ZTFDR-743203400014594": "unresolved"
+   },
+   "gaia_dr4_source_id": 204824829981840128,
+   "dist_arcsec": 0.126,
+   "n_points": 65,
+   "best_period_d": 2.618013,
+   "match_class": "match",
+   "log10_fap": -2.922,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400026085"
+   ],
+   "p_ref_d": 4.287245,
+   "states_before": {
+    "ZTFDR-743203400026085": "unresolved"
+   },
+   "gaia_dr4_source_id": 204907014178949248,
+   "dist_arcsec": 0.2167,
+   "n_points": 67,
+   "best_period_d": 4.288669,
+   "match_class": "match",
+   "log10_fap": -5.137,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400031266"
+   ],
+   "p_ref_d": 0.520587,
+   "states_before": {
+    "ZTFDR-743203400031266": "unresolved"
+   },
+   "gaia_dr4_source_id": 204882962361568768,
+   "dist_arcsec": 0.1808,
+   "n_points": 64,
+   "best_period_d": 0.520606,
+   "match_class": "match",
+   "log10_fap": -2.191,
+   "on_comb": false,
+   "q_at_minus3": 0.0006294441486855166,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-743203400033422"
+   ],
+   "p_ref_d": 0.698681,
+   "states_before": {
+    "ZTFDR-743203400033422": "unresolved"
+   },
+   "gaia_dr4_source_id": 204839570309612288,
+   "dist_arcsec": 0.1319,
+   "n_points": 71,
+   "best_period_d": 0.698641,
+   "match_class": "match",
+   "log10_fap": -3.128,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-841206200001299"
+   ],
+   "p_ref_d": 1.544043,
+   "states_before": {
+    "ZTFDR-841206200001299": "unresolved"
+   },
+   "gaia_dr4_source_id": 1070887977147559680,
+   "dist_arcsec": 0.06,
+   "n_points": 93,
+   "best_period_d": 5.175253,
+   "match_class": "no match",
+   "log10_fap": -2.19,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-841207100001481"
+   ],
+   "p_ref_d": 0.740389,
+   "states_before": {
+    "ZTFDR-841207100001481": "unresolved"
+   },
+   "gaia_dr4_source_id": 1070861103535409280,
+   "dist_arcsec": 0.136,
+   "n_points": 108,
+   "best_period_d": 18.428289,
+   "match_class": "no match",
+   "log10_fap": -1.387,
+   "on_comb": true,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-841207100002279"
+   ],
+   "p_ref_d": 0.365814,
+   "states_before": {
+    "ZTFDR-841207100002279": "unresolved"
+   },
+   "gaia_dr4_source_id": 1070847187841357696,
+   "dist_arcsec": 0.1007,
+   "n_points": 115,
+   "best_period_d": 0.365755,
+   "match_class": "match",
+   "log10_fap": -2.213,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-841207100003497"
+   ],
+   "p_ref_d": 1.343928,
+   "states_before": {
+    "ZTFDR-841207100003497": "unresolved"
+   },
+   "gaia_dr4_source_id": 1070853961005794048,
+   "dist_arcsec": 0.1065,
+   "n_points": 109,
+   "best_period_d": 1.343917,
+   "match_class": "match",
+   "log10_fap": -4.41,
+   "on_comb": false,
+   "q_at_minus3": 0.0006294441486855166,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": true,
+    "3_log10_fap_le_-3_and_off_comb": true,
+    "4_only_the_primary_shows_p_ref": true,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "meets_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-841207100005896"
+   ],
+   "p_ref_d": 20.036863,
+   "states_before": {
+    "ZTFDR-841207100005896": "unresolved"
+   },
+   "gaia_dr4_source_id": 1070773559218027264,
+   "dist_arcsec": 0.1065,
+   "n_points": 110,
+   "best_period_d": 1.330858,
+   "match_class": "no match",
+   "log10_fap": -0.374,
+   "on_comb": false,
+   "q_at_minus3": 0.00029952835977664627,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  },
+  {
+   "ids": [
+    "ZTFDR-841207200001955"
+   ],
+   "p_ref_d": 1.09838,
+   "states_before": {
+    "ZTFDR-841207200001955": "unresolved"
+   },
+   "gaia_dr4_source_id": 1071026378173452672,
+   "dist_arcsec": 0.1246,
+   "n_points": 103,
+   "best_period_d": 1.491321,
+   "match_class": "no match",
+   "log10_fap": -1.018,
+   "on_comb": false,
+   "q_at_minus3": 0.00047429765916447847,
+   "conditions": {
+    "1_primary_within_1.5arcsec_and_50_points": true,
+    "2_match_or_harmonic": false,
+    "3_log10_fap_le_-3_and_off_comb": false,
+    "4_only_the_primary_shows_p_ref": false,
+    "5_q_at_-3_le_1e-3": true
+   },
+   "result": "does_not_meet_rule"
+  }
+ ]
+}

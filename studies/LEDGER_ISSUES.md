@@ -53,3 +53,16 @@ Found or done in this mission, not in the list above:
 ## Resolution log (mission of 2026-12-07: Gaia DR4 integration, phase 2)
 
 15. Closed for new patches by d0604c0. Condition: a generated patch script records absence from VSX and SIMBAD only when both requests succeeded. Done: `tools/hats_discovery.py` applies `_apply_registration_guard` to the frozen template (fail-closed if the template text changes), so a failed request gives `external_registration_status = unknown_vsx_simbad_check_failed`. Verified by `tests/test_hats_discovery.py` (`test_failed_vsx_or_simbad_check_is_not_recorded_as_absence`, which runs the generated block for every combination of `ok`, and the fail-closed test) and by generating the template from HEAD. The p694 output and the p114 template stay as committed; read p694's label as unknown, as the issue says. The field name mixes catalogue presence with registration; the registration state of an object is still the one in `HUMAN_QUEUE.md`.
+
+## Open at the end of the session of 2026-12-07 to 08 (recorded, not addressed)
+
+- The 15 candidates moved to `independently_supported` by Gaia DR4 are exploratory: their Gaia periods were read before the rule was fixed. A confirmatory check is owed (`studies/2026-12-08-gaia-dr4-support-application/report.md`). Three pass at log10 FAP between -3.07 and -3.13.
+- The precession-comb flag (B0) covers every period from 8.02 to 100 d, so Gaia never supports a period there; SA is deferred and `periods_gaia` not adopted.
+- `periods2` applied to Gaia keeps its ground-based day and Moon masks, which remove 25.7 to 34.5 d; G0 recovered 98 more catalogued variables there but the mission stopped on its pre-set rule (1.96 of 2 pp).
+- The T* = -3 rule has small margins: in the alias final evaluation, region 01122 (75 of 109 candidate counterparts) passed with 102 of 111 reference periods against 100 required.
+- CDS bulk files answered 404 throughout; `catalogue_store`'s CDS route is untested on real files.
+- ATLAS (Heinze+ 2018) periods of 8 to 100 d crowd 20 to 32 d, a suspected lunar systematic; ATLAS-only periods are not used as controls.
+- `ZTFDR-415210200007574` (p679) has no position in any committed record.
+- Two DR4 sources about 0.3" from catalogued sources have no `AllSourceFlags` row, no epoch photometry and no DR3 match: 204632999564214531 and 204766280990061315.
+- `docs/history.md` has grown into a per-patch log (about 7,400 words).
+
