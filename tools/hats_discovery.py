@@ -114,12 +114,29 @@ def _apply_offline_mode(text: str) -> str:
     return text.replace(old, new, 1)
 
 
+def _apply_registration_guard(text: str) -> str:
+    """LEDGER_ISSUES issue 15: a failed VSX or SIMBAD request is not an absence from them."""
+    old = '''                entry["external_registration_status"] = (
+                    "registered_in_simbad_not_vsx" if ext["simbad_15"]["n"] > 0 else "not_registered_in_vsx_simbad"
+                )'''
+    new = '''                if not (ext["vsx_60"].get("ok") and ext["simbad_15"].get("ok")):
+                    entry["external_registration_status"] = "unknown_vsx_simbad_check_failed"
+                else:
+                    entry["external_registration_status"] = (
+                        "registered_in_simbad_not_vsx" if ext["simbad_15"]["n"] > 0 else "not_registered_in_vsx_simbad"
+                    )'''
+    if old not in text:
+        raise RuntimeError("cannot apply the registration guard to the frozen HATS template")
+    return text.replace(old, new, 1)
+
+
 def _template_text() -> str:
     # Read the frozen template from Git, never from a possibly modified worktree copy.
     text = git("show", f"HEAD:{TEMPLATE}")
     from ultrastronomy.vizier_response import patch_discovery_template
     try:
         text = patch_discovery_template(text)
+        text = _apply_registration_guard(text)
         if os.environ.get("ULTRA_OFFLINE", "") == "1":
             text = _apply_offline_mode(text)
         return text

@@ -49,3 +49,39 @@ def test_generated_scripts_keep_caches_out_of_the_study():
     text = (MODULE_PATH.parents[1] / HD.TEMPLATE).read_text(encoding="utf-8")
     assert 'EVIDENCE_DIR / "external-cache.json"' not in text
     assert "data_paths.study_untracked_file(EVIDENCE_DIR" in text
+
+
+# LEDGER_ISSUES issue 15: p694 recorded `not_registered_in_vsx_simbad` although its VSX and
+# SIMBAD requests had failed (ok=false). The generated script must not turn a failed check
+# into an absence.
+def _registration_block_of_template() -> str:
+    text = (MODULE_PATH.parents[1] / HD.TEMPLATE).read_text(encoding="utf-8")
+    return HD._apply_registration_guard(text)
+
+
+def _run_registration(src: str, vsx_ok: bool, vsx_n: int, sim_ok: bool, sim_n: int) -> str:
+    start = src.index('            else:\n                entry["final_state"] = "unresolved"')
+    end = src.index("inventory_complete = bool(", start)
+    block = "if False:\n    pass\n" + "\n".join(line[12:] for line in src[start:end].splitlines())
+    entry: dict = {}
+    ext = {"vsx_60": {"ok": vsx_ok, "n": vsx_n}, "simbad_15": {"ok": sim_ok, "n": sim_n}}
+    exec(block, {"entry": entry, "ext": ext})
+    return entry["external_registration_status"]
+
+
+def test_failed_vsx_or_simbad_check_is_not_recorded_as_absence():
+    src = _registration_block_of_template()
+    assert _run_registration(src, False, 0, False, 0) == "unknown_vsx_simbad_check_failed"
+    assert _run_registration(src, True, 0, False, 0) == "unknown_vsx_simbad_check_failed"
+    assert _run_registration(src, False, 0, True, 0) == "unknown_vsx_simbad_check_failed"
+    assert _run_registration(src, True, 0, True, 0) == "not_registered_in_vsx_simbad"
+    assert _run_registration(src, True, 0, True, 2) == "registered_in_simbad_not_vsx"
+
+
+def test_registration_guard_fails_closed_if_the_template_changed():
+    try:
+        HD._apply_registration_guard("different source")
+    except RuntimeError as exc:
+        assert "registration" in str(exc)
+    else:
+        raise AssertionError("expected a fail-closed error")
