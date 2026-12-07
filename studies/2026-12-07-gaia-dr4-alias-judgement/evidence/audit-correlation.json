@@ -1,0 +1,142 @@
+{
+ "definition": "Audit before the alias mission: are Gaia G errors correlated between sources?\n\nUses data already read (exploratory use is allowed by the mission): the 10,000 `constant`\nlight curves of the validation study (epoch cache of that study, or the store) and their\npositions from local GaiaSource.\n\n1. Simultaneous residuals. For pairs of sources within 0.35 deg (half the field of view) in\n   the same region, epochs closer than 2 minutes are the same scan. Residual\n   r = (m - median m) / (1.4826 MAD). Per pair with >= 20 such epochs: Pearson correlation.\n   Control: the same pairs with one source's residuals shifted cyclically by half its epochs\n   (simultaneity broken, same values).\n2. Clustering of false alarms. Counts of validation light curves with log10 FAP <= -3 per\n   region against the binomial expectation from the region's share of the sample\n   (chi-square statistic and a permutation p-value), for `constant` and `possible`.\n\nWrites evidence/audit-correlation.json. Run from the repository root under the memory limit.\n",
+ "constant_without_gaiasource_row": 1,
+ "pairs_within_sep": 43705,
+ "median_common_epochs": 51,
+ "simultaneous": {
+  "n_pairs": 43699,
+  "mean": 0.0166,
+  "median": 0.0141,
+  "frac_gt_0.3": 0.0323,
+  "frac_gt_0.5": 0.0046,
+  "p90": 0.2035
+ },
+ "control_shifted": {
+  "n_pairs": 43699,
+  "mean": -0.0008,
+  "median": -0.0023,
+  "frac_gt_0.3": 0.0214,
+  "frac_gt_0.5": 0.0019,
+  "p90": 0.1775
+ },
+ "clustering_constant": {
+  "n": 10000,
+  "k_fap_le_-3": 3,
+  "per_region": {
+   "01122": [
+    618,
+    0
+   ],
+   "131": [
+    969,
+    0
+   ],
+   "403": [
+    653,
+    0
+   ],
+   "411": [
+    522,
+    1
+   ],
+   "432": [
+    1543,
+    1
+   ],
+   "623": [
+    724,
+    0
+   ],
+   "630": [
+    684,
+    0
+   ],
+   "7002232": [
+    48,
+    0
+   ],
+   "71231": [
+    797,
+    1
+   ],
+   "7221": [
+    771,
+    0
+   ],
+   "9333": [
+    557,
+    0
+   ],
+   "A1322": [
+    1049,
+    0
+   ],
+   "A223": [
+    1065,
+    0
+   ]
+  },
+  "chi2": 9.728,
+  "permutation_p": 0.5287
+ },
+ "clustering_possible": {
+  "n": 10000,
+  "k_fap_le_-3": 160,
+  "per_region": {
+   "01122": [
+    622,
+    3
+   ],
+   "131": [
+    786,
+    47
+   ],
+   "403": [
+    737,
+    11
+   ],
+   "411": [
+    649,
+    5
+   ],
+   "432": [
+    1000,
+    39
+   ],
+   "623": [
+    471,
+    3
+   ],
+   "630": [
+    722,
+    9
+   ],
+   "7002232": [
+    468,
+    0
+   ],
+   "71231": [
+    2461,
+    5
+   ],
+   "7221": [
+    487,
+    6
+   ],
+   "9333": [
+    357,
+    8
+   ],
+   "A1322": [
+    642,
+    5
+   ],
+   "A223": [
+    598,
+    19
+   ]
+  },
+  "chi2": 189.117,
+  "permutation_p": 0.0005
+ }
+}

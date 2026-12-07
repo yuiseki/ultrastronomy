@@ -37,3 +37,12 @@ def clopper_pearson_upper(k: int, n: int, alpha: float = 0.05) -> float:
         else:
             hi = mid
     return (lo + hi) / 2
+
+
+def clopper_pearson_lower(k: int, n: int, alpha: float = 0.05) -> float:
+    """One-sided Clopper-Pearson lower bound: the p with P(X >= k | n, p) = alpha (0 for k = 0)."""
+    if n <= 0 or k < 0 or k > n:
+        raise ValueError(f"need 0 <= k <= n and n > 0, got k={k}, n={n}")
+    if k == 0:
+        return 0.0
+    return 1.0 - clopper_pearson_upper(n - k, n, alpha)

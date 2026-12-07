@@ -1,0 +1,96 @@
+{
+ "definition": "Audit before the alias mission: match vs harmonic, strata, diagnostic coverage.\n\nReads only data already used (validation nulls, re-evaluation objects) and local catalogue\ntables. Writes evidence/audit-counts.json.\n\n1. q(P_ref) at T = -3 off the comb, from the validation nulls, split into match only,\n   harmonic only and either (the rule's union), with one-sided 95 % Clopper-Pearson bounds.\n2. Regions of the 109 candidate counterparts, against the regions of the validation nulls.\n3. Coverage of SpuriousSignal (scan-angle and systematics diagnostics) for the validation\n   null sources.\n",
+ "q_at_-3_split": {
+  "match": {
+   "n_p_ref_q_le_1e-3": 111,
+   "q_max": 0.0006294441486855166,
+   "q_median": 0.00029952835977664627
+  },
+  "harmonic": {
+   "n_p_ref_q_le_1e-3": 111,
+   "q_max": 0.0007751813790085643,
+   "q_median": 0.00029952835977664627
+  },
+  "either": {
+   "n_p_ref_q_le_1e-3": 111,
+   "q_max": 0.0007751813790085643,
+   "q_median": 0.00029952835977664627
+  }
+ },
+ "candidate_regions": {
+  "9333": 1,
+  "7221": 12,
+  "411": 3,
+  "71231": 7,
+  "630": 3,
+  "432": 2,
+  "01122": 75,
+  "131": 6
+ },
+ "null_regions": {
+  "432": {
+   "constant": 1543,
+   "possible": 1000
+  },
+  "403": {
+   "constant": 653,
+   "possible": 737
+  },
+  "01122": {
+   "constant": 618,
+   "possible": 622
+  },
+  "A223": {
+   "constant": 1065,
+   "possible": 598
+  },
+  "71231": {
+   "constant": 797,
+   "possible": 2461
+  },
+  "630": {
+   "constant": 684,
+   "possible": 722
+  },
+  "411": {
+   "constant": 522,
+   "possible": 649
+  },
+  "131": {
+   "constant": 969,
+   "possible": 786
+  },
+  "A1322": {
+   "constant": 1049,
+   "possible": 642
+  },
+  "9333": {
+   "constant": 557,
+   "possible": 357
+  },
+  "7221": {
+   "constant": 771,
+   "possible": 487
+  },
+  "623": {
+   "constant": 724,
+   "possible": 471
+  },
+  "7002232": {
+   "constant": 48,
+   "possible": 468
+  }
+ },
+ "spurious_signal_coverage": {
+  "constant": {
+   "n": 10000,
+   "with_row": 10000,
+   "with_sig24": 8356
+  },
+  "possible": {
+   "n": 10000,
+   "with_row": 10000,
+   "with_sig24": 9036
+  }
+ }
+}

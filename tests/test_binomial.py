@@ -31,3 +31,17 @@ def test_clopper_pearson_upper_rejects_bad_counts():
         clopper_pearson_upper(3, 2)
     with pytest.raises(ValueError):
         clopper_pearson_upper(0, 0)
+
+
+def test_clopper_pearson_lower_mirrors_the_upper_bound():
+    from ultrastronomy.binomial import clopper_pearson_lower, clopper_pearson_upper
+    for k, n in [(0, 10), (3, 100), (400, 1000), (10, 10)]:
+        assert clopper_pearson_lower(k, n) == pytest.approx(1 - clopper_pearson_upper(n - k, n), abs=1e-12)
+    assert clopper_pearson_lower(0, 50) == 0.0
+    # k = n: alpha**(1/n).
+    assert clopper_pearson_lower(20, 20) == pytest.approx(0.05 ** (1 / 20))
+
+
+def test_clopper_pearson_alpha_is_honoured():
+    from ultrastronomy.binomial import clopper_pearson_upper
+    assert clopper_pearson_upper(0, 10000, alpha=0.05 / 3) == pytest.approx(1 - (0.05 / 3) ** (1 / 10000))
