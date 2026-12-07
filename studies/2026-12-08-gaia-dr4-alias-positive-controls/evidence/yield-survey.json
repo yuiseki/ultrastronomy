@@ -1,0 +1,68 @@
+{
+ "definition": "Yield of positive controls for SA's external validity, before any Gaia evaluation.\n\nPositive controls are stars whose 8-100 d period was established by a survey other than Gaia,\nfrom the local catalogue store (`studies/2026-12-08-variable-star-catalogue-store/`). This survey\nreads, from Gaia DR4, only positions, proper motions, reference epochs, G magnitudes (GaiaSource)\nand the number of usable G epochs (EpochPhotometry, counted, not analysed). It reads no Gaia\nvariability flag, class, period, SpuriousSignal diagnostic or SA judgement.\n\nRules (fixed in this script):\n\n- Entries with a period in [8, 100] d: Chen+2020 table2 (`Per`, ZTF); II/366 (`Per`, ASAS-SN V);\n  Christy+2023 (`P`, ASAS-SN g); Heinze+2018 (`fp-lngfitper` if in range, else `fp-period`; ATLAS;\n  classes `dubious`, `IRR`, `STOCH` left out); Hattori+2025 (`Prot-ZTF-r` as ZTF and `Prot-TESS` as\n  TESS, two entries). Survey families: ZTF, ASAS-SN (V and g together), ATLAS, TESS.\n- In one of the 13 local Gaia DR4 regions (level-12 pixel of the catalogue position).\n- Counterpart: the brightest DR4 source within the family's match radius (ZTF 1.5\", ATLAS 2\",\n  ASAS-SN 5\", Hattori 1.0\" on its Gaia DR3 position), positions propagated with Gaia proper\n  motion from the DR4 reference epoch to 2016.0, plus |pm| x 3 yr for the unknown catalogue epoch.\n  For ASAS-SN and ATLAS entries its G must be within 3 mag of the catalogue magnitude (large pixels;\n  very red stars differ by more than 2 mag between V or r and G, so ZTF and Hattori entries, matched\n  within 1.5\" and 1.0\", are not checked).\n- Blending: no other DR4 source within the blend radius (ZTF 3\", ATLAS 6\", ASAS-SN 16\", Hattori 3\")\n  brighter than G_counterpart + 1.\n- Gaia usable: at least 50 G epochs after the PoC row filters.\n- Left out: sources within 5\" of the 110 exploration candidates; the SA design sample\n  (`design_ids` of `studies/2026-12-07-gaia-dr4-alias-judgement/evidence/design-diag-probe.json`).\n- Per Gaia source, entries are combined. Two entries of different catalogues whose periods agree\n  to 1e-6 (relative) are flagged as a possible transcription and not counted as independent.\n  Agreement: within 2 %, or a factor 2 when any entry is an eclipsing binary. Tier A: periods\n  agree across at least two families. Tier B: one family only, and not ATLAS alone (ATLAS-only\n  periods in 8-100 d crowd 20-32 d, a likely lunar-month systematic; ATLAS counts only when another\n  family agrees). Conflict: entries disagree; left out and counted.\n- Type: rotation (Chen `BYDra`, `RSCVN`; ASAS-SN `ROT`; Hattori), rotation-uncertain (II/366\n  `ROT:`), eclipsing (`EW`, `EA`, `EB`, ATLAS `CBF`, `CBH`, `DBF`, `DBH`), pulsating (`RR*`,\n  `DSCT`, `HADS`, `CEP*`, `DCEP*`, `CW*`, `Mira`, `M`, `MIRA`, `RVA`), semi-regular and long-period\n  (`SR`, `L`, `LPV`), other. A source whose entries carry different definite types is `mixed`.\n\nWrites evidence/yield-survey.json (counts only, and ids with tiers and types; no Gaia values).\nRun from the repository root under the memory limit.\n",
+ "counts": {
+  "blended:chen2020": 1,
+  "blended:christy2023": 23,
+  "blended:heinze2018": 75,
+  "blended:ii366": 12,
+  "entries_8_100:chen2020": 95292,
+  "entries_8_100:christy2023": 114986,
+  "entries_8_100:hattori2025": 520,
+  "entries_8_100:heinze2018": 232688,
+  "entries_8_100:ii366": 122219,
+  "excluded_design_or_candidate:all": 164,
+  "gaia_fewer_than_50:chen2020": 2,
+  "gaia_fewer_than_50:christy2023": 19,
+  "gaia_fewer_than_50:heinze2018": 110,
+  "gaia_fewer_than_50:ii366": 8,
+  "in_regions:chen2020": 517,
+  "in_regions:christy2023": 753,
+  "in_regions:heinze2018": 3096,
+  "in_regions:ii366": 440,
+  "magnitude_mismatch:christy2023": 35,
+  "magnitude_mismatch:ii366": 4,
+  "matched:chen2020": 516,
+  "matched:christy2023": 694,
+  "matched:heinze2018": 3020,
+  "matched:ii366": 420,
+  "no_counterpart:christy2023": 1,
+  "no_counterpart:heinze2018": 1,
+  "no_counterpart:ii366": 4
+ },
+ "n_controls": 1110,
+ "n_conflict": 120,
+ "n_atlas_only_left_out": 2755,
+ "by_tier": {
+  "B": 1040,
+  "A": 70
+ },
+ "by_type": {
+  "eclipsing": 34,
+  "rotation": 496,
+  "mixed": 18,
+  "semiregular_long": 551,
+  "pulsating": 3,
+  "other": 8
+ },
+ "by_tier_type": {
+  "A:eclipsing": 2,
+  "A:mixed": 16,
+  "A:other": 1,
+  "A:rotation": 45,
+  "A:semiregular_long": 6,
+  "B:eclipsing": 32,
+  "B:mixed": 2,
+  "B:other": 7,
+  "B:pulsating": 3,
+  "B:rotation": 451,
+  "B:semiregular_long": 545
+ },
+ "by_period_band": {
+  "25.7-34.6": 116,
+  "15-25.7": 221,
+  "8-15": 271,
+  "60-100": 242,
+  "34.6-60": 260
+ },
+ "possible_transcriptions": 0
+}
