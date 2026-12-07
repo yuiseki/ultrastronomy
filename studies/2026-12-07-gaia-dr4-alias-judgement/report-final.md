@@ -64,3 +64,9 @@ At <= -3, SA adds to B0 only in `possible` sources (01122 +3, 432 +1, 630 +1); `
 - The plan's adoption rule selects SA. The positive control was "reported, not tested" in the plan, and it does not change that outcome; it limits what may be claimed for SA: no more false positives or chance matches than the baseline, and long periods recovered when the source's Gaia diagnostics are quiet.
 
 Credit: ESA/Gaia/DPAC; Gaia Collaboration et al. (2016b, 2026b).
+
+## Decision (2026-12-07, by the maintainer)
+
+- Recorded as a successful result: SA met every one of the five adoption conditions fixed in advance. The plan and the results are not changed.
+- Formal adoption as the rule for counting a Gaia period as independent support is deferred. Reason: in the injection test each host keeps the `SpuriousSignal` diagnostics computed from its light curve before injection, so the test cannot reproduce how a real variable signal and Gaia's diagnostics interact. External validity on real variables is to be checked first (`studies/2026-12-07-gaia-dr4-alias-external-validity/`). This is not a rejection of SA.
+- Until then: SA may be used for exploratory candidate extraction; no scientific support state is promoted on the strength of an SA-accepted Gaia period; for support, the validated rule with B0 (`report-validation.md`) stays in force.
