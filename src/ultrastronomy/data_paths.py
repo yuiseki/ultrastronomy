@@ -55,8 +55,8 @@ def study_untracked_file(evidence_dir: str | os.PathLike[str], name: str) -> Pat
 
     A file already in the study's directory (committed with the record) stays there, so old
     records reproduce from what they committed. Otherwise a study under `studies/<name>/`
-    keeps it under `tmp/studies/<name>/`, with the same relative path; the directory is
-    created. A study written elsewhere (`ULTRA_STUDY_OUT_DIR`) keeps it where it writes.
+    keeps it under `tmp/cache/<name>/`, with the same relative path; the directory is
+    created. (`studies/` is the only tree of study directories; `tmp/cache/` holds files only.) A study written elsewhere (`ULTRA_STUDY_OUT_DIR`) keeps it where it writes.
     """
     evidence_dir = Path(evidence_dir)
     in_place = evidence_dir / name
@@ -68,6 +68,6 @@ def study_untracked_file(evidence_dir: str | os.PathLike[str], name: str) -> Pat
         rel = evidence_dir.resolve().relative_to(studies.resolve())
     except ValueError:
         return in_place
-    target = tmp / "studies" / rel / name
+    target = tmp / "cache" / rel / name
     target.parent.mkdir(parents=True, exist_ok=True)
     return target

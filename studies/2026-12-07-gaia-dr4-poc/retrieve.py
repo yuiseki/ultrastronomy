@@ -104,7 +104,7 @@ def save_json(path: Path, obj) -> None:
 
 
 def partial(out_path: Path) -> Path:
-    """In-progress copy of an evidence file: a checkpoint, so it lives under tmp/studies/."""
+    """In-progress copy of an evidence file: a checkpoint, so it lives under tmp/cache/."""
     return data_paths.study_untracked_file(HERE, out_path.stem + ".partial.json")
 
 

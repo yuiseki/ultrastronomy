@@ -2,6 +2,7 @@
 
 - Date: 2026-12-07. Plan: `plan.md`, committed in `9947987` before any Gaia DR4 row of these objects was read. The plan was not changed; deviations from it are listed below.
 - Mode: exploratory feasibility study on six fixed objects and one comparison source.
+- The specification notes the plan cites as `tmp/studies/gaia-dr4-spec/notes.md` moved to `tmp/notes/gaia-dr4-spec/notes.md` on 2026-12-07, unchanged, when `tmp/studies/` was retired; the plan keeps its text.
 - Code: `retrieve.py` (subcommands `stage-a`, `stage-a-resume`, `stage-b1`, `stage-b2`, `feasibility`) and `analyze.py`. Evidence: `evidence/`. Raw responses and the retrieved epoch rows are under `tmp/data/gaia-dr4/` (not committed; CC BY-NC 3.0 IGO).
 - The per-band periods were recomputed independently from the stored Parquet rows with `periods2.best_period` by a second script, outside this study: the point counts, best periods and FAP of all 15 evaluable band series agree with `evidence/analysis.json`.
 
