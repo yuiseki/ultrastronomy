@@ -1,0 +1,245 @@
+{
+ "definition": "Phase 1 (exploratory): pass fractions of candidate S rules on the design groups.\n\nS(s, c): a best frequency on the comb is accepted when phot_g_scanangle_sig24 <= s,\n|phot_g_corr_ipd| <= c and |phot_g_corr_exf| <= c (all present; a missing value rejects).\nGroups as in design_diag_probe.py (validation comb false alarms; design sample of real\nvariables with 8-100 d published periods). Writes evidence/design-s-thresholds.json.\n",
+ "grid": [
+  {
+   "sig24_max": 3,
+   "corr_max": 0.3,
+   "null_accepted": 3,
+   "null_n": 131,
+   "real_accepted": 364,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 3,
+   "corr_max": 0.4,
+   "null_accepted": 5,
+   "null_n": 131,
+   "real_accepted": 408,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 3,
+   "corr_max": 0.5,
+   "null_accepted": 6,
+   "null_n": 131,
+   "real_accepted": 431,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 3,
+   "corr_max": 0.6,
+   "null_accepted": 6,
+   "null_n": 131,
+   "real_accepted": 435,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 4,
+   "corr_max": 0.3,
+   "null_accepted": 5,
+   "null_n": 131,
+   "real_accepted": 582,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 4,
+   "corr_max": 0.4,
+   "null_accepted": 7,
+   "null_n": 131,
+   "real_accepted": 699,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 4,
+   "corr_max": 0.5,
+   "null_accepted": 8,
+   "null_n": 131,
+   "real_accepted": 751,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 4,
+   "corr_max": 0.6,
+   "null_accepted": 8,
+   "null_n": 131,
+   "real_accepted": 759,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 5,
+   "corr_max": 0.3,
+   "null_accepted": 8,
+   "null_n": 131,
+   "real_accepted": 706,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 5,
+   "corr_max": 0.4,
+   "null_accepted": 11,
+   "null_n": 131,
+   "real_accepted": 875,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 5,
+   "corr_max": 0.5,
+   "null_accepted": 12,
+   "null_n": 131,
+   "real_accepted": 954,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 5,
+   "corr_max": 0.6,
+   "null_accepted": 13,
+   "null_n": 131,
+   "real_accepted": 969,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 6,
+   "corr_max": 0.3,
+   "null_accepted": 9,
+   "null_n": 131,
+   "real_accepted": 762,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 6,
+   "corr_max": 0.4,
+   "null_accepted": 12,
+   "null_n": 131,
+   "real_accepted": 971,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 6,
+   "corr_max": 0.5,
+   "null_accepted": 14,
+   "null_n": 131,
+   "real_accepted": 1073,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 6,
+   "corr_max": 0.6,
+   "null_accepted": 15,
+   "null_n": 131,
+   "real_accepted": 1097,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 7.206,
+   "corr_max": 0.3,
+   "null_accepted": 9,
+   "null_n": 131,
+   "real_accepted": 798,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 7.206,
+   "corr_max": 0.4,
+   "null_accepted": 12,
+   "null_n": 131,
+   "real_accepted": 1033,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 7.206,
+   "corr_max": 0.5,
+   "null_accepted": 14,
+   "null_n": 131,
+   "real_accepted": 1153,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 7.206,
+   "corr_max": 0.6,
+   "null_accepted": 16,
+   "null_n": 131,
+   "real_accepted": 1194,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 8,
+   "corr_max": 0.3,
+   "null_accepted": 10,
+   "null_n": 131,
+   "real_accepted": 812,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 8,
+   "corr_max": 0.4,
+   "null_accepted": 13,
+   "null_n": 131,
+   "real_accepted": 1053,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 8,
+   "corr_max": 0.5,
+   "null_accepted": 16,
+   "null_n": 131,
+   "real_accepted": 1188,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 8,
+   "corr_max": 0.6,
+   "null_accepted": 19,
+   "null_n": 131,
+   "real_accepted": 1231,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 10,
+   "corr_max": 0.3,
+   "null_accepted": 10,
+   "null_n": 131,
+   "real_accepted": 825,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 10,
+   "corr_max": 0.4,
+   "null_accepted": 13,
+   "null_n": 131,
+   "real_accepted": 1073,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 10,
+   "corr_max": 0.5,
+   "null_accepted": 17,
+   "null_n": 131,
+   "real_accepted": 1219,
+   "real_n": 1467
+  },
+  {
+   "sig24_max": 10,
+   "corr_max": 0.6,
+   "null_accepted": 22,
+   "null_n": 131,
+   "real_accepted": 1271,
+   "real_n": 1467
+  }
+ ],
+ "null_accepted_ids_at_7.206_0.5": [
+  4282181560632140928,
+  1068078999816395520,
+  1063744965497625856,
+  4407446893143034368,
+  2447544842281731840,
+  2844880444453614464,
+  4282099165969493760,
+  1052884809975701504,
+  6158176679405691008,
+  1048630735066214912,
+  2815736789246489984,
+  6040641429017878656,
+  2845971297427114752,
+  6041506817690717056
+ ]
+}

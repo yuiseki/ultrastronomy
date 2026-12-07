@@ -1,0 +1,433 @@
+{
+ "definition": "Phase 1 (exploratory): the adoption conditions of plan.md estimated on design data.\n\nDesign data (already used): validation nulls (10,000 each of gaussian, constant, possible) and\nmain-experiment injections (10,000 into 2,000 constant hosts). Same quantities as the final\nevaluation, at log10 FAP <= -3, alpha = 0.05/3, for B0 and candidate S rules. This only guides\nwhich rules go to the final evaluation; it decides nothing. Writes evidence/design-evaluate.json.\n",
+ "rules": {
+  "S_strict": {
+   "sig24_max": 4.0,
+   "corr_max": 0.3,
+   "astro_sig35_max": 3.0,
+   "missing_astro_ok": false
+  },
+  "S_mid": {
+   "sig24_max": 7.206,
+   "corr_max": 0.3,
+   "astro_sig35_max": 3.0,
+   "missing_astro_ok": false
+  },
+  "S_loose": {
+   "sig24_max": 7.206,
+   "corr_max": 0.5,
+   "astro_sig35_max": 4.0,
+   "missing_astro_ok": false
+  },
+  "S_strict_astroopt": {
+   "sig24_max": 4.0,
+   "corr_max": 0.3,
+   "astro_sig35_max": 3.0,
+   "missing_astro_ok": true
+  },
+  "S_mid_astroopt": {
+   "sig24_max": 7.206,
+   "corr_max": 0.3,
+   "astro_sig35_max": 3.0,
+   "missing_astro_ok": true
+  }
+ },
+ "methods": {
+  "B0": {
+   "c3_b_gaussian": 0,
+   "c3_upper_gaussian": 0.000409,
+   "c3_b_constant": 0,
+   "c3_upper_constant": 0.000409,
+   "c3_b_possible": 0,
+   "c3_upper_possible": 0.000409,
+   "c4_n_p_ref_pass": 111,
+   "c4_worst": [
+    [
+     0.000934,
+     4.507936,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.679229,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.537382,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000775,
+     11.853269,
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     0.000775,
+     5.539226,
+     [
+      0,
+      0,
+      2
+     ]
+    ]
+   ],
+   "c1_long_recovered": [
+    3,
+    3641,
+    0.0001
+   ],
+   "c2_short_lost": [
+    0,
+    6359,
+    0.000644
+   ]
+  },
+  "S_strict": {
+   "c3_b_gaussian": 0,
+   "c3_upper_gaussian": 0.000409,
+   "c3_b_constant": 0,
+   "c3_upper_constant": 0.000409,
+   "c3_b_possible": 2,
+   "c3_upper_possible": 0.000775,
+   "c4_n_p_ref_pass": 111,
+   "c4_worst": [
+    [
+     0.000934,
+     4.507936,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.679229,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.537382,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000775,
+     11.853269,
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     0.000775,
+     11.194365,
+     [
+      0,
+      0,
+      2
+     ]
+    ]
+   ],
+   "c1_long_recovered": [
+    735,
+    3641,
+    0.1879
+   ],
+   "c2_short_lost": [
+    0,
+    6359,
+    0.000644
+   ]
+  },
+  "S_mid": {
+   "c3_b_gaussian": 0,
+   "c3_upper_gaussian": 0.000409,
+   "c3_b_constant": 1,
+   "c3_upper_constant": 0.000605,
+   "c3_b_possible": 2,
+   "c3_upper_possible": 0.000775,
+   "c4_n_p_ref_pass": 111,
+   "c4_worst": [
+    [
+     0.000934,
+     4.507936,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.679229,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.537382,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000775,
+     11.853269,
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     0.000775,
+     11.194365,
+     [
+      0,
+      0,
+      2
+     ]
+    ]
+   ],
+   "c1_long_recovered": [
+    770,
+    3641,
+    0.1972
+   ],
+   "c2_short_lost": [
+    0,
+    6359,
+    0.000644
+   ]
+  },
+  "S_loose": {
+   "c3_b_gaussian": 0,
+   "c3_upper_gaussian": 0.000409,
+   "c3_b_constant": 1,
+   "c3_upper_constant": 0.000605,
+   "c3_b_possible": 7,
+   "c3_upper_possible": 0.001513,
+   "c4_n_p_ref_pass": 110,
+   "c4_worst": [
+    [
+     0.001085,
+     4.507936,
+     [
+      0,
+      0,
+      4
+     ]
+    ],
+    [
+     0.000934,
+     11.194365,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     5.539226,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     4.644881,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.679229,
+     [
+      0,
+      0,
+      3
+     ]
+    ]
+   ],
+   "c1_long_recovered": [
+    1042,
+    3641,
+    0.2703
+   ],
+   "c2_short_lost": [
+    0,
+    6359,
+    0.000644
+   ]
+  },
+  "S_strict_astroopt": {
+   "c3_b_gaussian": 0,
+   "c3_upper_gaussian": 0.000409,
+   "c3_b_constant": 0,
+   "c3_upper_constant": 0.000409,
+   "c3_b_possible": 2,
+   "c3_upper_possible": 0.000775,
+   "c4_n_p_ref_pass": 111,
+   "c4_worst": [
+    [
+     0.000934,
+     4.507936,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.679229,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.537382,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000775,
+     11.853269,
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     0.000775,
+     11.194365,
+     [
+      0,
+      0,
+      2
+     ]
+    ]
+   ],
+   "c1_long_recovered": [
+    1025,
+    3641,
+    0.2657
+   ],
+   "c2_short_lost": [
+    0,
+    6359,
+    0.000644
+   ]
+  },
+  "S_mid_astroopt": {
+   "c3_b_gaussian": 0,
+   "c3_upper_gaussian": 0.000409,
+   "c3_b_constant": 1,
+   "c3_upper_constant": 0.000605,
+   "c3_b_possible": 3,
+   "c3_upper_possible": 0.000934,
+   "c4_n_p_ref_pass": 111,
+   "c4_worst": [
+    [
+     0.000934,
+     4.507936,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.679229,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000934,
+     2.537382,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     0.000775,
+     11.853269,
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     0.000775,
+     11.194365,
+     [
+      0,
+      0,
+      2
+     ]
+    ]
+   ],
+   "c1_long_recovered": [
+    1079,
+    3641,
+    0.2803
+   ],
+   "c2_short_lost": [
+    0,
+    6359,
+    0.000644
+   ]
+  }
+ }
+}
