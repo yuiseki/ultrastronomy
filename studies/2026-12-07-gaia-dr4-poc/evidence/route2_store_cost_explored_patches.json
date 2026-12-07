@@ -1,0 +1,142 @@
+{
+  "registry_updated_at": "2026-12-06T12:54:24Z",
+  "n_patches": 694,
+  "hats_orders": [
+    5,
+    6
+  ],
+  "n_distinct_pixels": 15,
+  "n_regions_covering": 13,
+  "regions_by_level": {
+    "2": 6,
+    "3": 3,
+    "4": 3,
+    "6": 1
+  },
+  "bytes_of_covering_regions": 36568714006,
+  "n_files_of_covering_regions": 168,
+  "all_regions_bytes": 7074788557699,
+  "n_regions_total": 1788,
+  "per_pixel": [
+    {
+      "norder": 5,
+      "npix": 363,
+      "name": "011223",
+      "regions": [
+        "01122"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 1902,
+      "name": "131232",
+      "regions": [
+        "131"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 4319,
+      "name": "403133",
+      "regions": [
+        "403"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 4341,
+      "name": "403311",
+      "regions": [
+        "403"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 4463,
+      "name": "411233",
+      "regions": [
+        "411"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 5025,
+      "name": "432201",
+      "regions": [
+        "432"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 6896,
+      "name": "623300",
+      "regions": [
+        "623"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 6951,
+      "name": "630213",
+      "regions": [
+        "630"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 7605,
+      "name": "712311",
+      "regions": [
+        "71231"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 7831,
+      "name": "722113",
+      "regions": [
+        "7221"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 7832,
+      "name": "722120",
+      "regions": [
+        "7221"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 10239,
+      "name": "933333",
+      "regions": [
+        "9333"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 10728,
+      "name": "A13220",
+      "regions": [
+        "A1322"
+      ]
+    },
+    {
+      "norder": 5,
+      "npix": 10943,
+      "name": "A22333",
+      "regions": [
+        "A223"
+      ]
+    },
+    {
+      "norder": 6,
+      "npix": 28846,
+      "name": "7002232",
+      "regions": [
+        "7002232"
+      ]
+    }
+  ]
+}

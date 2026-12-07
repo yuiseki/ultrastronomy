@@ -7,7 +7,7 @@ The Apache License 2.0 in `LICENSE` covers the code and the text written for thi
 | Source | Terms in short | Credit required or requested |
 |---|---|---|
 | ZTF, via NASA/IPAC IRSA | CC0; acknowledgement expected | The ZTF acknowledgement for ZTF Science Data Products, and "This research has made use of the NASA/IPAC Infrared Science Archive, which is funded by the National Aeronautics and Space Administration and operated by the California Institute of Technology." Full texts and their pages: `docs/data-terms.md` |
-| ESA Gaia DR3 | CC BY-NC 3.0 IGO: non-commercial use with credit | "ESA, Gaia DPAC" |
+| ESA Gaia DR3 and DR4 | CC BY-NC 3.0 IGO: non-commercial use with credit | "ESA, Gaia DPAC" |
 | CDS SIMBAD | ODbL for the database; cite the original papers | "CDS/SIMBAD"; "This research has made use of the SIMBAD database, operated at CDS, Strasbourg, France" |
 | CDS VizieR | Free for scientific use; cite the catalogue's authors and publication; commercial use depends on origin; CDS metadata reserved to CDS | "CDS/VizieR", DOI 10.26093/cds/vizier, and each catalogue's reference |
 | Pan-STARRS1, via MAST | CC0 per NASA policy (PS1 is not among MAST's exceptions); acknowledgement requested | The PS1 acknowledgement text from https://archive.stsci.edu/publishing/mission-acknowledgements |

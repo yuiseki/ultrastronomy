@@ -1,0 +1,1361 @@
+{
+  "cap_bytes": 500000000,
+  "sources": [
+    {
+      "dr3": 4408556953212027520,
+      "dr4": 4408556953212027520,
+      "label": "HQ-001",
+      "region": "7221",
+      "why": "not delivered by route 1",
+      "footer_bytes_per_file": [
+        0,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144
+      ],
+      "footer_bytes": 2883584,
+      "n_files": 11,
+      "n_row_groups": 22,
+      "source_id_stats_present_in_all_row_groups": true,
+      "row_groups_matching": [
+        {
+          "file": "EpochPhotometry_7221_001_006.parquet",
+          "row_group": 0,
+          "rows": 2150100,
+          "source_id_min": "4408209335738844288",
+          "source_id_max": "4408623263208045440",
+          "source_id_column_compressed_bytes": 511700
+        }
+      ],
+      "matching_row_group_bytes_uncompressed_total": 194279199,
+      "region_bytes": 2463151718,
+      "row_group_size_median_rows": 2150100,
+      "skippable_fraction_of_row_groups": 0.954545,
+      "statistics_allow_skipping_most": true,
+      "file": "gaia-dr4/epoch_photometry/region=7221/source_id=4408556953212027520_route2.parquet",
+      "rows": 93,
+      "sha256_of_written_parquet": "057a7e5b1b9ecda3c1e22b9ab2bfac9280363271d0eed6e354b771a21177439a",
+      "row_read_bytes": 133589667,
+      "bytes_total": 136473251,
+      "status": "rows read"
+    },
+    {
+      "dr3": 4408609661049194368,
+      "dr4": 4408609661049194368,
+      "label": "HQ-002",
+      "region": "7221",
+      "why": "not delivered by route 1",
+      "footers_reused_from_earlier_source_in_same_region": true,
+      "footer_bytes": 0,
+      "n_files": 11,
+      "n_row_groups": 22,
+      "source_id_stats_present_in_all_row_groups": true,
+      "row_groups_matching": [
+        {
+          "file": "EpochPhotometry_7221_001_006.parquet",
+          "row_group": 0,
+          "rows": 2150100,
+          "source_id_min": "4408209335738844288",
+          "source_id_max": "4408623263208045440",
+          "source_id_column_compressed_bytes": 511700
+        }
+      ],
+      "matching_row_group_bytes_uncompressed_total": 194279199,
+      "region_bytes": 2463151718,
+      "row_group_size_median_rows": 2150100,
+      "skippable_fraction_of_row_groups": 0.954545,
+      "statistics_allow_skipping_most": true,
+      "file": "gaia-dr4/epoch_photometry/region=7221/source_id=4408609661049194368_route2.parquet",
+      "rows": 86,
+      "sha256_of_written_parquet": "55501647f6b29c9be9c411055d60220c28dbc1de2503597b96f34a2cb9eb8cd1",
+      "row_read_bytes": 0,
+      "bytes_total": 0,
+      "status": "rows read"
+    },
+    {
+      "dr3": 4408522284236062592,
+      "dr4": 4408522284236062592,
+      "label": "HQ-003",
+      "region": "7221",
+      "why": "HQ-003",
+      "footers_reused_from_earlier_source_in_same_region": true,
+      "footer_bytes": 0,
+      "n_files": 11,
+      "n_row_groups": 22,
+      "source_id_stats_present_in_all_row_groups": true,
+      "row_groups_matching": [
+        {
+          "file": "EpochPhotometry_7221_001_006.parquet",
+          "row_group": 0,
+          "rows": 2150100,
+          "source_id_min": "4408209335738844288",
+          "source_id_max": "4408623263208045440",
+          "source_id_column_compressed_bytes": 511700
+        }
+      ],
+      "matching_row_group_bytes_uncompressed_total": 194279199,
+      "region_bytes": 2463151718,
+      "row_group_size_median_rows": 2150100,
+      "skippable_fraction_of_row_groups": 0.954545,
+      "statistics_allow_skipping_most": true,
+      "file": "gaia-dr4/epoch_photometry/region=7221/source_id=4408522284236062592_route2.parquet",
+      "rows": 84,
+      "sha256_of_written_parquet": "f3ebcb34b2a55d7f64457eca150e091117e4c966d593278ea4b99ce1cc004c9c",
+      "row_read_bytes": 0,
+      "bytes_total": 0,
+      "status": "rows read"
+    },
+    {
+      "dr3": 4409349323138564352,
+      "dr4": 4409349323138564352,
+      "label": "HQ-004",
+      "region": "7221",
+      "why": "not delivered by route 1",
+      "footers_reused_from_earlier_source_in_same_region": true,
+      "footer_bytes": 0,
+      "n_files": 11,
+      "n_row_groups": 22,
+      "source_id_stats_present_in_all_row_groups": true,
+      "row_groups_matching": [
+        {
+          "file": "EpochPhotometry_7221_001_007.parquet",
+          "row_group": 0,
+          "rows": 2150100,
+          "source_id_min": "4408891823225708416",
+          "source_id_max": "4409363238828881792",
+          "source_id_column_compressed_bytes": 514162
+        }
+      ],
+      "matching_row_group_bytes_uncompressed_total": 194320103,
+      "region_bytes": 2463151718,
+      "row_group_size_median_rows": 2150100,
+      "skippable_fraction_of_row_groups": 0.954545,
+      "statistics_allow_skipping_most": true,
+      "file": "gaia-dr4/epoch_photometry/region=7221/source_id=4409349323138564352_route2.parquet",
+      "rows": 63,
+      "sha256_of_written_parquet": "9eb0bd71ade56b7db5a8263f02ba64f7bdf73fa20cfa7dc45d83334330b84cd3",
+      "row_read_bytes": 133952313,
+      "bytes_total": 133952313,
+      "status": "rows read"
+    },
+    {
+      "dr3": 2828937044813337216,
+      "dr4": 2828937044814121728,
+      "label": "HQ-005",
+      "region": "432",
+      "why": "not delivered by route 1",
+      "footer_bytes_per_file": [
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144
+      ],
+      "footer_bytes": 6553600,
+      "n_files": 25,
+      "n_row_groups": 50,
+      "source_id_stats_present_in_all_row_groups": true,
+      "row_groups_matching": [
+        {
+          "file": "EpochPhotometry_432_001_011.parquet",
+          "row_group": 0,
+          "rows": 2290100,
+          "source_id_min": "2828223904148769792",
+          "source_id_max": "2829081080836479360",
+          "source_id_column_compressed_bytes": 629974
+        }
+      ],
+      "matching_row_group_bytes_uncompressed_total": 192825415,
+      "region_bytes": 5536889313,
+      "row_group_size_median_rows": 2228531,
+      "skippable_fraction_of_row_groups": 0.98,
+      "statistics_allow_skipping_most": true,
+      "file": "gaia-dr4/epoch_photometry/region=432/source_id=2828937044814121728_route2.parquet",
+      "rows": 95,
+      "sha256_of_written_parquet": "43f95b30a945772be2fd35b6650fb21f4499b7d7493706f11767818ab88fb3bf",
+      "row_read_bytes": 134116586,
+      "bytes_total": 140670186,
+      "status": "rows read"
+    },
+    {
+      "dr3": 4281707018268524928,
+      "dr4": 4281707018268524928,
+      "label": "p146 target",
+      "region": "71231",
+      "why": "not delivered by route 1",
+      "footer_bytes_per_file": [
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        65536
+      ],
+      "footer_bytes": 3735552,
+      "n_files": 15,
+      "n_row_groups": 29,
+      "source_id_stats_present_in_all_row_groups": true,
+      "row_groups_matching": [
+        {
+          "file": "EpochPhotometry_71231_001_006.parquet",
+          "row_group": 0,
+          "rows": 2170100,
+          "source_id_min": "4281543362834632576",
+          "source_id_max": "4281712859424090368",
+          "source_id_column_compressed_bytes": 346715
+        }
+      ],
+      "matching_row_group_bytes_uncompressed_total": 195709388,
+      "region_bytes": 3218448248,
+      "row_group_size_median_rows": 1579901,
+      "skippable_fraction_of_row_groups": 0.965517,
+      "statistics_allow_skipping_most": true,
+      "status": "rows not read: matching row groups would pass the cap"
+    },
+    {
+      "dr3": 4281707018265731072,
+      "dr4": 4281707018265731072,
+      "label": "p146 neighbour (comparison)",
+      "region": "71231",
+      "why": "not delivered by route 1",
+      "status": "not_run: cap reached earlier"
+    }
+  ],
+  "deviations": [
+    "run 1 of route 2 stopped on a code error (length(BLOB) in the kv-metadata query) after 262144 bytes; its record is stage_b_route2_run1_error.json, and its bytes count against the cap"
+  ],
+  "sizes_file": {
+    "bytes": 2661706,
+    "sha256": "9697a731c08230438002fe866668db235da8f2f8f1111e976c485f2b59552bcb"
+  },
+  "regions_of_all_targets": {
+    "4408556953212027520": {
+      "dr3": 4408556953212027520,
+      "label": "HQ-001",
+      "region": "7221",
+      "level": 3,
+      "n_files": 11,
+      "bytes": 2463151718
+    },
+    "4408609661049194368": {
+      "dr3": 4408609661049194368,
+      "label": "HQ-002",
+      "region": "7221",
+      "level": 3,
+      "n_files": 11,
+      "bytes": 2463151718
+    },
+    "4408522284236062592": {
+      "dr3": 4408522284236062592,
+      "label": "HQ-003",
+      "region": "7221",
+      "level": 3,
+      "n_files": 11,
+      "bytes": 2463151718
+    },
+    "4409349323138564352": {
+      "dr3": 4409349323138564352,
+      "label": "HQ-004",
+      "region": "7221",
+      "level": 3,
+      "n_files": 11,
+      "bytes": 2463151718
+    },
+    "2828937044814121728": {
+      "dr3": 2828937044813337216,
+      "label": "HQ-005",
+      "region": "432",
+      "level": 2,
+      "n_files": 25,
+      "bytes": 5536889313
+    },
+    "4281707018268524928": {
+      "dr3": 4281707018268524928,
+      "label": "p146 target",
+      "region": "71231",
+      "level": 4,
+      "n_files": 15,
+      "bytes": 3218448248
+    },
+    "4281707018265731072": {
+      "dr3": 4281707018265731072,
+      "label": "p146 neighbour (comparison)",
+      "region": "71231",
+      "level": 4,
+      "n_files": 15,
+      "bytes": 3218448248
+    }
+  },
+  "bytes_carried_from_run1": 262144,
+  "schema": {
+    "file": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_001.parquet",
+    "columns": [
+      {
+        "name": "gaia.cu9.archive.release.architecture.core.dmimpl.EpochPhotometryImpl",
+        "type": null,
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": "23",
+        "repetition_type": null
+      },
+      {
+        "name": "solution_id",
+        "type": "INT64",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "REQUIRED"
+      },
+      {
+        "name": "source_id",
+        "type": "INT64",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "transit_id",
+        "type": "INT64",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_n_obs",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_obs_time",
+        "type": "DOUBLE",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_flux",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_flux_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_flux_over_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_mag",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_obs_time",
+        "type": "DOUBLE",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_flux",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_flux_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_flux_over_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_mag",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_obs_time",
+        "type": "DOUBLE",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_flux",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_flux_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_flux_over_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_mag",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "transit_acq_flags",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "transit_proc_flags",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "phot_ccd_proc_flags",
+        "type": null,
+        "converted_type": "LIST",
+        "logical_type": "ListType()",
+        "num_children": "1",
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "list",
+        "type": null,
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": "1",
+        "repetition_type": "REPEATED"
+      },
+      {
+        "name": "element",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "REQUIRED"
+      },
+      {
+        "name": "xp_ccd_info_flags",
+        "type": null,
+        "converted_type": "LIST",
+        "logical_type": "ListType()",
+        "num_children": "1",
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "list",
+        "type": null,
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": "1",
+        "repetition_type": "REPEATED"
+      },
+      {
+        "name": "element",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "REQUIRED"
+      }
+    ],
+    "kv_metadata_keys": [
+      {
+        "key": "parquet.avro.schema",
+        "value_bytes": 1773
+      },
+      {
+        "key": "writer.model.name",
+        "value_bytes": 4
+      },
+      {
+        "key": "IVOA.VOTable-Parquet.version",
+        "value_bytes": 3
+      },
+      {
+        "key": "IVOA.VOTable-Parquet.content",
+        "value_bytes": 8175
+      }
+    ]
+  },
+  "bytes_transferred_total": 415093446,
+  "http_requests": {
+    "n": 111,
+    "by_status": {
+      "OK_200": 51,
+      "PartialContent_206": 60
+    },
+    "log": [
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_001.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_001.parquet",
+        "range": "bytes=232246638-232508781",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_002.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_002.parquet",
+        "range": "bytes=232454631-232716774",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_003.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_003.parquet",
+        "range": "bytes=231460974-231723117",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_004.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_004.parquet",
+        "range": "bytes=232682355-232944498",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_005.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_005.parquet",
+        "range": "bytes=232933058-233195201",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_006.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_006.parquet",
+        "range": "bytes=233076996-233339139",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_007.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_007.parquet",
+        "range": "bytes=232913923-233176066",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_008.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_008.parquet",
+        "range": "bytes=232419910-232682053",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_009.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_009.parquet",
+        "range": "bytes=231755887-232018030",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_010.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_010.parquet",
+        "range": "bytes=231855600-232117743",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_011.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_011.parquet",
+        "range": "bytes=136468162-136730305",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_006.parquet",
+        "range": "bytes=72053-583752",
+        "status": "PartialContent_206",
+        "bytes": 511700
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_006.parquet",
+        "range": "bytes=4-72052",
+        "status": "PartialContent_206",
+        "bytes": 72049
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_006.parquet",
+        "range": "bytes=583753-133589670",
+        "status": "PartialContent_206",
+        "bytes": 133005918
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_007.parquet",
+        "range": "bytes=73311-587472",
+        "status": "PartialContent_206",
+        "bytes": 514162
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_007.parquet",
+        "range": "bytes=4-73310",
+        "status": "PartialContent_206",
+        "bytes": 73307
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_007.parquet",
+        "range": "bytes=587473-133952316",
+        "status": "PartialContent_206",
+        "bytes": 133364844
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_001.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_001.parquet",
+        "range": "bytes=219237651-219499794",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_002.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_002.parquet",
+        "range": "bytes=221525998-221788141",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_003.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_003.parquet",
+        "range": "bytes=218969719-219231862",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_004.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_004.parquet",
+        "range": "bytes=219451020-219713163",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_005.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_005.parquet",
+        "range": "bytes=221146063-221408206",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_006.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_006.parquet",
+        "range": "bytes=222235854-222497997",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_007.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_007.parquet",
+        "range": "bytes=222225281-222487424",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_008.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_008.parquet",
+        "range": "bytes=222255756-222517899",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_009.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_009.parquet",
+        "range": "bytes=222804530-223066673",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_010.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_010.parquet",
+        "range": "bytes=222677345-222939488",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_011.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_011.parquet",
+        "range": "bytes=219790852-220052995",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_012.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_012.parquet",
+        "range": "bytes=220192932-220455075",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_013.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_013.parquet",
+        "range": "bytes=221346537-221608680",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_014.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_014.parquet",
+        "range": "bytes=221008635-221270778",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_015.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_015.parquet",
+        "range": "bytes=222063752-222325895",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_016.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_016.parquet",
+        "range": "bytes=222113536-222375679",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_017.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_017.parquet",
+        "range": "bytes=221164726-221426869",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_018.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_018.parquet",
+        "range": "bytes=221433539-221695682",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_019.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_019.parquet",
+        "range": "bytes=222091405-222353548",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_020.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_020.parquet",
+        "range": "bytes=222647607-222909750",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_021.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_021.parquet",
+        "range": "bytes=222375715-222637858",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_022.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_022.parquet",
+        "range": "bytes=221798955-222061098",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_023.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_023.parquet",
+        "range": "bytes=222232277-222494420",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_024.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_024.parquet",
+        "range": "bytes=223378499-223640642",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_025.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_025.parquet",
+        "range": "bytes=214167529-214429672",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_011.parquet",
+        "range": "bytes=80462-710435",
+        "status": "PartialContent_206",
+        "bytes": 629974
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_011.parquet",
+        "range": "bytes=4-80461",
+        "status": "PartialContent_206",
+        "bytes": 80458
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=432/sector_001/EpochPhotometry_432_001_011.parquet",
+        "range": "bytes=710436-134116589",
+        "status": "PartialContent_206",
+        "bytes": 133406154
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_001.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_001.parquet",
+        "range": "bytes=228245228-228507371",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_002.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_002.parquet",
+        "range": "bytes=228033094-228295237",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_003.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_003.parquet",
+        "range": "bytes=227453811-227715954",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_004.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_004.parquet",
+        "range": "bytes=223038329-223300472",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_005.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_005.parquet",
+        "range": "bytes=223746776-224008919",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_006.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_006.parquet",
+        "range": "bytes=229773516-230035659",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_007.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_007.parquet",
+        "range": "bytes=226065141-226327284",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_008.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_008.parquet",
+        "range": "bytes=224391984-224654127",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_009.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_009.parquet",
+        "range": "bytes=219822826-220084969",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_010.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_010.parquet",
+        "range": "bytes=219536088-219798231",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_011.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_011.parquet",
+        "range": "bytes=223421180-223683323",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_012.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_012.parquet",
+        "range": "bytes=226276170-226538313",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_013.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_013.parquet",
+        "range": "bytes=228668156-228930299",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_014.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_014.parquet",
+        "range": "bytes=227365895-227628038",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      },
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_015.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=71231/sector_001/EpochPhotometry_71231_001_015.parquet",
+        "range": "bytes=58874502-58940037",
+        "status": "PartialContent_206",
+        "bytes": 65536
+      }
+    ]
+  },
+  "cap_reached": true
+}

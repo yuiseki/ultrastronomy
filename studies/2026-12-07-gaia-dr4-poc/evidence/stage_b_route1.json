@@ -1,0 +1,84 @@
+{
+  "targets": [
+    {
+      "dr3": 4408556953212027520,
+      "dr4": 4408556953212027520,
+      "label": "HQ-001",
+      "has_epoch_photometry": true
+    },
+    {
+      "dr3": 4408609661049194368,
+      "dr4": 4408609661049194368,
+      "label": "HQ-002",
+      "has_epoch_photometry": true
+    },
+    {
+      "dr3": 4408522284236062592,
+      "dr4": 4408522284236062592,
+      "label": "HQ-003",
+      "has_epoch_photometry": true
+    },
+    {
+      "dr3": 4409349323138564352,
+      "dr4": 4409349323138564352,
+      "label": "HQ-004",
+      "has_epoch_photometry": true
+    },
+    {
+      "dr3": 2828937044813337216,
+      "dr4": 2828937044814121728,
+      "label": "HQ-005",
+      "has_epoch_photometry": true
+    },
+    {
+      "dr3": 4281707018268524928,
+      "dr4": 4281707018268524928,
+      "label": "p146 target",
+      "has_epoch_photometry": true
+    },
+    {
+      "dr3": 4281707018265731072,
+      "dr4": 4281707018265731072,
+      "label": "p146 neighbour (comparison)",
+      "has_epoch_photometry": true
+    }
+  ],
+  "requested_ids": [
+    2828937044814121728,
+    4281707018265731072,
+    4281707018268524928,
+    4408522284236062592,
+    4408556953212027520,
+    4408609661049194368,
+    4409349323138564352
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "requested_at_utc": "2026-12-07T00:46:32.157Z",
+      "completed_at_utc": "2026-12-07T00:46:33.299Z",
+      "http_status": 503,
+      "content_type": "text/html; charset=iso-8859-1",
+      "content_disposition": null,
+      "bytes": 299,
+      "sha256": "5764fed31b533e202f88d735a531f70a4ee3f66bb856afa4277872a758e6b578",
+      "over_cap": false,
+      "error": "HTTPError: 503 Service Unavailable",
+      "elapsed_s": 1.142
+    },
+    {
+      "attempt": 1,
+      "requested_at_utc": "2026-12-07T00:56:33.305Z",
+      "completed_at_utc": "2026-12-07T00:56:34.660Z",
+      "http_status": 503,
+      "content_type": "text/html; charset=iso-8859-1",
+      "content_disposition": null,
+      "bytes": 299,
+      "sha256": "5764fed31b533e202f88d735a531f70a4ee3f66bb856afa4277872a758e6b578",
+      "over_cap": false,
+      "error": "HTTPError: 503 Service Unavailable",
+      "elapsed_s": 1.355
+    }
+  ],
+  "status": "not_retrieved"
+}

@@ -1,0 +1,332 @@
+{
+  "cap_bytes": 500000000,
+  "sources": [
+    {
+      "dr3": 4408556953212027520,
+      "dr4": 4408556953212027520,
+      "label": "HQ-001",
+      "region": "7221",
+      "why": "not delivered by route 1"
+    }
+  ],
+  "deviations": [
+    "route 2 stopped by an error: BinderException: Binder Error: No function matches the given name and argument types 'length(BLOB)'. You might need to add explicit type casts.\n\tCandidate functions:\n\tlength(VARCHAR) -> BIGINT\n\tlength(BIT) -> BIGINT\n\tlength(ANY[]) -> BIGINT\n\n\nLINE 1: SELECT key::VARCHAR, length(value) FROM parquet_kv_metadata('https://cdn.gea...\n                             ^"
+  ],
+  "sizes_file": {
+    "bytes": 2661706,
+    "sha256": "9697a731c08230438002fe866668db235da8f2f8f1111e976c485f2b59552bcb"
+  },
+  "regions_of_all_targets": {
+    "4408556953212027520": {
+      "dr3": 4408556953212027520,
+      "label": "HQ-001",
+      "region": "7221",
+      "level": 3,
+      "n_files": 11,
+      "bytes": 2463151718
+    },
+    "4408609661049194368": {
+      "dr3": 4408609661049194368,
+      "label": "HQ-002",
+      "region": "7221",
+      "level": 3,
+      "n_files": 11,
+      "bytes": 2463151718
+    },
+    "4408522284236062592": {
+      "dr3": 4408522284236062592,
+      "label": "HQ-003",
+      "region": "7221",
+      "level": 3,
+      "n_files": 11,
+      "bytes": 2463151718
+    },
+    "4409349323138564352": {
+      "dr3": 4409349323138564352,
+      "label": "HQ-004",
+      "region": "7221",
+      "level": 3,
+      "n_files": 11,
+      "bytes": 2463151718
+    },
+    "2828937044814121728": {
+      "dr3": 2828937044813337216,
+      "label": "HQ-005",
+      "region": "432",
+      "level": 2,
+      "n_files": 25,
+      "bytes": 5536889313
+    },
+    "4281707018268524928": {
+      "dr3": 4281707018268524928,
+      "label": "p146 target",
+      "region": "71231",
+      "level": 4,
+      "n_files": 15,
+      "bytes": 3218448248
+    },
+    "4281707018265731072": {
+      "dr3": 4281707018265731072,
+      "label": "p146 neighbour (comparison)",
+      "region": "71231",
+      "level": 4,
+      "n_files": 15,
+      "bytes": 3218448248
+    }
+  },
+  "schema": {
+    "file": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_001.parquet",
+    "columns": [
+      {
+        "name": "gaia.cu9.archive.release.architecture.core.dmimpl.EpochPhotometryImpl",
+        "type": null,
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": "23",
+        "repetition_type": null
+      },
+      {
+        "name": "solution_id",
+        "type": "INT64",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "REQUIRED"
+      },
+      {
+        "name": "source_id",
+        "type": "INT64",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "transit_id",
+        "type": "INT64",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_n_obs",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_obs_time",
+        "type": "DOUBLE",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_flux",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_flux_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_flux_over_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "g_mag",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_obs_time",
+        "type": "DOUBLE",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_flux",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_flux_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_flux_over_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "bp_mag",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_obs_time",
+        "type": "DOUBLE",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_flux",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_flux_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_flux_over_error",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "rp_mag",
+        "type": "FLOAT",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "transit_acq_flags",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "transit_proc_flags",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "phot_ccd_proc_flags",
+        "type": null,
+        "converted_type": "LIST",
+        "logical_type": "ListType()",
+        "num_children": "1",
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "list",
+        "type": null,
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": "1",
+        "repetition_type": "REPEATED"
+      },
+      {
+        "name": "element",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "REQUIRED"
+      },
+      {
+        "name": "xp_ccd_info_flags",
+        "type": null,
+        "converted_type": "LIST",
+        "logical_type": "ListType()",
+        "num_children": "1",
+        "repetition_type": "OPTIONAL"
+      },
+      {
+        "name": "list",
+        "type": null,
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": "1",
+        "repetition_type": "REPEATED"
+      },
+      {
+        "name": "element",
+        "type": "INT32",
+        "converted_type": null,
+        "logical_type": null,
+        "num_children": null,
+        "repetition_type": "REQUIRED"
+      }
+    ]
+  },
+  "error": "BinderException: Binder Error: No function matches the given name and argument types 'length(BLOB)'. You might need to add explicit type casts.\n\tCandidate functions:\n\tlength(VARCHAR) -> BIGINT\n\tlength(BIT) -> BIGINT\n\tlength(ANY[]) -> BIGINT\n\n\nLINE 1: SELECT key::VARCHAR, length(value) FROM parquet_kv_metadata('https://cdn.gea...\n                             ^",
+  "bytes_transferred_total": 262144,
+  "http_requests": {
+    "n": 2,
+    "by_status": {
+      "OK_200": 1,
+      "PartialContent_206": 1
+    },
+    "log": [
+      {
+        "type": "HEAD",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_001.parquet",
+        "range": null,
+        "status": "OK_200",
+        "bytes": 0
+      },
+      {
+        "type": "GET",
+        "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=7221/sector_001/EpochPhotometry_7221_001_001.parquet",
+        "range": "bytes=232246638-232508781",
+        "status": "PartialContent_206",
+        "bytes": 262144
+      }
+    ]
+  },
+  "cap_reached": false
+}

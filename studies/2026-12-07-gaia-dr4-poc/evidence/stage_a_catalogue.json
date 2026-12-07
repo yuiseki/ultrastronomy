@@ -1,0 +1,499 @@
+{
+  "credit": "ESA/Gaia/DPAC (Gaia Collaboration et al. 2016b; 2026b)",
+  "service": "ESA Gaia Archive TAP, anonymous",
+  "queries": {
+    "q1_dr3_neighbourhood": {
+      "label": "q1_dr3_neighbourhood",
+      "adql": "SELECT source_id, dr3_source_id, angular_distance, magnitude_difference, probable_match FROM gaiadr4.dr3_neighbourhood WHERE dr3_source_id IN (4408556953212027520, 4408609661049194368, 4408522284236062592, 4409349323138564352, 2828937044813337216, 4281707018268524928, 4281707018265731072)",
+      "attempts": [
+        {
+          "service": "ESA",
+          "requested_at_utc": "2026-12-06T23:59:11.113Z",
+          "http_status": 503,
+          "bytes": 1151,
+          "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+          "error": "HTTPError: 503 503"
+        },
+        {
+          "service": "ESA retry",
+          "requested_at_utc": "2026-12-07T00:09:12.265Z",
+          "http_status": 200,
+          "bytes": 616,
+          "sha256": "ca29ccfee861cc0f7347cf0ea260eaf7a364a3d6e8f9a529a9c1deb2f8b6f30b",
+          "error": null
+        }
+      ],
+      "status": "ok",
+      "service": "ESA retry",
+      "rows": [
+        {
+          "source_id": "4281707018265731072",
+          "dr3_source_id": "4281707018265731072",
+          "angular_distance": "0.13425055",
+          "magnitude_difference": "0.0017700195",
+          "probable_match": "true"
+        },
+        {
+          "source_id": "4408522284236062592",
+          "dr3_source_id": "4408522284236062592",
+          "angular_distance": "0.048753373",
+          "magnitude_difference": "0.020149231",
+          "probable_match": "true"
+        },
+        {
+          "source_id": "4408556953212027520",
+          "dr3_source_id": "4408556953212027520",
+          "angular_distance": "0.014108774",
+          "magnitude_difference": "0.023694992",
+          "probable_match": "true"
+        },
+        {
+          "source_id": "4408609661049194368",
+          "dr3_source_id": "4408609661049194368",
+          "angular_distance": "0.006438104",
+          "magnitude_difference": "0.01808548",
+          "probable_match": "true"
+        },
+        {
+          "source_id": "2828937044814121600",
+          "dr3_source_id": "2828937044813337216",
+          "angular_distance": "614.85675",
+          "magnitude_difference": "4.6442614",
+          "probable_match": "false"
+        },
+        {
+          "source_id": "2828937044814121728",
+          "dr3_source_id": "2828937044813337216",
+          "angular_distance": "0.11881371",
+          "magnitude_difference": "0.04454136",
+          "probable_match": "true"
+        },
+        {
+          "source_id": "4281707018268524928",
+          "dr3_source_id": "4281707018268524928",
+          "angular_distance": "0.068856",
+          "magnitude_difference": "0.02823639",
+          "probable_match": "true"
+        },
+        {
+          "source_id": "4409349323138564352",
+          "dr3_source_id": "4409349323138564352",
+          "angular_distance": "0.0396188",
+          "magnitude_difference": "0.01848793",
+          "probable_match": "true"
+        }
+      ]
+    },
+    "q2_all_source_flags": {
+      "label": "q2_all_source_flags",
+      "adql": "SELECT source_id, has_epoch_photometry, phot_variable_flag, phot_variable_score, phot_variable_best_class FROM gaiadr4.all_source_flags WHERE source_id IN (2828937044814121728, 4281707018265731072, 4281707018268524928, 4408522284236062592, 4408556953212027520, 4408609661049194368, 4409349323138564352)",
+      "attempts": [
+        {
+          "service": "ESA",
+          "requested_at_utc": "2026-12-07T00:09:28.214Z",
+          "http_status": 503,
+          "bytes": 1151,
+          "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+          "error": "HTTPError: 503 503"
+        },
+        {
+          "service": "ESA retry",
+          "requested_at_utc": "2026-12-07T00:19:29.351Z",
+          "http_status": 503,
+          "bytes": 1151,
+          "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+          "error": "HTTPError: 503 503"
+        },
+        {
+          "service": "ARI fallback",
+          "requested_at_utc": "2026-12-07T00:19:31.068Z",
+          "http_status": 200,
+          "bytes": 469,
+          "sha256": "ae1643b9430f6758922f67b8291eb780a34fec993a896882d7382c78494ed943",
+          "error": null
+        }
+      ],
+      "status": "ok",
+      "service": "ARI fallback",
+      "rows": [
+        {
+          "source_id": "2828937044814121728",
+          "has_epoch_photometry": "1",
+          "phot_variable_flag": "VARIABLE",
+          "phot_variable_score": "0.62043875",
+          "phot_variable_best_class": "SOLARLIKE"
+        },
+        {
+          "source_id": "4281707018265731072",
+          "has_epoch_photometry": "1",
+          "phot_variable_flag": "NON_VARIABLE",
+          "phot_variable_score": "6.153592E-4",
+          "phot_variable_best_class": ""
+        },
+        {
+          "source_id": "4281707018268524928",
+          "has_epoch_photometry": "1",
+          "phot_variable_flag": "VARIABLE",
+          "phot_variable_score": "0.9999553",
+          "phot_variable_best_class": "S"
+        },
+        {
+          "source_id": "4408522284236062592",
+          "has_epoch_photometry": "1",
+          "phot_variable_flag": "VARIABLE",
+          "phot_variable_score": "0.99962664",
+          "phot_variable_best_class": "SOLARLIKE"
+        },
+        {
+          "source_id": "4408556953212027520",
+          "has_epoch_photometry": "1",
+          "phot_variable_flag": "VARIABLE",
+          "phot_variable_score": "0.9995653",
+          "phot_variable_best_class": "SOLARLIKE"
+        },
+        {
+          "source_id": "4408609661049194368",
+          "has_epoch_photometry": "1",
+          "phot_variable_flag": "VARIABLE",
+          "phot_variable_score": "0.9997466",
+          "phot_variable_best_class": "SOLARLIKE"
+        },
+        {
+          "source_id": "4409349323138564352",
+          "has_epoch_photometry": "1",
+          "phot_variable_flag": "VARIABLE",
+          "phot_variable_score": "0.9984353",
+          "phot_variable_best_class": "SOLARLIKE"
+        }
+      ]
+    },
+    "q3_vari_classifier_result": {
+      "label": "q3_vari_classifier_result",
+      "adql": "SELECT source_id, classifier_name, classifier_best_class_name, classifier_best_class_prob FROM gaiadr4.vari_classifier_result WHERE classifier_name = 'Ovr' AND source_id IN (2828937044814121728, 4281707018265731072, 4281707018268524928, 4408522284236062592, 4408556953212027520, 4408609661049194368, 4409349323138564352)",
+      "attempts": [
+        {
+          "service": "ESA",
+          "requested_at_utc": "2026-12-07T00:19:32.667Z",
+          "http_status": 503,
+          "bytes": 1151,
+          "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+          "error": "HTTPError: 503 503"
+        },
+        {
+          "service": "ESA retry",
+          "requested_at_utc": "2026-12-07T00:29:33.882Z",
+          "http_status": 503,
+          "bytes": 1151,
+          "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+          "error": "HTTPError: 503 503"
+        },
+        {
+          "service": "ARI fallback",
+          "requested_at_utc": "2026-12-07T00:29:35.295Z",
+          "http_status": null,
+          "bytes": 0,
+          "sha256": null,
+          "error": "TimeoutError: The read operation timed out"
+        }
+      ],
+      "status": "not_retrieved"
+    },
+    "q4_vari_summary": {
+      "label": "q4_vari_summary",
+      "adql": "SELECT source_id, num_selected_g_fov, time_duration_g_fov, num_selected_bp, time_duration_bp, num_selected_rp, time_duration_rp, in_vari_classifier_result, in_vari_classifier_feature, in_vari_gvd_classifier_feature, in_vari_unsupervised, in_vari_rrlyrae, in_vari_cepheid, in_vari_planetary_transit, in_vari_short_timescale, in_vari_long_period_variable, in_vari_eclipsing_binary, in_vari_rotation_modulation, in_vari_flaring_star, in_vari_pms_oscillator, in_vari_agn, in_vari_yso, in_vari_microlensing, in_vari_compact_companion FROM gaiadr4.vari_summary WHERE source_id IN (2828937044814121728, 4281707018265731072, 4281707018268524928, 4408522284236062592, 4408556953212027520, 4408609661049194368, 4409349323138564352)",
+      "attempts": [
+        {
+          "service": "ESA",
+          "requested_at_utc": "2026-12-07T00:31:37.606Z",
+          "http_status": 503,
+          "bytes": 1151,
+          "sha256": "6ae57152f6bf8241145eb73d3d9a96670d40fc33bee463d7d7476882bf0fb380",
+          "error": "HTTPError: 503 503"
+        },
+        {
+          "service": "ESA retry",
+          "requested_at_utc": "2026-12-07T00:41:38.774Z",
+          "http_status": 408,
+          "bytes": 276,
+          "sha256": "f54e9dd02e825c032ed5dd0583f07bc07a93c083cc6473ec13590e2f3c6d9fef",
+          "error": "HTTPError: 408 408"
+        },
+        {
+          "service": "ARI fallback",
+          "requested_at_utc": "2026-12-07T00:44:21.584Z",
+          "http_status": null,
+          "bytes": 0,
+          "sha256": null,
+          "error": "TimeoutError: The read operation timed out"
+        }
+      ],
+      "status": "not_retrieved",
+      "note": "attempts 1-2 by stage A; the ARI attempt sent later by stage-a-resume because stage A misclassified the ESA HTTP 408 'Job timeout/aborted' as a query refusal"
+    },
+    "q6_spurious_signal": {
+      "label": "q6_spurious_signal",
+      "adql": "SELECT source_id, phot_g_freq, phot_g_freq_fap, phot_g_scanangle_sig24, astro_scanangle_sig35, phot_g_corr_ipd, phot_g_corr_exf, phot_g_n_obs FROM gaiadr4.spurious_signal WHERE source_id IN (2828937044814121728, 4281707018265731072, 4281707018268524928, 4408522284236062592, 4408556953212027520, 4408609661049194368, 4409349323138564352)",
+      "attempts": [
+        {
+          "service": "ESA",
+          "requested_at_utc": "2026-12-07T00:42:45.971Z",
+          "http_status": 200,
+          "bytes": 724,
+          "sha256": "2f7dc3b71b1575c1af986315e2a8a833b43289577632e80d4b0a7253d41c36c4",
+          "error": null
+        }
+      ],
+      "status": "ok",
+      "service": "ESA",
+      "rows": [
+        {
+          "source_id": "4281707018268524928",
+          "phot_g_freq": "3.2021673",
+          "phot_g_freq_fap": "-20.2451",
+          "phot_g_scanangle_sig24": "1.725073",
+          "astro_scanangle_sig35": "1.6809741",
+          "phot_g_corr_ipd": "0.1344352",
+          "phot_g_corr_exf": "0.07693849",
+          "phot_g_n_obs": "104"
+        },
+        {
+          "source_id": "4408556953212027520",
+          "phot_g_freq": "1.5754172",
+          "phot_g_freq_fap": "-11.232284",
+          "phot_g_scanangle_sig24": "1.9292315",
+          "astro_scanangle_sig35": "1.5898622",
+          "phot_g_corr_ipd": "-0.05966992",
+          "phot_g_corr_exf": "-0.09415419",
+          "phot_g_n_obs": "93"
+        },
+        {
+          "source_id": "4408609661049194368",
+          "phot_g_freq": "1.5065824",
+          "phot_g_freq_fap": "-3.2633185",
+          "phot_g_scanangle_sig24": "3.6201515",
+          "astro_scanangle_sig35": "2.270911",
+          "phot_g_corr_ipd": "-0.041279886",
+          "phot_g_corr_exf": "0.01260274",
+          "phot_g_n_obs": "85"
+        },
+        {
+          "source_id": "4408522284236062592",
+          "phot_g_freq": "0.16203831",
+          "phot_g_freq_fap": "-11.719086",
+          "phot_g_scanangle_sig24": "3.5143101",
+          "astro_scanangle_sig35": "1.6087086",
+          "phot_g_corr_ipd": "0.40457645",
+          "phot_g_corr_exf": "0.053315107",
+          "phot_g_n_obs": "84"
+        },
+        {
+          "source_id": "4409349323138564352",
+          "phot_g_freq": "2.3742416",
+          "phot_g_freq_fap": "-7.4220796",
+          "phot_g_scanangle_sig24": "",
+          "astro_scanangle_sig35": "2.433609",
+          "phot_g_corr_ipd": "-0.051681023",
+          "phot_g_corr_exf": "0.054850392",
+          "phot_g_n_obs": "63"
+        },
+        {
+          "source_id": "2828937044814121728",
+          "phot_g_freq": "16.324564",
+          "phot_g_freq_fap": "-9.688505",
+          "phot_g_scanangle_sig24": "5.772804",
+          "astro_scanangle_sig35": "2.713978",
+          "phot_g_corr_ipd": "0.11186644",
+          "phot_g_corr_exf": "0.18542463",
+          "phot_g_n_obs": "94"
+        },
+        {
+          "source_id": "4281707018265731072",
+          "phot_g_freq": "23.552044",
+          "phot_g_freq_fap": "-1.2180337",
+          "phot_g_scanangle_sig24": "1.0417897",
+          "astro_scanangle_sig35": "1.7863969",
+          "phot_g_corr_ipd": "0.030466631",
+          "phot_g_corr_exf": "0.025487944",
+          "phot_g_n_obs": "98"
+        }
+      ]
+    },
+    "q5_class_periods": {
+      "status": "not_run",
+      "reason": "query 4 did not return rows"
+    }
+  },
+  "deviations": [
+    "q4: ARI fallback attempt sent by stage-a-resume at 2026-12-07T00:44:21.584Z instead of right after the ESA retry (script bug, fixed)"
+  ],
+  "metadata_request": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/tables",
+    "params": {
+      "tables": "gaiadr4.dr3_neighbourhood,gaiadr4.all_source_flags,gaiadr4.vari_classifier_result,gaiadr4.vari_summary,gaiadr4.spurious_signal,gaiadr4.vari_eclipsing_binary,gaiadr4.vari_rotation_modulation,gaiadr4.vari_rrlyrae,gaiadr4.vari_cepheid,gaiadr4.vari_long_period_variable,gaiadr4.vari_short_timescale"
+    },
+    "requested_at_utc": "2026-12-06T23:59:04.293Z",
+    "http_status": 200,
+    "bytes": 230006,
+    "sha256": "b61a7be0e49fbb07c61be870d58e20fae96f127d0648bf3b7b716805d243a6cf",
+    "error": null
+  },
+  "tables_in_metadata": [
+    "gaiadr4.all_source_flags",
+    "gaiadr4.dr3_neighbourhood",
+    "gaiadr4.spurious_signal",
+    "gaiadr4.vari_cepheid",
+    "gaiadr4.vari_classifier_result",
+    "gaiadr4.vari_eclipsing_binary",
+    "gaiadr4.vari_long_period_variable",
+    "gaiadr4.vari_rotation_modulation",
+    "gaiadr4.vari_rrlyrae",
+    "gaiadr4.vari_short_timescale",
+    "gaiadr4.vari_summary"
+  ],
+  "mapping": {
+    "4408556953212027520": {
+      "neighbourhood_rows": [
+        {
+          "source_id": "4408556953212027520",
+          "dr3_source_id": "4408556953212027520",
+          "angular_distance": "0.014108774",
+          "magnitude_difference": "0.023694992",
+          "probable_match": "true"
+        }
+      ],
+      "probable_dr4_ids": [
+        4408556953212027520
+      ]
+    },
+    "4408609661049194368": {
+      "neighbourhood_rows": [
+        {
+          "source_id": "4408609661049194368",
+          "dr3_source_id": "4408609661049194368",
+          "angular_distance": "0.006438104",
+          "magnitude_difference": "0.01808548",
+          "probable_match": "true"
+        }
+      ],
+      "probable_dr4_ids": [
+        4408609661049194368
+      ]
+    },
+    "4408522284236062592": {
+      "neighbourhood_rows": [
+        {
+          "source_id": "4408522284236062592",
+          "dr3_source_id": "4408522284236062592",
+          "angular_distance": "0.048753373",
+          "magnitude_difference": "0.020149231",
+          "probable_match": "true"
+        }
+      ],
+      "probable_dr4_ids": [
+        4408522284236062592
+      ]
+    },
+    "4409349323138564352": {
+      "neighbourhood_rows": [
+        {
+          "source_id": "4409349323138564352",
+          "dr3_source_id": "4409349323138564352",
+          "angular_distance": "0.0396188",
+          "magnitude_difference": "0.01848793",
+          "probable_match": "true"
+        }
+      ],
+      "probable_dr4_ids": [
+        4409349323138564352
+      ]
+    },
+    "2828937044813337216": {
+      "neighbourhood_rows": [
+        {
+          "source_id": "2828937044814121600",
+          "dr3_source_id": "2828937044813337216",
+          "angular_distance": "614.85675",
+          "magnitude_difference": "4.6442614",
+          "probable_match": "false"
+        },
+        {
+          "source_id": "2828937044814121728",
+          "dr3_source_id": "2828937044813337216",
+          "angular_distance": "0.11881371",
+          "magnitude_difference": "0.04454136",
+          "probable_match": "true"
+        }
+      ],
+      "probable_dr4_ids": [
+        2828937044814121728
+      ]
+    },
+    "4281707018268524928": {
+      "neighbourhood_rows": [
+        {
+          "source_id": "4281707018268524928",
+          "dr3_source_id": "4281707018268524928",
+          "angular_distance": "0.068856",
+          "magnitude_difference": "0.02823639",
+          "probable_match": "true"
+        }
+      ],
+      "probable_dr4_ids": [
+        4281707018268524928
+      ]
+    },
+    "4281707018265731072": {
+      "neighbourhood_rows": [
+        {
+          "source_id": "4281707018265731072",
+          "dr3_source_id": "4281707018265731072",
+          "angular_distance": "0.13425055",
+          "magnitude_difference": "0.0017700195",
+          "probable_match": "true"
+        }
+      ],
+      "probable_dr4_ids": [
+        4281707018265731072
+      ]
+    }
+  },
+  "probable_dr4_ids": [
+    2828937044814121728,
+    4281707018265731072,
+    4281707018268524928,
+    4408522284236062592,
+    4408556953212027520,
+    4408609661049194368,
+    4409349323138564352
+  ],
+  "vari_summary_columns_chosen": {
+    "stats": [
+      "num_selected_g_fov",
+      "time_duration_g_fov",
+      "num_selected_bp",
+      "time_duration_bp",
+      "num_selected_rp",
+      "time_duration_rp"
+    ],
+    "in_vari_flags": [
+      "in_vari_classifier_result",
+      "in_vari_classifier_feature",
+      "in_vari_gvd_classifier_feature",
+      "in_vari_unsupervised",
+      "in_vari_rrlyrae",
+      "in_vari_cepheid",
+      "in_vari_planetary_transit",
+      "in_vari_short_timescale",
+      "in_vari_long_period_variable",
+      "in_vari_eclipsing_binary",
+      "in_vari_rotation_modulation",
+      "in_vari_flaring_star",
+      "in_vari_pms_oscillator",
+      "in_vari_agn",
+      "in_vari_yso",
+      "in_vari_microlensing",
+      "in_vari_compact_companion"
+    ]
+  },
+  "n_queries_sent": 5
+}

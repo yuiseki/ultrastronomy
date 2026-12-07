@@ -1,0 +1,946 @@
+{
+  "credit": "ESA/Gaia/DPAC (Gaia Collaboration et al. 2016b; 2026b)",
+  "method": {
+    "search": "ultrastronomy.periods2.best_period, unchanged",
+    "match_tolerance": 0.02,
+    "comb": "f=(m*5.8+n)/365.25, |m|<=6, |n|<=10, f>0, within 0.002 d^-1",
+    "spin": "within 0.01 d^-1 of 4 or 8 d^-1",
+    "flux_errors": "not used",
+    "fap": "periods2 log10 FAP reported, not interpreted (not calibrated for Gaia sampling)"
+  },
+  "results": [
+    {
+      "dr3": 4408556953212027520,
+      "dr4": 4408556953212027520,
+      "label": "HQ-001",
+      "p_ref_d": 0.634616,
+      "rows_from": "route2",
+      "rows_file": "gaia-dr4/epoch_photometry/region=7221/source_id=4408556953212027520_route2.parquet",
+      "bands": {
+        "G": {
+          "n_in": 93,
+          "n_kept": 93,
+          "n_out": 0,
+          "time_span_d": 1950.0401,
+          "bjd_tcb_first_last": [
+            2456911.73869,
+            2458861.77881
+          ],
+          "rms_mag": 0.02169,
+          "median_g_mag_of_kept_rows": 16.6813,
+          "evaluable": true,
+          "best_period_d": 0.634744,
+          "periods2_log10_fap_not_interpreted": -7.121,
+          "n_points": 93,
+          "best_frequency_per_d": 1.575438,
+          "match_class": "match",
+          "ratio_to_p_ref": 1.0002,
+          "grid_check_best_period_d": 0.634744,
+          "at_1_over_p_ref": {
+            "f_ref": 1.575756,
+            "nearest_grid_f": 1.57578,
+            "grid_step": 0.0001709,
+            "power": 4.2919,
+            "best_power": 26.2742,
+            "is_local_peak": false,
+            "rank_among_peaks": 510,
+            "n_peaks": 13092,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 1.452783
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        },
+        "BP": {
+          "n_in": 93,
+          "n_kept": 83,
+          "n_out": 10,
+          "time_span_d": 1918.16,
+          "bjd_tcb_first_last": [
+            2456943.61913,
+            2458861.77913
+          ],
+          "rms_mag": 0.20752,
+          "evaluable": true,
+          "best_period_d": 0.307948,
+          "periods2_log10_fap_not_interpreted": 0.0,
+          "n_points": 83,
+          "best_frequency_per_d": 3.247301,
+          "match_class": "no match",
+          "ratio_to_p_ref": 0.48525,
+          "grid_check_best_period_d": 0.307948,
+          "at_1_over_p_ref": {
+            "f_ref": 1.575756,
+            "nearest_grid_f": 1.575737,
+            "grid_step": 0.0001738,
+            "power": 0.1497,
+            "best_power": 4.4543,
+            "is_local_peak": false,
+            "rank_among_peaks": 15823,
+            "n_peaks": 15822,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 3.124646
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        },
+        "RP": {
+          "n_in": 93,
+          "n_kept": 76,
+          "n_out": 17,
+          "time_span_d": 1918.4102,
+          "bjd_tcb_first_last": [
+            2456943.36905,
+            2458861.77922
+          ],
+          "rms_mag": 0.10426,
+          "evaluable": true,
+          "best_period_d": 0.258261,
+          "periods2_log10_fap_not_interpreted": 0.0,
+          "n_points": 76,
+          "best_frequency_per_d": 3.872052,
+          "match_class": "no match",
+          "ratio_to_p_ref": 0.40696,
+          "grid_check_best_period_d": 0.258261,
+          "at_1_over_p_ref": {
+            "f_ref": 1.575756,
+            "nearest_grid_f": 1.575706,
+            "grid_step": 0.0001738,
+            "power": 2.0019,
+            "best_power": 4.1957,
+            "is_local_peak": false,
+            "rank_among_peaks": 2291,
+            "n_peaks": 10333,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 3.749396
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        }
+      },
+      "spurious_signal": {
+        "phot_g_freq": "1.5754172",
+        "phot_g_freq_fap": "-11.232284",
+        "phot_g_scanangle_sig24": "1.9292315",
+        "astro_scanangle_sig35": "1.5898622",
+        "phot_g_corr_ipd": "-0.05966992",
+        "phot_g_corr_exf": "-0.09415419",
+        "phot_g_n_obs": "93",
+        "phot_g_period_d": 0.634752,
+        "phot_g_freq_scanning_law": {
+          "near_precession_comb": false,
+          "comb_matches": [],
+          "nearest_comb": {
+            "m": 6,
+            "n": 10,
+            "f_comb": 0.122656,
+            "df": 1.452761
+          },
+          "near_spin_harmonic_k": [],
+          "flagged": false
+        },
+        "phot_g_period_match_class_vs_p_ref": "match",
+        "phot_g_period_ratio_to_p_ref": 1.00022,
+        "median_g_used_for_threshold": 16.6813,
+        "threshold_rule": "sig24 <= 5.469: below the G<=15 and the G>15 rule alike",
+        "exceeds_threshold": false,
+        "threshold_table_condition_ge_40_g_fov_transits": true
+      }
+    },
+    {
+      "dr3": 4408609661049194368,
+      "dr4": 4408609661049194368,
+      "label": "HQ-002",
+      "p_ref_d": 0.663738,
+      "rows_from": "route2",
+      "rows_file": "gaia-dr4/epoch_photometry/region=7221/source_id=4408609661049194368_route2.parquet",
+      "bands": {
+        "G": {
+          "n_in": 86,
+          "n_kept": 86,
+          "n_out": 0,
+          "time_span_d": 1949.5392,
+          "bjd_tcb_first_last": [
+            2456911.98849,
+            2458861.52774
+          ],
+          "rms_mag": 0.01896,
+          "median_g_mag_of_kept_rows": 16.4511,
+          "evaluable": true,
+          "best_period_d": 0.663749,
+          "periods2_log10_fap_not_interpreted": -2.551,
+          "n_points": 86,
+          "best_frequency_per_d": 1.506594,
+          "match_class": "match",
+          "ratio_to_p_ref": 1.00002,
+          "grid_check_best_period_d": 0.663749,
+          "at_1_over_p_ref": {
+            "f_ref": 1.506619,
+            "nearest_grid_f": 1.506593,
+            "grid_step": 0.000171,
+            "power": 15.749,
+            "best_power": 15.749,
+            "is_local_peak": true,
+            "rank_among_peaks": 1,
+            "n_peaks": 13275,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 1.383938
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        },
+        "BP": {
+          "n_in": 86,
+          "n_kept": 83,
+          "n_out": 3,
+          "time_span_d": 1949.5393,
+          "bjd_tcb_first_last": [
+            2456911.98883,
+            2458861.5281
+          ],
+          "rms_mag": 0.05603,
+          "evaluable": true,
+          "best_period_d": 0.171436,
+          "periods2_log10_fap_not_interpreted": -0.175,
+          "n_points": 83,
+          "best_frequency_per_d": 5.833081,
+          "match_class": "no match",
+          "ratio_to_p_ref": 0.25829,
+          "grid_check_best_period_d": 0.171436,
+          "at_1_over_p_ref": {
+            "f_ref": 1.506619,
+            "nearest_grid_f": 1.506593,
+            "grid_step": 0.000171,
+            "power": 1.108,
+            "best_power": 9.7803,
+            "is_local_peak": false,
+            "rank_among_peaks": 7657,
+            "n_peaks": 12334,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 5.710425
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        },
+        "RP": {
+          "n_in": 86,
+          "n_kept": 80,
+          "n_out": 6,
+          "time_span_d": 1949.5393,
+          "bjd_tcb_first_last": [
+            2456911.98892,
+            2458861.52819
+          ],
+          "rms_mag": 0.14729,
+          "evaluable": true,
+          "best_period_d": 0.272937,
+          "periods2_log10_fap_not_interpreted": 0.0,
+          "n_points": 80,
+          "best_frequency_per_d": 3.663849,
+          "match_class": "no match",
+          "ratio_to_p_ref": 0.41121,
+          "grid_check_best_period_d": 0.272937,
+          "at_1_over_p_ref": {
+            "f_ref": 1.506619,
+            "nearest_grid_f": 1.506593,
+            "grid_step": 0.000171,
+            "power": 2.7775,
+            "best_power": 5.4181,
+            "is_local_peak": true,
+            "rank_among_peaks": 1220,
+            "n_peaks": 7928,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 3.541193
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        }
+      },
+      "spurious_signal": {
+        "phot_g_freq": "1.5065824",
+        "phot_g_freq_fap": "-3.2633185",
+        "phot_g_scanangle_sig24": "3.6201515",
+        "astro_scanangle_sig35": "2.270911",
+        "phot_g_corr_ipd": "-0.041279886",
+        "phot_g_corr_exf": "0.01260274",
+        "phot_g_n_obs": "85",
+        "phot_g_period_d": 0.663754,
+        "phot_g_freq_scanning_law": {
+          "near_precession_comb": false,
+          "comb_matches": [],
+          "nearest_comb": {
+            "m": 6,
+            "n": 10,
+            "f_comb": 0.122656,
+            "df": 1.383927
+          },
+          "near_spin_harmonic_k": [],
+          "flagged": false
+        },
+        "phot_g_period_match_class_vs_p_ref": "match",
+        "phot_g_period_ratio_to_p_ref": 1.00002,
+        "median_g_used_for_threshold": 16.4511,
+        "threshold_rule": "sig24 <= 5.469: below the G<=15 and the G>15 rule alike",
+        "exceeds_threshold": false,
+        "threshold_table_condition_ge_40_g_fov_transits": true
+      }
+    },
+    {
+      "dr3": 4408522284236062592,
+      "dr4": 4408522284236062592,
+      "label": "HQ-003",
+      "p_ref_d": 6.180168,
+      "rows_from": "route2",
+      "rows_file": "gaia-dr4/epoch_photometry/region=7221/source_id=4408522284236062592_route2.parquet",
+      "bands": {
+        "G": {
+          "n_in": 84,
+          "n_kept": 84,
+          "n_out": 0,
+          "time_span_d": 1949.9658,
+          "bjd_tcb_first_last": [
+            2456911.81245,
+            2458861.77828
+          ],
+          "rms_mag": 0.01763,
+          "median_g_mag_of_kept_rows": 16.4085,
+          "evaluable": true,
+          "best_period_d": 6.174041,
+          "periods2_log10_fap_not_interpreted": -2.324,
+          "n_points": 84,
+          "best_frequency_per_d": 0.161968,
+          "match_class": "match",
+          "ratio_to_p_ref": 0.99901,
+          "grid_check_best_period_d": 6.174041,
+          "at_1_over_p_ref": {
+            "f_ref": 0.161808,
+            "nearest_grid_f": 0.161798,
+            "grid_step": 0.0001709,
+            "power": 3.9129,
+            "best_power": 15.2269,
+            "is_local_peak": false,
+            "rank_among_peaks": 540,
+            "n_peaks": 11722,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 0.039313
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        },
+        "BP": {
+          "n_in": 84,
+          "n_kept": 81,
+          "n_out": 3,
+          "time_span_d": 1917.9095,
+          "bjd_tcb_first_last": [
+            2456943.86913,
+            2458861.77862
+          ],
+          "rms_mag": 0.09047,
+          "evaluable": true,
+          "best_period_d": 2.20573,
+          "periods2_log10_fap_not_interpreted": -0.162,
+          "n_points": 81,
+          "best_frequency_per_d": 0.453365,
+          "match_class": "no match",
+          "ratio_to_p_ref": 0.3569,
+          "grid_check_best_period_d": 2.20573,
+          "at_1_over_p_ref": {
+            "f_ref": 0.161808,
+            "nearest_grid_f": 0.161728,
+            "grid_step": 0.0001738,
+            "power": 0.4984,
+            "best_power": 9.707,
+            "is_local_peak": false,
+            "rank_among_peaks": 12060,
+            "n_peaks": 13430,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 0.330709
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        },
+        "RP": {
+          "n_in": 84,
+          "n_kept": 82,
+          "n_out": 2,
+          "time_span_d": 1917.9095,
+          "bjd_tcb_first_last": [
+            2456943.86922,
+            2458861.7787
+          ],
+          "rms_mag": 0.0973,
+          "evaluable": true,
+          "best_period_d": 6.375059,
+          "periods2_log10_fap_not_interpreted": 0.0,
+          "n_points": 82,
+          "best_frequency_per_d": 0.156861,
+          "match_class": "no match",
+          "ratio_to_p_ref": 1.03153,
+          "grid_check_best_period_d": 6.375059,
+          "at_1_over_p_ref": {
+            "f_ref": 0.161808,
+            "nearest_grid_f": 0.161728,
+            "grid_step": 0.0001738,
+            "power": 0.3861,
+            "best_power": 2.5882,
+            "is_local_peak": false,
+            "rank_among_peaks": 11214,
+            "n_peaks": 11213,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 0.034206
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        }
+      },
+      "spurious_signal": {
+        "phot_g_freq": "0.16203831",
+        "phot_g_freq_fap": "-11.719086",
+        "phot_g_scanangle_sig24": "3.5143101",
+        "astro_scanangle_sig35": "1.6087086",
+        "phot_g_corr_ipd": "0.40457645",
+        "phot_g_corr_exf": "0.053315107",
+        "phot_g_n_obs": "84",
+        "phot_g_period_d": 6.17138,
+        "phot_g_freq_scanning_law": {
+          "near_precession_comb": false,
+          "comb_matches": [],
+          "nearest_comb": {
+            "m": 6,
+            "n": 10,
+            "f_comb": 0.122656,
+            "df": 0.039383
+          },
+          "near_spin_harmonic_k": [],
+          "flagged": false
+        },
+        "phot_g_period_match_class_vs_p_ref": "match",
+        "phot_g_period_ratio_to_p_ref": 0.99858,
+        "median_g_used_for_threshold": 16.4085,
+        "threshold_rule": "sig24 <= 5.469: below the G<=15 and the G>15 rule alike",
+        "exceeds_threshold": false,
+        "threshold_table_condition_ge_40_g_fov_transits": true
+      }
+    },
+    {
+      "dr3": 4409349323138564352,
+      "dr4": 4409349323138564352,
+      "label": "HQ-004",
+      "p_ref_d": 0.421176,
+      "rows_from": "route2",
+      "rows_file": "gaia-dr4/epoch_photometry/region=7221/source_id=4409349323138564352_route2.parquet",
+      "bands": {
+        "G": {
+          "n_in": 63,
+          "n_kept": 63,
+          "n_out": 0,
+          "time_span_d": 1952.0448,
+          "bjd_tcb_first_last": [
+            2456910.23854,
+            2458862.28339
+          ],
+          "rms_mag": 0.01487,
+          "median_g_mag_of_kept_rows": 16.3408,
+          "evaluable": true,
+          "best_period_d": 0.421197,
+          "periods2_log10_fap_not_interpreted": -2.605,
+          "n_points": 63,
+          "best_frequency_per_d": 2.374186,
+          "match_class": "match",
+          "ratio_to_p_ref": 1.00005,
+          "grid_check_best_period_d": 0.421197,
+          "at_1_over_p_ref": {
+            "f_ref": 2.374304,
+            "nearest_grid_f": 2.374358,
+            "grid_step": 0.0001708,
+            "power": 12.1996,
+            "best_power": 15.8762,
+            "is_local_peak": false,
+            "rank_among_peaks": 2,
+            "n_peaks": 11716,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 2.25153
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        },
+        "BP": {
+          "n_in": 63,
+          "n_kept": 62,
+          "n_out": 1,
+          "time_span_d": 1952.0448,
+          "bjd_tcb_first_last": [
+            2456910.23888,
+            2458862.28373
+          ],
+          "rms_mag": 0.07297,
+          "evaluable": true,
+          "best_period_d": 0.159331,
+          "periods2_log10_fap_not_interpreted": 0.0,
+          "n_points": 62,
+          "best_frequency_per_d": 6.276243,
+          "match_class": "no match",
+          "ratio_to_p_ref": 0.3783,
+          "grid_check_best_period_d": 0.159331,
+          "at_1_over_p_ref": {
+            "f_ref": 2.374304,
+            "nearest_grid_f": 2.374358,
+            "grid_step": 0.0001708,
+            "power": 0.0626,
+            "best_power": 5.1385,
+            "is_local_peak": false,
+            "rank_among_peaks": 8611,
+            "n_peaks": 8618,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 6.153587
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        },
+        "RP": {
+          "n_in": 63,
+          "n_kept": 58,
+          "n_out": 5,
+          "time_span_d": 1952.0448,
+          "bjd_tcb_first_last": [
+            2456910.23897,
+            2458862.28382
+          ],
+          "rms_mag": 0.1422,
+          "evaluable": true,
+          "best_period_d": 7.531412,
+          "periods2_log10_fap_not_interpreted": 0.0,
+          "n_points": 58,
+          "best_frequency_per_d": 0.132777,
+          "match_class": "no match",
+          "ratio_to_p_ref": 17.88186,
+          "grid_check_best_period_d": 7.531412,
+          "at_1_over_p_ref": {
+            "f_ref": 2.374304,
+            "nearest_grid_f": 2.374358,
+            "grid_step": 0.0001708,
+            "power": 0.3648,
+            "best_power": 3.5187,
+            "is_local_peak": false,
+            "rank_among_peaks": 8704,
+            "n_peaks": 8713,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 0.010122
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        }
+      },
+      "spurious_signal": {
+        "phot_g_freq": "2.3742416",
+        "phot_g_freq_fap": "-7.4220796",
+        "phot_g_scanangle_sig24": "",
+        "astro_scanangle_sig35": "2.433609",
+        "phot_g_corr_ipd": "-0.051681023",
+        "phot_g_corr_exf": "0.054850392",
+        "phot_g_n_obs": "63",
+        "phot_g_period_d": 0.421187,
+        "phot_g_freq_scanning_law": {
+          "near_precession_comb": false,
+          "comb_matches": [],
+          "nearest_comb": {
+            "m": 6,
+            "n": 10,
+            "f_comb": 0.122656,
+            "df": 2.251586
+          },
+          "near_spin_harmonic_k": [],
+          "flagged": false
+        },
+        "phot_g_period_match_class_vs_p_ref": "match",
+        "phot_g_period_ratio_to_p_ref": 1.00003,
+        "median_g_used_for_threshold": 16.3408,
+        "threshold_verdict": "not evaluable (missing sig24 or median G)",
+        "threshold_table_condition_ge_40_g_fov_transits": true
+      }
+    },
+    {
+      "dr3": 2828937044813337216,
+      "dr4": 2828937044814121728,
+      "label": "HQ-005",
+      "p_ref_d": 1.623919,
+      "rows_from": "route2",
+      "rows_file": "gaia-dr4/epoch_photometry/region=432/source_id=2828937044814121728_route2.parquet",
+      "bands": {
+        "G": {
+          "n_in": 95,
+          "n_kept": 95,
+          "n_out": 0,
+          "time_span_d": 1997.4816,
+          "bjd_tcb_first_last": [
+            2456869.15639,
+            2458866.63798
+          ],
+          "rms_mag": 0.01884,
+          "median_g_mag_of_kept_rows": 15.8573,
+          "evaluable": true,
+          "best_period_d": 16.421056,
+          "periods2_log10_fap_not_interpreted": -3.822,
+          "n_points": 95,
+          "best_frequency_per_d": 0.060897,
+          "match_class": "no match",
+          "ratio_to_p_ref": 10.11199,
+          "grid_check_best_period_d": 16.421056,
+          "at_1_over_p_ref": {
+            "f_ref": 0.615794,
+            "nearest_grid_f": 0.615763,
+            "grid_step": 0.0001669,
+            "power": 4.2681,
+            "best_power": 18.7012,
+            "is_local_peak": false,
+            "rank_among_peaks": 838,
+            "n_peaks": 14734,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": true,
+            "comb_matches": [
+              {
+                "m": 2,
+                "n": 10,
+                "f_comb": 0.059138,
+                "df": 0.00176
+              },
+              {
+                "m": 3,
+                "n": 5,
+                "f_comb": 0.061328,
+                "df": -0.00043
+              },
+              {
+                "m": 4,
+                "n": -1,
+                "f_comb": 0.06078,
+                "df": 0.000117
+              },
+              {
+                "m": 5,
+                "n": -7,
+                "f_comb": 0.060233,
+                "df": 0.000665
+              }
+            ],
+            "nearest_comb": {
+              "m": 4,
+              "n": -1,
+              "f_comb": 0.06078,
+              "df": 0.000117
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": true
+          }
+        },
+        "BP": {
+          "n_in": 95,
+          "n_kept": 91,
+          "n_out": 4,
+          "time_span_d": 1997.4816,
+          "bjd_tcb_first_last": [
+            2456869.1567,
+            2458866.63828
+          ],
+          "rms_mag": 0.54427,
+          "evaluable": true,
+          "best_period_d": 9.423202,
+          "periods2_log10_fap_not_interpreted": 0.0,
+          "n_points": 91,
+          "best_frequency_per_d": 0.106121,
+          "match_class": "no match",
+          "ratio_to_p_ref": 5.80275,
+          "grid_check_best_period_d": 9.423202,
+          "at_1_over_p_ref": {
+            "f_ref": 0.615794,
+            "nearest_grid_f": 0.615763,
+            "grid_step": 0.0001669,
+            "power": 1.1223,
+            "best_power": 2.5421,
+            "is_local_peak": false,
+            "rank_among_peaks": 8045,
+            "n_peaks": 10948,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": true,
+            "comb_matches": [
+              {
+                "m": 5,
+                "n": 10,
+                "f_comb": 0.106776,
+                "df": -0.000655
+              },
+              {
+                "m": 6,
+                "n": 4,
+                "f_comb": 0.106229,
+                "df": -0.000108
+              }
+            ],
+            "nearest_comb": {
+              "m": 6,
+              "n": 4,
+              "f_comb": 0.106229,
+              "df": -0.000108
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": true
+          }
+        },
+        "RP": {
+          "n_in": 95,
+          "n_kept": 87,
+          "n_out": 8,
+          "time_span_d": 1997.4816,
+          "bjd_tcb_first_last": [
+            2456869.15679,
+            2458866.63836
+          ],
+          "rms_mag": 0.09172,
+          "evaluable": true,
+          "best_period_d": 0.283801,
+          "periods2_log10_fap_not_interpreted": 0.0,
+          "n_points": 87,
+          "best_frequency_per_d": 3.523596,
+          "match_class": "no match",
+          "ratio_to_p_ref": 0.17476,
+          "grid_check_best_period_d": 0.283801,
+          "at_1_over_p_ref": {
+            "f_ref": 0.615794,
+            "nearest_grid_f": 0.615763,
+            "grid_step": 0.0001669,
+            "power": 0.3186,
+            "best_power": 4.3323,
+            "is_local_peak": false,
+            "rank_among_peaks": 15528,
+            "n_peaks": 15684,
+            "f_ref_masked_by_periods2": false
+          },
+          "scanning_law": {
+            "near_precession_comb": false,
+            "comb_matches": [],
+            "nearest_comb": {
+              "m": 6,
+              "n": 10,
+              "f_comb": 0.122656,
+              "df": 3.40094
+            },
+            "near_spin_harmonic_k": [],
+            "flagged": false
+          }
+        }
+      },
+      "spurious_signal": {
+        "phot_g_freq": "16.324564",
+        "phot_g_freq_fap": "-9.688505",
+        "phot_g_scanangle_sig24": "5.772804",
+        "astro_scanangle_sig35": "2.713978",
+        "phot_g_corr_ipd": "0.11186644",
+        "phot_g_corr_exf": "0.18542463",
+        "phot_g_n_obs": "94",
+        "phot_g_period_d": 0.061257,
+        "phot_g_freq_scanning_law": {
+          "near_precession_comb": false,
+          "comb_matches": [],
+          "nearest_comb": {
+            "m": 6,
+            "n": 10,
+            "f_comb": 0.122656,
+            "df": 16.201908
+          },
+          "near_spin_harmonic_k": [],
+          "flagged": false
+        },
+        "phot_g_period_match_class_vs_p_ref": "no match",
+        "phot_g_period_ratio_to_p_ref": 0.03772,
+        "median_g_used_for_threshold": 15.8573,
+        "threshold_rule": "median G > 15: spurious if phot_g_scanangle_sig24 > 7.206",
+        "exceeds_threshold": false,
+        "threshold_table_condition_ge_40_g_fov_transits": true
+      }
+    },
+    {
+      "dr3": 4281707018268524928,
+      "dr4": 4281707018268524928,
+      "label": "p146 target",
+      "p_ref_d": 0.312283,
+      "status": "no epoch rows retrieved (not retrieved, not a null)",
+      "spurious_signal": {
+        "phot_g_freq": "3.2021673",
+        "phot_g_freq_fap": "-20.2451",
+        "phot_g_scanangle_sig24": "1.725073",
+        "astro_scanangle_sig35": "1.6809741",
+        "phot_g_corr_ipd": "0.1344352",
+        "phot_g_corr_exf": "0.07693849",
+        "phot_g_n_obs": "104",
+        "phot_g_period_d": 0.312288,
+        "phot_g_freq_scanning_law": {
+          "near_precession_comb": false,
+          "comb_matches": [],
+          "nearest_comb": {
+            "m": 6,
+            "n": 10,
+            "f_comb": 0.122656,
+            "df": 3.079512
+          },
+          "near_spin_harmonic_k": [],
+          "flagged": false
+        },
+        "phot_g_period_match_class_vs_p_ref": "match",
+        "phot_g_period_ratio_to_p_ref": 1.00002,
+        "median_g_used_for_threshold": null,
+        "threshold_rule": "sig24 <= 5.469: below the G<=15 and the G>15 rule alike",
+        "exceeds_threshold": false,
+        "threshold_table_condition_ge_40_g_fov_transits": true
+      }
+    },
+    {
+      "dr3": 4281707018265731072,
+      "dr4": 4281707018265731072,
+      "label": "p146 neighbour (comparison)",
+      "p_ref_d": 0.312283,
+      "status": "no epoch rows retrieved (not retrieved, not a null)",
+      "spurious_signal": {
+        "phot_g_freq": "23.552044",
+        "phot_g_freq_fap": "-1.2180337",
+        "phot_g_scanangle_sig24": "1.0417897",
+        "astro_scanangle_sig35": "1.7863969",
+        "phot_g_corr_ipd": "0.030466631",
+        "phot_g_corr_exf": "0.025487944",
+        "phot_g_n_obs": "98",
+        "phot_g_period_d": 0.042459,
+        "phot_g_freq_scanning_law": {
+          "near_precession_comb": false,
+          "comb_matches": [],
+          "nearest_comb": {
+            "m": 6,
+            "n": 10,
+            "f_comb": 0.122656,
+            "df": 23.429388
+          },
+          "near_spin_harmonic_k": [],
+          "flagged": false
+        },
+        "phot_g_period_match_class_vs_p_ref": "no match",
+        "phot_g_period_ratio_to_p_ref": 0.13596,
+        "median_g_used_for_threshold": null,
+        "threshold_rule": "sig24 <= 5.469: below the G<=15 and the G>15 rule alike",
+        "exceeds_threshold": false,
+        "threshold_table_condition_ge_40_g_fov_transits": true
+      }
+    }
+  ],
+  "p146_target_vs_neighbour": {}
+}
